@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Scalekit",
-  "abstract": "Authentication platform from the USA for B2B SaaS and AI agents. SaaSKit provides full-stack auth (hosted login with magic link/OTP, social login and passkeys, organizations, RBAC, sessions) with enterprise SSO (SAML/OIDC) and SCIM directory provisioning. Modular SSO and SCIM can also be added on top of an existing auth system. MCP Auth adds OAuth 2.1 authorization with dynamic client registration to MCP servers, and AgentKit handles delegated access for agents. The Free plan covers 25,000 MAUs, 25 organizations and one SSO and one SCIM connection. SaaS-only, with VPC and on-prem deployment on the Enterprise plan.",
+  "abstract": {
+    "en": "Authentication platform from the USA for B2B SaaS and AI agents. SaaSKit provides full-stack auth (hosted login with magic link/OTP, social login and passkeys, organizations, RBAC, sessions) with enterprise SSO (SAML/OIDC) and SCIM directory provisioning. Modular SSO and SCIM can also be added on top of an existing auth system. MCP Auth adds OAuth 2.1 authorization with dynamic client registration to MCP servers, and AgentKit handles delegated access for agents. The Free plan covers 25,000 MAUs, 25 organizations and one SSO and one SCIM connection. SaaS-only, with VPC and on-prem deployment on the Enterprise plan."
+  },
   "identifier": "scalekit",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,9 +12,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/scalekit.svg"
   },
-  "website": "https://www.scalekit.com",
-  "documentationUrl": "https://docs.scalekit.com",
-  "statusPageUrl": "https://status.scalekit.com",
+  "website": {
+    "en": "https://www.scalekit.com"
+  },
+  "documentationUrl": {
+    "en": "https://docs.scalekit.com"
+  },
+  "statusPageUrl": {
+    "en": "https://status.scalekit.com"
+  },
   "github": "https://github.com/scalekit-inc",
   "license": "Proprietary",
   "openSource": {
@@ -22,15 +30,21 @@
   "nationality": "USA",
   "vendor": {
     "name": "Scalekit Inc.",
-    "url": "https://www.scalekit.com"
+    "url": {
+      "en": "https://www.scalekit.com"
+    }
   },
   "foundedYear": 2023,
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "25,000 monthly active users, 25 organizations, 1 SSO connection and 1 SCIM connection (hard caps, no overages)",
+    "freeTierLimit": {
+      "en": "25,000 monthly active users, 25 organizations, 1 SSO connection and 1 SCIM connection (hard caps, no overages)"
+    },
     "freeTierMau": 25000,
     "pricingModel": "mau",
-    "pricingUrl": "https://www.scalekit.com/pricing/auth-for-saas",
+    "pricingUrl": {
+      "en": "https://www.scalekit.com/pricing/auth-for-saas"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
@@ -38,7 +52,9 @@
     "plans": [
       {
         "name": "Free",
-        "price": "Free (25K MAUs, 25 organizations, 1 SSO and 1 SCIM connection; Scalekit branding on widgets and emails)",
+        "price": {
+          "en": "Free (25K MAUs, 25 organizations, 1 SSO and 1 SCIM connection; Scalekit branding on widgets and emails)"
+        },
         "amount": 0,
         "usage": {
           "metric": "mau",
@@ -52,7 +68,9 @@
       },
       {
         "name": "Growth",
-        "price": "$99/month (100K MAUs and 100 organizations included, then $0.05 per MAU and $1 per organization; SSO and SCIM connections beyond the first $60/connection/month, down to $30 at volume)",
+        "price": {
+          "en": "$99/month (100K MAUs and 100 organizations included, then $0.05 per MAU and $1 per organization; SSO and SCIM connections beyond the first $60/connection/month, down to $30 at volume)"
+        },
         "amount": 99,
         "period": "month",
         "usage": {
@@ -67,7 +85,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (volume pricing for 1M+ MAUs, 99.99% SLA, VPC/on-prem, SIEM streaming, HIPAA BAA, EU and US data residency)"
+        "price": {
+          "en": "Custom (volume pricing for 1M+ MAUs, 99.99% SLA, VPC/on-prem, SIEM streaming, HIPAA BAA, EU and US data residency)"
+        }
       }
     ]
   },
@@ -76,8 +96,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://www.scalekit.com/pricing/auth-for-saas",
-    "scope": "Enterprise plan"
+    "url": {
+      "en": "https://www.scalekit.com/pricing/auth-for-saas"
+    },
+    "scope": {
+      "en": "Enterprise plan"
+    }
   },
   "supportChannels": ["email", "community", "slack"],
   "migrationTools": [
@@ -148,21 +172,27 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "unknown",
-      "description": "The documented login methods are magic link / email OTP, social login, passkeys and enterprise SSO. Password login is not documented.",
+      "description": {
+        "en": "The documented login methods are magic link / email OTP, social login, passkeys and enterprise SSO. Password login is not documented."
+      },
       "links": ["https://docs.scalekit.com/authenticate/auth-methods/authentication-flow/"],
       "plans": []
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Google, GitHub, Microsoft, GitLab, LinkedIn, Salesforce and more via OAuth 2.0. Google is pre-configured in development environments; other providers use your own credentials.",
+      "description": {
+        "en": "Google, GitHub, Microsoft, GitLab, LinkedIn, Salesforce and more via OAuth 2.0. Google is pre-configured in development environments; other providers use your own credentials."
+      },
       "links": ["https://docs.scalekit.com/authenticate/auth-methods/social-logins/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "FIDO WebAuthn passkeys as a login method. Users register, rename and remove passkeys from a hosted profile page. Passkey login still follows organization SSO policy through home realm discovery.",
+      "description": {
+        "en": "FIDO WebAuthn passkeys as a login method. Users register, rename and remove passkeys from a hosted profile page. Passkey login still follows organization SSO policy through home realm discovery."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/auth-methods/passwordless/",
         "https://docs.scalekit.com/authenticate/auth-methods/authentication-flow/"
@@ -172,20 +202,26 @@
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Six-digit email verification code, switchable to magic link without code changes.",
+      "description": {
+        "en": "Six-digit email verification code, switchable to magic link without code changes."
+      },
       "links": ["https://docs.scalekit.com/authenticate/auth-methods/passwordless/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "unknown",
-      "description": "SMS or phone login is not documented.",
+      "description": {
+        "en": "SMS or phone login is not documented."
+      },
       "plans": []
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Magic link, verification code, or both, with a configurable expiry. Selected in the dashboard under Authentication > Auth methods.",
+      "description": {
+        "en": "Magic link, verification code, or both, with a configurable expiry. Selected in the dashboard under Authentication > Auth methods."
+      },
       "links": ["https://docs.scalekit.com/authenticate/auth-methods/passwordless/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -197,7 +233,9 @@
     {
       "identifier": "totp_mfa",
       "status": "unknown",
-      "description": "MFA is not covered in the documentation.",
+      "description": {
+        "en": "MFA is not covered in the documentation."
+      },
       "plans": []
     },
     {
@@ -213,7 +251,9 @@
     {
       "identifier": "webauthn_mfa",
       "status": "unknown",
-      "description": "Passkeys are a login method. A dedicated second-factor flow is not documented.",
+      "description": {
+        "en": "Passkeys are a login method. A dedicated second-factor flow is not documented."
+      },
       "plans": []
     },
     {
@@ -254,7 +294,9 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "OIDC authorization code flow with PKCE, ID tokens, JWKS and a discovery document. The authorization server for MCP Auth follows OAuth 2.1.",
+      "description": {
+        "en": "OIDC authorization code flow with PKCE, ID tokens, JWKS and a discovery document. The authorization server for MCP Auth follows OAuth 2.1."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/fsa/implement-login/",
         "https://docs.scalekit.com/authenticate/fsa/complete-login/"
@@ -264,21 +306,37 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 as a service provider for enterprise SSO connections to customer identity providers. Acting as a SAML identity provider is not documented.",
+      "description": {
+        "en": "SAML 2.0 as a service provider for enterprise SSO connections to customer identity providers. Acting as a SAML identity provider is not documented."
+      },
       "links": ["https://docs.scalekit.com/authenticate/auth-methods/enterprise-sso/"],
       "plans": ["Free", "Growth", "Enterprise"],
       "addOn": {
         "name": "SSO connections",
-        "price": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free",
+        "price": {
+          "en": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free"
+        },
         "amount": 60,
         "period": "month",
         "unit": "connection",
         "included": 1,
         "rates": [
-          { "upTo": 15, "amount": 60 },
-          { "upTo": 30, "amount": 45 },
-          { "upTo": 50, "amount": 35 },
-          { "upTo": 100, "amount": 30 }
+          {
+            "upTo": 15,
+            "amount": 60
+          },
+          {
+            "upTo": 30,
+            "amount": 45
+          },
+          {
+            "upTo": 50,
+            "amount": 35
+          },
+          {
+            "upTo": 100,
+            "amount": 30
+          }
         ],
         "plans": ["Growth"]
       }
@@ -291,7 +349,9 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 client credentials for API clients with scoped JWT access tokens, plus long-lived revocable API keys scoped to organizations or users.",
+      "description": {
+        "en": "OAuth 2.0 client credentials for API clients with scoped JWT access tokens, plus long-lived revocable API keys scoped to organizations or users."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/m2m/api-auth-quickstart/",
         "https://docs.scalekit.com/authenticate/m2m/api-keys/"
@@ -301,7 +361,9 @@
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Per-organization OIDC enterprise SSO connections.",
+      "description": {
+        "en": "Per-organization OIDC enterprise SSO connections."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/auth-methods/enterprise-sso/",
         "https://docs.scalekit.com/authenticate/sso/add-modular-sso/"
@@ -309,16 +371,30 @@
       "plans": ["Free", "Growth", "Enterprise"],
       "addOn": {
         "name": "SSO connections",
-        "price": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free",
+        "price": {
+          "en": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free"
+        },
         "amount": 60,
         "period": "month",
         "unit": "connection",
         "included": 1,
         "rates": [
-          { "upTo": 15, "amount": 60 },
-          { "upTo": 30, "amount": 45 },
-          { "upTo": 50, "amount": 35 },
-          { "upTo": 100, "amount": 30 }
+          {
+            "upTo": 15,
+            "amount": 60
+          },
+          {
+            "upTo": 30,
+            "amount": 45
+          },
+          {
+            "upTo": 50,
+            "amount": 35
+          },
+          {
+            "upTo": 100,
+            "amount": 30
+          }
         ],
         "plans": ["Growth"]
       }
@@ -326,7 +402,9 @@
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Per-organization SAML 2.0 enterprise SSO connections with SP-initiated and IdP-initiated flows. Customer IT admins set up connections through a self-serve admin portal. First connection free, then $60/connection/month with volume tiers.",
+      "description": {
+        "en": "Per-organization SAML 2.0 enterprise SSO connections with SP-initiated and IdP-initiated flows. Customer IT admins set up connections through a self-serve admin portal. First connection free, then $60/connection/month with volume tiers."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/sso/add-modular-sso/",
         "https://www.scalekit.com/pricing/auth-for-saas"
@@ -334,16 +412,30 @@
       "plans": ["Free", "Growth", "Enterprise"],
       "addOn": {
         "name": "SSO connections",
-        "price": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free",
+        "price": {
+          "en": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free"
+        },
         "amount": 60,
         "period": "month",
         "unit": "connection",
         "included": 1,
         "rates": [
-          { "upTo": 15, "amount": 60 },
-          { "upTo": 30, "amount": 45 },
-          { "upTo": 50, "amount": 35 },
-          { "upTo": 100, "amount": 30 }
+          {
+            "upTo": 15,
+            "amount": 60
+          },
+          {
+            "upTo": 30,
+            "amount": 45
+          },
+          {
+            "upTo": 50,
+            "amount": 35
+          },
+          {
+            "upTo": 100,
+            "amount": 30
+          }
         ],
         "plans": ["Growth"]
       }
@@ -351,13 +443,17 @@
     {
       "identifier": "active_directory_ldap",
       "status": "unknown",
-      "description": "LDAP and Active Directory are not documented. Directories connect through SCIM and enterprise SSO.",
+      "description": {
+        "en": "LDAP and Active Directory are not documented. Directories connect through SCIM and enterprise SSO."
+      },
       "plans": []
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID is supported for enterprise SSO and SCIM directory provisioning.",
+      "description": {
+        "en": "Microsoft Entra ID is supported for enterprise SSO and SCIM directory provisioning."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/sso/add-modular-sso/",
         "https://docs.scalekit.com/directory/scim/quickstart/"
@@ -367,14 +463,18 @@
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Organizations and users are imported through the API or SDKs, with batching recommended within rate limits.",
+      "description": {
+        "en": "Organizations and users are imported through the API or SDKs, with batching recommended within rate limits."
+      },
       "links": ["https://docs.scalekit.com/fsa/guides/migration-guide/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "password_hash_import",
       "status": "unknown",
-      "description": "The migration guide covers user records, verification status, organizations and role assignments. Password hash import is not documented.",
+      "description": {
+        "en": "The migration guide covers user records, verification status, organizations and role assignments. Password hash import is not documented."
+      },
       "plans": []
     },
     {
@@ -385,7 +485,9 @@
     {
       "identifier": "bulk_user_update_delete",
       "status": "partial",
-      "description": "Users and organizations can be updated and deleted individually through the API. A dedicated bulk endpoint is not documented.",
+      "description": {
+        "en": "Users and organizations can be updated and deleted individually through the API. A dedicated bulk endpoint is not documented."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/delete-users-and-organizations/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -407,7 +509,9 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 user and group provisioning from customer directories (Okta, Entra ID, Google Workspace, JumpCloud and others). First connection free, then $60/connection/month with volume tiers.",
+      "description": {
+        "en": "SCIM 2.0 user and group provisioning from customer directories (Okta, Entra ID, Google Workspace, JumpCloud and others). First connection free, then $60/connection/month with volume tiers."
+      },
       "links": [
         "https://docs.scalekit.com/directory/scim/quickstart/",
         "https://docs.scalekit.com/authenticate/manage-users-orgs/scim-provisioning/",
@@ -416,16 +520,30 @@
       "plans": ["Free", "Growth", "Enterprise"],
       "addOn": {
         "name": "SCIM connections",
-        "price": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free",
+        "price": {
+          "en": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free"
+        },
         "amount": 60,
         "period": "month",
         "unit": "connection",
         "included": 1,
         "rates": [
-          { "upTo": 15, "amount": 60 },
-          { "upTo": 30, "amount": 45 },
-          { "upTo": 50, "amount": 35 },
-          { "upTo": 100, "amount": 30 }
+          {
+            "upTo": 15,
+            "amount": 60
+          },
+          {
+            "upTo": 30,
+            "amount": 45
+          },
+          {
+            "upTo": 50,
+            "amount": 35
+          },
+          {
+            "upTo": 100,
+            "amount": 30
+          }
         ],
         "plans": ["Growth"]
       }
@@ -433,27 +551,45 @@
     {
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
-      "description": "Scalekit receives SCIM from customer directories and delivers directory events to your app by webhook. It does not push users to downstream apps.",
+      "description": {
+        "en": "Scalekit receives SCIM from customer directories and delivers directory events to your app by webhook. It does not push users to downstream apps."
+      },
       "plans": []
     },
     {
       "identifier": "scim_groups",
       "status": "supported",
-      "description": "SCIM groups are synced, and directory groups can be mapped to application roles automatically.",
+      "description": {
+        "en": "SCIM groups are synced, and directory groups can be mapped to application roles automatically."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/scim-provisioning/"],
       "plans": ["Free", "Growth", "Enterprise"],
       "addOn": {
         "name": "SCIM connections",
-        "price": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free",
+        "price": {
+          "en": "$60/connection/month for connections 2-15 ($45 for 16-30, $35 for 31-50, $30 for 51-100, custom above 100); first connection free"
+        },
         "amount": 60,
         "period": "month",
         "unit": "connection",
         "included": 1,
         "rates": [
-          { "upTo": 15, "amount": 60 },
-          { "upTo": 30, "amount": 45 },
-          { "upTo": 50, "amount": 35 },
-          { "upTo": 100, "amount": 30 }
+          {
+            "upTo": 15,
+            "amount": 60
+          },
+          {
+            "upTo": 30,
+            "amount": 45
+          },
+          {
+            "upTo": 50,
+            "amount": 35
+          },
+          {
+            "upTo": 100,
+            "amount": 30
+          }
         ],
         "plans": ["Growth"]
       }
@@ -461,7 +597,9 @@
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Accounts are created on first SSO login when the email domain matches a verified organization domain. Enabled by default once an SSO connection is on.",
+      "description": {
+        "en": "Accounts are created on first SSO login when the email domain matches a verified organization domain. Enabled by default once an SSO connection is on."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/jit-provisioning/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -473,14 +611,18 @@
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
-      "description": "Hosted user widgets for profile and security (including passkeys), plus organization widgets for members, SSO, SCIM, domains and session policy.",
+      "description": {
+        "en": "Hosted user widgets for profile and security (including passkeys), plus organization widgets for members, SSO, SCIM, domains and session policy."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/hosted-widgets/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Identities from different login methods are merged into one user using the verified email address as the identifier.",
+      "description": {
+        "en": "Identities from different login methods are merged into one user using the verified email address as the identifier."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/merge-identities/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -492,7 +634,9 @@
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Custom user profile attributes created in the dashboard or API and synced from enterprise identity providers.",
+      "description": {
+        "en": "Custom user profile attributes created in the dashboard or API and synced from enterprise identity providers."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/custom-user-attributes/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -514,7 +658,9 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Roles and permissions with inheritance. The first user of an organization gets admin and later users get member. Roles and permissions are carried as claims in the access token.",
+      "description": {
+        "en": "Roles and permissions with inheritance. The first user of an organization gets admin and later users get member. Roles and permissions are carried as claims in the access token."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/authz/overview/",
         "https://docs.scalekit.com/authenticate/authz/create-roles-permissions/"
@@ -524,7 +670,9 @@
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Organizations are a core object, with per-user organization creation limits, per-organization seat caps, domain rules, an organization switcher and multi-app sessions.",
+      "description": {
+        "en": "Organizations are a core object, with per-user organization creation limits, per-organization seat caps, domain rules, an organization switcher and multi-app sessions."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/manage-users-orgs/create-organization/",
         "https://docs.scalekit.com/authenticate/manage-users-orgs/organization-switching/"
@@ -559,28 +707,33 @@
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "Scoped OAuth 2.0 client-credentials tokens for APIs, with JWT validation through the SDKs.",
+      "description": {
+        "en": "Scoped OAuth 2.0 client-credentials tokens for APIs, with JWT validation through the SDKs."
+      },
       "links": ["https://docs.scalekit.com/authenticate/m2m/api-auth-quickstart/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "soc2_type2",
       "status": "supported",
-      "description": "SOC 2 Type II certified. Reports are available through the trust center.",
+      "description": {
+        "en": "SOC 2 Type II certified. Reports are available through the trust center."
+      },
       "links": ["https://www.scalekit.com/trust-center"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "iso_27001",
       "status": "supported",
-      "description": "ISO 27001 certified.",
       "links": ["https://www.scalekit.com/trust-center"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "hipaa_baa",
       "status": "supported",
-      "description": "A HIPAA BAA is available on the Enterprise plan.",
+      "description": {
+        "en": "A HIPAA BAA is available on the Enterprise plan."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas"],
       "plans": ["Enterprise"]
     },
@@ -607,7 +760,9 @@
     {
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
-      "description": "Users and organizations can be permanently deleted, with sessions and memberships cleaned up automatically. The deletion guide names GDPR requests as a use case.",
+      "description": {
+        "en": "Users and organizations can be permanently deleted, with sessions and memberships cleaned up automatically. The deletion guide names GDPR requests as a use case."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/delete-users-and-organizations/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -619,12 +774,16 @@
     {
       "identifier": "region_deployment",
       "status": "partial",
-      "description": "Dedicated clusters in the EU (Frankfurt) and the US (Los Angeles). EU data residency is a $99/month add-on on Growth and included in Enterprise.",
+      "description": {
+        "en": "Dedicated clusters in the EU (Frankfurt) and the US (Los Angeles). EU data residency is a $99/month add-on on Growth and included in Enterprise."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas", "https://www.scalekit.com/trust-center"],
       "plans": ["Enterprise"],
       "values": ["EU", "US"],
       "addOn": {
-        "price": "$99/month (EU data residency, Growth plan)",
+        "price": {
+          "en": "$99/month (EU data residency, Growth plan)"
+        },
         "amount": 99,
         "period": "month"
       }
@@ -632,14 +791,18 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "VPC or on-prem deployment on the Enterprise plan.",
+      "description": {
+        "en": "VPC or on-prem deployment on the Enterprise plan."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Authentication and webhook delivery logs in the dashboard. Audit logs start on the Growth plan.",
+      "description": {
+        "en": "Authentication and webhook delivery logs in the dashboard. Audit logs start on the Growth plan."
+      },
       "links": [
         "https://docs.scalekit.com/guides/dashboard/auth-logs/",
         "https://www.scalekit.com/pricing/auth-for-saas"
@@ -649,7 +812,9 @@
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "SIEM integrations for log streaming on the Enterprise plan.",
+      "description": {
+        "en": "SIEM integrations for log streaming on the Enterprise plan."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas"],
       "plans": ["Enterprise"]
     },
@@ -666,7 +831,9 @@
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "HTTPS with TLS 1.3.",
+      "description": {
+        "en": "HTTPS with TLS 1.3."
+      },
       "links": ["https://www.scalekit.com/trust-center"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -713,7 +880,9 @@
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Organization logo and name on the login page and admin portal.",
+      "description": {
+        "en": "Organization logo and name on the login page and admin portal."
+      },
       "links": ["https://docs.scalekit.com/fsa/guides/organization-branding/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -725,7 +894,9 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Users are redirected to a Scalekit-hosted login page. Home realm discovery routes enterprise users to their identity provider.",
+      "description": {
+        "en": "Users are redirected to a Scalekit-hosted login page. Home realm discovery routes enterprise users to their identity provider."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/fsa/implement-login/",
         "https://docs.scalekit.com/authenticate/auth-methods/authentication-flow/"
@@ -735,13 +906,17 @@
     {
       "identifier": "embedded_login",
       "status": "not_supported",
-      "description": "Login is a redirect to the hosted page. Embedding the login form in the application is not documented.",
+      "description": {
+        "en": "Login is a redirect to the hosted page. Embedding the login form in the application is not documented."
+      },
       "plans": []
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Customization and branding on Growth and above. The Free plan shows Scalekit branding on auth widgets and emails.",
+      "description": {
+        "en": "Customization and branding on Growth and above. The Free plan shows Scalekit branding on auth widgets and emails."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas"],
       "plans": ["Growth", "Enterprise"]
     },
@@ -753,42 +928,54 @@
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "Hosted widgets for user profile, security and organization settings, plus an embeddable admin portal for SSO, SCIM and domain verification.",
+      "description": {
+        "en": "Hosted widgets for user profile, security and organization settings, plus an embeddable admin portal for SSO, SCIM and domain verification."
+      },
       "links": ["https://docs.scalekit.com/authenticate/manage-users-orgs/hosted-widgets/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "login_analytics",
       "status": "partial",
-      "description": "Authentication logs show events, status and method per user. No analytics dashboards are documented.",
+      "description": {
+        "en": "Authentication logs show events, status and method per user. No analytics dashboards are documented."
+      },
       "links": ["https://docs.scalekit.com/guides/dashboard/auth-logs/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Official SDKs for Node.js, Python, Go and Java, plus React, Vue, Expo and iOS. Quickstarts for Express, Next.js, Flask, FastAPI, Django and Spring Boot.",
+      "description": {
+        "en": "Official SDKs for Node.js, Python, Go and Java, plus React, Vue, Expo and iOS. Quickstarts for Express, Next.js, Flask, FastAPI, Django and Spring Boot."
+      },
       "links": ["https://docs.scalekit.com/saaskit/sdks/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "REST API for organizations, users, connections, directories, roles, sessions and domains.",
+      "description": {
+        "en": "REST API for organizations, users, connections, directories, roles, sessions and domains."
+      },
       "links": ["https://docs.scalekit.com/saaskit/apis/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
-      "description": "Per-environment request rate limit measured in requests per minute, returning HTTP 429. Limits can be raised on request.",
+      "description": {
+        "en": "Per-environment request rate limit measured in requests per minute, returning HTTP 429. Limits can be raised on request."
+      },
       "links": ["https://docs.scalekit.com/reference/rate-limits/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "actions_extensibility",
       "status": "partial",
-      "description": "Auth flow interceptors call your HTTPS endpoint at trigger points such as PRE_SIGNUP and expect an ALLOW or DENY decision. Code does not run inside Scalekit.",
+      "description": {
+        "en": "Auth flow interceptors call your HTTPS endpoint at trigger points such as PRE_SIGNUP and expect an ALLOW or DENY decision. Code does not run inside Scalekit."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/interceptors/auth-flow-interceptors/",
         "https://docs.scalekit.com/reference/interceptors/triggers/"
@@ -798,13 +985,17 @@
     {
       "identifier": "typescript_in_actions",
       "status": "not_supported",
-      "description": "Interceptors call your own endpoint, so there is no hosted code runtime.",
+      "description": {
+        "en": "Interceptors call your own endpoint, so there is no hosted code runtime."
+      },
       "plans": []
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Branded custom domain through a DNS CNAME, used for the login page, admin portal, SSO and directory setup and REST endpoints.",
+      "description": {
+        "en": "Branded custom domain through a DNS CNAME, used for the login page, admin portal, SSO and directory setup and REST endpoints."
+      },
       "links": ["https://docs.scalekit.com/guides/custom-domain/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -821,14 +1012,18 @@
     {
       "identifier": "custom_database_connections",
       "status": "not_supported",
-      "description": "Users are stored in Scalekit. Bring-your-own-auth mode keeps your own sessions and uses Scalekit only for SSO and SCIM.",
+      "description": {
+        "en": "Users are stored in Scalekit. Bring-your-own-auth mode keeps your own sessions and uses Scalekit only for SSO and SCIM."
+      },
       "links": ["https://www.scalekit.com/pricing/auth-for-saas"],
       "plans": []
     },
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Webhooks for organization, user, SSO and directory events, with delivery logs.",
+      "description": {
+        "en": "Webhooks for organization, user, SSO and directory events, with delivery logs."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/implement-workflows/implement-webhooks/",
         "https://docs.scalekit.com/guides/webhooks-best-practices/"
@@ -843,21 +1038,27 @@
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Authentication emails go through Scalekit by default, or through your own SMTP provider.",
+      "description": {
+        "en": "Authentication emails go through Scalekit by default, or through your own SMTP provider."
+      },
       "links": ["https://docs.scalekit.com/guides/email-providers/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "email_templates",
       "status": "supported",
-      "description": "Customizable authentication email templates.",
+      "description": {
+        "en": "Customizable authentication email templates."
+      },
       "links": ["https://docs.scalekit.com/guides/dashboard/custom-email-templates/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims can be added to session tokens.",
+      "description": {
+        "en": "Custom claims can be added to session tokens."
+      },
       "links": ["https://docs.scalekit.com/authenticate/fsa/session-token-claims/"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -884,7 +1085,9 @@
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "MCP Auth adds OAuth 2.1 authorization to MCP servers with dynamic client registration and scoped tokens. AgentKit handles delegated OAuth to third-party apps for agents. Cross-App Access (XAA) lets an enterprise IdP broker access to an MCP server on the Enterprise plan.",
+      "description": {
+        "en": "MCP Auth adds OAuth 2.1 authorization to MCP servers with dynamic client registration and scoped tokens. AgentKit handles delegated OAuth to third-party apps for agents. Cross-App Access (XAA) lets an enterprise IdP broker access to an MCP server on the Enterprise plan."
+      },
       "links": [
         "https://docs.scalekit.com/authenticate/mcp/overview/",
         "https://docs.scalekit.com/mcp/auth-methods/xaa/",
@@ -958,7 +1161,9 @@
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "description": "Refresh tokens are issued when the offline_access scope is requested.",
+        "description": {
+          "en": "Refresh tokens are issued when the offline_access scope is requested."
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/implement-login/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
@@ -1006,14 +1211,18 @@
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "Logout through the /oidc/logout endpoint with a registered post-logout redirect URI.",
+        "description": {
+          "en": "Logout through the /oidc/logout endpoint with a registered post-logout redirect URI."
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/logout/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "S256 code challenge for public clients such as SPAs and mobile apps.",
+        "description": {
+          "en": "S256 code challenge for public clients such as SPAs and mobile apps."
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/multiapp/single-page-app/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
@@ -1035,14 +1244,18 @@
       {
         "identifier": "authorization_endpoint",
         "status": "supported",
-        "description": "/oauth/authorize",
+        "description": {
+          "en": "/oauth/authorize"
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/implement-login/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
       {
         "identifier": "token_endpoint",
         "status": "supported",
-        "description": "/oauth/token",
+        "description": {
+          "en": "/oauth/token"
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/complete-login/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
@@ -1069,7 +1282,9 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "/.well-known/openid-configuration on the environment URL. JWKS keys are published at /keys.",
+        "description": {
+          "en": "/.well-known/openid-configuration on the environment URL. JWKS keys are published at /keys."
+        },
         "plans": ["Free", "Growth", "Enterprise"]
       },
       {
@@ -1105,7 +1320,9 @@
       {
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
-        "description": "Public clients use PKCE without a client secret.",
+        "description": {
+          "en": "Public clients use PKCE without a client secret."
+        },
         "links": ["https://docs.scalekit.com/authenticate/fsa/multiapp/manage-apps/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },
@@ -1137,7 +1354,9 @@
       {
         "identifier": "dynamic_client_registration",
         "status": "supported",
-        "description": "Supported for MCP Auth so MCP hosts can register themselves. Client ID Metadata Documents (CIMD) are also supported, with DCR as fallback.",
+        "description": {
+          "en": "Supported for MCP Auth so MCP hosts can register themselves. Client ID Metadata Documents (CIMD) are also supported, with DCR as fallback."
+        },
         "links": ["https://docs.scalekit.com/authenticate/mcp/quickstart/"],
         "plans": ["Free", "Growth", "Enterprise"]
       },

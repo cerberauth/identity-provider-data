@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Kinde",
-  "abstract": "Developer-first CIAM platform built for modern SaaS. Ships authentication, billing, and access management in one SDK. Notable for making enterprise SSO (SAML) available on all paid plans rather than behind enterprise contracts, and a generous 10,500 MAU free tier.",
+  "abstract": {
+    "en": "Developer-first CIAM platform built for modern SaaS. Ships authentication, billing, and access management in one SDK. Notable for making enterprise SSO (SAML) available on all paid plans rather than behind enterprise contracts, and a generous 10,500 MAU free tier."
+  },
   "identifier": "kinde",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,11 +12,21 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/kinde.svg"
   },
-  "website": "https://kinde.com",
-  "documentationUrl": "https://docs.kinde.com",
-  "changelogUrl": "https://updates.kinde.com",
-  "statusPageUrl": "https://status.kinde.com",
-  "communityUrl": "https://kinde.com/community/",
+  "website": {
+    "en": "https://kinde.com"
+  },
+  "documentationUrl": {
+    "en": "https://docs.kinde.com"
+  },
+  "changelogUrl": {
+    "en": "https://updates.kinde.com"
+  },
+  "statusPageUrl": {
+    "en": "https://status.kinde.com"
+  },
+  "communityUrl": {
+    "en": "https://kinde.com/community/"
+  },
   "github": "https://github.com/kinde-oss",
   "license": "Proprietary",
   "openSource": {
@@ -24,7 +36,9 @@
   "nationality": "Australia",
   "vendor": {
     "name": "Kinde",
-    "url": "https://kinde.com"
+    "url": {
+      "en": "https://kinde.com"
+    }
   },
   "foundedYear": 2021,
   "headquarters": {
@@ -33,17 +47,23 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "10,500 MAU",
+    "freeTierLimit": {
+      "en": "10,500 MAU"
+    },
     "freeTierMau": 10500,
     "pricingModel": "mau",
-    "pricingUrl": "https://kinde.com/pricing/",
+    "pricingUrl": {
+      "en": "https://kinde.com/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Free",
-        "price": "Free (10,500 MAU, 1 SSO connection, 1-day audit logs)",
+        "price": {
+          "en": "Free (10,500 MAU, 1 SSO connection, 1-day audit logs)"
+        },
         "amount": 0,
         "deployment": "saas",
         "usage": {
@@ -54,7 +74,9 @@
       },
       {
         "name": "Pro",
-        "price": "$25/month; 10,500 MAU included, then $0.0175 per MAU",
+        "price": {
+          "en": "$25/month; 10,500 MAU included, then $0.0175 per MAU"
+        },
         "amount": 25,
         "period": "month",
         "deployment": "saas",
@@ -70,7 +92,9 @@
       },
       {
         "name": "Plus",
-        "price": "$75/month; 10,500 MAU included, then $0.0163 per MAU; unlimited SSO connections",
+        "price": {
+          "en": "$75/month; 10,500 MAU included, then $0.0163 per MAU; unlimited SSO connections"
+        },
         "amount": 75,
         "period": "month",
         "deployment": "saas",
@@ -86,7 +110,9 @@
       },
       {
         "name": "Scale",
-        "price": "$250/month; 10,500 MAU included, then $0.0151 per MAU; SCIM directories, 30-day logs",
+        "price": {
+          "en": "$250/month; 10,500 MAU included, then $0.0151 per MAU; SCIM directories, 30-day logs"
+        },
         "amount": 250,
         "period": "month",
         "deployment": "saas",
@@ -102,7 +128,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (SLA, dedicated support)",
+        "price": {
+          "en": "Custom (SLA, dedicated support)"
+        },
         "deployment": "saas"
       }
     ],
@@ -204,42 +232,54 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "supported",
-      "description": "Email and password authentication with 8-character minimum and top 1,000,000 common passwords blocked.",
+      "description": {
+        "en": "Email and password authentication with 8-character minimum and top 1,000,000 common passwords blocked."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Google, GitHub, Microsoft, Apple, Discord, and more. Accounts are automatically linked across providers that share a verified email address.",
+      "description": {
+        "en": "Google, GitHub, Microsoft, Apple, Discord, and more. Accounts are automatically linked across providers that share a verified email address."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "not_supported",
-      "description": "Passkey authentication is in development and listed on Kinde's roadmap but not yet available.",
+      "description": {
+        "en": "Passkey authentication is in development and listed on Kinde's roadmap but not yet available."
+      },
       "links": ["https://updates.kinde.com/"],
       "plans": ["Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Email OTP is Kinde's default authentication method for new businesses. Users receive a one-time code via email.",
+      "description": {
+        "en": "Email OTP is Kinde's default authentication method for new businesses. Users receive a one-time code via email."
+      },
       "links": ["https://docs.kinde.com/authenticate/authentication-methods/passwordless-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
-      "description": "SMS OTP via Twilio integration. Users enter their phone number and receive a one-time code via SMS.",
+      "description": {
+        "en": "SMS OTP via Twilio integration. Users enter their phone number and receive a one-time code via SMS."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Email magic code (one-time link/code) for passwordless sign-in.",
+      "description": {
+        "en": "Email magic code (one-time link/code) for passwordless sign-in."
+      },
       "links": ["https://docs.kinde.com/authenticate/authentication-methods/passwordless-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -252,7 +292,9 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Authenticator app TOTP (Google Authenticator, Authy, 1Password, etc.).",
+      "description": {
+        "en": "Authenticator app TOTP (Google Authenticator, Authy, 1Password, etc.)."
+      },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -265,35 +307,39 @@
     {
       "identifier": "u2f_mfa",
       "status": "not_supported",
-      "description": "Hardware security keys are not supported. Passkeys (which would cover WebAuthn) are still on the roadmap.",
+      "description": {
+        "en": "Hardware security keys are not supported. Passkeys (which would cover WebAuthn) are still on the roadmap."
+      },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": []
     },
     {
       "identifier": "webauthn_mfa",
       "status": "not_supported",
-      "description": "WebAuthn-based MFA is not available. Passkeys are on the roadmap but not yet shipped.",
+      "description": {
+        "en": "WebAuthn-based MFA is not available. Passkeys are on the roadmap but not yet shipped."
+      },
       "links": ["https://updates.kinde.com/"],
       "plans": []
     },
     {
       "identifier": "email_code_mfa",
       "status": "supported",
-      "description": "Email OTP as a second factor.",
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "SMS OTP as a second factor.",
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "recovery_code_mfa",
       "status": "supported",
-      "description": "Backup recovery codes offered to users at first MFA enrollment. Can be disabled via dashboard toggle.",
+      "description": {
+        "en": "Backup recovery codes offered to users at first MFA enrollment. Can be disabled via dashboard toggle."
+      },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -318,7 +364,9 @@
     {
       "identifier": "step_up_authentication",
       "status": "partial",
-      "description": "Achievable via the Pre-MFA workflow trigger, which allows custom logic to enforce additional verification before sensitive actions. No built-in step-up UI.",
+      "description": {
+        "en": "Achievable via the Pre-MFA workflow trigger, which allows custom logic to enforce additional verification before sensitive actions. No built-in step-up UI."
+      },
       "links": ["https://docs.kinde.com/workflows/example-workflows/pre-mfa-workflow/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -331,7 +379,9 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 as Identity Provider for enterprise SSO. Available on Plus plan and above — notably not gated behind an enterprise contract.",
+      "description": {
+        "en": "SAML 2.0 as Identity Provider for enterprise SSO. Available on Plus plan and above — notably not gated behind an enterprise contract."
+      },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -344,49 +394,60 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 Client Credentials grant for M2M authentication.",
       "links": ["https://docs.kinde.com/machine-to-machine-applications/about-m2m/authenticate-with-m2m/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Any OAuth 2.0 compatible identity provider can be connected as an enterprise SSO connection. Available on Plus plan and above.",
+      "description": {
+        "en": "Any OAuth 2.0 compatible identity provider can be connected as an enterprise SSO connection. Available on Plus plan and above."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Per-organization SAML SSO enterprise connections. Available on Plus plan and above.",
+      "description": {
+        "en": "Per-organization SAML SSO enterprise connections. Available on Plus plan and above."
+      },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "not_supported",
-      "description": "No native LDAP/Active Directory protocol support. Microsoft Entra ID can be connected via OAuth 2.0 or SAML enterprise connection.",
+      "description": {
+        "en": "No native LDAP/Active Directory protocol support. Microsoft Entra ID can be connected via OAuth 2.0 or SAML enterprise connection."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": []
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID via OAuth 2.0 and WS-Fed options as a social/enterprise connection. Available on Plus plan and above for SAML.",
+      "description": {
+        "en": "Microsoft Entra ID via OAuth 2.0 and WS-Fed options as a social/enterprise connection. Available on Plus plan and above for SAML."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Import users via CSV or NDJSON file upload (max 49MB). Kinde also provides migration guides from Auth0, Firebase, Okta, and other providers.",
+      "description": {
+        "en": "Import users via CSV or NDJSON file upload (max 49MB). Kinde also provides migration guides from Auth0, Firebase, Okta, and other providers."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "password_hash_import",
       "status": "supported",
-      "description": "Import password hashes in bcrypt, crypt, sha256, md5, and WordPress formats with configurable salt positioning.",
+      "description": {
+        "en": "Import password hashes in bcrypt, crypt, sha256, md5, and WordPress formats with configurable salt positioning."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -399,39 +460,51 @@
     {
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
-      "description": "Bulk update and delete are not supported. Individual user operations are available via the Management API. Bulk update via re-import is explicitly blocked — re-imported records for existing users are ignored.",
+      "description": {
+        "en": "Bulk update and delete are not supported. Individual user operations are available via the Management API. Bulk update via re-import is explicitly blocked — re-imported records for existing users are ignored."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": []
     },
     {
       "identifier": "upsert_on_import",
       "status": "not_supported",
-      "description": "No upsert semantics. Re-importing records for existing users is silently ignored — changes to already-imported users will not be applied.",
+      "description": {
+        "en": "No upsert semantics. Re-importing records for existing users is silently ignored — changes to already-imported users will not be applied."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": []
     },
     {
       "identifier": "legacy_username_import",
       "status": "supported",
-      "description": "Username restrictions are not as strict as some providers; import supports a wide range of legacy user data formats.",
+      "description": {
+        "en": "Username restrictions are not as strict as some providers; import supports a wide range of legacy user data formats."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "mfa_enrollment_import",
       "status": "supported",
-      "description": "MFA enrollments and settings are preserved when migrating users from supported providers (Auth0, Firebase, Okta).",
+      "description": {
+        "en": "MFA enrollments and settings are preserved when migrating users from supported providers (Auth0, Firebase, Okta)."
+      },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-from-auth0/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "inbound_scim_provisioning",
       "status": "partial",
-      "description": "SCIM inbound provisioning is on the roadmap and listed as 'coming soon' for Scale plan and above.",
+      "description": {
+        "en": "SCIM inbound provisioning is on the roadmap and listed as 'coming soon' for Scale plan and above."
+      },
       "links": ["https://updates.kinde.com/board/integrate-scim-identity-management"],
       "plans": ["Scale", "Enterprise"],
       "addOn": {
-        "price": "$65/month per extra directory (3 included)",
+        "price": {
+          "en": "$65/month per extra directory (3 included)"
+        },
         "amount": 65,
         "period": "month",
         "unit": "connection",
@@ -451,7 +524,9 @@
       "links": ["https://updates.kinde.com/board/integrate-scim-identity-management"],
       "plans": ["Scale", "Enterprise"],
       "addOn": {
-        "price": "$65/month per extra directory (3 included)",
+        "price": {
+          "en": "$65/month per extra directory (3 included)"
+        },
         "amount": 65,
         "period": "month",
         "unit": "connection",
@@ -462,14 +537,18 @@
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Users are automatically created on first login via enterprise SSO connections.",
+      "description": {
+        "en": "Users are automatically created on first login via enterprise SSO connections."
+      },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "lazy_migration",
       "status": "supported",
-      "description": "Drip-feed/trickle migration supported via the User Pre-Registration workflow: check credentials against a legacy database before creating the user in Kinde, enabling zero-downtime password migration without forced resets.",
+      "description": {
+        "en": "Drip-feed/trickle migration supported via the User Pre-Registration workflow: check credentials against a legacy database before creating the user in Kinde, enabling zero-downtime password migration without forced resets."
+      },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -482,7 +561,9 @@
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Kinde automatically links accounts across different authentication providers when they share the same verified email address.",
+      "description": {
+        "en": "Kinde automatically links accounts across different authentication providers when they share the same verified email address."
+      },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -495,14 +576,18 @@
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Custom user properties stored per user via Kinde's Properties feature.",
+      "description": {
+        "en": "Custom user properties stored per user via Kinde's Properties feature."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "Application-level properties and feature flags stored per user or organization.",
+      "description": {
+        "en": "Application-level properties and feature flags stored per user or organization."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -521,21 +606,27 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Roles and permissions with per-organization assignment. Custom roles available on Pro plan and above.",
+      "description": {
+        "en": "Roles and permissions with per-organization assignment. Custom roles available on Pro plan and above."
+      },
       "links": ["https://docs.kinde.com/manage-users/roles-and-permissions/user-roles/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Full B2B organizations model with member management, roles, invitations, and per-org SSO configuration.",
+      "description": {
+        "en": "Full B2B organizations model with member management, roles, invitations, and per-org SSO configuration."
+      },
       "links": ["https://docs.kinde.com/build/organizations/add-and-manage-organizations/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
-      "description": "8-character minimum enforced; top 1,000,000 most common passwords are blocked globally.",
+      "description": {
+        "en": "8-character minimum enforced; top 1,000,000 most common passwords are blocked globally."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -548,7 +639,9 @@
     {
       "identifier": "progressive_profiling",
       "status": "partial",
-      "description": "Custom sign-up fields can be configured. Full conditional progressive profiling flows require custom workflow logic.",
+      "description": {
+        "en": "Custom sign-up fields can be configured. Full conditional progressive profiling flows require custom workflow logic."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -565,35 +658,45 @@
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "OAuth 2.0 scopes and audience-based API authorization. API scopes available on Plus plan and above.",
+      "description": {
+        "en": "OAuth 2.0 scopes and audience-based API authorization. API scopes available on Plus plan and above."
+      },
       "links": ["https://docs.kinde.com/developer-tools/your-apis/register-manage-apis/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "soc2_type2",
       "status": "supported",
-      "description": "SOC 2 Type II certified (AssuranceLab). Full report available on Scale and Enterprise plans.",
+      "description": {
+        "en": "SOC 2 Type II certified (AssuranceLab). Full report available on Scale and Enterprise plans."
+      },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "iso_27001",
       "status": "supported",
-      "description": "ISO 27001:2022 certified by Compass Assurance Services. Certificate downloadable from Kinde's trust center.",
+      "description": {
+        "en": "ISO 27001:2022 certified by Compass Assurance Services. Certificate downloadable from Kinde's trust center."
+      },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "hipaa_baa",
       "status": "supported",
-      "description": "Kinde is HIPAA compliant and acts as a Business Associate. BAAs available upon request.",
+      "description": {
+        "en": "Kinde is HIPAA compliant and acts as a Business Associate. BAAs available upon request."
+      },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "pci_dss",
       "status": "partial",
-      "description": "Kinde currently uses a third-party SAQ-A approach for payment processing. Preparing SAQ for full PCI DSS compliance as billing features expand. Not yet holding a QSA-issued ROC.",
+      "description": {
+        "en": "Kinde currently uses a third-party SAQ-A approach for payment processing. Preparing SAQ for full PCI DSS compliance as billing features expand. Not yet holding a QSA-issued ROC."
+      },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -628,7 +731,9 @@
     {
       "identifier": "region_deployment",
       "status": "not_supported",
-      "description": "Kinde is a SaaS-only product with no data residency region selection for customers.",
+      "description": {
+        "en": "Kinde is a SaaS-only product with no data residency region selection for customers."
+      },
       "plans": []
     },
     {
@@ -639,21 +744,27 @@
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Retention varies by plan: Free (1 day), Pro (7 days), Plus (14 days), Scale (30 days), Enterprise (contact sales).",
+      "description": {
+        "en": "Retention varies by plan: Free (1 day), Pro (7 days), Plus (14 days), Scale (30 days), Enterprise (contact sales)."
+      },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "not_supported",
-      "description": "Audit logs are viewable in the Kinde dashboard only. Real-time streaming to external SIEM is not available; webhook delivery covers user events but not a full audit stream.",
+      "description": {
+        "en": "Audit logs are viewable in the Kinde dashboard only. Real-time streaming to external SIEM is not available; webhook delivery covers user events but not a full audit stream."
+      },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": []
     },
     {
       "identifier": "security_center",
       "status": "not_supported",
-      "description": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Kinde dashboard.",
+      "description": {
+        "en": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Kinde dashboard."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
     },
@@ -666,7 +777,9 @@
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "TLS 1.2 and 1.3 enforced on all public-facing endpoints with AES-GCM and ChaCha20-Poly1305 cipher suites.",
+      "description": {
+        "en": "TLS 1.2 and 1.3 enforced on all public-facing endpoints with AES-GCM and ChaCha20-Poly1305 cipher suites."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -679,112 +792,144 @@
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "AWS WAF blocks traffic matching OWASP threat rules and known malicious IPs. Customers can add Cloudflare Turnstile for CAPTCHA on custom domains.",
+      "description": {
+        "en": "AWS WAF blocks traffic matching OWASP threat rules and known malicious IPs. Customers can add Cloudflare Turnstile for CAPTCHA on custom domains."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "brute_force_protection",
       "status": "supported",
-      "description": "Accounts are automatically locked out after 5 consecutive failed login attempts.",
+      "description": {
+        "en": "Accounts are automatically locked out after 5 consecutive failed login attempts."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
-      "description": "Application-level rate limiting restricts connections from individual IPs across API, admin, and authentication endpoints.",
+      "description": {
+        "en": "Application-level rate limiting restricts connections from individual IPs across API, admin, and authentication endpoints."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Kinde checks passwords against known breach databases and warns users about compromised credentials.",
+      "description": {
+        "en": "Kinde checks passwords against known breach databases and warns users about compromised credentials."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "credential_guard",
       "status": "not_supported",
-      "description": "No standalone dark web monitoring product. Breached password detection at sign-up/sign-in is covered separately.",
+      "description": {
+        "en": "No standalone dark web monitoring product. Breached password detection at sign-up/sign-in is covered separately."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
     },
     {
       "identifier": "tenant_acl",
       "status": "not_supported",
-      "description": "No user-configurable IP-based ACLs or geo-blocking. Kinde applies internal WAF rules via AWS WAF.",
+      "description": {
+        "en": "No user-configurable IP-based ACLs or geo-blocking. Kinde applies internal WAF rules via AWS WAF."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
     },
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device fingerprinting is used internally during authentication to prevent session hijacking between different browsers or devices.",
+      "description": {
+        "en": "Device fingerprinting is used internally during authentication to prevent session hijacking between different browsers or devices."
+      },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Custom domains and branding can be configured per organization.",
+      "description": {
+        "en": "Custom domains and branding can be configured per organization."
+      },
       "links": ["https://docs.kinde.com/build/organizations/add-and-manage-organizations/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "supported",
-      "description": "MFA can be enforced at the organization level on Scale plan and above, with the ability to exclude certain roles or connection types.",
+      "description": {
+        "en": "MFA can be enforced at the organization level on Scale plan and above, with the ability to exclude certain roles or connection types."
+      },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/mfa-per-org/"],
       "plans": ["Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Kinde provides a centrally hosted authentication page by default.",
+      "description": {
+        "en": "Kinde provides a centrally hosted authentication page by default."
+      },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "embedded_login",
       "status": "partial",
-      "description": "SDKs for 21+ frameworks include pre-built auth components. The primary flow is redirect-based (hosted page); fully embedded no-redirect login is not a first-class feature.",
+      "description": {
+        "en": "SDKs for 21+ frameworks include pre-built auth components. The primary flow is redirect-based (hosted page); fully embedded no-redirect login is not a first-class feature."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Custom domain for auth pages; Kinde branding removal available on paid plans.",
+      "description": {
+        "en": "Custom domain for auth pages; Kinde branding removal available on paid plans."
+      },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "localization",
       "status": "supported",
-      "description": "Supports English (en/en-US/en-AU/en-GB), Dutch, German, Polish, Hebrew, Italian, French, Malay, Spanish, Russian, Portuguese (Brazilian), Norwegian, and Swedish on user-facing auth pages.",
+      "description": {
+        "en": "Supports English (en/en-US/en-AU/en-GB), Dutch, German, Polish, Hebrew, Italian, French, Malay, Spanish, Russian, Portuguese (Brazilian), Norwegian, and Swedish on user-facing auth pages."
+      },
       "links": ["https://docs.kinde.com/design/content-customization/set-language-for-pages/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "Official SDKs for 21+ frameworks including React, JavaScript, Angular, Next.js, Vue, iOS, Android, Flutter, React Native, and Expo.",
+      "description": {
+        "en": "Official SDKs for 21+ frameworks including React, JavaScript, Angular, Next.js, Vue, iOS, Android, Flutter, React Native, and Expo."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Dashboard analytics for authentication events, active users, sign-up/sign-in trends.",
+      "description": {
+        "en": "Dashboard analytics for authentication events, active users, sign-up/sign-in trends."
+      },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "21+ official SDKs with TypeScript definitions throughout. Backends: .NET, Go, Python, Node.js, Express, Next.js, Java, Ruby, PHP, Elixir. Frontend: React, JavaScript, Angular. Mobile: iOS, Android, Flutter, React Native, Expo.",
+      "description": {
+        "en": "21+ official SDKs with TypeScript definitions throughout. Backends: .NET, Go, Python, Node.js, Express, Next.js, Java, Ruby, PHP, Elixir. Frontend: React, JavaScript, Angular. Mobile: iOS, Android, Flutter, React Native, Expo."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -803,14 +948,18 @@
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Workflows execute custom TypeScript/JavaScript at 9 trigger points: user pre-registration, post-authentication, token generation, M2M token generation, pre-MFA, new password, existing password, plan selection, plan cancellation. Code syncs from a connected Git repository.",
+      "description": {
+        "en": "Workflows execute custom TypeScript/JavaScript at 9 trigger points: user pre-registration, post-authentication, token generation, M2M token generation, pre-MFA, new password, existing password, plan selection, plan cancellation. Code syncs from a connected Git repository."
+      },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "supported",
-      "description": "Kinde Workflows natively support TypeScript, synced from a connected Git repository and run in your IDE.",
+      "description": {
+        "en": "Kinde Workflows natively support TypeScript, synced from a connected Git repository and run in your IDE."
+      },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -823,41 +972,53 @@
     {
       "identifier": "deploy_cli",
       "status": "supported",
-      "description": "Kinde CLI supports infrastructure-as-code workflows for managing environments, feature flags, and permissions via version control.",
+      "description": {
+        "en": "Kinde CLI supports infrastructure-as-code workflows for managing environments, feature flags, and permissions via version control."
+      },
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "terraform_provider",
       "status": "partial",
-      "description": "A community-maintained Terraform provider (axatol/kinde) is available on the Terraform Registry. No official Kinde-maintained provider.",
+      "description": {
+        "en": "A community-maintained Terraform provider (axatol/kinde) is available on the Terraform Registry. No official Kinde-maintained provider."
+      },
       "links": ["https://registry.terraform.io/providers/axatol/kinde/latest"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "custom_database_connections",
       "status": "partial",
-      "description": "Achievable via the lazy migration / drip-feed pattern using the User Pre-Registration workflow to proxy credentials against an external database. No dedicated 'custom database connection' UI as in Auth0.",
+      "description": {
+        "en": "Achievable via the lazy migration / drip-feed pattern using the User Pre-Registration workflow to proxy credentials against an external database. No dedicated 'custom database connection' UI as in Auth0."
+      },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Webhook delivery for user events with JWT-signed payloads, idempotency headers, and automatic retry. Free plan: 1 webhook; Pro and above: unlimited.",
+      "description": {
+        "en": "Webhook delivery for user events with JWT-signed payloads, idempotency headers, and automatic retry. Free plan: 1 webhook; Pro and above: unlimited."
+      },
       "links": ["https://docs.kinde.com/integrate/webhooks/about-webhooks/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Full visual customization via the Kinde dashboard Page Designer and custom HTML/CSS/JS.",
+      "description": {
+        "en": "Full visual customization via the Kinde dashboard Page Designer and custom HTML/CSS/JS."
+      },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Custom SMTP configuration supported, including a documented Resend integration.",
+      "description": {
+        "en": "Custom SMTP configuration supported, including a documented Resend integration."
+      },
       "links": ["https://docs.kinde.com/integrate/third-party-tools/kinde-resend-custom-smtp/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -870,7 +1031,9 @@
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims added to access and ID tokens via the Token Generation workflow.",
+      "description": {
+        "en": "Custom claims added to access and ID tokens via the Token Generation workflow."
+      },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -892,14 +1055,18 @@
     {
       "identifier": "billing_integration",
       "status": "supported",
-      "description": "Native billing and subscription management built into the Kinde platform. Supports plan creation, pricing tables, and revenue collection directly from the identity layer.",
+      "description": {
+        "en": "Native billing and subscription management built into the Kinde platform. Supports plan creation, pricing tables, and revenue collection directly from the identity layer."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "Kinde provides an MCP (Model Context Protocol) server for AI agent authentication integration.",
+      "description": {
+        "en": "Kinde provides an MCP (Model Context Protocol) server for AI agent authentication integration."
+      },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -907,7 +1074,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "partial",
       "category": "post_quantum_cryptography",
-      "description": "No vendor statement on PQC TLS support found. Kinde's security docs state all services are set up in AWS, and its public API (api.kinde.com) responds via AWS ELB with a CloudFront 'via' header - AWS CloudFront-fronted, not Cloudflare. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a Kinde-specific claim.",
+      "description": {
+        "en": "No vendor statement on PQC TLS support found. Kinde's security docs state all services are set up in AWS, and its public API (api.kinde.com) responds via AWS ELB with a CloudFront 'via' header - AWS CloudFront-fronted, not Cloudflare. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a Kinde-specific claim."
+      },
       "links": [
         "https://docs.kinde.com/trust-center/security/security-at-kinde/",
         "https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-cloudfront-TLS-policy-post-quantum-support"
@@ -918,7 +1087,9 @@
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence of ML-DSA, SLH-DSA, or FN-DSA support for JWT signing. Kinde's security docs describe conventional TLS 1.2+ and AES-256/AWS KMS for data at rest, with no mention of PQC signature algorithms.",
+      "description": {
+        "en": "No public evidence of ML-DSA, SLH-DSA, or FN-DSA support for JWT signing. Kinde's security docs describe conventional TLS 1.2+ and AES-256/AWS KMS for data at rest, with no mention of PQC signature algorithms."
+      },
       "links": ["https://docs.kinde.com/trust-center/security/security-at-kinde/"],
       "plans": []
     },
@@ -926,7 +1097,9 @@
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public PQC roadmap, blog post, or crypto-agility statement was found for Kinde.",
+      "description": {
+        "en": "No public PQC roadmap, blog post, or crypto-agility statement was found for Kinde."
+      },
       "links": ["https://trust.kinde.com/"],
       "plans": []
     },
@@ -934,21 +1107,18 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {

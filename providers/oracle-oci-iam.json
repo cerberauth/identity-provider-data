@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Oracle OCI IAM",
-  "abstract": "Identity and access management service of Oracle Cloud Infrastructure. Identity domains are containers for users, groups and security settings, offering single sign-on for Oracle and non-Oracle SaaS, cloud and on-premises applications, MFA, sign-on policies, adaptive security with third-party risk scores, federation with external identity providers, self-registration profiles, app gateways and a Microsoft AD bridge. Managed through the Console, the IAM API and the Identity Domains REST API. Identity domains replace Oracle Identity Cloud Service, which customers are migrating from.",
+  "abstract": {
+    "en": "Identity and access management service of Oracle Cloud Infrastructure. Identity domains are containers for users, groups and security settings, offering single sign-on for Oracle and non-Oracle SaaS, cloud and on-premises applications, MFA, sign-on policies, adaptive security with third-party risk scores, federation with external identity providers, self-registration profiles, app gateways and a Microsoft AD bridge. Managed through the Console, the IAM API and the Identity Domains REST API. Identity domains replace Oracle Identity Cloud Service, which customers are migrating from."
+  },
   "identifier": "oracle-oci-iam",
   "aliases": ["OCI IAM identity domains", "Oracle Identity Cloud Service"],
   "status": "active",
@@ -11,8 +13,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/oracle.svg"
   },
-  "website": "https://www.oracle.com/security/cloud-security/identity-cloud/",
-  "documentationUrl": "https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm",
+  "website": {
+    "en": "https://www.oracle.com/security/cloud-security/identity-cloud/"
+  },
+  "documentationUrl": {
+    "en": "https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -21,19 +27,27 @@
   "nationality": "USA",
   "vendor": {
     "name": "Oracle",
-    "url": "https://www.oracle.com"
+    "url": {
+      "en": "https://www.oracle.com"
+    }
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free domain type with limited features. Pricing page not rechecked.",
+    "freeTierLimit": {
+      "en": "Free domain type with limited features. Pricing page not rechecked."
+    },
     "pricingModel": "custom",
-    "pricingUrl": "https://www.oracle.com/security/cloud-security/pricing/",
+    "pricingUrl": {
+      "en": "https://www.oracle.com/security/cloud-security/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Identity domain editions",
-        "price": "See Oracle pricing page"
+        "price": {
+          "en": "See Oracle pricing page"
+        }
       }
     ]
   },
@@ -77,7 +91,9 @@
     {
       "identifier": "totp_mfa",
       "status": "partial",
-      "description": "MFA is configured per domain, factor types not confirmed.",
+      "description": {
+        "en": "MFA is configured per domain, factor types not confirmed."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -119,7 +135,9 @@
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Adaptive security with contextual and threat analysis and third-party risk scores.",
+      "description": {
+        "en": "Adaptive security with contextual and threat analysis and third-party risk scores."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -161,14 +179,18 @@
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Federation with external identity providers.",
+      "description": {
+        "en": "Federation with external identity providers."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "supported",
-      "description": "Microsoft AD Bridge.",
+      "description": {
+        "en": "Microsoft AD Bridge."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -275,14 +297,18 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Domain administrator roles and groups.",
+      "description": {
+        "en": "Domain administrator roles and groups."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "partial",
-      "description": "Multiple identity domains per tenancy.",
+      "description": {
+        "en": "Multiple identity domains per tenancy."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -484,7 +510,9 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "IAM API and Identity Domains REST API.",
+      "description": {
+        "en": "IAM API and Identity Domains REST API."
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },

@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Better Auth",
-  "abstract": "Open-source, framework-agnostic authentication and authorization library for TypeScript. Embedded directly in your application and backed by your own database, with a plugin system covering 2FA, passkeys, organizations, SSO/SAML, SCIM, an OAuth 2.1 / OpenID Connect provider and MCP/agent auth. Core differentiator: it is a library, not a hosted service, so there is no vendor server, no per-user pricing and no redirect to a third-party domain. An optional paid Better Auth Infrastructure adds a dashboard, audit logs, security detections and managed email/SMS.",
+  "abstract": {
+    "en": "Open-source, framework-agnostic authentication and authorization library for TypeScript. Embedded directly in your application and backed by your own database, with a plugin system covering 2FA, passkeys, organizations, SSO/SAML, SCIM, an OAuth 2.1 / OpenID Connect provider and MCP/agent auth. Core differentiator: it is a library, not a hosted service, so there is no vendor server, no per-user pricing and no redirect to a third-party domain. An optional paid Better Auth Infrastructure adds a dashboard, audit logs, security detections and managed email/SMS."
+  },
   "identifier": "better-auth",
   "type": "library",
   "languages": ["TypeScript", "JavaScript"],
@@ -12,9 +14,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/better-auth.svg"
   },
-  "website": "https://better-auth.com",
-  "documentationUrl": "https://www.better-auth.com/docs",
-  "communityUrl": "https://discord.gg/better-auth",
+  "website": {
+    "en": "https://better-auth.com"
+  },
+  "documentationUrl": {
+    "en": "https://www.better-auth.com/docs"
+  },
+  "communityUrl": {
+    "en": "https://discord.gg/better-auth"
+  },
   "github": "https://github.com/better-auth/better-auth",
   "repositories": [
     {
@@ -37,37 +45,51 @@
   "governance": "vendor_led",
   "vendor": {
     "name": "Better Auth",
-    "url": "https://better-auth.com"
+    "url": {
+      "en": "https://better-auth.com"
+    }
   },
   "foundedYear": 2024,
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Unlimited (open-source library) / Better Auth Infrastructure Starter: 1 dashboard seat, 10,000 audit logs/month",
+    "freeTierLimit": {
+      "en": "Unlimited (open-source library) / Better Auth Infrastructure Starter: 1 dashboard seat, 10,000 audit logs/month"
+    },
     "pricingModel": "open-source",
-    "pricingUrl": "https://better-auth.com/pricing",
+    "pricingUrl": {
+      "en": "https://better-auth.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Library (open source)",
-        "price": "Free (MIT)",
+        "price": {
+          "en": "Free (MIT)"
+        },
         "amount": 0
       },
       {
         "name": "Infrastructure Starter",
-        "price": "$0/month",
+        "price": {
+          "en": "$0/month"
+        },
         "amount": 0
       },
       {
         "name": "Infrastructure Pro",
-        "price": "$20/month + usage",
+        "price": {
+          "en": "$20/month + usage"
+        },
         "amount": 20,
         "period": "month"
       },
       {
         "name": "Infrastructure Enterprise",
-        "price": "Custom"
+        "price": {
+          "en": "Custom"
+        }
       }
     ]
   },
@@ -102,7 +124,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email/password sign-up and sign-in built in (scrypt hashing by default, pluggable via custom hash/verify), with email verification and password reset. The username plugin adds username-based sign-in with configurable length, validator and normalization.",
+      "description": {
+        "en": "Email/password sign-up and sign-in built in (scrypt hashing by default, pluggable via custom hash/verify), with email verification and password reset. The username plugin adds username-based sign-in with configurable length, validator and normalization."
+      },
       "links": [
         "https://better-auth.com/docs/authentication/email-password",
         "https://better-auth.com/docs/plugins/username"
@@ -113,7 +137,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Over 35 built-in social providers (Google, GitHub, Apple, Microsoft, Discord, LinkedIn, X, and more). Any other OAuth 2.0 / OIDC provider can be added with the Generic OAuth plugin.",
+      "description": {
+        "en": "Over 35 built-in social providers (Google, GitHub, Apple, Microsoft, Discord, LinkedIn, X, and more). Any other OAuth 2.0 / OIDC provider can be added with the Generic OAuth plugin."
+      },
       "links": ["https://better-auth.com/docs/concepts/oauth", "https://better-auth.com/docs/plugins/generic-oauth"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -121,7 +147,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Passkeys (WebAuthn/FIDO2) via the passkey plugin, built on SimpleWebAuthn. Supports conditional UI / autofill and a passkey-first registration flow. Documented as a primary sign-in method only, not as a second factor.",
+      "description": {
+        "en": "Passkeys (WebAuthn/FIDO2) via the passkey plugin, built on SimpleWebAuthn. Supports conditional UI / autofill and a passkey-first registration flow. Documented as a primary sign-in method only, not as a second factor."
+      },
       "links": ["https://better-auth.com/docs/plugins/passkey"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -129,7 +157,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email one-time codes via the Email OTP plugin (sign-in, email verification, password reset). The application supplies the email delivery function. Configurable code length, expiry, attempt limit and storage (plain, encrypted or hashed).",
+      "description": {
+        "en": "Email one-time codes via the Email OTP plugin (sign-in, email verification, password reset). The application supplies the email delivery function. Configurable code length, expiry, attempt limit and storage (plain, encrypted or hashed)."
+      },
       "links": ["https://better-auth.com/docs/plugins/email-otp"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -137,7 +167,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Phone number sign-up/sign-in with SMS one-time codes via the phone number plugin. The application supplies the SMS delivery function (any provider, including Twilio Verify through a custom verifyOTP). Also supports phone number plus password.",
+      "description": {
+        "en": "Phone number sign-up/sign-in with SMS one-time codes via the phone number plugin. The application supplies the SMS delivery function (any provider, including Twilio Verify through a custom verifyOTP). Also supports phone number plus password."
+      },
       "links": ["https://better-auth.com/docs/plugins/phone-number"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -145,7 +177,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email magic links via the magic link plugin. Single-use tokens (default 5 minutes), optional hashed token storage, built-in rate limit. The application supplies the email delivery function.",
+      "description": {
+        "en": "Email magic links via the magic link plugin. Single-use tokens (default 5 minutes), optional hashed token storage, built-in rate limit. The application supplies the email delivery function."
+      },
       "links": ["https://better-auth.com/docs/plugins/magic-link"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -153,7 +187,9 @@
       "identifier": "anonymous_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "The anonymous plugin issues a session for a guest user with a generated placeholder identity. An onLinkAccount callback migrates data to the real account when the guest later signs in or up, and the anonymous record is removed by default.",
+      "description": {
+        "en": "The anonymous plugin issues a session for a guest user with a generated placeholder identity. An onLinkAccount callback migrates data to the real account when the guest later signs in or up, and the anonymous record is removed by default."
+      },
       "links": ["https://better-auth.com/docs/plugins/anonymous"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -161,7 +197,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "TOTP authenticator apps via the two-factor plugin (30-second period, enrollment verification, configurable issuer, optional trusted devices for 30 days). Account lockout after repeated failed verifications is on by default.",
+      "description": {
+        "en": "TOTP authenticator apps via the two-factor plugin (30-second period, enrollment verification, configurable issuer, optional trusted devices for 30 days). Account lockout after repeated failed verifications is on by default."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -169,7 +207,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "The two-factor plugin documents TOTP and OTP only; no counter-based HOTP.",
+      "description": {
+        "en": "The two-factor plugin documents TOTP and OTP only; no counter-based HOTP."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": []
     },
@@ -177,7 +217,9 @@
       "identifier": "u2f_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "No FIDO U2F second factor is documented. Passkeys are offered as a sign-in method, not as a second factor.",
+      "description": {
+        "en": "No FIDO U2F second factor is documented. Passkeys are offered as a sign-in method, not as a second factor."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": []
     },
@@ -185,7 +227,9 @@
       "identifier": "webauthn_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "The passkey plugin is documented as a passwordless sign-in method only; the two-factor plugin does not list WebAuthn as a second factor.",
+      "description": {
+        "en": "The passkey plugin is documented as a passwordless sign-in method only; the two-factor plugin does not list WebAuthn as a second factor."
+      },
       "links": ["https://better-auth.com/docs/plugins/passkey", "https://better-auth.com/docs/plugins/2fa"],
       "plans": []
     },
@@ -193,7 +237,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Second-factor OTP codes delivered by email through the application-provided sendOTP function of the two-factor plugin.",
+      "description": {
+        "en": "Second-factor OTP codes delivered by email through the application-provided sendOTP function of the two-factor plugin."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -201,7 +247,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Second-factor OTP codes delivered by SMS through the application-provided sendOTP function of the two-factor plugin. Requires an SMS provider chosen by the application.",
+      "description": {
+        "en": "Second-factor OTP codes delivered by SMS through the application-provided sendOTP function of the two-factor plugin. Requires an SMS provider chosen by the application."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -209,7 +257,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Backup codes generated by the two-factor plugin. Each code is single-use and can be regenerated, which invalidates the previous set.",
+      "description": {
+        "en": "Backup codes generated by the two-factor plugin. Each code is single-use and can be regenerated, which invalidates the previous set."
+      },
       "links": ["https://better-auth.com/docs/plugins/2fa"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -217,14 +267,18 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "No push-based approval second factor is documented.",
+      "description": {
+        "en": "No push-based approval second factor is documented."
+      },
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "No risk-based adaptive MFA. Better Auth Infrastructure (Sentinel) can challenge or block risky sign-ins, but it does not trigger MFA step-up.",
+      "description": {
+        "en": "No risk-based adaptive MFA. Better Auth Infrastructure (Sentinel) can challenge or block risky sign-ins, but it does not trigger MFA step-up."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/plugins/sentinel"],
       "plans": []
     },
@@ -232,14 +286,18 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "No Cisco Duo integration is documented.",
+      "description": {
+        "en": "No Cisco Duo integration is documented."
+      },
       "plans": []
     },
     {
       "identifier": "step_up_authentication",
       "status": "partial",
       "category": "mfa",
-      "description": "Sensitive endpoints require a fresh session (session.freshAge, default 1 day) and password re-entry for actions such as enabling 2FA or deleting an account. There is no ACR/AMR-based step-up policy; the OAuth provider advertises acr_values_supported as [\"0\"].",
+      "description": {
+        "en": "Sensitive endpoints require a fresh session (session.freshAge, default 1 day) and password re-entry for actions such as enabling 2FA or deleting an account. There is no ACR/AMR-based step-up policy; the OAuth provider advertises acr_values_supported as [\"0\"]."
+      },
       "links": ["https://better-auth.com/docs/concepts/session-management"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -247,7 +305,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "Acts as an OpenID Connect provider through the OAuth 2.1 Provider plugin (authorization code with PKCE, refresh tokens, client credentials, discovery, UserInfo, RP-initiated and back-channel logout). The older OIDC Provider and MCP plugins build on the same capability. Also consumes OIDC providers as a relying party.",
+      "description": {
+        "en": "Acts as an OpenID Connect provider through the OAuth 2.1 Provider plugin (authorization code with PKCE, refresh tokens, client credentials, discovery, UserInfo, RP-initiated and back-channel logout). The older OIDC Provider and MCP plugins build on the same capability. Also consumes OIDC providers as a relying party."
+      },
       "links": [
         "https://better-auth.com/docs/plugins/oauth-provider",
         "https://better-auth.com/docs/plugins/generic-oauth"
@@ -258,7 +318,9 @@
       "identifier": "saml2_protocol",
       "status": "partial",
       "category": "integration_protocols",
-      "description": "SAML 2.0 Service Provider only, through the SSO plugin (signed AuthnRequests, encrypted assertions, IdP-initiated SSO). Better Auth cannot act as a SAML identity provider.",
+      "description": {
+        "en": "SAML 2.0 Service Provider only, through the SSO plugin (signed AuthnRequests, encrypted assertions, IdP-initiated SSO). Better Auth cannot act as a SAML identity provider."
+      },
       "links": ["https://better-auth.com/docs/plugins/sso"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -266,14 +328,15 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "category": "integration_protocols",
-      "description": "WS-Federation is not supported.",
       "plans": []
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "OAuth 2.0 client_credentials grant via the OAuth Provider plugin (fail-closed: scopes must be explicitly allowed per client), plus the API Key plugin for key-based service authentication.",
+      "description": {
+        "en": "OAuth 2.0 client_credentials grant via the OAuth Provider plugin (fail-closed: scopes must be explicitly allowed per client), plus the API Key plugin for key-based service authentication."
+      },
       "links": ["https://better-auth.com/docs/plugins/oauth-provider", "https://better-auth.com/docs/plugins/api-key"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -281,7 +344,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Generic OAuth plugin connects any OIDC provider through a discovery URL (ID token signature, issuer, audience and nonce validation, PKCE on by default). The SSO plugin registers per-domain OIDC providers at runtime.",
+      "description": {
+        "en": "Generic OAuth plugin connects any OIDC provider through a discovery URL (ID token signature, issuer, audience and nonce validation, PKCE on by default). The SSO plugin registers per-domain OIDC providers at runtime."
+      },
       "links": ["https://better-auth.com/docs/plugins/generic-oauth", "https://better-auth.com/docs/plugins/sso"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -289,7 +354,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Inbound SAML 2.0 federation via the SSO plugin, with domain-based provider resolution, DNS domain verification, certificate rotation, InResponseTo validation, replay protection and deprecated-algorithm checks. Single Logout is not documented.",
+      "description": {
+        "en": "Inbound SAML 2.0 federation via the SSO plugin, with domain-based provider resolution, DNS domain verification, certificate rotation, InResponseTo validation, replay protection and deprecated-algorithm checks. Single Logout is not documented."
+      },
       "links": ["https://better-auth.com/docs/plugins/sso", "https://better-auth.com/docs/guides/saml-sso-with-okta"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -297,14 +364,18 @@
       "identifier": "active_directory_ldap",
       "status": "not_supported",
       "category": "identity_federation",
-      "description": "No built-in LDAP or on-premises Active Directory connector. Microsoft Entra ID is reachable over OIDC.",
+      "description": {
+        "en": "No built-in LDAP or on-premises Active Directory connector. Microsoft Entra ID is reachable over OIDC."
+      },
       "plans": []
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Microsoft social provider and a Microsoft Entra ID helper for the Generic OAuth plugin (ID token verification enabled automatically). Entra ID tenants can also be registered as OIDC/SAML providers through the SSO plugin.",
+      "description": {
+        "en": "Microsoft social provider and a Microsoft Entra ID helper for the Generic OAuth plugin (ID token verification enabled automatically). Entra ID tenants can also be registered as OIDC/SAML providers through the SSO plugin."
+      },
       "links": [
         "https://better-auth.com/docs/authentication/microsoft",
         "https://better-auth.com/docs/plugins/generic-oauth"
@@ -315,7 +386,9 @@
       "identifier": "bulk_user_import",
       "status": "partial",
       "category": "user_management",
-      "description": "No dedicated bulk import endpoint. Migration guides and scripts cover importing users from Auth0, Clerk, Supabase Auth, WorkOS and Auth.js, and because data lives in the application database, users can also be loaded with SQL or the ORM.",
+      "description": {
+        "en": "No dedicated bulk import endpoint. Migration guides and scripts cover importing users from Auth0, Clerk, Supabase Auth, WorkOS and Auth.js, and because data lives in the application database, users can also be loaded with SQL or the ORM."
+      },
       "links": [
         "https://better-auth.com/docs/guides/auth0-migration-guide",
         "https://better-auth.com/docs/guides/clerk-migration-guide",
@@ -327,7 +400,9 @@
       "identifier": "password_hash_import",
       "status": "partial",
       "category": "user_management",
-      "description": "Imported users keep their existing hashes by overriding emailAndPassword.password.hash/verify with the legacy algorithm (for example bcrypt). The default algorithm is scrypt.",
+      "description": {
+        "en": "Imported users keep their existing hashes by overriding emailAndPassword.password.hash/verify with the legacy algorithm (for example bcrypt). The default algorithm is scrypt."
+      },
       "links": [
         "https://better-auth.com/docs/authentication/email-password",
         "https://better-auth.com/docs/guides/clerk-migration-guide"
@@ -338,7 +413,9 @@
       "identifier": "bulk_user_export",
       "status": "partial",
       "category": "user_management",
-      "description": "No dedicated export endpoint. User data lives in the application-owned database, and the admin plugin lists users with pagination.",
+      "description": {
+        "en": "No dedicated export endpoint. User data lives in the application-owned database, and the admin plugin lists users with pagination."
+      },
       "links": ["https://better-auth.com/docs/plugins/admin"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -346,7 +423,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
       "category": "user_management",
-      "description": "The admin plugin documents single-user operations only; no bulk update or delete.",
+      "description": {
+        "en": "The admin plugin documents single-user operations only; no bulk update or delete."
+      },
       "links": ["https://better-auth.com/docs/plugins/admin"],
       "plans": []
     },
@@ -354,28 +433,33 @@
       "identifier": "upsert_on_import",
       "status": "unknown",
       "category": "user_management",
-      "description": "No built-in import operation, so no documented upsert semantics.",
+      "description": {
+        "en": "No built-in import operation, so no documented upsert semantics."
+      },
       "plans": []
     },
     {
       "identifier": "legacy_username_import",
       "status": "unknown",
       "category": "user_management",
-      "description": "Not documented.",
       "plans": []
     },
     {
       "identifier": "mfa_enrollment_import",
       "status": "unknown",
       "category": "user_management",
-      "description": "Not documented. Two-factor secrets and backup codes are plain database records.",
+      "description": {
+        "en": "Not documented. Two-factor secrets and backup codes are plain database records."
+      },
       "plans": []
     },
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "category": "user_management",
-      "description": "SCIM 2.0 server (RFC 7643/7644) via the SCIM plugin: Users and Groups resources, bearer-token connections, discovery endpoints, and managed token rotation. Requires a database adapter with interactive transactions. Better Auth Infrastructure adds a managed Directory Sync dashboard.",
+      "description": {
+        "en": "SCIM 2.0 server (RFC 7643/7644) via the SCIM plugin: Users and Groups resources, bearer-token connections, discovery endpoints, and managed token rotation. Requires a database adapter with interactive transactions. Better Auth Infrastructure adds a managed Directory Sync dashboard."
+      },
       "links": ["https://better-auth.com/docs/plugins/scim"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -383,7 +467,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "category": "user_management",
-      "description": "The SCIM plugin is inbound only; Better Auth does not push users to downstream applications.",
+      "description": {
+        "en": "The SCIM plugin is inbound only; Better Auth does not push users to downstream applications."
+      },
       "links": ["https://better-auth.com/docs/plugins/scim"],
       "plans": []
     },
@@ -391,7 +477,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "category": "user_management",
-      "description": "SCIM Groups resource with direct memberships. Groups can be projected to application roles through role mapping.",
+      "description": {
+        "en": "SCIM Groups resource with direct memberships. Groups can be projected to application roles through role mapping."
+      },
       "links": [
         "https://better-auth.com/docs/plugins/scim",
         "https://better-auth.com/docs/plugins/scim/groups-and-roles"
@@ -402,7 +490,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "category": "user_management",
-      "description": "Users are created on first social or SSO sign-in. The SSO plugin offers provisionUser (per new user or on every login) and automatically adds users to the linked organization with a default or computed role.",
+      "description": {
+        "en": "Users are created on first social or SSO sign-in. The SSO plugin offers provisionUser (per new user or on every login) and automatically adds users to the linked organization with a default or computed role."
+      },
       "links": ["https://better-auth.com/docs/plugins/sso"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -410,14 +500,18 @@
       "identifier": "lazy_migration",
       "status": "unknown",
       "category": "user_management",
-      "description": "Not documented as a first-class feature; the custom password hash/verify hooks can be used to build it.",
+      "description": {
+        "en": "Not documented as a first-class feature; the custom password hash/verify hooks can be used to build it."
+      },
       "plans": []
     },
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
       "category": "user_management",
-      "description": "Built-in client APIs to update profile, change email (with verification), change or set password, list and revoke sessions, link and unlink accounts, and delete the account.",
+      "description": {
+        "en": "Built-in client APIs to update profile, change email (with verification), change or set password, list and revoke sessions, link and unlink accounts, and delete the account."
+      },
       "links": ["https://better-auth.com/docs/concepts/users-accounts"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -425,7 +519,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "category": "user_management",
-      "description": "Automatic linking of providers that confirm a verified email, trusted-provider list, manual linking (including with ID tokens), unlinking, and an option to disable implicit linking.",
+      "description": {
+        "en": "Automatic linking of providers that confirm a verified email, trusted-provider list, manual linking (including with ID tokens), unlinking, and an option to disable implicit linking."
+      },
       "links": ["https://better-auth.com/docs/concepts/users-accounts"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -433,7 +529,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "category": "user_management",
-      "description": "The admin plugin can ban and unban users with an optional reason and expiry. Banning blocks sign-in and revokes existing sessions.",
+      "description": {
+        "en": "The admin plugin can ban and unban users with an optional reason and expiry. Banning blocks sign-in and revokes existing sessions."
+      },
       "links": ["https://better-auth.com/docs/plugins/admin"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -441,7 +539,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "The user table can be extended with additional typed fields, and plugins add their own fields. Fields live in the application database and in the same schema as the rest of the application.",
+      "description": {
+        "en": "The user table can be extended with additional typed fields, and plugins add their own fields. Fields live in the application database and in the same schema as the rest of the application."
+      },
       "links": ["https://better-auth.com/docs/concepts/database"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -449,7 +549,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "Additional fields can be declared as not settable by the end user (input: false) and written only by server code, which covers admin-only attributes. The admin plugin stores role and ban state this way.",
+      "description": {
+        "en": "Additional fields can be declared as not settable by the end user (input: false) and written only by server code, which covers admin-only attributes. The admin plugin stores role and ban state this way."
+      },
       "links": ["https://better-auth.com/docs/concepts/database", "https://better-auth.com/docs/plugins/admin"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -457,14 +559,18 @@
       "identifier": "metadata_size_limits",
       "status": "unknown",
       "category": "user_management",
-      "description": "No imposed limits; fields are ordinary database columns, so limits depend on the chosen database.",
+      "description": {
+        "en": "No imposed limits; fields are ordinary database columns, so limits depend on the chosen database."
+      },
       "plans": []
     },
     {
       "identifier": "user_search",
       "status": "supported",
       "category": "user_management",
-      "description": "The admin plugin lists users with search (contains, starts_with, ends_with on email or name), filters, sorting and offset pagination.",
+      "description": {
+        "en": "The admin plugin lists users with search (contains, starts_with, ends_with on email or name), filters, sorting and offset pagination."
+      },
       "links": ["https://better-auth.com/docs/plugins/admin"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -472,7 +578,9 @@
       "identifier": "rbac",
       "status": "supported",
       "category": "user_management",
-      "description": "Role-based access control with custom resources and actions via createAccessControl. Admin plugin roles are global, organization plugin roles are scoped per organization, and users can hold multiple roles.",
+      "description": {
+        "en": "Role-based access control with custom resources and actions via createAccessControl. Admin plugin roles are global, organization plugin roles are scoped per organization, and users can hold multiple roles."
+      },
       "links": ["https://better-auth.com/docs/plugins/admin", "https://better-auth.com/docs/plugins/organization"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -480,7 +588,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "category": "user_management",
-      "description": "Organization plugin: organizations, members, invitations, teams, an active organization per session, per-organization roles with optional runtime-defined (dynamic) roles, lifecycle hooks and configurable limits.",
+      "description": {
+        "en": "Organization plugin: organizations, members, invitations, teams, an active organization per session, per-organization roles with optional runtime-defined (dynamic) roles, lifecycle hooks and configurable limits."
+      },
       "links": ["https://better-auth.com/docs/plugins/organization"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -488,7 +598,9 @@
       "identifier": "password_strength_policy",
       "status": "partial",
       "category": "user_management",
-      "description": "Default password length of 8 to 128 characters. The Have I Been Pwned plugin rejects breached passwords. No built-in composition rules or strength scoring; custom rules can be added with hooks.",
+      "description": {
+        "en": "Default password length of 8 to 128 characters. The Have I Been Pwned plugin rejects breached passwords. No built-in composition rules or strength scoring; custom rules can be added with hooks."
+      },
       "links": [
         "https://better-auth.com/docs/authentication/email-password",
         "https://better-auth.com/docs/plugins/have-i-been-pwned"
@@ -499,7 +611,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "category": "user_management",
-      "description": "The username plugin supports minimum length (default 3), maximum length (default 30), custom validators for the username and the display username, and configurable normalization (lowercase by default).",
+      "description": {
+        "en": "The username plugin supports minimum length (default 3), maximum length (default 30), custom validators for the username and the display username, and configurable normalization (lowercase by default)."
+      },
       "links": ["https://better-auth.com/docs/plugins/username"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -507,14 +621,18 @@
       "identifier": "progressive_profiling",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No built-in progressive profiling; the application owns the UI and can collect extra fields itself.",
+      "description": {
+        "en": "No built-in progressive profiling; the application owns the UI and can collect extra fields itself."
+      },
       "plans": []
     },
     {
       "identifier": "abac",
       "status": "not_supported",
       "category": "access_control",
-      "description": "Access control is role and permission based (resource to actions). There is no attribute-based policy engine.",
+      "description": {
+        "en": "Access control is role and permission based (resource to actions). There is no attribute-based policy engine."
+      },
       "links": ["https://better-auth.com/docs/plugins/organization"],
       "plans": []
     },
@@ -522,7 +640,9 @@
       "identifier": "fine_grained_authorization",
       "status": "not_supported",
       "category": "access_control",
-      "description": "No relationship-based or policy-based authorization engine. Dynamic organization roles, teams and API key permissions cover coarser use cases.",
+      "description": {
+        "en": "No relationship-based or policy-based authorization engine. Dynamic organization roles, teams and API key permissions cover coarser use cases."
+      },
       "links": ["https://better-auth.com/docs/plugins/organization", "https://better-auth.com/docs/plugins/api-key"],
       "plans": []
     },
@@ -530,7 +650,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "category": "access_control",
-      "description": "The OAuth Provider plugin issues audience-bound JWT access tokens (RFC 8707 resource indicators) with per-resource scopes, introspection, and verifyAccessTokenRequest for resource servers. The API Key plugin supports per-key permissions, rate limits and expiry.",
+      "description": {
+        "en": "The OAuth Provider plugin issues audience-bound JWT access tokens (RFC 8707 resource indicators) with per-resource scopes, introspection, and verifyAccessTokenRequest for resource servers. The API Key plugin supports per-key permissions, rate limits and expiry."
+      },
       "links": ["https://better-auth.com/docs/plugins/oauth-provider", "https://better-auth.com/docs/plugins/api-key"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -538,49 +660,63 @@
       "identifier": "soc2_type2",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "iso_27001",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "hipaa_baa",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "pci_dss",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "csa_star",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "fedramp",
       "status": "unknown",
       "category": "compliance",
-      "description": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed.",
+      "description": {
+        "en": "No certification is published for the open-source library or for Better Auth Infrastructure. The library runs inside the application, so compliance depends on how the host application is deployed."
+      },
       "plans": []
     },
     {
       "identifier": "gdpr_data_export",
       "status": "partial",
       "category": "compliance",
-      "description": "No dedicated export endpoint. All user data lives in the application-owned database and can be exported by the application.",
+      "description": {
+        "en": "No dedicated export endpoint. All user data lives in the application-owned database and can be exported by the application."
+      },
       "links": ["https://better-auth.com/docs/concepts/database"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -588,7 +724,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "category": "compliance",
-      "description": "Account deletion (disabled by default) authorized by password, fresh session or an emailed verification link, with beforeDelete/afterDelete hooks. Deletion is a hard delete.",
+      "description": {
+        "en": "Account deletion (disabled by default) authorized by password, fresh session or an emailed verification link, with beforeDelete/afterDelete hooks. Deletion is a hard delete."
+      },
       "links": ["https://better-auth.com/docs/concepts/users-accounts"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -596,7 +734,9 @@
       "identifier": "consent_management",
       "status": "partial",
       "category": "compliance",
-      "description": "OAuth consent for third-party clients can be listed, updated and revoked per user, with skip_consent for trusted clients. No privacy or marketing consent management.",
+      "description": {
+        "en": "OAuth consent for third-party clients can be listed, updated and revoked per user, with skip_consent for trusted clients. No privacy or marketing consent management."
+      },
       "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -604,7 +744,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "category": "compliance",
-      "description": "The library runs wherever the host application is deployed, so data residency is determined by the application and database hosting.",
+      "description": {
+        "en": "The library runs wherever the host application is deployed, so data residency is determined by the application and database hosting."
+      },
       "values": ["Self-hosted"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -612,7 +754,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "category": "compliance",
-      "description": "Runs inside the application on any cloud or on-premises infrastructure. There is no separate Better Auth server to deploy.",
+      "description": {
+        "en": "Runs inside the application on any cloud or on-premises infrastructure. There is no separate Better Auth server to deploy."
+      },
       "values": ["On-premises", "Any cloud"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -620,7 +764,9 @@
       "identifier": "audit_log_retention",
       "status": "partial",
       "category": "security",
-      "description": "The open-source library has no built-in audit log. Better Auth Infrastructure records user, session, account, organization and security events, with retention of 1 day (Starter), 7 days (Pro) and custom (Enterprise).",
+      "description": {
+        "en": "The open-source library has no built-in audit log. Better Auth Infrastructure records user, session, account, organization and security events, with retention of 1 day (Starter), 7 days (Pro) and custom (Enterprise)."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/plugins/audit-logs", "https://better-auth.com/pricing"],
       "plans": ["Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -628,12 +774,16 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "category": "security",
-      "description": "Log drain is part of Better Auth Infrastructure Enterprise and listed as a $25/month add-on.",
+      "description": {
+        "en": "Log drain is part of Better Auth Infrastructure Enterprise and listed as a $25/month add-on."
+      },
       "links": ["https://better-auth.com/pricing"],
       "plans": ["Infrastructure Enterprise"],
       "tier": "enterprise",
       "addOn": {
-        "price": "$25/month",
+        "price": {
+          "en": "$25/month"
+        },
         "amount": 25,
         "period": "month"
       }
@@ -642,7 +792,9 @@
       "identifier": "security_center",
       "status": "supported",
       "category": "security",
-      "description": "The Better Auth Infrastructure dashboard surfaces Sentinel security events: blocked requests, credential stuffing, impossible travel, geo-blocking, bots, suspicious IPs, velocity abuse and compromised passwords.",
+      "description": {
+        "en": "The Better Auth Infrastructure dashboard surfaces Sentinel security events: blocked requests, credential stuffing, impossible travel, geo-blocking, bots, suspicious IPs, velocity abuse and compromised passwords."
+      },
       "links": [
         "https://better-auth.com/docs/infrastructure/plugins/sentinel",
         "https://better-auth.com/docs/infrastructure/plugins/dashboard"
@@ -653,7 +805,9 @@
       "identifier": "encryption_at_rest",
       "status": "partial",
       "category": "security",
-      "description": "Encryption of the database is the host application's responsibility. The library encrypts JWT private keys with AES-256-GCM by default and supports versioned secrets for rotation, but OAuth provider tokens stored in the account table are not encrypted by default.",
+      "description": {
+        "en": "Encryption of the database is the host application's responsibility. The library encrypts JWT private keys with AES-256-GCM by default and supports versioned secrets for rotation, but OAuth provider tokens stored in the account table are not encrypted by default."
+      },
       "links": ["https://better-auth.com/docs/reference/security", "https://better-auth.com/docs/plugins/jwt"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -661,7 +815,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "category": "security",
-      "description": "Secure, httpOnly, SameSite=Lax cookies are issued automatically for HTTPS base URLs. TLS itself is terminated by the host application or its infrastructure.",
+      "description": {
+        "en": "Secure, httpOnly, SameSite=Lax cookies are issued automatically for HTTPS base URLs. TLS itself is terminated by the host application or its infrastructure."
+      },
       "links": ["https://better-auth.com/docs/reference/security"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -669,7 +825,9 @@
       "identifier": "customer_managed_keys",
       "status": "partial",
       "category": "security",
-      "description": "Everything is self-hosted, so secrets are customer-controlled. The JWT plugin supports custom signing functions backed by an external KMS (Google KMS, AWS KMS, Azure Key Vault) with a remote JWKS URL.",
+      "description": {
+        "en": "Everything is self-hosted, so secrets are customer-controlled. The JWT plugin supports custom signing functions backed by an external KMS (Google KMS, AWS KMS, Azure Key Vault) with a remote JWKS URL."
+      },
       "links": ["https://better-auth.com/docs/plugins/jwt"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -677,7 +835,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "category": "security",
-      "description": "The captcha plugin protects sign-up, sign-in and password reset with reCAPTCHA v2/v3, Cloudflare Turnstile, hCaptcha, CaptchaFox or Vercel BotID. Better Auth Infrastructure (Sentinel) adds bot blocking.",
+      "description": {
+        "en": "The captcha plugin protects sign-up, sign-in and password reset with reCAPTCHA v2/v3, Cloudflare Turnstile, hCaptcha, CaptchaFox or Vercel BotID. Better Auth Infrastructure (Sentinel) adds bot blocking."
+      },
       "links": [
         "https://better-auth.com/docs/plugins/captcha",
         "https://better-auth.com/docs/infrastructure/plugins/sentinel"
@@ -688,7 +848,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "category": "security",
-      "description": "Built-in rate limiting on all routes with stricter rules for sensitive ones (for example 3 requests per 10 seconds on email sign-in and on two-factor routes), account lockout on repeated failed 2FA attempts, and attempt limits on OTP codes.",
+      "description": {
+        "en": "Built-in rate limiting on all routes with stricter rules for sensitive ones (for example 3 requests per 10 seconds on email sign-in and on two-factor routes), account lockout on repeated failed 2FA attempts, and attempt limits on OTP codes."
+      },
       "links": ["https://better-auth.com/docs/concepts/rate-limit", "https://better-auth.com/docs/plugins/2fa"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -696,7 +858,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "category": "security",
-      "description": "Per-IP rate limiting with configurable trusted proxy headers and IPv6 subnet grouping in the open-source library. Better Auth Infrastructure (Sentinel) adds blocking or challenging of known malicious IPs and geo allow/deny lists.",
+      "description": {
+        "en": "Per-IP rate limiting with configurable trusted proxy headers and IPv6 subnet grouping in the open-source library. Better Auth Infrastructure (Sentinel) adds blocking or challenging of known malicious IPs and geo allow/deny lists."
+      },
       "links": [
         "https://better-auth.com/docs/concepts/rate-limit",
         "https://better-auth.com/docs/infrastructure/plugins/sentinel"
@@ -707,7 +871,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "category": "security",
-      "description": "The Have I Been Pwned plugin rejects compromised passwords at sign-up and password change using k-anonymity (only a 5-character hash prefix is sent). Sentinel also checks passwords at sign-in.",
+      "description": {
+        "en": "The Have I Been Pwned plugin rejects compromised passwords at sign-up and password change using k-anonymity (only a 5-character hash prefix is sent). Sentinel also checks passwords at sign-in."
+      },
       "links": [
         "https://better-auth.com/docs/plugins/have-i-been-pwned",
         "https://better-auth.com/docs/infrastructure/plugins/sentinel"
@@ -718,7 +884,9 @@
       "identifier": "credential_guard",
       "status": "partial",
       "category": "security",
-      "description": "Sentinel in Better Auth Infrastructure detects credential stuffing from failed-login velocity and issues a proof-of-work challenge or a block. There is no dark-web credential monitoring.",
+      "description": {
+        "en": "Sentinel in Better Auth Infrastructure detects credential stuffing from failed-login velocity and issues a proof-of-work challenge or a block. There is no dark-web credential monitoring."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/plugins/sentinel"],
       "plans": ["Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -726,7 +894,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "category": "security",
-      "description": "Sentinel in Better Auth Infrastructure supports country allow/deny lists and suspicious IP blocking. No TLS-fingerprint-based restrictions are documented.",
+      "description": {
+        "en": "Sentinel in Better Auth Infrastructure supports country allow/deny lists and suspicious IP blocking. No TLS-fingerprint-based restrictions are documented."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/plugins/sentinel"],
       "plans": ["Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -734,7 +904,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "category": "security",
-      "description": "Sentinel uses a client-sent visitor ID (X-Visitor-Id header) for credential stuffing, free-trial abuse and device tracking detections.",
+      "description": {
+        "en": "Sentinel uses a client-sent visitor ID (X-Visitor-Id header) for credential stuffing, free-trial abuse and device tracking detections."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/plugins/sentinel"],
       "plans": ["Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -742,14 +914,18 @@
       "identifier": "per_org_branding",
       "status": "not_supported",
       "category": "multi_tenancy",
-      "description": "No hosted pages to brand; the application owns all UI and can theme it per organization itself.",
+      "description": {
+        "en": "No hosted pages to brand; the application owns all UI and can theme it per organization itself."
+      },
       "plans": []
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "not_supported",
       "category": "multi_tenancy",
-      "description": "The organization plugin has no per-organization MFA policy. Organization hooks can be used to enforce one in application code.",
+      "description": {
+        "en": "The organization plugin has no per-organization MFA policy. Organization hooks can be used to enforce one in application code."
+      },
       "links": ["https://better-auth.com/docs/plugins/organization"],
       "plans": []
     },
@@ -757,14 +933,18 @@
       "identifier": "hosted_login_page",
       "status": "not_supported",
       "category": "branding_ux",
-      "description": "No hosted login page. Better Auth is headless: sign-in, consent and account-selection screens are built in the application.",
+      "description": {
+        "en": "No hosted login page. Better Auth is headless: sign-in, consent and account-selection screens are built in the application."
+      },
       "plans": []
     },
     {
       "identifier": "embedded_login",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Authentication runs in the host application on its own domain with a typed client SDK; there is no redirect to a vendor domain.",
+      "description": {
+        "en": "Authentication runs in the host application on its own domain with a typed client SDK; there is no redirect to a vendor domain."
+      },
       "links": ["https://better-auth.com/docs/basic-usage"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -772,14 +952,18 @@
       "identifier": "white_label",
       "status": "supported",
       "category": "branding_ux",
-      "description": "No vendor branding anywhere in the flow, since every screen and email is part of the host application.",
+      "description": {
+        "en": "No vendor branding anywhere in the flow, since every screen and email is part of the host application."
+      },
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
     {
       "identifier": "localization",
       "status": "partial",
       "category": "branding_ux",
-      "description": "The i18n plugin translates API error messages (22 built-in languages, detection by header, cookie, session or callback). UI and email copy are owned by the application.",
+      "description": {
+        "en": "The i18n plugin translates API error messages (22 built-in languages, detection by header, cookie, session or callback). UI and email copy are owned by the application."
+      },
       "links": ["https://better-auth.com/docs/plugins/i18n"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -787,7 +971,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "not_supported",
       "category": "branding_ux",
-      "description": "No official pre-built UI component kit; the client SDK is headless. Community UI libraries exist.",
+      "description": {
+        "en": "No official pre-built UI component kit; the client SDK is headless. Community UI libraries exist."
+      },
       "links": ["https://better-auth.com/docs/plugins/community-plugins"],
       "plans": []
     },
@@ -795,7 +981,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "category": "analytics",
-      "description": "The Better Auth Infrastructure dashboard provides user, organization and session analytics and activity tracking. The open-source library does not include analytics.",
+      "description": {
+        "en": "The Better Auth Infrastructure dashboard provides user, organization and session analytics and activity tracking. The open-source library does not include analytics."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/introduction"],
       "plans": ["Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -803,7 +991,9 @@
       "identifier": "sdk_coverage",
       "status": "partial",
       "category": "developer_integration",
-      "description": "TypeScript/JavaScript only. A framework-agnostic client plus official integrations for the frameworks listed. There is no SDK for non-JavaScript backends.",
+      "description": {
+        "en": "TypeScript/JavaScript only. A framework-agnostic client plus official integrations for the frameworks listed. There is no SDK for non-JavaScript backends."
+      },
       "links": ["https://better-auth.com/docs/installation", "https://better-auth.com/docs/integrations/next"],
       "values": [
         "TypeScript",
@@ -834,7 +1024,9 @@
       "identifier": "management_api",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Server-side auth.api exposes every endpoint as a typed function, and the admin and organization plugins cover user, session, organization, member and role management. There is no separate remotely hosted management API to authenticate against.",
+      "description": {
+        "en": "Server-side auth.api exposes every endpoint as a typed function, and the admin and organization plugins cover user, session, organization, member and role management. There is no separate remotely hosted management API to authenticate against."
+      },
       "links": ["https://better-auth.com/docs/concepts/api", "https://better-auth.com/docs/plugins/admin"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -842,7 +1034,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Configurable rate limiting (default 100 requests per 10 seconds in production) with per-route rules, wildcards, memory/database/secondary storage and custom storage. Server-side auth.api calls are exempt.",
+      "description": {
+        "en": "Configurable rate limiting (default 100 requests per 10 seconds in production) with per-route rules, wildcards, memory/database/secondary storage and custom storage. Server-side auth.api calls are exempt."
+      },
       "links": ["https://better-auth.com/docs/concepts/rate-limit"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -850,7 +1044,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Request hooks (before/after), database hooks, per-plugin lifecycle hooks, and a plugin system for adding endpoints, schema and client behavior.",
+      "description": {
+        "en": "Request hooks (before/after), database hooks, per-plugin lifecycle hooks, and a plugin system for adding endpoints, schema and client behavior."
+      },
       "links": ["https://better-auth.com/docs/concepts/hooks", "https://better-auth.com/docs/concepts/plugins"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -858,7 +1054,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "category": "developer_integration",
-      "description": "All hooks, callbacks and plugins are written in TypeScript in the host application with end-to-end inferred types.",
+      "description": {
+        "en": "All hooks, callbacks and plugins are written in TypeScript in the host application with end-to-end inferred types."
+      },
       "links": ["https://better-auth.com/docs/concepts/typescript"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -866,10 +1064,14 @@
       "identifier": "custom_domain",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Authentication is served from the application's own domain. Better Auth Infrastructure additionally offers a custom dashboard domain as a $25/month add-on.",
+      "description": {
+        "en": "Authentication is served from the application's own domain. Better Auth Infrastructure additionally offers a custom dashboard domain as a $25/month add-on."
+      },
       "links": ["https://better-auth.com/pricing"],
       "addOn": {
-        "price": "$25/month",
+        "price": {
+          "en": "$25/month"
+        },
         "amount": 25,
         "period": "month"
       },
@@ -879,7 +1081,9 @@
       "identifier": "deploy_cli",
       "status": "partial",
       "category": "developer_integration",
-      "description": "The Better Auth CLI generates and migrates the database schema, but it does not export or import tenant configuration. Configuration lives in application code and is deployed with it.",
+      "description": {
+        "en": "The Better Auth CLI generates and migrates the database schema, but it does not export or import tenant configuration. Configuration lives in application code and is deployed with it."
+      },
       "links": ["https://better-auth.com/docs/concepts/cli"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -887,14 +1091,18 @@
       "identifier": "terraform_provider",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "No Terraform provider. Configuration is application code.",
+      "description": {
+        "en": "No Terraform provider. Configuration is application code."
+      },
       "plans": []
     },
     {
       "identifier": "custom_database_connections",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Bring your own database: PostgreSQL, MySQL, SQLite, MS SQL, MongoDB, and Drizzle/Prisma/Kysely adapters, plus community adapters and a guide for writing custom adapters. Stateless (database-less) sessions and secondary storage such as Redis are supported.",
+      "description": {
+        "en": "Bring your own database: PostgreSQL, MySQL, SQLite, MS SQL, MongoDB, and Drizzle/Prisma/Kysely adapters, plus community adapters and a guide for writing custom adapters. Stateless (database-less) sessions and secondary storage such as Redis are supported."
+      },
       "links": [
         "https://better-auth.com/docs/concepts/database",
         "https://better-auth.com/docs/adapters/postgresql",
@@ -906,7 +1114,9 @@
       "identifier": "native_webhooks",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "No outbound webhooks. Request and database hooks run in-process and can call any HTTP endpoint.",
+      "description": {
+        "en": "No outbound webhooks. Request and database hooks run in-process and can call any HTTP endpoint."
+      },
       "links": ["https://better-auth.com/docs/concepts/hooks"],
       "plans": []
     },
@@ -914,14 +1124,18 @@
       "identifier": "universal_login_customization",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "There is no hosted login page to customize; the application owns the UI.",
+      "description": {
+        "en": "There is no hosted login page to customize; the application owns the UI."
+      },
       "plans": []
     },
     {
       "identifier": "custom_email_provider",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Email is sent through application-provided callbacks (sendVerificationEmail, sendResetPassword, sendMagicLink, sendVerificationOTP and others), so any provider can be used. Better Auth Infrastructure also offers a managed email service.",
+      "description": {
+        "en": "Email is sent through application-provided callbacks (sendVerificationEmail, sendResetPassword, sendMagicLink, sendVerificationOTP and others), so any provider can be used. Better Auth Infrastructure also offers a managed email service."
+      },
       "links": [
         "https://better-auth.com/docs/concepts/email",
         "https://better-auth.com/docs/infrastructure/services/email"
@@ -932,7 +1146,9 @@
       "identifier": "email_templates",
       "status": "partial",
       "category": "developer_integration",
-      "description": "Core library sends no templated email; the application renders its own. Better Auth Infrastructure Pro adds hosted email templates.",
+      "description": {
+        "en": "Core library sends no templated email; the application renders its own. Better Auth Infrastructure Pro adds hosted email templates."
+      },
       "links": ["https://better-auth.com/docs/infrastructure/services/email"],
       "plans": ["Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -940,7 +1156,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "category": "developer_integration",
-      "description": "The OAuth Provider plugin supports customIdTokenClaims, customAccessTokenClaims, customUserInfoClaims and customTokenResponseFields. The JWT plugin supports a custom payload.",
+      "description": {
+        "en": "The OAuth Provider plugin supports customIdTokenClaims, customAccessTokenClaims, customUserInfoClaims and customTokenResponseFields. The JWT plugin supports a custom payload."
+      },
       "links": ["https://better-auth.com/docs/plugins/oauth-provider", "https://better-auth.com/docs/plugins/jwt"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -948,21 +1166,27 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No visual flow builder; flows are code.",
+      "description": {
+        "en": "No visual flow builder; flows are code."
+      },
       "plans": []
     },
     {
       "identifier": "identity_proofing",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No built-in identity proofing or document verification.",
+      "description": {
+        "en": "No built-in identity proofing or document verification."
+      },
       "plans": []
     },
     {
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No W3C Verifiable Credentials or DID support. Sign In With Ethereum (SIWE) is available as a wallet-based sign-in method.",
+      "description": {
+        "en": "No W3C Verifiable Credentials or DID support. Sign In With Ethereum (SIWE) is available as a wallet-based sign-in method."
+      },
       "links": ["https://better-auth.com/docs/plugins/siwe"],
       "plans": []
     },
@@ -970,7 +1194,9 @@
       "identifier": "billing_integration",
       "status": "supported",
       "category": "advanced",
-      "description": "Payment plugins for Stripe, Polar, Autumn, Dodo Payments, Creem, Chargebee and Commet link customers and subscriptions to users and organizations.",
+      "description": {
+        "en": "Payment plugins for Stripe, Polar, Autumn, Dodo Payments, Creem, Chargebee and Commet link customers and subscriptions to users and organizations."
+      },
       "links": ["https://better-auth.com/docs/plugins/stripe", "https://better-auth.com/docs/plugins/polar"],
       "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
     },
@@ -978,7 +1204,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "category": "advanced",
-      "description": "The MCP plugin and OAuth Provider (resource indicators, DPoP, Client ID Metadata Documents) support OAuth for MCP servers and AI agents. The Agent Auth plugin implements the Agent Auth Protocol (agent registration, capability grants, user approval via device authorization or CIBA, signed short-lived agent JWTs) but is under heavy development and may change.",
+      "description": {
+        "en": "The MCP plugin and OAuth Provider (resource indicators, DPoP, Client ID Metadata Documents) support OAuth for MCP servers and AI agents. The Agent Auth plugin implements the Agent Auth Protocol (agent registration, capability grants, user approval via device authorization or CIBA, signed short-lived agent JWTs) but is under heavy development and may change."
+      },
       "links": [
         "https://better-auth.com/docs/plugins/agent-auth",
         "https://better-auth.com/docs/plugins/mcp",
@@ -990,14 +1218,18 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No documented position on post-quantum TLS. Better Auth is an embedded library; TLS is terminated by the host application or its infrastructure.",
+      "description": {
+        "en": "No documented position on post-quantum TLS. Better Auth is an embedded library; TLS is terminated by the host application or its infrastructure."
+      },
       "plans": []
     },
     {
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "The JWT plugin signs with EdDSA (default), ES256/ES512, RS256 and PS256, and the OAuth provider accepts the classical RS/PS/ES/EdDSA algorithms. No ML-DSA, SLH-DSA or FN-DSA support is documented.",
+      "description": {
+        "en": "The JWT plugin signs with EdDSA (default), ES256/ES512, RS256 and PS256, and the OAuth provider accepts the classical RS/PS/ES/EdDSA algorithms. No ML-DSA, SLH-DSA or FN-DSA support is documented."
+      },
       "links": ["https://better-auth.com/docs/plugins/jwt"],
       "plans": []
     },
@@ -1005,28 +1237,36 @@
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public post-quantum roadmap or crypto-agility statement was found.",
+      "description": {
+        "en": "No public post-quantum roadmap or crypto-agility statement was found."
+      },
       "plans": []
     },
     {
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No ML-KEM or HPKE token encryption is documented.",
+      "description": {
+        "en": "No ML-KEM or HPKE token encryption is documented."
+      },
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No post-quantum or hybrid certificate support is documented; the library does not terminate mTLS.",
+      "description": {
+        "en": "No post-quantum or hybrid certificate support is documented; the library does not terminate mTLS."
+      },
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No NIST SP 800-208 stateful hash-based signature support is documented.",
+      "description": {
+        "en": "No NIST SP 800-208 stateful hash-based signature support is documented."
+      },
       "plans": []
     },
     {
@@ -1059,308 +1299,375 @@
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "description": "Authorization code flow with mandatory S256 PKCE and the RFC 9207 iss response parameter. Only response_type \"code\" is supported.",
+        "description": {
+          "en": "Authorization code flow with mandatory S256 PKCE and the RFC 9207 iss response parameter. Only response_type \"code\" is supported."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "description": "Issued when the offline_access scope is granted. A new refresh token is issued on every refresh, with an optional reuse interval and token-family invalidation on replay.",
+        "description": {
+          "en": "Issued when the offline_access scope is granted. A new refresh token is issued on every refresh, with an optional reuse interval and token-family invalidation on replay."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "client_credentials_grant",
         "status": "supported",
-        "description": "Fail-closed: an administrator must explicitly allow client_credentials_scopes and approve the client privilege before a client can use the grant.",
+        "description": {
+          "en": "Fail-closed: an administrator must explicitly allow client_credentials_scopes and approve the client privilege before a client can use the grant."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "implicit_grant",
         "status": "not_supported",
-        "description": "Only response_type \"code\" is supported; implicit and hybrid flows are not available.",
+        "description": {
+          "en": "Only response_type \"code\" is supported; implicit and hybrid flows are not available."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "not_supported",
-        "description": "Not part of the documented grant types. Custom grants can be added through the extension API.",
+        "description": {
+          "en": "Not part of the documented grant types. Custom grants can be added through the extension API."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
-        "description": "The OAuth provider does not support CIBA as a grant type.",
+        "description": {
+          "en": "The OAuth provider does not support CIBA as a grant type."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
-        "description": "Available through the optional oauthDeviceAuthorization() plugin on top of the OAuth Provider. Issues scoped, audience-bound JWT access tokens. Public clients register with token_endpoint_auth_method \"none\".",
+        "description": {
+          "en": "Available through the optional oauthDeviceAuthorization() plugin on top of the OAuth Provider. Issues scoped, audience-bound JWT access tokens. Public clients register with token_endpoint_auth_method \"none\"."
+        },
         "links": ["https://better-auth.com/docs/plugins/device-authorization"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "not_supported",
-        "description": "Not part of the documented grant types.",
+        "description": {
+          "en": "Not part of the documented grant types."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "not_supported",
-        "description": "Not part of the documented grant types.",
+        "description": {
+          "en": "Not part of the documented grant types."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "password_grant",
         "status": "not_supported",
-        "description": "The resource owner password credentials grant is not supported.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "OpenID Connect RP-Initiated Logout at /oauth2/end-session for clients registered with enable_end_session. Honors id_token_hint and exactly-matched post_logout_redirect_uri. Back-channel logout is also supported when the JWT plugin is enabled.",
+        "description": {
+          "en": "OpenID Connect RP-Initiated Logout at /oauth2/end-session for clients registered with enable_end_session. Honors id_token_hint and exactly-matched post_logout_redirect_uri. Back-channel logout is also supported when the JWT plugin is enabled."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "S256 is required for public clients; the plain method is rejected. Confidential clients created by an administrator can opt out with require_pkce: false.",
+        "description": {
+          "en": "S256 is required for public clients; the plain method is rejected. Confidential clients created by an administrator can opt out with require_pkce: false."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "par_extension",
         "status": "not_supported",
-        "description": "Pushed Authorization Requests are not documented.",
+        "description": {
+          "en": "Pushed Authorization Requests are not documented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "rar_extension",
         "status": "not_supported",
-        "description": "Rich Authorization Requests are not documented.",
+        "description": {
+          "en": "Rich Authorization Requests are not documented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "jar_extension",
         "status": "not_supported",
-        "description": "JWT-Secured Authorization Requests (request objects) are not documented.",
+        "description": {
+          "en": "JWT-Secured Authorization Requests (request objects) are not documented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "authorization_endpoint",
         "status": "supported",
-        "description": "Served at /oauth2/authorize.",
+        "description": {
+          "en": "Served at /oauth2/authorize."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "token_endpoint",
         "status": "supported",
-        "description": "Served at /oauth2/token.",
+        "description": {
+          "en": "Served at /oauth2/token."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
         "status": "supported",
-        "description": "Served at /oauth2/userinfo. Requires the openid scope. Claims follow granted scopes and the OIDC claims request parameter, and can be extended with customUserInfoClaims.",
+        "description": {
+          "en": "Served at /oauth2/userinfo. Requires the openid scope. Claims follow granted scopes and the OIDC claims request parameter, and can be extended with customUserInfoClaims."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "token_revocation_endpoint",
         "status": "supported",
-        "description": "Opaque access tokens are deleted on revocation, and revoking a refresh token removes the access tokens it minted. JWT access tokens cannot be revoked server-side, so short lifetimes are recommended.",
+        "description": {
+          "en": "Opaque access tokens are deleted on revocation, and revoking a refresh token removes the access tokens it minted. JWT access tokens cannot be revoked server-side, so short lifetimes are recommended."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "token_introspection_endpoint",
         "status": "supported",
-        "description": "RFC 7662 at /oauth2/introspect. Callable by the client that obtained the token or by a linked resource server. Introspection authenticated with a bearer token or private_key_jwt is not yet implemented.",
+        "description": {
+          "en": "RFC 7662 at /oauth2/introspect. Callable by the client that obtained the token or by a linked resource server. Introspection authenticated with a bearer token or private_key_jwt is not yet implemented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "device_authorization_endpoint",
         "status": "supported",
-        "description": "RFC 8628 device authorization via the optional oauthDeviceAuthorization() plugin.",
+        "description": {
+          "en": "RFC 8628 device authorization via the optional oauthDeviceAuthorization() plugin."
+        },
         "links": ["https://better-auth.com/docs/plugins/device-authorization"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "Served at /.well-known/openid-configuration when the openid scope is enabled, with helper routes for frameworks that do not forward well-known paths.",
+        "description": {
+          "en": "Served at /.well-known/openid-configuration when the openid scope is enabled, with helper routes for frameworks that do not forward well-known paths."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
-        "description": "RFC 8414 metadata served at /.well-known/oauth-authorization-server.",
+        "description": {
+          "en": "RFC 8414 metadata served at /.well-known/oauth-authorization-server."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "none_prompt",
         "status": "unknown",
-        "description": "Not documented.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "login_prompt",
         "status": "unknown",
-        "description": "Not documented.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "consent_prompt",
         "status": "supported",
-        "description": "Configurable consent page, skip_consent for trusted clients, and per-user consent management.",
+        "description": {
+          "en": "Configurable consent page, skip_consent for trusted clients, and per-user consent management."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "select_account_prompt",
         "status": "supported",
-        "description": "Configurable account-selection page via selectAccount.page and oauth2Continue.",
+        "description": {
+          "en": "Configurable account-selection page via selectAccount.page and oauth2Continue."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "create_prompt",
         "status": "supported",
-        "description": "prompt=create redirects to the configured sign-up page.",
+        "description": {
+          "en": "prompt=create redirects to the configured sign-up page."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
-        "description": "Public clients with token_endpoint_auth_method \"none\" (PKCE required).",
+        "description": {
+          "en": "Public clients with token_endpoint_auth_method \"none\" (PKCE required)."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
-        "description": "Supported (default for confidential clients).",
+        "description": {
+          "en": "Supported (default for confidential clients)."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
-        "description": "Supported.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "client_secret_jwt_token_endpoint_auth",
         "status": "not_supported",
-        "description": "Not listed among supported token endpoint authentication methods.",
+        "description": {
+          "en": "Not listed among supported token endpoint authentication methods."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "supported",
-        "description": "Supported with RS256/384/512, PS256/384/512, ES256/384/512 and EdDSA keys, registered inline (jwks) or by jwks_uri.",
+        "description": {
+          "en": "Supported with RS256/384/512, PS256/384/512, ES256/384/512 and EdDSA keys, registered inline (jwks) or by jwks_uri."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "not_supported",
-        "description": "Mutual TLS client authentication is not supported.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "dynamic_client_registration",
         "status": "supported",
-        "description": "RFC 7591 at /oauth2/register. Disabled by default; can be enabled for authenticated, unauthenticated or initial-access-token registration. Client ID Metadata Documents (CIMD) are recommended for MCP clients.",
+        "description": {
+          "en": "RFC 7591 at /oauth2/register. Disabled by default; can be enabled for authenticated, unauthenticated or initial-access-token registration. Client ID Metadata Documents (CIMD) are recommended for MCP clients."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider", "https://better-auth.com/docs/plugins/cimd"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "dynamic_client_registration_management",
         "status": "not_supported",
-        "description": "RFC 7592 registration management is not implemented.",
+        "description": {
+          "en": "RFC 7592 registration management is not implemented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "description": "A new refresh token is issued on every refresh request. Reusing a rotated token after the grace interval is treated as replay and invalidates the whole token family.",
+        "description": {
+          "en": "A new refresh token is issued on every refresh request. Reusing a rotated token after the grace interval is treated as replay and invalidates the whole token family."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
-        "description": "refreshTokenReuseInterval (seconds, default 0) lets a rotated token be reused briefly and return the same token response. The MCP plugin defaults it to 30 seconds.",
+        "description": {
+          "en": "refreshTokenReuseInterval (seconds, default 0) lets a rotated token be reused briefly and return the same token response. The MCP plugin defaults it to 30 seconds."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider", "https://better-auth.com/docs/plugins/mcp"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "dpop",
         "status": "supported",
-        "description": "RFC 9449 DPoP-bound access tokens, with advertised signing algorithms and per-resource dpopBoundAccessTokensRequired. Resource servers verify with verifyAccessTokenRequest.",
+        "description": {
+          "en": "RFC 9449 DPoP-bound access tokens, with advertised signing algorithms and per-resource dpopBoundAccessTokensRequired. Resource servers verify with verifyAccessTokenRequest."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": ["Library (open source)", "Infrastructure Starter", "Infrastructure Pro", "Infrastructure Enterprise"]
       },
       {
         "identifier": "fapi_1_0_baseline",
         "status": "not_supported",
-        "description": "Not documented.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "fapi_1_0_advanced",
         "status": "not_supported",
-        "description": "Not documented. PAR, JAR, mTLS and JARM are not supported.",
+        "description": {
+          "en": "Not documented. PAR, JAR, mTLS and JARM are not supported."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "fapi_2_0_security_profile",
         "status": "not_supported",
-        "description": "Not documented. PAR is not supported.",
+        "description": {
+          "en": "Not documented. PAR is not supported."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "fapi_2_0_message_signing",
         "status": "not_supported",
-        "description": "Not documented.",
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       },
       {
         "identifier": "jarm",
         "status": "not_supported",
-        "description": "JWT Secured Authorization Response Mode is not documented.",
+        "description": {
+          "en": "JWT Secured Authorization Response Mode is not documented."
+        },
         "links": ["https://better-auth.com/docs/plugins/oauth-provider"],
         "plans": []
       }

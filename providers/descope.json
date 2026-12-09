@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Descope",
-  "abstract": "No-code visual flow builder for authentication journeys. FedRAMP High authorized. Drag-and-drop orchestration with a connector marketplace rivaling enterprise orchestration platforms at a fraction of the cost.",
+  "abstract": {
+    "en": "No-code visual flow builder for authentication journeys. FedRAMP High authorized. Drag-and-drop orchestration with a connector marketplace rivaling enterprise orchestration platforms at a fraction of the cost."
+  },
   "identifier": "descope",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,10 +12,18 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/descope.svg"
   },
-  "website": "https://www.descope.com",
-  "documentationUrl": "https://docs.descope.com",
-  "statusPageUrl": "https://status.descope.com",
-  "communityUrl": "https://www.descope.com/community",
+  "website": {
+    "en": "https://www.descope.com"
+  },
+  "documentationUrl": {
+    "en": "https://docs.descope.com"
+  },
+  "statusPageUrl": {
+    "en": "https://status.descope.com"
+  },
+  "communityUrl": {
+    "en": "https://www.descope.com/community"
+  },
   "github": "https://github.com/descope",
   "license": "Proprietary",
   "openSource": {
@@ -23,7 +33,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "Descope",
-    "url": "https://www.descope.com"
+    "url": {
+      "en": "https://www.descope.com"
+    }
   },
   "foundedYear": 2022,
   "headquarters": {
@@ -32,17 +44,23 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "7,500 MAU, 10 tenants, 3 SSO connections",
+    "freeTierLimit": {
+      "en": "7,500 MAU, 10 tenants, 3 SSO connections"
+    },
     "freeTierMau": 7500,
     "pricingModel": "mau",
-    "pricingUrl": "https://www.descope.com/pricing",
+    "pricingUrl": {
+      "en": "https://www.descope.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Free",
-        "price": "Free Forever (7,500 MAU, 10 tenants, 3 SSO connections)",
+        "price": {
+          "en": "Free Forever (7,500 MAU, 10 tenants, 3 SSO connections)"
+        },
         "amount": 0,
         "deployment": "saas",
         "usage": {
@@ -53,7 +71,9 @@
       },
       {
         "name": "Pro",
-        "price": "From $249/month billed annually (10,000 MAU, 35 tenants, 5 SSO connections); overage rates not published",
+        "price": {
+          "en": "From $249/month billed annually (10,000 MAU, 35 tenants, 5 SSO connections); overage rates not published"
+        },
         "amount": 249,
         "period": "month",
         "deployment": "saas",
@@ -64,7 +84,9 @@
       },
       {
         "name": "Growth",
-        "price": "From $799/month billed annually (25,000 MAU, 100 tenants, 10 SSO connections); overage rates not published",
+        "price": {
+          "en": "From $799/month billed annually (25,000 MAU, 100 tenants, 10 SSO connections); overage rates not published"
+        },
         "amount": 799,
         "period": "month",
         "deployment": "saas",
@@ -75,7 +97,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (custom tiers, volume discounts, dedicated support)",
+        "price": {
+          "en": "Custom (custom tiers, volume discounts, dedicated support)"
+        },
         "deployment": "saas"
       }
     ],
@@ -86,8 +110,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://www.descope.com/sla",
-    "scope": "Paid plans"
+    "url": {
+      "en": "https://www.descope.com/sla"
+    },
+    "scope": {
+      "en": "Paid plans"
+    }
   },
   "supportChannels": ["email", "slack", "community"],
   "migrationTools": [
@@ -212,7 +240,9 @@
     {
       "identifier": "anonymous_authentication",
       "status": "supported",
-      "description": "Anonymous users issued a dedicated session JWT with a danu claim; seamlessly converted to full accounts on sign-up.",
+      "description": {
+        "en": "Anonymous users issued a dedicated session JWT with a danu claim; seamlessly converted to full accounts on sign-up."
+      },
       "links": ["https://docs.descope.com/management/user-management/anonymous-users"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -225,14 +255,18 @@
     {
       "identifier": "hotp_mfa",
       "status": "not_supported",
-      "description": "Not supported. Descope supports TOTP (time-based) and WebAuthn/passkeys but not counter-based HOTP.",
+      "description": {
+        "en": "Not supported. Descope supports TOTP (time-based) and WebAuthn/passkeys but not counter-based HOTP."
+      },
       "links": ["https://docs.descope.com/auth-methods"],
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "Supported via WebAuthn/FIDO2 implementation (hardware security keys).",
+      "description": {
+        "en": "Supported via WebAuthn/FIDO2 implementation (hardware security keys)."
+      },
       "links": ["https://docs.descope.com/auth-methods/passkeys"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -257,35 +291,42 @@
     {
       "identifier": "recovery_code_mfa",
       "status": "supported",
-      "description": "Recovery codes supported as a backup MFA method.",
       "links": ["https://docs.descope.com/auth-methods/recovery-codes"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "push_notification_mfa",
       "status": "not_supported",
-      "description": "Not supported. Descope provides OTP, TOTP, passkeys, and magic links as MFA channels but does not offer push notification MFA.",
+      "description": {
+        "en": "Not supported. Descope provides OTP, TOTP, passkeys, and magic links as MFA channels but does not offer push notification MFA."
+      },
       "links": ["https://docs.descope.com/auth-methods"],
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Risk-based MFA via conditional logic in Descope Flows. Available on Pro plan.",
+      "description": {
+        "en": "Risk-based MFA via conditional logic in Descope Flows. Available on Pro plan."
+      },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
-      "description": "Descope provides native MFA orchestration. Cisco Duo is not listed as a supported connector or MFA integration.",
+      "description": {
+        "en": "Descope provides native MFA orchestration. Cisco Duo is not listed as a supported connector or MFA integration."
+      },
       "links": ["https://docs.descope.com/connectors"],
       "plans": []
     },
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "Step-up auth supported natively in Descope Flows.",
+      "description": {
+        "en": "Step-up auth supported natively in Descope Flows."
+      },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -304,14 +345,18 @@
     {
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
-      "description": "Not supported. Descope supports OIDC and SAML 2.0 as federation protocols but not WS-Federation.",
+      "description": {
+        "en": "Not supported. Descope supports OIDC and SAML 2.0 as federation protocols but not WS-Federation."
+      },
       "links": ["https://docs.descope.com/auth-methods/sso"],
       "plans": []
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "M2M authentication available on Pro plan.",
+      "description": {
+        "en": "M2M authentication available on Pro plan."
+      },
       "links": ["https://docs.descope.com/management/m2m-access-keys"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -330,14 +375,18 @@
     {
       "identifier": "active_directory_ldap",
       "status": "supported",
-      "description": "LDAP connector authenticates users against an LDAP directory server (including Active Directory) using username/password or mutual TLS (mTLS). Requires the LDAP server to be internet-accessible.",
+      "description": {
+        "en": "LDAP connector authenticates users against an LDAP directory server (including Active Directory) using username/password or mutual TLS (mTLS). Requires the LDAP server to be internet-accessible."
+      },
       "links": ["https://docs.descope.com/connectors/connector-configuration-guides/other/ldap"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID (Azure AD) SSO via SAML/OIDC, with SCIM provisioning support.",
+      "description": {
+        "en": "Microsoft Entra ID (Azure AD) SSO via SAML/OIDC, with SCIM provisioning support."
+      },
       "links": [
         "https://docs.descope.com/auth-methods/sso/saml",
         "https://docs.descope.com/management/tenant-management/scim/azure-scim"
@@ -353,7 +402,9 @@
     {
       "identifier": "password_hash_import",
       "status": "supported",
-      "description": "Password hash import supported on Pro plan.",
+      "description": {
+        "en": "Password hash import supported on Pro plan."
+      },
       "links": ["https://docs.descope.com/management/user-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -366,7 +417,9 @@
     {
       "identifier": "bulk_user_update_delete",
       "status": "supported",
-      "description": "Available via Management API.",
+      "description": {
+        "en": "Available via Management API."
+      },
       "links": ["https://docs.descope.com/api"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -385,28 +438,36 @@
     {
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
-      "description": "Importing pre-existing MFA enrollments (e.g. TOTP secrets) is not supported. Users must re-enroll in MFA after migration.",
+      "description": {
+        "en": "Importing pre-existing MFA enrollments (e.g. TOTP secrets) is not supported. Users must re-enroll in MFA after migration."
+      },
       "links": ["https://docs.descope.com/migrate"],
       "plans": []
     },
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 provisioning available on Growth plan.",
+      "description": {
+        "en": "SCIM 2.0 provisioning available on Growth plan."
+      },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": ["Growth", "Enterprise"]
     },
     {
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
-      "description": "Descope only supports inbound SCIM (receiving provisioning from IdPs such as Okta and Azure). Outbound SCIM (pushing users from Descope to external directories) is not supported.",
+      "description": {
+        "en": "Descope only supports inbound SCIM (receiving provisioning from IdPs such as Okta and Azure). Outbound SCIM (pushing users from Descope to external directories) is not supported."
+      },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": []
     },
     {
       "identifier": "scim_groups",
       "status": "supported",
-      "description": "SCIM group provisioning on Growth plan.",
+      "description": {
+        "en": "SCIM group provisioning on Growth plan."
+      },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": ["Growth", "Enterprise"]
     },
@@ -419,7 +480,9 @@
     {
       "identifier": "lazy_migration",
       "status": "supported",
-      "description": "Zero-downtime user migration available on Pro plan.",
+      "description": {
+        "en": "Zero-downtime user migration available on Pro plan."
+      },
       "links": ["https://docs.descope.com/migrate"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -456,7 +519,9 @@
     {
       "identifier": "metadata_size_limits",
       "status": "supported",
-      "description": "20KB per object.",
+      "description": {
+        "en": "20KB per object."
+      },
       "links": ["https://docs.descope.com/management/user-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -469,14 +534,18 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Roles and permissions available on Pro plan.",
+      "description": {
+        "en": "Roles and permissions available on Pro plan."
+      },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Native multi-tenant model with tenants and organization management.",
+      "description": {
+        "en": "Native multi-tenant model with tenants and organization management."
+      },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -495,28 +564,36 @@
     {
       "identifier": "progressive_profiling",
       "status": "supported",
-      "description": "Progressive profiling via Flows builder — collect additional data at any step.",
+      "description": {
+        "en": "Progressive profiling via Flows builder — collect additional data at any step."
+      },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "abac",
       "status": "supported",
-      "description": "Attribute-based authorization available on Growth plan.",
+      "description": {
+        "en": "Attribute-based authorization available on Growth plan."
+      },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "fine_grained_authorization",
       "status": "supported",
-      "description": "Fine-grained authorization via relationship-based access control on Growth plan.",
+      "description": {
+        "en": "Fine-grained authorization via relationship-based access control on Growth plan."
+      },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Growth", "Enterprise"]
     },
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "API authorization with scopes and permissions on Pro plan.",
+      "description": {
+        "en": "API authorization with scopes and permissions on Pro plan."
+      },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -547,14 +624,18 @@
     {
       "identifier": "csa_star",
       "status": "supported",
-      "description": "CSA STAR Level 2 certified.",
+      "description": {
+        "en": "CSA STAR Level 2 certified."
+      },
       "links": ["https://www.descope.com/security-compliance"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "fedramp",
       "status": "supported",
-      "description": "FedRAMP High authorized, making Descope suitable for US federal government use cases.",
+      "description": {
+        "en": "FedRAMP High authorized, making Descope suitable for US federal government use cases."
+      },
       "links": ["https://www.descope.com/press-release/fedramp", "https://www.descope.com/security-compliance"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -573,14 +654,18 @@
     {
       "identifier": "consent_management",
       "status": "supported",
-      "description": "Consent management available on Growth plan.",
+      "description": {
+        "en": "Consent management available on Growth plan."
+      },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Data residency in US and EU regions available on Growth plan.",
+      "description": {
+        "en": "Data residency in US and EU regions available on Growth plan."
+      },
       "links": ["https://www.descope.com/security-compliance"],
       "values": ["US", "EU"],
       "plans": ["Growth", "Enterprise"]
@@ -594,14 +679,18 @@
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Audit logs available on Pro plan.",
+      "description": {
+        "en": "Audit logs available on Pro plan."
+      },
       "links": ["https://docs.descope.com/audit-trails-and-integrations"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "Log streaming to external systems on Growth plan.",
+      "description": {
+        "en": "Log streaming to external systems on Growth plan."
+      },
       "links": ["https://docs.descope.com/audit-trails-and-integrations"],
       "plans": ["Growth", "Enterprise"]
     },
@@ -656,35 +745,45 @@
     {
       "identifier": "credential_guard",
       "status": "not_supported",
-      "description": "No Auth0-style credential guard feature. Descope offers breached password detection via the Have I Been Pwned connector.",
+      "description": {
+        "en": "No Auth0-style credential guard feature. Descope offers breached password detection via the Have I Been Pwned connector."
+      },
       "links": ["https://docs.descope.com/connectors/connector-configuration-guides/fraud/pwned"],
       "plans": []
     },
     {
       "identifier": "tenant_acl",
       "status": "not_supported",
-      "description": "No dedicated tenant ACL (access control list) feature for restricting traffic to tenants. Access control is managed via RBAC and tenant-level roles.",
+      "description": {
+        "en": "No dedicated tenant ACL (access control list) feature for restricting traffic to tenants. Access control is managed via RBAC and tenant-level roles."
+      },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": []
     },
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device fingerprinting for risk-based decisions. Available on Pro plan.",
+      "description": {
+        "en": "Device fingerprinting for risk-based decisions. Available on Pro plan."
+      },
       "links": ["https://docs.descope.com/security-best-practices/session-token-storage"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Per-tenant branding on Pro plan.",
+      "description": {
+        "en": "Per-tenant branding on Pro plan."
+      },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "supported",
-      "description": "Per-tenant MFA policies on Pro plan.",
+      "description": {
+        "en": "Per-tenant MFA policies on Pro plan."
+      },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -697,14 +796,18 @@
     {
       "identifier": "embedded_login",
       "status": "supported",
-      "description": "Embeddable Descope web components and React/Vue/Angular SDKs.",
+      "description": {
+        "en": "Embeddable Descope web components and React/Vue/Angular SDKs."
+      },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Full white-labeling on Pro plan.",
+      "description": {
+        "en": "Full white-labeling on Pro plan."
+      },
       "links": ["https://docs.descope.com/management/styles"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -717,21 +820,27 @@
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "Descope Flow components for React, Vue, Angular, and Web Components.",
+      "description": {
+        "en": "Descope Flow components for React, Vue, Angular, and Web Components."
+      },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Authentication analytics dashboard available on all paid plans.",
+      "description": {
+        "en": "Authentication analytics dashboard available on all paid plans."
+      },
       "links": ["https://app.descope.com"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "SDKs for React, Vue, Angular, React Native, iOS, Android, Node.js, Python, Go, and more.",
+      "description": {
+        "en": "SDKs for React, Vue, Angular, React Native, iOS, Android, Node.js, Python, Go, and more."
+      },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -750,28 +859,36 @@
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Connector marketplace within Flows for triggering external actions at any step.",
+      "description": {
+        "en": "Connector marketplace within Flows for triggering external actions at any step."
+      },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "supported",
-      "description": "TypeScript connectors and function hooks supported.",
+      "description": {
+        "en": "TypeScript connectors and function hooks supported."
+      },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Custom domain on Pro plan.",
+      "description": {
+        "en": "Custom domain on Pro plan."
+      },
       "links": ["https://docs.descope.com/auth-hosting"],
       "plans": ["Pro", "Growth", "Enterprise"]
     },
     {
       "identifier": "deploy_cli",
       "status": "supported",
-      "description": "Descope CLI (descopecli) supports project snapshot export/import/validate, flows management, user/tenant operations, and CI/CD integration.",
+      "description": {
+        "en": "Descope CLI (descopecli) supports project snapshot export/import/validate, flows management, user/tenant operations, and CI/CD integration."
+      },
       "links": ["https://docs.descope.com/cli/descope"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -784,7 +901,9 @@
     {
       "identifier": "custom_database_connections",
       "status": "supported",
-      "description": "Custom database connectors via the Flows connector marketplace. Pro plan.",
+      "description": {
+        "en": "Custom database connectors via the Flows connector marketplace. Pro plan."
+      },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -803,7 +922,9 @@
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Custom SMTP and email provider via connectors.",
+      "description": {
+        "en": "Custom SMTP and email provider via connectors."
+      },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -816,7 +937,9 @@
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims added to JWTs via the Custom Claims action in Flows or JWT templates. Supports the descope.custom_claims scope in OIDC applications.",
+      "description": {
+        "en": "Custom claims added to JWTs via the Custom Claims action in Flows or JWT templates. Supports the descope.custom_claims scope in OIDC applications."
+      },
       "links": [
         "https://docs.descope.com/customize/auth/oidc/",
         "https://docs.descope.com/flows/actions/custom-claims"
@@ -826,7 +949,9 @@
     {
       "identifier": "nocode_flow_builder",
       "status": "supported",
-      "description": "Descope Flows — visual drag-and-drop authentication journey builder. Available on Free plan.",
+      "description": {
+        "en": "Descope Flows — visual drag-and-drop authentication journey builder. Available on Free plan."
+      },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -848,7 +973,9 @@
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "MCP server authentication for AI agents on Pro plan.",
+      "description": {
+        "en": "MCP server authentication for AI agents on Pro plan."
+      },
       "links": ["https://docs.descope.com/agentic-identity-hub/mcp-servers"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -856,7 +983,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "partial",
       "category": "post_quantum_cryptography",
-      "description": "No public vendor statement on PQC TLS support found. Descope's public API (api.descope.com) responds with 'server: cloudflare', a cf-ray header, and a __cf_bm (Cloudflare Bot Management) cookie, indicating Descope's API is fronted by Cloudflare. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024, but this is infra-inherited, not a documented Descope-specific commitment.",
+      "description": {
+        "en": "No public vendor statement on PQC TLS support found. Descope's public API (api.descope.com) responds with 'server: cloudflare', a cf-ray header, and a __cf_bm (Cloudflare Bot Management) cookie, indicating Descope's API is fronted by Cloudflare. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024, but this is infra-inherited, not a documented Descope-specific commitment."
+      },
       "links": ["https://trust.descope.com/"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
     },
@@ -864,14 +993,18 @@
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that Descope supports ML-DSA, SLH-DSA, or FN-DSA for JWT, SAML, or OIDC signing. Descope's documented signing algorithms are conventional (RS256/ES256 family).",
+      "description": {
+        "en": "No public evidence found that Descope supports ML-DSA, SLH-DSA, or FN-DSA for JWT, SAML, or OIDC signing. Descope's documented signing algorithms are conventional (RS256/ES256 family)."
+      },
       "plans": []
     },
     {
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public roadmap, blog post, or trust-center statement describing a PQC/FIPS 203-205 migration plan or crypto-agility framework was found for Descope.",
+      "description": {
+        "en": "No public roadmap, blog post, or trust-center statement describing a PQC/FIPS 203-205 migration plan or crypto-agility framework was found for Descope."
+      },
       "links": ["https://www.descope.com/security-compliance"],
       "plans": []
     },
@@ -879,21 +1012,18 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {
@@ -936,7 +1066,9 @@
       {
         "identifier": "client_credentials_grant",
         "status": "supported",
-        "description": "Inbound Apps and OIDC federated apps.",
+        "description": {
+          "en": "Inbound Apps and OIDC federated apps."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -947,25 +1079,33 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "supported",
-        "description": "RFC 8693, gated by policies on Inbound Apps.",
+        "description": {
+          "en": "RFC 8693, gated by policies on Inbound Apps."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "supported",
-        "description": "Inbound Apps, confidential clients only. Off by default.",
+        "description": {
+          "en": "Inbound Apps, confidential clients only. Off by default."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
-        "description": "Documented for OIDC federated apps.",
+        "description": {
+          "en": "Documented for OIDC federated apps."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "supported",
-        "description": "Inbound Apps, confidential clients only. Off by default.",
+        "description": {
+          "en": "Inbound Apps, confidential clients only. Off by default."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -981,7 +1121,9 @@
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "The /oauth2/v1/logout endpoint of OIDC federated apps.",
+        "description": {
+          "en": "The /oauth2/v1/logout endpoint of OIDC federated apps."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -1027,7 +1169,9 @@
       {
         "identifier": "token_introspection_endpoint",
         "status": "supported",
-        "description": "Documented for OIDC federated apps.",
+        "description": {
+          "en": "Documented for OIDC federated apps."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -1048,7 +1192,9 @@
       {
         "identifier": "none_prompt",
         "status": "supported",
-        "description": "Silent authentication while the user has an active Descope session.",
+        "description": {
+          "en": "Silent authentication while the user has an active Descope session."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -1074,7 +1220,9 @@
       {
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
-        "description": "Public clients using PKCE.",
+        "description": {
+          "en": "Public clients using PKCE."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {
@@ -1105,7 +1253,9 @@
       {
         "identifier": "dynamic_client_registration",
         "status": "supported",
-        "description": "Through MCP Server configuration. Inbound Apps no longer configure it directly.",
+        "description": {
+          "en": "Through MCP Server configuration. Inbound Apps no longer configure it directly."
+        },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
       {

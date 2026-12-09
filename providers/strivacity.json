@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Strivacity",
-  "abstract": "Customer identity and access management (CIAM) platform for customers, partners and AI agents, delivered as a single product on a dedicated single-instance cloud. Covers self-service registration and account management, passwordless sign-in and passkeys, adaptive MFA, social login and SSO over OIDC and SAML, and organizations for B2B, B2B2x and B2P use cases. Identity orchestration with a no-code journey canvas can be configured or coded through hosted, embedded and native modes and SDKs. Fraud prevention (bot, behavior, device and breached-password detection) and identity verification are built in, with data residency included and a 99.99% standard SLA. Pricing is MAU-based and starts at $17,000 per year.",
+  "abstract": {
+    "en": "Customer identity and access management (CIAM) platform for customers, partners and AI agents, delivered as a single product on a dedicated single-instance cloud. Covers self-service registration and account management, passwordless sign-in and passkeys, adaptive MFA, social login and SSO over OIDC and SAML, and organizations for B2B, B2B2x and B2P use cases. Identity orchestration with a no-code journey canvas can be configured or coded through hosted, embedded and native modes and SDKs. Fraud prevention (bot, behavior, device and breached-password detection) and identity verification are built in, with data residency included and a 99.99% standard SLA. Pricing is MAU-based and starts at $17,000 per year."
+  },
   "identifier": "strivacity",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,8 +12,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/strivacity.svg"
   },
-  "website": "https://www.strivacity.com",
-  "documentationUrl": "https://docs.strivacity.com",
+  "website": {
+    "en": "https://www.strivacity.com"
+  },
+  "documentationUrl": {
+    "en": "https://docs.strivacity.com"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -20,7 +26,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "Strivacity",
-    "url": "https://www.strivacity.com"
+    "url": {
+      "en": "https://www.strivacity.com"
+    }
   },
   "foundedYear": 2019,
   "headquarters": {
@@ -30,14 +38,18 @@
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "mau",
-    "pricingUrl": "https://www.strivacity.com/products/pricing",
+    "pricingUrl": {
+      "en": "https://www.strivacity.com/products/pricing"
+    },
     "currency": "USD",
     "hasEnterprisePlan": false,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Platform",
-        "price": "Starts at $17,000/year, MAU-based; includes a dedicated cloud instance, sandbox, unlimited apps, integrations and organizations; identity fraud detection, document verification and knowledge-based verification are billed per transaction",
+        "price": {
+          "en": "Starts at $17,000/year, MAU-based; includes a dedicated cloud instance, sandbox, unlimited apps, integrations and organizations; identity fraud detection, document verification and knowledge-based verification are billed per transaction"
+        },
         "amount": 17000,
         "period": "year"
       }
@@ -46,8 +58,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://www.strivacity.com/products/pricing",
-    "scope": "Standard SLA"
+    "url": {
+      "en": "https://www.strivacity.com/products/pricing"
+    },
+    "scope": {
+      "en": "Standard SLA"
+    }
   },
   "lastVerified": "2026-10-03",
   "features": [
@@ -89,7 +105,9 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Soft token (authenticator app) is one of the MFA methods.",
+      "description": {
+        "en": "Soft token (authenticator app) is one of the MFA methods."
+      },
       "plans": ["Platform"]
     },
     {
@@ -105,7 +123,9 @@
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "FIDO2 biometrics and security keys are supported as MFA methods.",
+      "description": {
+        "en": "FIDO2 biometrics and security keys are supported as MFA methods."
+      },
       "plans": ["Platform"]
     },
     {
@@ -116,7 +136,9 @@
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "SMS and voice one-time codes.",
+      "description": {
+        "en": "SMS and voice one-time codes."
+      },
       "plans": ["Platform"]
     },
     {
@@ -132,7 +154,9 @@
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Adaptive access policies and adaptive rules trigger MFA based on risk.",
+      "description": {
+        "en": "Adaptive access policies and adaptive rules trigger MFA based on risk."
+      },
       "plans": ["Platform"]
     },
     {
@@ -153,7 +177,9 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML2 application clients, with metadata endpoint and SAML logout.",
+      "description": {
+        "en": "SAML2 application clients, with metadata endpoint and SAML logout."
+      },
       "plans": ["Platform"]
     },
     {
@@ -174,7 +200,9 @@
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "SAML2 external identity providers.",
+      "description": {
+        "en": "SAML2 external identity providers."
+      },
       "plans": ["Platform"]
     },
     {
@@ -190,7 +218,9 @@
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Bulk import with an import validator.",
+      "description": {
+        "en": "Bulk import with an import validator."
+      },
       "plans": ["Platform"]
     },
     {
@@ -246,7 +276,9 @@
     {
       "identifier": "lazy_migration",
       "status": "supported",
-      "description": "Just-in-time customer migration.",
+      "description": {
+        "en": "Just-in-time customer migration."
+      },
       "plans": ["Platform"]
     },
     {
@@ -287,13 +319,17 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Admin roles, organization roles and groups.",
+      "description": {
+        "en": "Admin roles, organization roles and groups."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Unlimited organizations for B2B, B2B2x and B2P use cases.",
+      "description": {
+        "en": "Unlimited organizations for B2B, B2B2x and B2P use cases."
+      },
       "plans": ["Platform"]
     },
     {
@@ -369,13 +405,17 @@
     {
       "identifier": "consent_management",
       "status": "supported",
-      "description": "Versioned, auditable consent records.",
+      "description": {
+        "en": "Versioned, auditable consent records."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Same-country hosting and automated regional routing; included at no extra charge.",
+      "description": {
+        "en": "Same-country hosting and automated regional routing; included at no extra charge."
+      },
       "plans": ["Platform"]
     },
     {
@@ -391,7 +431,9 @@
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "Event streaming to Splunk, Elasticsearch and generic HTTPS endpoints.",
+      "description": {
+        "en": "Event streaming to Splunk, Elasticsearch and generic HTTPS endpoints."
+      },
       "plans": ["Platform"]
     },
     {
@@ -447,7 +489,9 @@
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Known device detection and device intelligence.",
+      "description": {
+        "en": "Known device detection and device intelligence."
+      },
       "plans": ["Platform"]
     },
     {
@@ -463,13 +507,17 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Hosted journey mode.",
+      "description": {
+        "en": "Hosted journey mode."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "embedded_login",
       "status": "supported",
-      "description": "Embedded and native journey modes.",
+      "description": {
+        "en": "Embedded and native journey modes."
+      },
       "plans": ["Platform"]
     },
     {
@@ -485,25 +533,30 @@
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "No-code components and customer experience canvas.",
+      "description": {
+        "en": "No-code components and customer experience canvas."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Analytics and insights on sign-ups, sign-ins and security events.",
+      "description": {
+        "en": "Analytics and insights on sign-ups, sign-ins and security events."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "JavaScript and mobile SDKs.",
+      "description": {
+        "en": "JavaScript and mobile SDKs."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "Admin API.",
       "plans": ["Platform"]
     },
     {
@@ -544,7 +597,9 @@
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Lifecycle event hooks.",
+      "description": {
+        "en": "Lifecycle event hooks."
+      },
       "plans": ["Platform"]
     },
     {
@@ -570,13 +625,17 @@
     {
       "identifier": "nocode_flow_builder",
       "status": "supported",
-      "description": "Identity orchestration with a no-code journey canvas.",
+      "description": {
+        "en": "Identity orchestration with a no-code journey canvas."
+      },
       "plans": ["Platform"]
     },
     {
       "identifier": "identity_proofing",
       "status": "supported",
-      "description": "Government ID, biometric liveness and knowledge-based verification, billed per transaction.",
+      "description": {
+        "en": "Government ID, biometric liveness and knowledge-based verification, billed per transaction."
+      },
       "plans": ["Platform"]
     },
     {
@@ -592,7 +651,9 @@
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "Governance of AI agents, MCP server integration and consent-based access.",
+      "description": {
+        "en": "Governance of AI agents, MCP server integration and consent-based access."
+      },
       "plans": ["Platform"]
     },
     {

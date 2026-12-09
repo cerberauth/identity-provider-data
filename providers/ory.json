@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Ory",
-  "abstract": "Open-source (Apache 2.0) microservice-based CIAM platform. Modular architecture: Ory Kratos (identity), Ory Hydra (OAuth2/OIDC, OpenID Certified), Ory Keto (Zanzibar-based FGA permissions), Ory Oathkeeper (Zero Trust proxy). Unique aDAU pricing model.",
+  "abstract": {
+    "en": "Open-source (Apache 2.0) microservice-based CIAM platform. Modular architecture: Ory Kratos (identity), Ory Hydra (OAuth2/OIDC, OpenID Certified), Ory Keto (Zanzibar-based FGA permissions), Ory Oathkeeper (Zero Trust proxy). Unique aDAU pricing model."
+  },
   "identifier": "ory",
   "aliases": ["Ory Network", "Ory Cloud"],
   "status": "active",
@@ -11,11 +13,21 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/ory.svg"
   },
-  "website": "https://www.ory.com",
-  "documentationUrl": "https://www.ory.sh/docs",
-  "changelogUrl": "https://www.ory.sh/changelog",
-  "statusPageUrl": "https://status.ory.sh",
-  "communityUrl": "https://slack.ory.sh",
+  "website": {
+    "en": "https://www.ory.com"
+  },
+  "documentationUrl": {
+    "en": "https://www.ory.sh/docs"
+  },
+  "changelogUrl": {
+    "en": "https://www.ory.sh/changelog"
+  },
+  "statusPageUrl": {
+    "en": "https://status.ory.sh"
+  },
+  "communityUrl": {
+    "en": "https://slack.ory.sh"
+  },
   "github": "https://github.com/ory",
   "repositories": [
     {
@@ -69,38 +81,52 @@
   "nationality": "Germany",
   "vendor": {
     "name": "Ory",
-    "url": "https://www.ory.com"
+    "url": {
+      "en": "https://www.ory.com"
+    }
   },
   "foundedYear": 2015,
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Unlimited (self-hosted Open Source) / Developer plan (Ory Network, development only)",
+    "freeTierLimit": {
+      "en": "Unlimited (self-hosted Open Source) / Developer plan (Ory Network, development only)"
+    },
     "pricingModel": "mau",
-    "pricingUrl": "https://www.ory.com/pricing",
+    "pricingUrl": {
+      "en": "https://www.ory.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Open Source",
-        "price": "Free (self-hosted, Apache-2.0; no SLA, no CVE patching)",
+        "price": {
+          "en": "Free (self-hosted, Apache-2.0; no SLA, no CVE patching)"
+        },
         "amount": 0,
         "deployment": "self_hosted"
       },
       {
         "name": "Enterprise License",
-        "price": "Custom (self-hosted with 24/7 SLA support, organizations, multi-region)",
+        "price": {
+          "en": "Custom (self-hosted with 24/7 SLA support, organizations, multi-region)"
+        },
         "deployment": "self_hosted"
       },
       {
         "name": "Developer",
-        "price": "Free (Ory Network, 2 development environments only, no production)",
+        "price": {
+          "en": "Free (Ory Network, 2 development environments only, no production)"
+        },
         "amount": 0,
         "deployment": "saas"
       },
       {
         "name": "Production",
-        "price": "$770/year ($21 monthly credit, then $0.14 per average daily active user per month)",
+        "price": {
+          "en": "$770/year ($21 monthly credit, then $0.14 per average daily active user per month)"
+        },
         "amount": 770,
         "period": "year",
         "deployment": "saas",
@@ -116,7 +142,9 @@
       },
       {
         "name": "Growth",
-        "price": "$9,350/year ($255 monthly credit, then $0.12 per average daily active user per month)",
+        "price": {
+          "en": "$9,350/year ($255 monthly credit, then $0.12 per average daily active user per month)"
+        },
         "amount": 9350,
         "period": "year",
         "deployment": "saas",
@@ -132,7 +160,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (SAML SSO, SCIM, unlimited organizations, multi-region, 99.99% SLA)",
+        "price": {
+          "en": "Custom (SAML SSO, SCIM, unlimited organizations, multi-region, 99.99% SLA)"
+        },
         "deployment": "saas"
       }
     ],
@@ -148,8 +178,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://www.ory.com/legal/service-level-agreement",
-    "scope": "Ory Network Enterprise plan"
+    "url": {
+      "en": "https://www.ory.com/legal/service-level-agreement"
+    },
+    "scope": {
+      "en": "Ory Network Enterprise plan"
+    }
   },
   "supportChannels": ["email", "slack", "community"],
   "lastVerified": "2026-09-21",
@@ -211,42 +245,51 @@
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Unlimited social connections on all tiers. Native Sign in with Google and Apple on iOS/Android.",
+      "description": {
+        "en": "Unlimited social connections on all tiers. Native Sign in with Google and Apple on iOS/Android."
+      },
       "links": ["https://www.ory.com/docs/kratos/social-signin/overview"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "WebAuthn/FIDO2 passkeys on all tiers including free.",
+      "description": {
+        "en": "WebAuthn/FIDO2 passkeys on all tiers including free."
+      },
       "links": ["https://www.ory.com/docs/kratos/passwordless/passkeys"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Passwordless magic code (email OTP) for sign-up and login.",
+      "description": {
+        "en": "Passwordless magic code (email OTP) for sign-up and login."
+      },
       "links": ["https://www.ory.com/docs/kratos/passwordless/passkeys"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
-      "description": "Passwordless SMS code.",
       "links": ["https://www.ory.com/docs/kratos/self-service/flows/user-login"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Passwordless magic code via email (email OTP). Classic magic links supported.",
+      "description": {
+        "en": "Passwordless magic code via email (email OTP). Classic magic links supported."
+      },
       "links": ["https://www.ory.com/docs/kratos/passwordless/passkeys"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "anonymous_authentication",
       "status": "not_supported",
-      "description": "Ory Kratos does not support anonymous or guest authentication sessions. All sessions require an identity with registered credentials or external OIDC provider.",
+      "description": {
+        "en": "Ory Kratos does not support anonymous or guest authentication sessions. All sessions require an identity with registered credentials or external OIDC provider."
+      },
       "links": [
         "https://www.ory.com/docs/kratos/concepts/identity-data-model",
         "https://github.com/ory/kratos/issues/136"
@@ -256,21 +299,27 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "TOTP authenticator app MFA on all tiers including free.",
+      "description": {
+        "en": "TOTP authenticator app MFA on all tiers including free."
+      },
       "links": ["https://www.ory.com/docs/kratos/mfa/totp"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "hotp_mfa",
       "status": "not_supported",
-      "description": "Ory Kratos supports TOTP (RFC 6238) and WebAuthn for second-factor authentication, but does not support HMAC-based counter OTP (HOTP, RFC 4226).",
+      "description": {
+        "en": "Ory Kratos supports TOTP (RFC 6238) and WebAuthn for second-factor authentication, but does not support HMAC-based counter OTP (HOTP, RFC 4226)."
+      },
       "links": ["https://www.ory.com/docs/kratos/mfa/totp"],
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "WebAuthn hardware security keys for U2F MFA.",
+      "description": {
+        "en": "WebAuthn hardware security keys for U2F MFA."
+      },
       "links": ["https://www.ory.com/docs/kratos/passwordless/webauthn"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -301,77 +350,96 @@
     {
       "identifier": "push_notification_mfa",
       "status": "not_supported",
-      "description": "Ory does not offer native mobile push notification MFA or a proprietary mobile authenticator application.",
       "links": ["https://www.ory.com/docs/kratos/mfa/overview"],
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "not_supported",
-      "description": "Ory does not provide built-in risk-based or adaptive MFA. MFA requirements are configured statically per flow or managed programmatically via webhooks.",
+      "description": {
+        "en": "Ory does not provide built-in risk-based or adaptive MFA. MFA requirements are configured statically per flow or managed programmatically via webhooks."
+      },
       "links": ["https://www.ory.com/docs/kratos/mfa/overview"],
       "plans": []
     },
     {
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
-      "description": "Ory does not include a native Cisco Duo MFA integration. External second-factor providers can be integrated via webhooks.",
+      "description": {
+        "en": "Ory does not include a native Cisco Duo MFA integration. External second-factor providers can be integrated via webhooks."
+      },
       "links": ["https://www.ory.com/docs/kratos/mfa/overview"],
       "plans": []
     },
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "Enforce aal2 (second factor) for specific operations via the ?aal=aal2 query parameter on the login endpoint.",
+      "description": {
+        "en": "Enforce aal2 (second factor) for specific operations via the ?aal=aal2 query parameter on the login endpoint."
+      },
       "links": ["https://www.ory.com/docs/kratos/mfa/step-up-authentication"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "Ory Hydra is OpenID Certified.",
+      "description": {
+        "en": "Ory Hydra is OpenID Certified."
+      },
       "links": ["https://www.ory.com/docs/hydra/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML SSO via BoxyHQ acquisition (May 2025). Enterprise tier or Enterprise License. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "SAML SSO via BoxyHQ acquisition (May 2025). Enterprise tier or Enterprise License. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/organizations"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
-      "description": "Ory implements modern OpenID Connect and OAuth 2.0 standards. Legacy WS-Federation protocol is not supported.",
+      "description": {
+        "en": "Ory implements modern OpenID Connect and OAuth 2.0 standards. Legacy WS-Federation protocol is not supported."
+      },
       "links": ["https://www.ory.com/docs/hydra/"],
       "plans": []
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 client credentials grant via Ory Hydra. Billed per token.",
+      "description": {
+        "en": "OAuth 2.0 client credentials grant via Ory Hydra. Billed per token."
+      },
       "links": ["https://www.ory.com/docs/hydra/guides/oauth2-clients"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "OIDC-based B2B SSO available on Growth tier+. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "OIDC-based B2B SSO available on Growth tier+. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/organizations"],
       "plans": ["Open Source", "Enterprise License", "Growth", "Enterprise"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "SAML enterprise SSO available on Enterprise tier. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "SAML enterprise SSO available on Enterprise tier. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/organizations"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "not_supported",
-      "description": "Ory Kratos does not support direct LDAP/Active Directory synchronization. Enterprise federation with Microsoft Entra ID or Active Directory is supported via OIDC/SAML in Ory Network.",
+      "description": {
+        "en": "Ory Kratos does not support direct LDAP/Active Directory synchronization. Enterprise federation with Microsoft Entra ID or Active Directory is supported via OIDC/SAML in Ory Network."
+      },
       "links": [
         "https://www.ory.com/docs/kratos/concepts/identity-data-model",
         "https://www.ory.com/docs/kratos/social-signin/overview"
@@ -381,21 +449,27 @@
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID via OIDC social login provider.",
+      "description": {
+        "en": "Microsoft Entra ID via OIDC social login provider."
+      },
       "links": ["https://www.ory.com/docs/kratos/social-signin/microsoft"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Bulk user import supported on all tiers.",
+      "description": {
+        "en": "Bulk user import supported on all tiers."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/import-user-accounts-identities"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "password_hash_import",
       "status": "supported",
-      "description": "Import password hashes. Password migration hook for lazy migration when hashes unavailable.",
+      "description": {
+        "en": "Import password hashes. Password migration hook for lazy migration when hashes unavailable."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/import-user-accounts-identities"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -417,98 +491,126 @@
     {
       "identifier": "upsert_on_import",
       "status": "not_supported",
-      "description": "The Ory Kratos identity import API returns 409 Conflict when attempting to import an identity that already exists. Bulk upsert is not supported in a single import operation.",
+      "description": {
+        "en": "The Ory Kratos identity import API returns 409 Conflict when attempting to import an identity that already exists. Bulk upsert is not supported in a single import operation."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/import-user-accounts-identities"],
       "plans": []
     },
     {
       "identifier": "legacy_username_import",
       "status": "not_supported",
-      "description": "Ory Kratos enforces JSON Schema validation on all imported identities, requiring traits to conform strictly to configured identity schemas.",
+      "description": {
+        "en": "Ory Kratos enforces JSON Schema validation on all imported identities, requiring traits to conform strictly to configured identity schemas."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/import-user-accounts-identities"],
       "plans": []
     },
     {
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
-      "description": "The Ory Kratos identity import endpoint only supports importing password credentials and OIDC social links. Pre-enrolled TOTP secrets or WebAuthn credentials cannot be imported.",
+      "description": {
+        "en": "The Ory Kratos identity import endpoint only supports importing password credentials and OIDC social links. Pre-enrolled TOTP secrets or WebAuthn credentials cannot be imported."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/import-user-accounts-identities"],
       "plans": []
     },
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 provisioning via Ory Polis (BoxyHQ). Enterprise tier or Enterprise License. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "SCIM 2.0 provisioning via Ory Polis (BoxyHQ). Enterprise tier or Enterprise License. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/scim"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "outbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 outbound provisioning via Ory Polis. Enterprise tier. Launched April 2025.",
+      "description": {
+        "en": "SCIM 2.0 outbound provisioning via Ory Polis. Enterprise tier. Launched April 2025."
+      },
       "links": ["https://changelog.ory.com/announcements/scim-provisioning-support"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "scim_groups",
       "status": "supported",
-      "description": "SCIM group sync via Ory Polis. Enterprise tier. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "SCIM group sync via Ory Polis. Enterprise tier. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/scim"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Users are created on first social/enterprise SSO login.",
+      "description": {
+        "en": "Users are created on first social/enterprise SSO login."
+      },
       "links": ["https://www.ory.com/docs/kratos/social-signin/overview"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "lazy_migration",
       "status": "supported",
-      "description": "Zero-downtime migrations on all tiers. Password migration hook for lazy migration.",
+      "description": {
+        "en": "Zero-downtime migrations on all tiers. Password migration hook for lazy migration."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
-      "description": "Ory Account Experience self-service pages. Ory Elements component library.",
+      "description": {
+        "en": "Ory Account Experience self-service pages. Ory Elements component library."
+      },
       "links": ["https://www.ory.com/docs/kratos/self-service/flows/user-settings"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Automatic account linking for social + password accounts sharing the same email.",
+      "description": {
+        "en": "Automatic account linking for social + password accounts sharing the same email."
+      },
       "links": ["https://www.ory.com/docs/kratos/social-signin/overview"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "user_blocking",
       "status": "supported",
-      "description": "Deactivate identities via Admin API.",
+      "description": {
+        "en": "Deactivate identities via Admin API."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/managing-users-identities-metadata"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Custom profile fields via JSON Schema-based Ory Identity Schemas.",
+      "description": {
+        "en": "Custom profile fields via JSON Schema-based Ory Identity Schemas."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/identity-schema"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "Metadata traits and public/admin metadata on identities.",
+      "description": {
+        "en": "Metadata traits and public/admin metadata on identities."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/managing-users-identities-metadata"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "metadata_size_limits",
       "status": "partial",
-      "description": "Ory Kratos stores identity traits and metadata as JSON objects in the underlying database without arbitrary application-layer limits; size limits are constrained by SQL database column types and JSON Schema rules.",
+      "description": {
+        "en": "Ory Kratos stores identity traits and metadata as JSON objects in the underlying database without arbitrary application-layer limits; size limits are constrained by SQL database column types and JSON Schema rules."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/identity-schema"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -521,14 +623,18 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Via Ory Keto Zanzibar-based permission system. Permission checks billed per-use.",
+      "description": {
+        "en": "Via Ory Keto Zanzibar-based permission system. Permission checks billed per-use."
+      },
       "links": ["https://www.ory.com/docs/keto/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "B2B Organizations via Ory Polis. Multi-tenant production environments require Enterprise tier on Ory Network. Self-hosted (Open Source) has no restrictions.",
+      "description": {
+        "en": "B2B Organizations via Ory Polis. Multi-tenant production environments require Enterprise tier on Ory Network. Self-hosted (Open Source) has no restrictions."
+      },
       "links": ["https://www.ory.com/docs/kratos/organizations"],
       "plans": ["Enterprise License", "Growth", "Enterprise"]
     },
@@ -541,35 +647,45 @@
     {
       "identifier": "username_restrictions",
       "status": "supported",
-      "description": "Username format rules via JSON Schema identity schema.",
+      "description": {
+        "en": "Username format rules via JSON Schema identity schema."
+      },
       "links": ["https://www.ory.com/docs/kratos/manage-identities/identity-schema"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "progressive_profiling",
       "status": "partial",
-      "description": "Progressive profiling can be built using Ory Kratos identity schemas and custom registration/settings UI flows, but Ory does not provide a visual drag-and-drop progressive form builder.",
+      "description": {
+        "en": "Progressive profiling can be built using Ory Kratos identity schemas and custom registration/settings UI flows, but Ory does not provide a visual drag-and-drop progressive form builder."
+      },
       "links": ["https://www.ory.com/docs/kratos/self-service/flows/user-registration"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "abac",
       "status": "supported",
-      "description": "Ory Keto supports relationship-based checks that model ABAC patterns.",
+      "description": {
+        "en": "Ory Keto supports relationship-based checks that model ABAC patterns."
+      },
       "links": ["https://www.ory.com/docs/keto/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "fine_grained_authorization",
       "status": "supported",
-      "description": "Ory Keto implements Google Zanzibar. FGA available on all paid tiers.",
+      "description": {
+        "en": "Ory Keto implements Google Zanzibar. FGA available on all paid tiers."
+      },
       "links": ["https://www.ory.com/docs/keto/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "OAuth 2.0 scopes and audience restrictions via Ory Hydra.",
+      "description": {
+        "en": "OAuth 2.0 scopes and audience restrictions via Ory Hydra."
+      },
       "links": ["https://www.ory.com/docs/hydra/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -588,35 +704,45 @@
     {
       "identifier": "hipaa_baa",
       "status": "not_supported",
-      "description": "Ory Network does not currently offer standard HIPAA Business Associate Agreements (BAAs). For self-hosted Ory deployments, compliance is managed by the customer.",
+      "description": {
+        "en": "Ory Network does not currently offer standard HIPAA Business Associate Agreements (BAAs). For self-hosted Ory deployments, compliance is managed by the customer."
+      },
       "links": ["https://www.ory.com/security", "https://trust.ory.com/"],
       "plans": []
     },
     {
       "identifier": "pci_dss",
       "status": "not_supported",
-      "description": "Ory Network certifications focus on SOC 2 Type II and ISO 27001; a standalone PCI DSS Attestation of Compliance (AoC) is not provided.",
+      "description": {
+        "en": "Ory Network certifications focus on SOC 2 Type II and ISO 27001; a standalone PCI DSS Attestation of Compliance (AoC) is not provided."
+      },
       "links": ["https://www.ory.com/security", "https://trust.ory.com/"],
       "plans": []
     },
     {
       "identifier": "csa_star",
       "status": "not_supported",
-      "description": "Ory does not publish a CSA STAR certification. Ory maintains SOC 2 Type II and ISO 27001 certifications.",
+      "description": {
+        "en": "Ory does not publish a CSA STAR certification. Ory maintains SOC 2 Type II and ISO 27001 certifications."
+      },
       "links": ["https://www.ory.com/security", "https://trust.ory.com/"],
       "plans": []
     },
     {
       "identifier": "fedramp",
       "status": "not_supported",
-      "description": "Ory Network does not hold FedRAMP authorization. Self-hosted Ory open-source instances can be operated within customer FedRAMP environments.",
+      "description": {
+        "en": "Ory Network does not hold FedRAMP authorization. Self-hosted Ory open-source instances can be operated within customer FedRAMP environments."
+      },
       "links": ["https://www.ory.com/security", "https://trust.ory.com/"],
       "plans": []
     },
     {
       "identifier": "gdpr_data_export",
       "status": "supported",
-      "description": "GDPR-friendly storage with data locality built-in.",
+      "description": {
+        "en": "GDPR-friendly storage with data locality built-in."
+      },
       "links": ["https://www.ory.com/security"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -629,14 +755,18 @@
     {
       "identifier": "consent_management",
       "status": "supported",
-      "description": "OAuth 2.0 consent flows via Ory Hydra. GDPR-friendly consent management.",
+      "description": {
+        "en": "OAuth 2.0 consent flows via Ory Hydra. GDPR-friendly consent management."
+      },
       "links": ["https://www.ory.com/docs/hydra/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "PII region storage selection on all paid tiers. Migrate PII storage regions supported. Self-hosted (Open Source) can deploy in any region.",
+      "description": {
+        "en": "PII region storage selection on all paid tiers. Migrate PII storage regions supported. Self-hosted (Open Source) can deploy in any region."
+      },
       "links": ["https://www.ory.com/docs/guides/custom-domains"],
       "values": ["US", "EU"],
       "plans": ["Open Source", "Enterprise License", "Production", "Growth", "Enterprise"]
@@ -644,7 +774,9 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Self-hosted or Ory Enterprise License for dedicated deployment on AWS or Azure.",
+      "description": {
+        "en": "Self-hosted or Ory Enterprise License for dedicated deployment on AWS or Azure."
+      },
       "links": ["https://www.ory.com/docs/ecosystem/deployment"],
       "values": ["AWS", "Azure"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
@@ -652,21 +784,27 @@
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Customer activity insights with historical depth varying by tier.",
+      "description": {
+        "en": "Customer activity insights with historical depth varying by tier."
+      },
       "links": ["https://console.ory.com"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "Live event streaming and event firehose to data lake on Enterprise tier. Self-hosted has no restrictions.",
+      "description": {
+        "en": "Live event streaming and event firehose to data lake on Enterprise tier. Self-hosted has no restrictions."
+      },
       "links": ["https://console.ory.com"],
       "plans": ["Open Source", "Enterprise License", "Enterprise"]
     },
     {
       "identifier": "security_center",
       "status": "not_supported",
-      "description": "Ory Network uses Cloudflare WAF and edge security, but does not provide a tenant-configurable SIEM or threat monitoring security dashboard.",
+      "description": {
+        "en": "Ory Network uses Cloudflare WAF and edge security, but does not provide a tenant-configurable SIEM or threat monitoring security dashboard."
+      },
       "links": ["https://www.ory.com/docs/security-model"],
       "plans": []
     },
@@ -685,119 +823,153 @@
     {
       "identifier": "customer_managed_keys",
       "status": "supported",
-      "description": "Self-hosted deployment allows full key management.",
+      "description": {
+        "en": "Self-hosted deployment allows full key management."
+      },
       "links": ["https://www.ory.com/security"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "Fully managed CAPTCHA on all tiers.",
+      "description": {
+        "en": "Fully managed CAPTCHA on all tiers."
+      },
       "links": ["https://www.ory.com/docs/kratos/concepts/security"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "brute_force_protection",
       "status": "supported",
-      "description": "Credential stuffing and brute force protection on all tiers.",
+      "description": {
+        "en": "Credential stuffing and brute force protection on all tiers."
+      },
       "links": ["https://www.ory.com/docs/kratos/self-service/flows/account-recovery-password-reset"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
-      "description": "Suspicious IP throttling on all tiers.",
+      "description": {
+        "en": "Suspicious IP throttling on all tiers."
+      },
       "links": ["https://www.ory.com/docs/kratos/concepts/security"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Breached password detection on all tiers including free.",
+      "description": {
+        "en": "Breached password detection on all tiers including free."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "credential_guard",
       "status": "not_supported",
-      "description": "Ory does not provide built-in dark web monitoring for compromised credentials. Password policies and hashing algorithms (Argon2id, bcrypt) are enforced locally.",
+      "description": {
+        "en": "Ory does not provide built-in dark web monitoring for compromised credentials. Password policies and hashing algorithms (Argon2id, bcrypt) are enforced locally."
+      },
       "links": ["https://www.ory.com/docs/kratos/concepts/credentials"],
       "plans": []
     },
     {
       "identifier": "tenant_acl",
       "status": "not_supported",
-      "description": "Ory Network does not expose customer-configurable IP access control lists (ACLs) in the console. IP restrictions must be enforced at the application or edge reverse proxy level.",
+      "description": {
+        "en": "Ory Network does not expose customer-configurable IP access control lists (ACLs) in the console. IP restrictions must be enforced at the application or edge reverse proxy level."
+      },
       "links": ["https://www.ory.com/docs/ecosystem/deployment"],
       "plans": []
     },
     {
       "identifier": "device_fingerprinting",
       "status": "not_supported",
-      "description": "Ory does not offer native device fingerprinting or client risk profiling. Active sessions track IP address, user-agent, and authentication timestamps.",
+      "description": {
+        "en": "Ory does not offer native device fingerprinting or client risk profiling. Active sessions track IP address, user-agent, and authentication timestamps."
+      },
       "links": ["https://www.ory.com/docs/kratos/session-management/overview"],
       "plans": []
     },
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Multi-brand projects and themeable self-service pages.",
+      "description": {
+        "en": "Multi-brand projects and themeable self-service pages."
+      },
       "links": ["https://www.ory.com/docs/kratos/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "partial",
-      "description": "In Ory Network, MFA policies are defined at the project level. Per-organization MFA policy enforcement in B2B scenarios requires project segregation or custom webhook checks.",
+      "description": {
+        "en": "In Ory Network, MFA policies are defined at the project level. Per-organization MFA policy enforcement in B2B scenarios requires project segregation or custom webhook checks."
+      },
       "links": ["https://www.ory.com/docs/kratos/organizations"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "No-code self-service pages (hosted login, registration, recovery, settings).",
+      "description": {
+        "en": "No-code self-service pages (hosted login, registration, recovery, settings)."
+      },
       "links": ["https://www.ory.com/docs/kratos/self-service/flows/user-login"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "embedded_login",
       "status": "supported",
-      "description": "Headless API-first architecture. Bring Your Own UI with full flow control. Ory Elements (React/Preact/Next.js).",
+      "description": {
+        "en": "Headless API-first architecture. Bring Your Own UI with full flow control. Ory Elements (React/Preact/Next.js)."
+      },
       "links": ["https://www.ory.com/docs/elements"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "No Ory branding required. Headless architecture means full brand control.",
+      "description": {
+        "en": "No Ory branding required. Headless architecture means full brand control."
+      },
       "links": ["https://www.ory.com/docs/elements"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "localization",
       "status": "supported",
-      "description": "Multi-language (i18n) with built-in translations for multiple languages.",
+      "description": {
+        "en": "Multi-language (i18n) with built-in translations for multiple languages."
+      },
       "links": ["https://www.ory.com/docs/kratos/concepts/ui-user-interface"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "Ory Elements: React, Preact, Next.js component library. Plus no-code self-service pages.",
+      "description": {
+        "en": "Ory Elements: React, Preact, Next.js component library. Plus no-code self-service pages."
+      },
       "links": ["https://www.ory.com/docs/elements"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Live analytics on all paid tiers. Historical analytics: 7 days (Production), 30 days (Growth), 90 days (Enterprise).",
+      "description": {
+        "en": "Live analytics on all paid tiers. Historical analytics: 7 days (Production), 30 days (Growth), 90 days (Enterprise)."
+      },
       "links": ["https://console.ory.com"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "SDKs for Go, JavaScript/TypeScript, Python, PHP, Rust, .NET, Java, and more.",
+      "description": {
+        "en": "SDKs for Go, JavaScript/TypeScript, Python, PHP, Rust, .NET, Java, and more."
+      },
       "links": ["https://www.ory.com/docs/sdk"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -810,35 +982,45 @@
     {
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
-      "description": "Per-plan rate limits documented: Developer 5 rps burst/150 rpm; Production 40 rps burst/900 rpm.",
+      "description": {
+        "en": "Per-plan rate limits documented: Developer 5 rps burst/150 rpm; Production 40 rps burst/900 rpm."
+      },
       "links": ["https://www.ory.com/docs/guides/rate-limits"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Actions/webhooks for auth flow customization. Ory Oathkeeper for Zero Trust proxy with mutation rules.",
+      "description": {
+        "en": "Actions/webhooks for auth flow customization. Ory Oathkeeper for Zero Trust proxy with mutation rules."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "supported",
-      "description": "Webhook endpoints and Bring Your Own UI are language-agnostic, including TypeScript.",
+      "description": {
+        "en": "Webhook endpoints and Bring Your Own UI are language-agnostic, including TypeScript."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "1 custom domain per project on Production/Growth, custom count on Enterprise.",
+      "description": {
+        "en": "1 custom domain per project on Production/Growth, custom count on Enterprise."
+      },
       "links": ["https://www.ory.com/docs/guides/custom-domains"],
       "plans": ["Open Source", "Enterprise License", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "deploy_cli",
       "status": "supported",
-      "description": "Ory CLI for automation, configuration management, and CI/CD.",
+      "description": {
+        "en": "Ory CLI for automation, configuration management, and CI/CD."
+      },
       "links": ["https://www.ory.com/docs/guides/cli/installation"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -851,28 +1033,36 @@
     {
       "identifier": "custom_database_connections",
       "status": "partial",
-      "description": "Ory Kratos uses its own DB. Password migration hooks enable connecting to external DBs for lazy migration.",
+      "description": {
+        "en": "Ory Kratos uses its own DB. Password migration hooks enable connecting to external DBs for lazy migration."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Actions and webhooks for auth events on all tiers. Live event streaming on Enterprise.",
+      "description": {
+        "en": "Actions and webhooks for auth events on all tiers. Live event streaming on Enterprise."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Fully customizable self-service pages and custom email templates.",
+      "description": {
+        "en": "Fully customizable self-service pages and custom email templates."
+      },
       "links": ["https://www.ory.com/docs/kratos/concepts/ui-user-interface"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Custom SMTP via Ory's courier system.",
+      "description": {
+        "en": "Custom SMTP via Ory's courier system."
+      },
       "links": ["https://www.ory.com/docs/kratos/self-hosted/email-http"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -885,42 +1075,54 @@
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims via token hooks and Ory Hydra token enrichment.",
+      "description": {
+        "en": "Custom claims via token hooks and Ory Hydra token enrichment."
+      },
       "links": ["https://www.ory.com/docs/hydra/guides/claims-at-refresh"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "nocode_flow_builder",
       "status": "partial",
-      "description": "No-code self-service pages via Ory Network console. Not a visual drag-and-drop flow builder.",
+      "description": {
+        "en": "No-code self-service pages via Ory Network console. Not a visual drag-and-drop flow builder."
+      },
       "links": ["https://console.ory.com"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "identity_proofing",
       "status": "not_supported",
-      "description": "Ory does not provide built-in identity document verification or biometric liveness checks. Integration with identity verification providers is handled via webhook hooks.",
+      "description": {
+        "en": "Ory does not provide built-in identity document verification or biometric liveness checks. Integration with identity verification providers is handled via webhook hooks."
+      },
       "links": ["https://www.ory.com/docs/kratos/hooks/configure-hooks"],
       "plans": []
     },
     {
       "identifier": "decentralized_identity",
       "status": "supported",
-      "description": "OAuth2 Verifiable Credentials support via Ory Hydra.",
+      "description": {
+        "en": "OAuth2 Verifiable Credentials support via Ory Hydra."
+      },
       "links": ["https://www.ory.com/docs/hydra/"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
     {
       "identifier": "billing_integration",
       "status": "not_supported",
-      "description": "Ory is a dedicated identity and authorization infrastructure platform with no built-in billing, subscription tiering, or payment gateway integration.",
+      "description": {
+        "en": "Ory is a dedicated identity and authorization infrastructure platform with no built-in billing, subscription tiering, or payment gateway integration."
+      },
       "links": ["https://www.ory.com/docs/"],
       "plans": []
     },
     {
       "identifier": "agentic_identity",
       "status": "partial",
-      "description": "Ory positions for agentic AI identity. OAuth2 M2M via Ory Hydra for agent authentication, device authorization grant for agentic authorization, and RFC 8693 token exchange on Ory Network and Ory Enterprise License.",
+      "description": {
+        "en": "Ory positions for agentic AI identity. OAuth2 M2M via Ory Hydra for agent authentication, device authorization grant for agentic authorization, and RFC 8693 token exchange on Ory Network and Ory Enterprise License."
+      },
       "links": ["https://www.ory.com/hydra", "https://github.com/ory/hydra/releases/tag/v25.4.0"],
       "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
     },
@@ -928,7 +1130,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "Ory Kratos/Hydra are written in Go and can serve TLS natively, though Ory's own production docs recommend terminating TLS at a gateway/load balancer instead. While Go 1.24 (Feb 2025) enables X25519MLKEM768 in crypto/tls by default when native TLS is used, no Ory-specific statement or documentation confirms PQC TLS support. Without vendor evidence, status is unknown.",
+      "description": {
+        "en": "Ory Kratos/Hydra are written in Go and can serve TLS natively, though Ory's own production docs recommend terminating TLS at a gateway/load balancer instead. While Go 1.24 (Feb 2025) enables X25519MLKEM768 in crypto/tls by default when native TLS is used, no Ory-specific statement or documentation confirms PQC TLS support. Without vendor evidence, status is unknown."
+      },
       "links": ["https://github.com/golang/go/issues/69985", "https://www.ory.com/docs/hydra/self-hosted/production"],
       "plans": []
     },
@@ -936,7 +1140,9 @@
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Ory Hydra signs tokens using standard RSA, ECDSA, and EdDSA cryptographic algorithms. Post-quantum signature algorithms (ML-DSA, SLH-DSA) are not supported.",
+      "description": {
+        "en": "Ory Hydra signs tokens using standard RSA, ECDSA, and EdDSA cryptographic algorithms. Post-quantum signature algorithms (ML-DSA, SLH-DSA) are not supported."
+      },
       "links": ["https://www.ory.com/docs/hydra/reference/configuration", "https://github.com/ory/hydra"],
       "plans": []
     },
@@ -944,7 +1150,9 @@
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public roadmap, blog post, whitepaper, or GitHub discussion found describing PQC migration plans for Ory. Ory's public security page and trust center make no mention of post-quantum or quantum-safe cryptography.",
+      "description": {
+        "en": "No public roadmap, blog post, whitepaper, or GitHub discussion found describing PQC migration plans for Ory. Ory's public security page and trust center make no mention of post-quantum or quantum-safe cryptography."
+      },
       "links": ["https://www.ory.com/security", "https://trust.ory.com/"],
       "plans": []
     },
@@ -952,7 +1160,6 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Ory does not support post-quantum encryption algorithms or HPKE (RFC 9180) for JWE token or credential encryption.",
       "links": ["https://www.ory.com/docs/hydra/", "https://www.ory.com/security"],
       "plans": []
     },
@@ -960,7 +1167,9 @@
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Ory Hydra does not support mTLS client authentication or certificate-bound access tokens (RFC 8705), so post-quantum or hybrid certificates do not apply. mTLS can only be terminated at a proxy in front of Hydra.",
+      "description": {
+        "en": "Ory Hydra does not support mTLS client authentication or certificate-bound access tokens (RFC 8705), so post-quantum or hybrid certificates do not apply. mTLS can only be terminated at a proxy in front of Hydra."
+      },
       "links": ["https://github.com/ory/hydra/discussions/2529", "https://github.com/ory/fosite/issues/661"],
       "plans": []
     },
@@ -968,7 +1177,9 @@
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Ory does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS).",
+      "description": {
+        "en": "Ory does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS)."
+      },
       "links": ["https://www.ory.com/security", "https://csrc.nist.gov/pubs/sp/800/208/final"],
       "plans": []
     },
@@ -1040,7 +1251,9 @@
       {
         "identifier": "password_grant",
         "status": "partial",
-        "description": "Resource owner password credentials grant is available on Ory Network and Ory Enterprise License, not in the open-source edition.",
+        "description": {
+          "en": "Resource owner password credentials grant is available on Ory Network and Ory Enterprise License, not in the open-source edition."
+        },
         "links": ["https://www.ory.com/hydra"],
         "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
       },
@@ -1057,7 +1270,9 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "partial",
-        "description": "RFC 8693 token exchange is available on Ory Network and Ory Enterprise License, not in the open-source edition.",
+        "description": {
+          "en": "RFC 8693 token exchange is available on Ory Network and Ory Enterprise License, not in the open-source edition."
+        },
         "links": ["https://www.ory.com/hydra"],
         "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
       },
@@ -1186,7 +1401,9 @@
       {
         "identifier": "create_prompt",
         "status": "partial",
-        "description": "Uses registration prompt",
+        "description": {
+          "en": "Uses registration prompt"
+        },
         "links": ["https://www.ory.sh/docs/oauth2-oidc/authorization-code-flow#step-1-get-the-users-permission"],
         "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
       },
@@ -1198,7 +1415,9 @@
       {
         "identifier": "dynamic_client_registration_management",
         "status": "supported",
-        "description": "RFC 7592 management endpoints, disabled by default.",
+        "description": {
+          "en": "RFC 7592 management endpoints, disabled by default."
+        },
         "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
       },
       {
@@ -1210,7 +1429,9 @@
       {
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
-        "description": "Configurable via 'rotation_grace_period' (up to 180 days when combined with 'rotation_grace_reuse_count') so a rotated-out refresh token stays valid, optionally capped to a limited number of reuses.",
+        "description": {
+          "en": "Configurable via 'rotation_grace_period' (up to 180 days when combined with 'rotation_grace_reuse_count') so a rotated-out refresh token stays valid, optionally capped to a limited number of reuses."
+        },
         "links": ["https://www.ory.com/docs/hydra/guides/graceful-token-refresh"],
         "plans": ["Open Source", "Enterprise License", "Developer", "Production", "Growth", "Enterprise"]
       },

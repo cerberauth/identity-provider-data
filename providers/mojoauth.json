@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "MojoAuth",
-  "abstract": "Passwordless authentication service from the USA for consumer apps, behind a single API and hosted login page. It covers email OTP, magic links, SMS and WhatsApp OTP, passkeys (FIDO2/WebAuthn), authenticator-app OTP, One Tap and social login with any OpenID Connect provider, plus MFA, webhooks and a custom domain. Applications can use MojoAuth as an OpenID Provider (authorization code with PKCE) or as a SAML 2.0 identity provider, and enterprise SSO guides exist for Okta, Entra ID, Google Workspace and others. SDKs cover web frameworks, iOS, Android, Node.js, Go, .NET, Java and PHP. The Free plan covers 25,000 monthly active users, Business Pro scales by MAU, and Enterprise runs on a private cloud with RBAC, adaptive MFA and a 99.99% SLA.",
+  "abstract": {
+    "en": "Passwordless authentication service from the USA for consumer apps, behind a single API and hosted login page. It covers email OTP, magic links, SMS and WhatsApp OTP, passkeys (FIDO2/WebAuthn), authenticator-app OTP, One Tap and social login with any OpenID Connect provider, plus MFA, webhooks and a custom domain. Applications can use MojoAuth as an OpenID Provider (authorization code with PKCE) or as a SAML 2.0 identity provider, and enterprise SSO guides exist for Okta, Entra ID, Google Workspace and others. SDKs cover web frameworks, iOS, Android, Node.js, Go, .NET, Java and PHP. The Free plan covers 25,000 monthly active users, Business Pro scales by MAU, and Enterprise runs on a private cloud with RBAC, adaptive MFA and a 99.99% SLA."
+  },
   "identifier": "mojoauth",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,9 +12,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/mojoauth.svg"
   },
-  "website": "https://mojoauth.com",
-  "documentationUrl": "https://mojoauth.com/docs/",
-  "statusPageUrl": "https://status.mojoauth.com",
+  "website": {
+    "en": "https://mojoauth.com"
+  },
+  "documentationUrl": {
+    "en": "https://mojoauth.com/docs/"
+  },
+  "statusPageUrl": {
+    "en": "https://status.mojoauth.com"
+  },
   "github": "https://github.com/mojoauth",
   "repositories": [
     {
@@ -80,7 +88,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "MojoAuth, Inc.",
-    "url": "https://mojoauth.com"
+    "url": {
+      "en": "https://mojoauth.com"
+    }
   },
   "foundedYear": 2021,
   "headquarters": {
@@ -92,15 +102,23 @@
   },
   "sla": {
     "uptimePercent": 99.9,
-    "url": "https://mojoauth.com/pricing",
-    "scope": "Business Pro (99.99% on Enterprise)"
+    "url": {
+      "en": "https://mojoauth.com/pricing"
+    },
+    "scope": {
+      "en": "Business Pro (99.99% on Enterprise)"
+    }
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "25,000 monthly active users",
+    "freeTierLimit": {
+      "en": "25,000 monthly active users"
+    },
     "freeTierMau": 25000,
     "pricingModel": "mau",
-    "pricingUrl": "https://mojoauth.com/pricing/",
+    "pricingUrl": {
+      "en": "https://mojoauth.com/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
@@ -109,7 +127,9 @@
     "plans": [
       {
         "name": "Free",
-        "price": "Free (up to 25,000 MAU, unlimited total users)",
+        "price": {
+          "en": "Free (up to 25,000 MAU, unlimited total users)"
+        },
         "amount": 0,
         "usage": {
           "metric": "mau",
@@ -119,7 +139,9 @@
       },
       {
         "name": "Business Pro",
-        "price": "From $120/month for 25,000 MAU, $200 for 50,000, $380 for 100,000, $900 for 250,000, $1,700 for 500,000, $3,200 for 1,000,000 and $6,000 for 2,000,000 (usage above the tier is $0.06 per MAU)",
+        "price": {
+          "en": "From $120/month for 25,000 MAU, $200 for 50,000, $380 for 100,000, $900 for 250,000, $1,700 for 500,000, $3,200 for 1,000,000 and $6,000 for 2,000,000 (usage above the tier is $0.06 per MAU)"
+        },
         "amount": 120,
         "period": "month",
         "usage": {
@@ -148,7 +170,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (private cloud, no MAU cap, up to 15,000 requests per second)"
+        "price": {
+          "en": "Custom (private cloud, no MAU cap, up to 15,000 requests per second)"
+        }
       }
     ]
   },
@@ -225,14 +249,18 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "partial",
-      "description": "Password login is offered mainly to ease migration, alongside the passwordless methods.",
+      "description": {
+        "en": "Password login is offered mainly to ease migration, alongside the passwordless methods."
+      },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Google, Apple and Facebook are built in, plus GitHub, LinkedIn, Microsoft, X, Slack and Discord, and any OpenID Connect provider as a custom social login. The Free plan only includes Google and Facebook.",
+      "description": {
+        "en": "Google, Apple and Facebook are built in, plus GitHub, LinkedIn, Microsoft, X, Slack and Discord, and any OpenID Connect provider as a custom social login. The Free plan only includes Google and Facebook."
+      },
       "links": [
         "https://mojoauth.com/docs/authentication/social-login/",
         "https://mojoauth.com/docs/authentication/add-custom-social-login/"
@@ -242,28 +270,36 @@
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "FIDO2/WebAuthn passkeys with Face ID, Touch ID or a device PIN.",
+      "description": {
+        "en": "FIDO2/WebAuthn passkeys with Face ID, Touch ID or a device PIN."
+      },
       "links": ["https://mojoauth.com/docs/authentication/integrate-passkeys/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Email OTP, available on every plan.",
+      "description": {
+        "en": "Email OTP, available on every plan."
+      },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
-      "description": "SMS OTP on Business Pro and above. WhatsApp OTP is an Enterprise-only channel.",
+      "description": {
+        "en": "SMS OTP on Business Pro and above. WhatsApp OTP is an Enterprise-only channel."
+      },
       "links": ["https://mojoauth.com/docs/authentication/add-sms-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Magic links by email, available on every plan.",
+      "description": {
+        "en": "Magic links by email, available on every plan."
+      },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -275,49 +311,60 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Authenticator-app OTP (Google Authenticator, Authy).",
+      "description": {
+        "en": "Authenticator-app OTP (Google Authenticator, Authy)."
+      },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "hotp_mfa",
       "status": "supported",
-      "description": "HOTP is listed as an Enterprise feature on the pricing page.",
+      "description": {
+        "en": "HOTP is listed as an Enterprise feature on the pricing page."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "FIDO2/WebAuthn hardware security keys are listed as a second factor.",
+      "description": {
+        "en": "FIDO2/WebAuthn hardware security keys are listed as a second factor."
+      },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "Passkeys are listed as a second factor.",
+      "description": {
+        "en": "Passkeys are listed as a second factor."
+      },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "email_code_mfa",
       "status": "supported",
-      "description": "Codes sent to the registered email address.",
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "Codes sent by SMS to the registered phone number.",
+      "description": {
+        "en": "Codes sent by SMS to the registered phone number."
+      },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "recovery_code_mfa",
       "status": "partial",
-      "description": "Recovery codes are mentioned as part of MFA enrollment but not documented as a method of their own.",
+      "description": {
+        "en": "Recovery codes are mentioned as part of MFA enrollment but not documented as a method of their own."
+      },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
     },
@@ -329,7 +376,9 @@
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Adaptive, risk-based MFA is listed as an Enterprise feature.",
+      "description": {
+        "en": "Adaptive, risk-based MFA is listed as an Enterprise feature."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
@@ -341,21 +390,27 @@
     {
       "identifier": "step_up_authentication",
       "status": "partial",
-      "description": "OTP can be added as a step-up check on top of an existing login. No dedicated step-up API is documented.",
+      "description": {
+        "en": "OTP can be added as a step-up check on top of an existing login. No dedicated step-up API is documented."
+      },
       "links": ["https://mojoauth.com/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "MojoAuth acts as an OpenID Provider for OIDC applications: authorization code with PKCE, refresh tokens, discovery, JWKS and UserInfo.",
+      "description": {
+        "en": "MojoAuth acts as an OpenID Provider for OIDC applications: authorization code with PKCE, refresh tokens, discovery, JWKS and UserInfo."
+      },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "MojoAuth acts as a SAML 2.0 identity provider (Applications as IdP): SP and IdP-initiated SSO, single logout, attribute mapping, NameID formats, and assertion and response signing and encryption.",
+      "description": {
+        "en": "MojoAuth acts as a SAML 2.0 identity provider (Applications as IdP): SP and IdP-initiated SSO, single logout, attribute mapping, NameID formats, and assertion and response signing and encryption."
+      },
       "links": ["https://mojoauth.com/docs/applications/saml-connections/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -372,7 +427,9 @@
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Social login works with any OpenID Connect provider through custom social login.",
+      "description": {
+        "en": "Social login works with any OpenID Connect provider through custom social login."
+      },
       "links": ["https://mojoauth.com/docs/authentication/add-custom-social-login/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -389,21 +446,27 @@
     {
       "identifier": "azure_ad_integration",
       "status": "partial",
-      "description": "Entra ID (Azure AD) is one of the 11 enterprise SSO integrations with a dedicated guide.",
+      "description": {
+        "en": "Entra ID (Azure AD) is one of the 11 enterprise SSO integrations with a dedicated guide."
+      },
       "links": ["https://mojoauth.com/docs/sso-integrations/overview"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "CSV import in the dashboard for smaller datasets and a REST API for larger or automated migrations.",
+      "description": {
+        "en": "CSV import in the dashboard for smaller datasets and a REST API for larger or automated migrations."
+      },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "password_hash_import",
       "status": "partial",
-      "description": "Possible according to the migration overview, but only through support and depending on a compatible hashing algorithm.",
+      "description": {
+        "en": "Possible according to the migration overview, but only through support and depending on a compatible hashing algorithm."
+      },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -455,7 +518,9 @@
     {
       "identifier": "lazy_migration",
       "status": "supported",
-      "description": "Progressive migration runs the old and new login side by side. Guides exist for Auth0, Cognito, Firebase, Azure B2C, Stytch and Akamai.",
+      "description": {
+        "en": "Progressive migration runs the old and new login side by side. Guides exist for Auth0, Cognito, Firebase, Azure B2C, Stytch and Akamai."
+      },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -467,7 +532,9 @@
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Links several identities into one account.",
+      "description": {
+        "en": "Links several identities into one account."
+      },
       "links": ["https://mojoauth.com/docs/authentication/account-linking/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -499,7 +566,9 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Roles and permissions are listed as an Enterprise feature.",
+      "description": {
+        "en": "Roles and permissions are listed as an Enterprise feature."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
@@ -541,28 +610,36 @@
     {
       "identifier": "soc2_type2",
       "status": "supported",
-      "description": "SOC 2 Type II is stated on the website and pricing page.",
+      "description": {
+        "en": "SOC 2 Type II is stated on the website and pricing page."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "iso_27001",
       "status": "supported",
-      "description": "ISO 27001 is stated on the website and pricing page.",
+      "description": {
+        "en": "ISO 27001 is stated on the website and pricing page."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "hipaa_baa",
       "status": "supported",
-      "description": "A HIPAA BAA is part of the Enterprise plan.",
+      "description": {
+        "en": "A HIPAA BAA is part of the Enterprise plan."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "pci_dss",
       "status": "supported",
-      "description": "PCI DSS is listed among the compliance claims.",
+      "description": {
+        "en": "PCI DSS is listed among the compliance claims."
+      },
       "links": ["https://mojoauth.com/llms-full.txt"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -589,21 +666,27 @@
     {
       "identifier": "consent_management",
       "status": "partial",
-      "description": "OIDC applications show a consent screen unless skip consent is enabled. No wider consent management is documented.",
+      "description": {
+        "en": "OIDC applications show a consent screen unless skip consent is enabled. No wider consent management is documented."
+      },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Standard cloud data residency in the US, EU and Asia-Pacific.",
+      "description": {
+        "en": "Standard cloud data residency in the US, EU and Asia-Pacific."
+      },
       "links": ["https://mojoauth.com/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Enterprise runs on a dedicated private cloud.",
+      "description": {
+        "en": "Enterprise runs on a dedicated private cloud."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
@@ -625,14 +708,18 @@
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "Tokens and data are stated to be encrypted at rest.",
+      "description": {
+        "en": "Tokens and data are stated to be encrypted at rest."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "Tokens and data are stated to be encrypted in transit, and webhooks recommend HTTPS.",
+      "description": {
+        "en": "Tokens and data are stated to be encrypted in transit, and webhooks recommend HTTPS."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -644,28 +731,36 @@
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "Bot detection has its own Attack Prevention page. Enhanced attack protection, with bot protection and risk detection, starts at Business Pro and the Free plan only gets basic protection.",
+      "description": {
+        "en": "Bot detection has its own Attack Prevention page. Enhanced attack protection, with bot protection and risk detection, starts at Business Pro and the Free plan only gets basic protection."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "brute_force_protection",
       "status": "supported",
-      "description": "Brute-force protection has its own Attack Prevention page.",
+      "description": {
+        "en": "Brute-force protection has its own Attack Prevention page."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
-      "description": "Suspicious IP throttling has its own Attack Prevention page.",
+      "description": {
+        "en": "Suspicious IP throttling has its own Attack Prevention page."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Breached password detection has its own Attack Prevention page.",
+      "description": {
+        "en": "Breached password detection has its own Attack Prevention page."
+      },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -682,7 +777,9 @@
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device fingerprinting is listed as an Enterprise feature.",
+      "description": {
+        "en": "Device fingerprinting is listed as an Enterprise feature."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
@@ -699,21 +796,27 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Hosted login page on every plan, plus a JavaScript widget loaded from a CDN.",
+      "description": {
+        "en": "Hosted login page on every plan, plus a JavaScript widget loaded from a CDN."
+      },
       "links": ["https://mojoauth.com/docs/hosted-login-page/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "embedded_login",
       "status": "supported",
-      "description": "A JavaScript widget and SDKs let the login flow live inside the application.",
+      "description": {
+        "en": "A JavaScript widget and SDKs let the login flow live inside the application."
+      },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Full white-label, including the APIs, is an Enterprise feature. Business Pro covers the custom domain and branded templates.",
+      "description": {
+        "en": "Full white-label, including the APIs, is an Enterprise feature. Business Pro covers the custom domain and branded templates."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
     },
@@ -735,14 +838,18 @@
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Claims SDKs in 22+ languages. Documented ones include .NET, Android, Go, iOS, Java, Node.js and PHP, with quickstarts for React, Angular, Vue, Svelte, Next.js, Flutter and React Native.",
+      "description": {
+        "en": "Claims SDKs in 22+ languages. Documented ones include .NET, Android, Go, iOS, Java, Node.js and PHP, with quickstarts for React, Angular, Vue, Svelte, Next.js, Flutter and React Native."
+      },
       "links": ["https://mojoauth.com/docs/sdks/nodejs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "management_api",
       "status": "partial",
-      "description": "REST API reference covering the authentication and user endpoints.",
+      "description": {
+        "en": "REST API reference covering the authentication and user endpoints."
+      },
       "links": ["https://mojoauth.com/docs/api-reference"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -764,7 +871,9 @@
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "One custom subdomain per project through a CNAME and TXT record, with an automatically issued and renewed certificate. Not available on Free.",
+      "description": {
+        "en": "One custom subdomain per project through a CNAME and TXT record, with an automatically issued and renewed certificate. Not available on Free."
+      },
       "links": ["https://mojoauth.com/docs/custom-domain/"],
       "plans": ["Business Pro", "Enterprise"]
     },
@@ -786,35 +895,45 @@
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Webhooks for user.created, user.updated, user.deleted, passkey and login events, signed with HMAC-SHA256 and retried with exponential backoff.",
+      "description": {
+        "en": "Webhooks for user.created, user.updated, user.deleted, passkey and login events, signed with HMAC-SHA256 and retried with exponential backoff."
+      },
       "links": ["https://mojoauth.com/docs/webhooks/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Branding of the hosted login page.",
+      "description": {
+        "en": "Branding of the hosted login page."
+      },
       "links": ["https://mojoauth.com/docs/branding/branding/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Branded email templates are sent through a custom SMTP provider.",
+      "description": {
+        "en": "Branded email templates are sent through a custom SMTP provider."
+      },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Business Pro", "Enterprise"]
     },
     {
       "identifier": "email_templates",
       "status": "supported",
-      "description": "Customizable email, SMS and WhatsApp templates.",
+      "description": {
+        "en": "Customizable email, SMS and WhatsApp templates."
+      },
       "links": ["https://mojoauth.com/docs/branding/branding/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims map a user field or a constant value to a claim name. Reserved claims such as iss, sub, aud, exp, iat, auth_time and nonce are blocked.",
+      "description": {
+        "en": "Custom claims map a user field or a constant value to a claim name. Reserved claims such as iss, sub, aud, exp, iat, auth_time and nonce are blocked."
+      },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -826,7 +945,9 @@
     {
       "identifier": "identity_proofing",
       "status": "partial",
-      "description": "Identity verification integrations for document and liveness checks.",
+      "description": {
+        "en": "Identity verification integrations for document and liveness checks."
+      },
       "links": ["https://mojoauth.com/llms-full.txt"],
       "plans": ["Free", "Business Pro", "Enterprise"]
     },
@@ -905,28 +1026,36 @@
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "description": "Enabled per OIDC application, with PKCE.",
+        "description": {
+          "en": "Enabled per OIDC application, with PKCE."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "description": "Enabled per OIDC application through the refresh_token grant type.",
+        "description": {
+          "en": "Enabled per OIDC application through the refresh_token grant type."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
       {
         "identifier": "client_credentials_grant",
         "status": "not_supported",
-        "description": "The OIDC application settings only offer authorization_code and refresh_token.",
+        "description": {
+          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
       },
       {
         "identifier": "implicit_grant",
         "status": "not_supported",
-        "description": "The OIDC application settings only offer authorization_code and refresh_token.",
+        "description": {
+          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
       },
@@ -943,7 +1072,9 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "not_supported",
-        "description": "The OIDC application settings only offer authorization_code and refresh_token.",
+        "description": {
+          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
       },
@@ -960,21 +1091,27 @@
       {
         "identifier": "password_grant",
         "status": "not_supported",
-        "description": "The OIDC application settings only offer authorization_code and refresh_token.",
+        "description": {
+          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
       },
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "/oauth/logout with client_id, checked against the registered post-logout redirect URLs.",
+        "description": {
+          "en": "/oauth/logout with client_id, checked against the registered post-logout redirect URLs."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "PKCE with the S256 method, and the OIDC security page states it is mandated. Public clients rely on it instead of a secret.",
+        "description": {
+          "en": "PKCE with the S256 method, and the OIDC security page states it is mandated. Public clients rely on it instead of a secret."
+        },
         "links": [
           "https://mojoauth.com/docs/applications/oidc-applications/",
           "https://mojoauth.com/docs/attack-prevention/oidc-security/"
@@ -999,21 +1136,27 @@
       {
         "identifier": "authorization_endpoint",
         "status": "supported",
-        "description": "/oauth/authorize",
+        "description": {
+          "en": "/oauth/authorize"
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
       {
         "identifier": "token_endpoint",
         "status": "supported",
-        "description": "/oauth/token",
+        "description": {
+          "en": "/oauth/token"
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
         "status": "supported",
-        "description": "/oauth/userinfo, with openid, profile, email and phone scopes.",
+        "description": {
+          "en": "/oauth/userinfo, with openid, profile, email and phone scopes."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
@@ -1035,7 +1178,9 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "/.well-known/openid-configuration, with keys at /.well-known/jwks.json.",
+        "description": {
+          "en": "/.well-known/openid-configuration, with keys at /.well-known/jwks.json."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
@@ -1057,7 +1202,9 @@
       {
         "identifier": "consent_prompt",
         "status": "partial",
-        "description": "A consent screen is shown unless skip consent is enabled on the application.",
+        "description": {
+          "en": "A consent screen is shown unless skip consent is enabled on the application."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
@@ -1074,7 +1221,9 @@
       {
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
-        "description": "Public clients leave out the secret and send the PKCE code_verifier.",
+        "description": {
+          "en": "Public clients leave out the secret and send the PKCE code_verifier."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },
@@ -1086,7 +1235,9 @@
       {
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
-        "description": "The documented token request sends client_id and client_secret in the POST body.",
+        "description": {
+          "en": "The documented token request sends client_id and client_secret in the POST body."
+        },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
       },

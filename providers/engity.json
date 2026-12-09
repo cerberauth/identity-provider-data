@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Engity",
-  "abstract": "European cloud-based CIAM and IAM platform from Munich, Germany (Engity GmbH), built for GDPR compliance and EU data sovereignty. Supports username/password (with Argon2 hashing, strength checks, and breached password detection), username-only accounts without email, social login, passkeys, magic links, TOTP, WebAuthn/YubiKey, SMS and Duo MFA, enterprise SSO (OIDC and SAML 2.0), DeviceAuth for keyboardless devices, multi-tenancy environments, custom domains, white-label login customization, webhooks, and an IdP API with OpenAPI 3.1 specification. SaaS hosted in the EU with custom quote-based pricing.",
+  "abstract": {
+    "en": "European cloud-based CIAM and IAM platform from Munich, Germany (Engity GmbH), built for GDPR compliance and EU data sovereignty. Supports username/password (with Argon2 hashing, strength checks, and breached password detection), username-only accounts without email, social login, passkeys, magic links, TOTP, WebAuthn/YubiKey, SMS and Duo MFA, enterprise SSO (OIDC and SAML 2.0), DeviceAuth for keyboardless devices, multi-tenancy environments, custom domains, white-label login customization, webhooks, and an IdP API with OpenAPI 3.1 specification. SaaS hosted in the EU with custom quote-based pricing."
+  },
   "identifier": "engity",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,8 +12,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/engity.svg"
   },
-  "website": "https://engity.com",
-  "documentationUrl": "https://engity.com/en/developers",
+  "website": {
+    "en": "https://engity.com"
+  },
+  "documentationUrl": {
+    "en": "https://engity.com/en/developers"
+  },
   "github": "https://github.com/engity-com",
   "license": "Proprietary",
   "openSource": {
@@ -21,7 +27,9 @@
   "nationality": "Germany",
   "vendor": {
     "name": "Engity GmbH",
-    "url": "https://engity.com"
+    "url": {
+      "en": "https://engity.com"
+    }
   },
   "foundedYear": 2022,
   "headquarters": {
@@ -31,14 +39,18 @@
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "custom",
-    "pricingUrl": "https://engity.com",
+    "pricingUrl": {
+      "en": "https://engity.com"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "pricingLastVerified": "2026-12-09",
     "plans": [
       {
         "name": "Custom",
-        "price": "Contact sales (custom quote based on organization size and requirements)",
+        "price": {
+          "en": "Contact sales (custom quote based on organization size and requirements)"
+        },
         "deployment": "saas"
       }
     ]
@@ -52,21 +64,27 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "supported",
-      "description": "Classical username/password authentication with Argon2 password hashing, plus username-only accounts without requiring an email address.",
+      "description": {
+        "en": "Classical username/password authentication with Argon2 password hashing, plus username-only accounts without requiring an email address."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Social login integrations (including Google, Apple, Facebook, LinkedIn, and GitHub) and custom OIDC social logins.",
+      "description": {
+        "en": "Social login integrations (including Google, Apple, Facebook, LinkedIn, and GitHub) and custom OIDC social logins."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Passwordless passkey authentication with biometrics (fingerprint and facial recognition).",
+      "description": {
+        "en": "Passwordless passkey authentication with biometrics (fingerprint and facial recognition)."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -83,7 +101,9 @@
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Passwordless login using time-limited magic links sent via email.",
+      "description": {
+        "en": "Passwordless login using time-limited magic links sent via email."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -95,7 +115,9 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Multi-factor authentication using TOTP authenticator apps such as Google Authenticator and Microsoft Authenticator.",
+      "description": {
+        "en": "Multi-factor authentication using TOTP authenticator apps such as Google Authenticator and Microsoft Authenticator."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -112,7 +134,9 @@
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "Multi-factor authentication using WebAuthn and hardware security keys such as YubiKey.",
+      "description": {
+        "en": "Multi-factor authentication using WebAuthn and hardware security keys such as YubiKey."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -124,7 +148,9 @@
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "Multi-factor authentication via SMS verification.",
+      "description": {
+        "en": "Multi-factor authentication via SMS verification."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -146,7 +172,9 @@
     {
       "identifier": "cisco_duo_mfa",
       "status": "supported",
-      "description": "Enterprise MFA integration with Duo.",
+      "description": {
+        "en": "Enterprise MFA integration with Duo."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -158,14 +186,18 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "OpenID Connect (OIDC) and OAuth 2.0 protocol support for authentication and authorization.",
+      "description": {
+        "en": "OpenID Connect (OIDC) and OAuth 2.0 protocol support for authentication and authorization."
+      },
       "links": ["https://engity.com/en/developers"],
       "plans": ["Custom"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 protocol support for enterprise Single Sign-On and federated identity.",
+      "description": {
+        "en": "SAML 2.0 protocol support for enterprise Single Sign-On and federated identity."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -182,14 +214,18 @@
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Federation with external OIDC identity providers and custom social logins.",
+      "description": {
+        "en": "Federation with external OIDC identity providers and custom social logins."
+      },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Federation with external SAML 2.0 enterprise identity providers.",
+      "description": {
+        "en": "Federation with external SAML 2.0 enterprise identity providers."
+      },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
     },
@@ -201,7 +237,9 @@
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Enterprise SSO integration with Microsoft Entra ID (Azure AD) via SAML or OIDC.",
+      "description": {
+        "en": "Enterprise SSO integration with Microsoft Entra ID (Azure AD) via SAML or OIDC."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -308,14 +346,18 @@
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Organization top-level entity and multi-tenancy environments within a single directory layer, supporting domain-based organization identification.",
+      "description": {
+        "en": "Organization top-level entity and multi-tenancy environments within a single directory layer, supporting domain-based organization identification."
+      },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
-      "description": "Built-in strong password validation checks.",
+      "description": {
+        "en": "Built-in strong password validation checks."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -392,7 +434,9 @@
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Hosted in European cloud data centers for GDPR compliance and EU data sovereignty.",
+      "description": {
+        "en": "Hosted in European cloud data centers for GDPR compliance and EU data sovereignty."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -419,14 +463,15 @@
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "AES-256 encryption and Argon2 password hashing.",
+      "description": {
+        "en": "AES-256 encryption and Argon2 password hashing."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "TLS encryption for data in transit.",
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -453,7 +498,9 @@
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Automatic verification against leaked and breached passwords.",
+      "description": {
+        "en": "Automatic verification against leaked and breached passwords."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -475,7 +522,9 @@
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Multi-tenancy environments support custom look-and-feel, logos, and localized texts per organization or email domain.",
+      "description": {
+        "en": "Multi-tenancy environments support custom look-and-feel, logos, and localized texts per organization or email domain."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -487,7 +536,9 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Hosted login, registration, and sign-up user journeys.",
+      "description": {
+        "en": "Hosted login, registration, and sign-up user journeys."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -499,14 +550,18 @@
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Full white-labeling with custom domains, logos, fonts, colors, and text.",
+      "description": {
+        "en": "Full white-labeling with custom domains, logos, fonts, colors, and text."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
     {
       "identifier": "localization",
       "status": "supported",
-      "description": "Localized texts configurable per multi-tenancy environment and email domain.",
+      "description": {
+        "en": "Localized texts configurable per multi-tenancy environment and email domain."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -528,7 +583,9 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "Engity IdP API with interactive API explorer and downloadable OpenAPI 3.1 specification.",
+      "description": {
+        "en": "Engity IdP API with interactive API explorer and downloadable OpenAPI 3.1 specification."
+      },
       "links": ["https://engity.com/en/developers"],
       "plans": ["Custom"]
     },
@@ -540,7 +597,9 @@
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Server-side custom hooks and common hooks to customize authentication and registration flows.",
+      "description": {
+        "en": "Server-side custom hooks and common hooks to customize authentication and registration flows."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -552,7 +611,9 @@
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Custom domain support for authentication flows instead of the default Engity subdomain.",
+      "description": {
+        "en": "Custom domain support for authentication flows instead of the default Engity subdomain."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -574,14 +635,18 @@
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Webhooks for event-driven workflows and authentication flow integration.",
+      "description": {
+        "en": "Webhooks for event-driven workflows and authentication flow integration."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Customizable login and registration flows with custom branding, layouts, and server-side hooks.",
+      "description": {
+        "en": "Customizable login and registration flows with custom branding, layouts, and server-side hooks."
+      },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
     },
@@ -681,14 +746,18 @@
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "description": "Standard OAuth 2.0 / OIDC Authorization Code flow.",
+        "description": {
+          "en": "Standard OAuth 2.0 / OIDC Authorization Code flow."
+        },
         "links": ["https://engity.com/en/developers"],
         "plans": ["Custom"]
       },
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "description": "Refresh token flow to obtain new access tokens without re-authentication.",
+        "description": {
+          "en": "Refresh token flow to obtain new access tokens without re-authentication."
+        },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
       },
@@ -715,7 +784,9 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
-        "description": "DeviceAuth (keyboardless device login) supporting OIDC Device Authorization for devices without keyboards.",
+        "description": {
+          "en": "DeviceAuth (keyboardless device login) supporting OIDC Device Authorization for devices without keyboards."
+        },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
       },
@@ -789,7 +860,9 @@
       {
         "identifier": "device_authorization_endpoint",
         "status": "supported",
-        "description": "Supports DeviceAuth (keyboardless device login).",
+        "description": {
+          "en": "Supports DeviceAuth (keyboardless device login)."
+        },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
       },

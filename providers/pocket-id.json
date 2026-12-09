@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Pocket ID",
-  "abstract": "Simple self-hosted OpenID Connect and OAuth 2.0 provider that only supports passwordless sign-in, primarily passkeys. Each app is registered as an OIDC client, and user groups control which users can sign in to which client and are passed to apps in tokens. Admins can issue one-time login codes to enrol a first passkey. Includes LDAP sync and SCIM provisioning, plus authentication proxies for apps without OIDC support. Self-hosted only under BSD-2-Clause, aimed at homelabs and small teams.",
+  "abstract": {
+    "en": "Simple self-hosted OpenID Connect and OAuth 2.0 provider that only supports passwordless sign-in, primarily passkeys. Each app is registered as an OIDC client, and user groups control which users can sign in to which client and are passed to apps in tokens. Admins can issue one-time login codes to enrol a first passkey. Includes LDAP sync and SCIM provisioning, plus authentication proxies for apps without OIDC support. Self-hosted only under BSD-2-Clause, aimed at homelabs and small teams."
+  },
   "identifier": "pocket-id",
   "status": "active",
   "deploymentModels": ["self_hosted"],
@@ -10,9 +12,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/pocket-id.svg"
   },
-  "website": "https://pocket-id.org",
-  "documentationUrl": "https://pocket-id.org/docs",
-  "changelogUrl": "https://github.com/pocket-id/pocket-id/releases",
+  "website": {
+    "en": "https://pocket-id.org"
+  },
+  "documentationUrl": {
+    "en": "https://pocket-id.org/docs"
+  },
+  "changelogUrl": {
+    "en": "https://github.com/pocket-id/pocket-id/releases"
+  },
   "github": "https://github.com/pocket-id/pocket-id",
   "license": "BSD-2-Clause",
   "licenseUrl": "https://github.com/pocket-id/pocket-id/blob/main/LICENSE",
@@ -23,17 +31,23 @@
   "governance": "community",
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free and open source, no usage limits.",
+    "freeTierLimit": {
+      "en": "Free and open source, no usage limits."
+    },
     "pricingModel": "open-source",
     "hasEnterprisePlan": false,
     "contactSalesRequired": false,
     "plans": [
       {
         "name": "Open source",
-        "price": "Free"
+        "price": {
+          "en": "Free"
+        }
       }
     ],
-    "pricingUrl": "https://pocket-id.org"
+    "pricingUrl": {
+      "en": "https://pocket-id.org"
+    }
   },
   "hosting": {
     "selfHostRequirements": {
@@ -58,7 +72,9 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "not_supported",
-      "description": "Passwords are not supported, sign-in is passwordless only.",
+      "description": {
+        "en": "Passwords are not supported, sign-in is passwordless only."
+      },
       "links": ["https://pocket-id.org/docs"],
       "plans": []
     },
@@ -70,7 +86,9 @@
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Primary and default way to sign in.",
+      "description": {
+        "en": "Primary and default way to sign in."
+      },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
     },
@@ -183,7 +201,9 @@
     {
       "identifier": "active_directory_ldap",
       "status": "partial",
-      "description": "LDAP configuration documented for syncing users and groups.",
+      "description": {
+        "en": "LDAP configuration documented for syncing users and groups."
+      },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
     },
@@ -230,7 +250,9 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "unknown",
-      "description": "A SCIM provisioning page exists in the docs, details unconfirmed.",
+      "description": {
+        "en": "A SCIM provisioning page exists in the docs, details unconfirmed."
+      },
       "plans": []
     },
     {
@@ -291,7 +313,9 @@
     {
       "identifier": "rbac",
       "status": "partial",
-      "description": "User groups restrict client access and are passed to apps in tokens.",
+      "description": {
+        "en": "User groups restrict client access and are passed to apps in tokens."
+      },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
     },
@@ -383,7 +407,9 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Self-hosted behind an HTTPS reverse proxy.",
+      "description": {
+        "en": "Self-hosted behind an HTTPS reverse proxy."
+      },
       "plans": ["Open source"]
     },
     {
@@ -499,7 +525,9 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "REST API reference documented.",
+      "description": {
+        "en": "REST API reference documented."
+      },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
     },

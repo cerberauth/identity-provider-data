@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Frontegg",
-  "abstract": "B2B/B2C CIAM platform from Israel built for SaaS companies that need enterprise authentication without building it themselves. Flagship products include a fully hosted and embeddable Login Box (SSO via SAML/OIDC, social login, passkeys, MFA), self-service SSO/SCIM configuration for enterprise customers, an Entitlements engine that unifies RBAC, ABAC/ReBAC, feature flags and subscription plans into a single authorization API, Account Hierarchies for complex B2B org structures, a Security Center with built-in bot/brute-force/breached-password defenses and Adaptive MFA, and Frontegg.ai/AgentLink for securing AI agent and MCP-based access. Free up to 7,500 MAUs. SaaS-only deployment with EU/US data residency options.",
+  "abstract": {
+    "en": "B2B/B2C CIAM platform from Israel built for SaaS companies that need enterprise authentication without building it themselves. Flagship products include a fully hosted and embeddable Login Box (SSO via SAML/OIDC, social login, passkeys, MFA), self-service SSO/SCIM configuration for enterprise customers, an Entitlements engine that unifies RBAC, ABAC/ReBAC, feature flags and subscription plans into a single authorization API, Account Hierarchies for complex B2B org structures, a Security Center with built-in bot/brute-force/breached-password defenses and Adaptive MFA, and Frontegg.ai/AgentLink for securing AI agent and MCP-based access. Free up to 7,500 MAUs. SaaS-only deployment with EU/US data residency options."
+  },
   "identifier": "frontegg",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,9 +12,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/frontegg.svg"
   },
-  "website": "https://frontegg.com",
-  "documentationUrl": "https://developers.frontegg.com",
-  "statusPageUrl": "https://status.frontegg.com",
+  "website": {
+    "en": "https://frontegg.com"
+  },
+  "documentationUrl": {
+    "en": "https://developers.frontegg.com"
+  },
+  "statusPageUrl": {
+    "en": "https://status.frontegg.com"
+  },
   "github": "https://github.com/frontegg",
   "license": "Proprietary",
   "openSource": {
@@ -22,7 +30,9 @@
   "nationality": "Israel",
   "vendor": {
     "name": "Frontegg",
-    "url": "https://frontegg.com"
+    "url": {
+      "en": "https://frontegg.com"
+    }
   },
   "foundedYear": 2019,
   "headquarters": {
@@ -30,16 +40,22 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "7,500 monthly active users",
+    "freeTierLimit": {
+      "en": "7,500 monthly active users"
+    },
     "freeTierMau": 7500,
     "pricingModel": "mau",
-    "pricingUrl": "https://frontegg.com/pricing",
+    "pricingUrl": {
+      "en": "https://frontegg.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Pay as You Go",
-        "price": "Free up to 7,500 MAUs; includes hosted login, 5 enterprise (SSO/SCIM) connections, unlimited organizations, custom domain; usage-based beyond free tier",
+        "price": {
+          "en": "Free up to 7,500 MAUs; includes hosted login, 5 enterprise (SSO/SCIM) connections, unlimited organizations, custom domain; usage-based beyond free tier"
+        },
         "usage": {
           "metric": "mau",
           "included": 7500
@@ -47,7 +63,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (add-ons, multiple environments, advanced fraud protection, 99.99% uptime SLA, premium support)"
+        "price": {
+          "en": "Custom (add-ons, multiple environments, advanced fraud protection, 99.99% uptime SLA, premium support)"
+        }
       }
     ]
   },
@@ -56,8 +74,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://frontegg.com/pricing",
-    "scope": "Enterprise plan"
+    "url": {
+      "en": "https://frontegg.com/pricing"
+    },
+    "scope": {
+      "en": "Enterprise plan"
+    }
   },
   "lastVerified": "2026-09-21",
   "sdks": [
@@ -140,88 +162,114 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "supported",
-      "description": "Email-and-password authentication with configurable strength policy (predefined Easy/Medium levels or custom rules for length, casing, digits, special characters), password history, and expiration settings.",
+      "description": {
+        "en": "Email-and-password authentication with configurable strength policy (predefined Easy/Medium levels or custom rules for length, casing, digits, special characters), password history, and expiration settings."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/passwords/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "OAuth social login toggled per application in the Login Box builder, covering providers such as Google, Microsoft, GitHub, Facebook, Slack and others.",
+      "description": {
+        "en": "OAuth social login toggled per application in the Login Box builder, covering providers such as Google, Microsoft, GitHub, Facebook, Slack and others."
+      },
       "links": ["https://frontegg.com/product/authentication"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "FIDO2/WebAuthn passkeys supported as a primary authentication method alongside password and social login.",
+      "description": {
+        "en": "FIDO2/WebAuthn passkeys supported as a primary authentication method alongside password and social login."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/passkeys"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Magic links and email-based magic codes (OTP) for passwordless sign-in. Default link/code expiration is 5 minutes, configurable between 1 minute and 1 hour; single-use tokens.",
+      "description": {
+        "en": "Magic links and email-based magic codes (OTP) for passwordless sign-in. Default link/code expiration is 5 minutes, configurable between 1 minute and 1 hour; single-use tokens."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/passwordless"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
-      "description": "SMS-based one-time code sign-in as an alternative passwordless credential.",
+      "description": {
+        "en": "SMS-based one-time code sign-in as an alternative passwordless credential."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/sms"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Clickable one-time login links delivered by email; user enters their email, receives a link, and is logged in on click. Customizable email templates.",
+      "description": {
+        "en": "Clickable one-time login links delivered by email; user enters their email, receives a link, and is logged in on click. Customizable email templates."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/passwordless"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "anonymous_authentication",
       "status": "not_supported",
-      "description": "Frontegg's identity model requires a real authenticated user (typically identified by email). No documented anonymous/guest session primitive exists.",
+      "description": {
+        "en": "Frontegg's identity model requires a real authenticated user (typically identified by email). No documented anonymous/guest session primitive exists."
+      },
       "plans": []
     },
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Authenticator app (TOTP) MFA compatible with Google Authenticator, Authy, LastPass Authenticator, Microsoft Authenticator and similar apps.",
+      "description": {
+        "en": "Authenticator app (TOTP) MFA compatible with Google Authenticator, Authy, LastPass Authenticator, Microsoft Authenticator and similar apps."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/mfa/management"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "hotp_mfa",
       "status": "not_supported",
-      "description": "Frontegg's documented authenticator-app MFA is TOTP-based only; counter-based HOTP is not offered as a distinct factor.",
+      "description": {
+        "en": "Frontegg's documented authenticator-app MFA is TOTP-based only; counter-based HOTP is not offered as a distinct factor."
+      },
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "Security Keys (WebAuthn cross-platform authenticators such as YubiKeys) are one of Frontegg's four native MFA methods, covering roaming/U2F-class hardware keys.",
+      "description": {
+        "en": "Security Keys (WebAuthn cross-platform authenticators such as YubiKeys) are one of Frontegg's four native MFA methods, covering roaming/U2F-class hardware keys."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/mfa/management"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "WebAuthn is supported both as Security Keys (roaming authenticators) and Built-in Authenticators (platform biometrics such as Touch ID / Windows Hello).",
+      "description": {
+        "en": "WebAuthn is supported both as Security Keys (roaming authenticators) and Built-in Authenticators (platform biometrics such as Touch ID / Windows Hello)."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/mfa/management"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "email_code_mfa",
       "status": "not_supported",
-      "description": "Email OTP is offered as a first-factor passwordless login method, but Frontegg's documented MFA methods (Authenticator Apps, SMS, Security Keys, Built-in Authenticators) do not include email code as a second factor.",
+      "description": {
+        "en": "Email OTP is offered as a first-factor passwordless login method, but Frontegg's documented MFA methods (Authenticator Apps, SMS, Security Keys, Built-in Authenticators) do not include email code as a second factor."
+      },
       "plans": []
     },
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "SMS is one of Frontegg's four native MFA methods: users receive a code by SMS and enter it to complete authentication.",
+      "description": {
+        "en": "SMS is one of Frontegg's four native MFA methods: users receive a code by SMS and enter it to complete authentication."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/mfa/management"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -233,108 +281,140 @@
     {
       "identifier": "push_notification_mfa",
       "status": "not_supported",
-      "description": "Frontegg does not ship its own push-notification authenticator app. Push-based approval (e.g. Duo Push) is only available indirectly by federating to Cisco Duo as a SAML SSO identity provider.",
+      "description": {
+        "en": "Frontegg does not ship its own push-notification authenticator app. Push-based approval (e.g. Duo Push) is only available indirectly by federating to Cisco Duo as a SAML SSO identity provider."
+      },
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Adaptive MFA analyzes contextual risk signals (device type, location, IP, login behavior) in real time and prompts for additional verification when risk exceeds a threshold.",
+      "description": {
+        "en": "Adaptive MFA analyzes contextual risk signals (device type, location, IP, login behavior) in real time and prompts for additional verification when risk exceeds a threshold."
+      },
       "links": ["https://frontegg.com/product/adaptive-mfa"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "cisco_duo_mfa",
       "status": "partial",
-      "description": "Cisco Duo integrates with Frontegg via Duo's SAML SSO identity provider, letting Duo handle push/WebAuthn/security-key challenges before returning an assertion to Frontegg; this is a federation pattern rather than a native Duo API integration.",
+      "description": {
+        "en": "Cisco Duo integrates with Frontegg via Duo's SAML SSO identity provider, letting Duo handle push/WebAuthn/security-key challenges before returning an assertion to Frontegg; this is a federation pattern rather than a native Duo API integration."
+      },
       "links": ["https://duo.com/docs/sso-frontegg"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "Step-up authentication can be required before sensitive actions (bulk deletes, permission changes, large transactions, data exports), prompting OTP or WebAuthn re-verification.",
+      "description": {
+        "en": "Step-up authentication can be required before sensitive actions (bulk deletes, permission changes, large transactions, data exports), prompting OTP or WebAuthn re-verification."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/step-up/intro"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "Frontegg implements OpenID Connect by default as part of its hosted login/identity provider offering, including a discovery document and JWKS-based token validation.",
+      "description": {
+        "en": "Frontegg implements OpenID Connect by default as part of its hosted login/identity provider offering, including a discovery document and JWKS-based token validation."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/frontegg-idp/via-oidc"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 is supported both for consuming enterprise customer SSO (Service Provider) and via Frontegg's own SAML/OIDC identity provider endpoints for downstream integrations.",
+      "description": {
+        "en": "SAML 2.0 is supported both for consuming enterprise customer SSO (Service Provider) and via Frontegg's own SAML/OIDC identity provider endpoints for downstream integrations."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/sso/management/sso-overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
-      "description": "No WS-Federation support is documented; enterprise federation is built on SAML 2.0 and OIDC only.",
+      "description": {
+        "en": "No WS-Federation support is documented; enterprise federation is built on SAML 2.0 and OIDC only."
+      },
       "plans": []
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "Client Credentials-based M2M tokens for user-context and tenant-context service-to-service authentication, managed via Client ID/API key pairs.",
+      "description": {
+        "en": "Client Credentials-based M2M tokens for user-context and tenant-context service-to-service authentication, managed via Client ID/API key pairs."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/m2m/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Per-tenant OIDC SSO connections configurable via Management Portal or self-service, with JIT provisioning.",
+      "description": {
+        "en": "Per-tenant OIDC SSO connections configurable via Management Portal or self-service, with JIT provisioning."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/sso/self-service/oidc"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Per-tenant SAML 2.0 SSO connections supporting Okta, Azure AD/Entra ID, Google Workspace and others, with JIT provisioning and SAML attribute/role mapping built in.",
+      "description": {
+        "en": "Per-tenant SAML 2.0 SSO connections supporting Okta, Azure AD/Entra ID, Google Workspace and others, with JIT provisioning and SAML attribute/role mapping built in."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/sso/management/sso-overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "not_supported",
-      "description": "No direct on-premises LDAP/Active Directory connector is documented; AD environments are integrated via SAML/OIDC federation (e.g., ADFS, Entra ID) or SCIM.",
+      "description": {
+        "en": "No direct on-premises LDAP/Active Directory connector is documented; AD environments are integrated via SAML/OIDC federation (e.g., ADFS, Entra ID) or SCIM."
+      },
       "plans": []
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID (Azure AD) is a documented SSO identity provider (SAML) and SCIM provisioning source.",
+      "description": {
+        "en": "Microsoft Entra ID (Azure AD) is a documented SSO identity provider (SAML) and SCIM provisioning source."
+      },
       "links": ["https://frontegg.com/blog/configuring-sso-part-3-saml-and-azure-entra-id"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Bulk user migration via API (up to 1,000 users per batch) or CSV upload.",
+      "description": {
+        "en": "Bulk user migration via API (up to 1,000 users per batch) or CSV upload."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/migrations/api-migration"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "password_hash_import",
       "status": "supported",
-      "description": "Bulk migration supports importing existing password hashes in Bcrypt, Scrypt, Firebase (Firebase Scrypt), Argon2 and PBKDF2 formats; unsupported hash types fall back to a forced password reset on next login.",
+      "description": {
+        "en": "Bulk migration supports importing existing password hashes in Bcrypt, Scrypt, Firebase (Firebase Scrypt), Argon2 and PBKDF2 formats; unsupported hash types fall back to a forced password reset on next login."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/migrations/api-migration"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "bulk_user_export",
       "status": "partial",
-      "description": "Users can be retrieved via the paginated user search/list API with exact and fuzzy filtering; no dedicated one-click bulk export/download feature is documented.",
+      "description": {
+        "en": "Users can be retrieved via the paginated user search/list API with exact and fuzzy filtering; no dedicated one-click bulk export/download feature is documented."
+      },
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "bulk_user_update_delete",
       "status": "partial",
-      "description": "Individual user update, lock and disable operations are available via the Management API; no dedicated batch update/delete endpoint is documented.",
+      "description": {
+        "en": "Individual user update, lock and disable operations are available via the Management API; no dedicated batch update/delete endpoint is documented."
+      },
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
@@ -345,7 +425,9 @@
     {
       "identifier": "legacy_username_import",
       "status": "partial",
-      "description": "Frontegg's primary identifier is email; imported users can bring phone numbers as well, but non-email username identifiers are not a first-class concept.",
+      "description": {
+        "en": "Frontegg's primary identifier is email; imported users can bring phone numbers as well, but non-email username identifiers are not a first-class concept."
+      },
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
@@ -356,27 +438,35 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 inbound provisioning from enterprise IdPs (Okta, Microsoft Entra ID, etc.) syncing users into Frontegg tenants, configurable via Management Portal or self-service.",
+      "description": {
+        "en": "SCIM 2.0 inbound provisioning from enterprise IdPs (Okta, Microsoft Entra ID, etc.) syncing users into Frontegg tenants, configurable via Management Portal or self-service."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/scim/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
-      "description": "Frontegg acts as a SCIM consumer (inbound) rather than exposing itself as a SCIM server to downstream applications.",
+      "description": {
+        "en": "Frontegg acts as a SCIM consumer (inbound) rather than exposing itself as a SCIM server to downstream applications."
+      },
       "plans": []
     },
     {
       "identifier": "scim_groups",
       "status": "supported",
-      "description": "SCIM group sync from upstream IdPs is part of the standard SCIM 2.0 provisioning implementation.",
+      "description": {
+        "en": "SCIM group sync from upstream IdPs is part of the standard SCIM 2.0 provisioning implementation."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/scim/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Just-in-time user provisioning on first SSO login is included out of the box with SAML/OIDC SSO connections.",
+      "description": {
+        "en": "Just-in-time user provisioning on first SSO login is included out of the box with SAML/OIDC SSO connections."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/sso/management/sso-overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -388,21 +478,27 @@
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
-      "description": "An embeddable self-service Admin Portal lets end users and tenant admins manage profile, security, SSO, SCIM and members without developer effort.",
+      "description": {
+        "en": "An embeddable self-service Admin Portal lets end users and tenant admins manage profile, security, SSO, SCIM and members without developer effort."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/admin-portal/intro"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Users are automatically merged when they authenticate with different login methods (e.g., password and social login) using the same email address.",
+      "description": {
+        "en": "Users are automatically merged when they authenticate with different login methods (e.g., password and social login) using the same email address."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "user_blocking",
       "status": "supported",
-      "description": "Users can be locked (login prevented without data loss) or disabled per account/tenant via the Management API.",
+      "description": {
+        "en": "Users can be locked (login prevented without data loss) or disabled per account/tenant via the Management API."
+      },
       "links": [
         "https://developers.frontegg.com/ciam/api/identity/user-management/userstenantscontrollerv1_disableusertenant"
       ],
@@ -411,14 +507,18 @@
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "A general-purpose metadata property is available for storing custom user data.",
+      "description": {
+        "en": "A general-purpose metadata property is available for storing custom user data."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "Secure user metadata (vendorMetadata) stores sensitive, internal/admin-only data on the user object, analogous to app metadata.",
+      "description": {
+        "en": "Secure user metadata (vendorMetadata) stores sensitive, internal/admin-only data on the user object, analogous to app metadata."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -430,28 +530,36 @@
     {
       "identifier": "user_search",
       "status": "supported",
-      "description": "Exact and fuzzy search across user fields (name, email, metadata, ID) via the Management API.",
+      "description": {
+        "en": "Exact and fuzzy search across user fields (name, email, metadata, ID) via the Management API."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-users/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Role-based access control with custom roles and permissions, assignable globally or per tenant, integrated into the broader Entitlements engine.",
+      "description": {
+        "en": "Role-based access control with custom roles and permissions, assignable globally or per tenant, integrated into the broader Entitlements engine."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authorization/rbac/roles"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Accounts (tenants) are Frontegg's core multi-tenancy primitive, extended by Account Hierarchies that let a parent account nest sub-accounts with cascading roles.",
+      "description": {
+        "en": "Accounts (tenants) are Frontegg's core multi-tenancy primitive, extended by Account Hierarchies that let a parent account nest sub-accounts with cascading roles."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/management/manage-accounts/hierarchies"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
-      "description": "Predefined strength levels (Easy/Medium) or custom rules for length, casing, digits and special characters, configurable at environment or account level, plus password history and expiration.",
+      "description": {
+        "en": "Predefined strength levels (Easy/Medium) or custom rules for length, casing, digits and special characters, configurable at environment or account level, plus password history and expiration."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/credentials/passwords/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -468,21 +576,27 @@
     {
       "identifier": "abac",
       "status": "supported",
-      "description": "The Entitlements engine unifies RBAC, ReBAC and ABAC, evaluating user, resource and environment attributes for context-aware access decisions.",
+      "description": {
+        "en": "The Entitlements engine unifies RBAC, ReBAC and ABAC, evaluating user, resource and environment attributes for context-aware access decisions."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authorization/entitlements-rbac-overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "fine_grained_authorization",
       "status": "supported",
-      "description": "Entitlements provide fine-grained, feature-level access control down to individual features, plans and feature flags, with a visual dashboard for building product bundles.",
+      "description": {
+        "en": "Entitlements provide fine-grained, feature-level access control down to individual features, plans and feature flags, with a visual dashboard for building product bundles."
+      },
       "links": ["https://frontegg.com/product/entitlements"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "M2M and user API tokens carry scoped roles/permissions; tenant-level Client Credentials tokens support account-wide API authorization.",
+      "description": {
+        "en": "M2M and user API tokens carry scoped roles/permissions; tenant-level Client Credentials tokens support account-wide API authorization."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/authentication/m2m/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -495,7 +609,9 @@
     {
       "identifier": "iso_27001",
       "status": "supported",
-      "description": "ISO 27001:2022 certified, along with related ISO 27701 (privacy), 27017 (cloud security) and 27018 (PII in the cloud) certifications.",
+      "description": {
+        "en": "ISO 27001:2022 certified, along with related ISO 27701 (privacy), 27017 (cloud security) and 27018 (PII in the cloud) certifications."
+      },
       "links": [
         "https://frontegg.com/blog/fronteggs-commitment-to-security-and-privacy-iso-27001-27701-27017-and-27018-certifications-achieved"
       ],
@@ -504,14 +620,18 @@
     {
       "identifier": "hipaa_baa",
       "status": "partial",
-      "description": "Frontegg positions itself as suitable for HIPAA-compliant deployments in its marketing content, but the official Trust Center page lists only SOC 2 Type II and ISO 27001 as formal certifications; BAA availability is not explicitly documented.",
+      "description": {
+        "en": "Frontegg positions itself as suitable for HIPAA-compliant deployments in its marketing content, but the official Trust Center page lists only SOC 2 Type II and ISO 27001 as formal certifications; BAA availability is not explicitly documented."
+      },
       "links": ["https://frontegg.com/trust-center"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "pci_dss",
       "status": "not_supported",
-      "description": "Frontegg does not process payment card data and PCI DSS is not listed among its Trust Center certifications.",
+      "description": {
+        "en": "Frontegg does not process payment card data and PCI DSS is not listed among its Trust Center certifications."
+      },
       "plans": []
     },
     {
@@ -522,33 +642,43 @@
     {
       "identifier": "fedramp",
       "status": "not_supported",
-      "description": "No FedRAMP authorization is listed on Frontegg's official Trust Center; Frontegg is a commercial SaaS platform not targeting US federal workloads.",
+      "description": {
+        "en": "No FedRAMP authorization is listed on Frontegg's official Trust Center; Frontegg is a commercial SaaS platform not targeting US federal workloads."
+      },
       "plans": []
     },
     {
       "identifier": "gdpr_data_export",
       "status": "supported",
-      "description": "GDPR data portability is addressed via the Trust Center privacy commitments and per-user data retrieval through the Management API.",
+      "description": {
+        "en": "GDPR data portability is addressed via the Trust Center privacy commitments and per-user data retrieval through the Management API."
+      },
       "links": ["https://frontegg.com/trust-center/privacy"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
-      "description": "Users and their data can be permanently deleted via the Management API in line with GDPR right-to-erasure obligations described in Frontegg's privacy policy.",
+      "description": {
+        "en": "Users and their data can be permanently deleted via the Management API in line with GDPR right-to-erasure obligations described in Frontegg's privacy policy."
+      },
       "links": ["https://frontegg.com/privacy-policy"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "consent_management",
       "status": "not_supported",
-      "description": "No dedicated consent management (marketing opt-in, granular data-processing consent) feature is documented beyond standard OAuth scope consent.",
+      "description": {
+        "en": "No dedicated consent management (marketing opt-in, granular data-processing consent) feature is documented beyond standard OAuth scope consent."
+      },
       "plans": []
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Frontegg stores/processes personal data in the EU by default, with the option to choose US-based storage instead.",
+      "description": {
+        "en": "Frontegg stores/processes personal data in the EU by default, with the option to choose US-based storage instead."
+      },
       "links": ["https://frontegg.com/trust-center/privacy"],
       "values": ["EU", "US"],
       "plans": ["Pay as You Go", "Enterprise"]
@@ -556,13 +686,17 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "not_supported",
-      "description": "Frontegg is a SaaS-only, multi-tenant platform with no documented self-hosted or single-tenant private cloud offering.",
+      "description": {
+        "en": "Frontegg is a SaaS-only, multi-tenant platform with no documented self-hosted or single-tenant private cloud offering."
+      },
       "plans": []
     },
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Audit events are recorded and exposed via the Audits API and end-user self-service audit section (with a download option).",
+      "description": {
+        "en": "Audit events are recorded and exposed via the Audits API and end-user self-service audit section (with a download option)."
+      },
       "links": ["https://developers.frontegg.com/ciam/api/audits"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -574,62 +708,80 @@
     {
       "identifier": "security_center",
       "status": "supported",
-      "description": "Security Center is a dedicated product area providing MFA management, brute-force/bot/suspicious-IP/breached-password defenses, device fingerprinting and analytics of security events.",
+      "description": {
+        "en": "Security Center is a dedicated product area providing MFA management, brute-force/bot/suspicious-IP/breached-password defenses, device fingerprinting and analytics of security events."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "Customer data is encrypted at rest using modern encryption algorithms per Frontegg's Trust Center security page.",
+      "description": {
+        "en": "Customer data is encrypted at rest using modern encryption algorithms per Frontegg's Trust Center security page."
+      },
       "links": ["https://frontegg.com/trust-center/security"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "All data in transit is encrypted per Frontegg's Trust Center security page.",
+      "description": {
+        "en": "All data in transit is encrypted per Frontegg's Trust Center security page."
+      },
       "links": ["https://frontegg.com/trust-center/security"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "customer_managed_keys",
       "status": "not_supported",
-      "description": "No BYOK / customer-managed encryption key offering is documented.",
+      "description": {
+        "en": "No BYOK / customer-managed encryption key offering is documented."
+      },
       "plans": []
     },
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "Bot detection uses proprietary algorithms by default, with optional Google reCAPTCHA for adjustable strictness.",
+      "description": {
+        "en": "Bot detection uses proprietary algorithms by default, with optional Google reCAPTCHA for adjustable strictness."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/bot-detection"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "brute_force_protection",
       "status": "supported",
-      "description": "Built-in brute-force protection with visibility into attempts via Analytics → Security Events.",
+      "description": {
+        "en": "Built-in brute-force protection with visibility into attempts via Analytics → Security Events."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/brute-force"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
-      "description": "Suspicious IP Detection and Impossible Travel Protection are among Frontegg's built-in security defenses.",
+      "description": {
+        "en": "Suspicious IP Detection and Impossible Travel Protection are among Frontegg's built-in security defenses."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Breached Password Protection is one of Frontegg's built-in security defenses, screening credentials against known breach data.",
+      "description": {
+        "en": "Breached Password Protection is one of Frontegg's built-in security defenses, screening credentials against known breach data."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "credential_guard",
       "status": "not_supported",
-      "description": "No continuous dark-web credential monitoring product is documented beyond point-in-time breached password screening.",
+      "description": {
+        "en": "No continuous dark-web credential monitoring product is documented beyond point-in-time breached password screening."
+      },
       "plans": []
     },
     {
@@ -640,70 +792,90 @@
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device fingerprinting and new-device detection are built-in security rules feeding into the Security Center risk signals.",
+      "description": {
+        "en": "Device fingerprinting and new-device detection are built-in security rules feeding into the Security Center risk signals."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/device-fingerprint"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "per_org_branding",
       "status": "partial",
-      "description": "Login Box and Admin Portal branding (logo, colors, layout, localizations) are configurable via theme options at the environment/application level; explicit per-individual-tenant branding overrides are not documented.",
+      "description": {
+        "en": "Login Box and Admin Portal branding (logo, colors, layout, localizations) are configurable via theme options at the environment/application level; explicit per-individual-tenant branding overrides are not documented."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/customizations/advanced"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "supported",
-      "description": "Security and MFA policies can be configured at the environment level or overridden per account (tenant) for stricter enforcement.",
+      "description": {
+        "en": "Security and MFA policies can be configured at the environment level or overridden per account (tenant) for stricter enforcement."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/mfa/management"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "A fully hosted, customizable Login Box supports all authentication methods including social, SSO and passkeys.",
+      "description": {
+        "en": "A fully hosted, customizable Login Box supports all authentication methods including social, SSO and passkeys."
+      },
       "links": ["https://frontegg.com/product/authentication"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "embedded_login",
       "status": "supported",
-      "description": "The Login Box and Admin Portal can be embedded directly into applications via framework SDKs (React, Angular, Vue, vanilla JS) rather than only redirect-based hosting.",
+      "description": {
+        "en": "The Login Box and Admin Portal can be embedded directly into applications via framework SDKs (React, Angular, Vue, vanilla JS) rather than only redirect-based hosting."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/customizations/advanced"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "white_label",
       "status": "partial",
-      "description": "Login Box and Admin Portal appearance can be fully re-themed, but explicit removal of any Frontegg-branding element is not documented as a distinct feature/plan entitlement.",
+      "description": {
+        "en": "Login Box and Admin Portal appearance can be fully re-themed, but explicit removal of any Frontegg-branding element is not documented as a distinct feature/plan entitlement."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/customizations/advanced"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "localization",
       "status": "supported",
-      "description": "Built-in support for 25 languages across the login box and self-service portal, with per-language overrides via a localizations configuration object.",
+      "description": {
+        "en": "Built-in support for 25 languages across the login box and self-service portal, with per-language overrides via a localizations configuration object."
+      },
       "links": ["https://developers.frontegg.com/ciam/sdks/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "prebuilt_ui_components",
       "status": "supported",
-      "description": "Prebuilt Login Box and Admin Portal UI components ship via official React, Angular, Vue and vanilla JS SDKs.",
+      "description": {
+        "en": "Prebuilt Login Box and Admin Portal UI components ship via official React, Angular, Vue and vanilla JS SDKs."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/admin-portal/intro"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Analytics dashboards including Security Events (brute force, suspicious IP, MFA activity) in the Frontegg portal.",
+      "description": {
+        "en": "Analytics dashboards including Security Events (brute force, suspicious IP, MFA activity) in the Frontegg portal."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/security-center/security-rules/brute-force"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Official SDKs for React, Angular, Vue and vanilla JavaScript on the frontend, plus backend/management SDKs and REST API access.",
+      "description": {
+        "en": "Official SDKs for React, Angular, Vue and vanilla JavaScript on the frontend, plus backend/management SDKs and REST API access."
+      },
       "links": ["https://github.com/frontegg"],
       "values": ["JavaScript", "TypeScript", "React", "Angular", "Vue"],
       "plans": ["Pay as You Go", "Enterprise"]
@@ -711,7 +883,9 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "Comprehensive REST Management API covering users, accounts/tenants, SSO, SCIM, RBAC, entitlements, M2M tokens and audits.",
+      "description": {
+        "en": "Comprehensive REST Management API covering users, accounts/tenants, SSO, SCIM, RBAC, entitlements, M2M tokens and audits."
+      },
       "links": ["https://developers.frontegg.com/ciam/api/overview"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -723,53 +897,69 @@
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Native and fully custom webhooks let applications subscribe to authentication and lifecycle events, with per-webhook delivery logs.",
+      "description": {
+        "en": "Native and fully custom webhooks let applications subscribe to authentication and lifecycle events, with per-webhook delivery logs."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/integrations/third-party/custom-webhooks"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "not_supported",
-      "description": "Frontegg has no hosted extensibility runtime that executes developer-supplied code; webhooks are delivered to externally hosted, developer-owned endpoints in any language.",
+      "description": {
+        "en": "Frontegg has no hosted extensibility runtime that executes developer-supplied code; webhooks are delivered to externally hosted, developer-owned endpoints in any language."
+      },
       "plans": []
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Custom domain configuration is included even on the free tier and is set at the environment level.",
+      "description": {
+        "en": "Custom domain configuration is included even on the free tier and is set at the environment level."
+      },
       "links": ["https://frontegg.com/pricing"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "deploy_cli",
       "status": "not_supported",
-      "description": "No dedicated Frontegg CLI is documented; infrastructure-as-code workflows are handled through the official Terraform provider instead.",
+      "description": {
+        "en": "No dedicated Frontegg CLI is documented; infrastructure-as-code workflows are handled through the official Terraform provider instead."
+      },
       "plans": []
     },
     {
       "identifier": "terraform_provider",
       "status": "supported",
-      "description": "Official Terraform provider (frontegg/frontegg) manages environments, workspaces and other Frontegg resources as code, with import support for existing resources.",
+      "description": {
+        "en": "Official Terraform provider (frontegg/frontegg) manages environments, workspaces and other Frontegg resources as code, with import support for existing resources."
+      },
       "links": ["https://registry.terraform.io/providers/frontegg/frontegg/latest/docs"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "custom_database_connections",
       "status": "not_supported",
-      "description": "Frontegg does not offer Auth0-style custom database action scripts; user migration is handled via bulk API/CSV import rather than per-login delegation to a legacy store.",
+      "description": {
+        "en": "Frontegg does not offer Auth0-style custom database action scripts; user migration is handled via bulk API/CSV import rather than per-login delegation to a legacy store."
+      },
       "plans": []
     },
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Native webhook events for authentication and lifecycle changes, plus a custom webhook builder for adapting payloads to third-party integrations.",
+      "description": {
+        "en": "Native webhook events for authentication and lifecycle changes, plus a custom webhook builder for adapting payloads to third-party integrations."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/integrations/webhooks"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Login Box supports full visual customization (colors, logo, layout, enabled methods) via the portal builder or themeOptions in SDKs.",
+      "description": {
+        "en": "Login Box supports full visual customization (colors, logo, layout, enabled methods) via the portal builder or themeOptions in SDKs."
+      },
       "links": ["https://developers.frontegg.com/ciam/guides/customizations/advanced"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -781,7 +971,9 @@
     {
       "identifier": "email_templates",
       "status": "supported",
-      "description": "Customizable email templates for magic links/magic codes and other transactional authentication emails via the Emails tab.",
+      "description": {
+        "en": "Customizable email templates for magic links/magic codes and other transactional authentication emails via the Emails tab."
+      },
       "links": ["https://frontegg.com/blog/magic-links"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -793,33 +985,43 @@
     {
       "identifier": "nocode_flow_builder",
       "status": "partial",
-      "description": "The Entitlements engine offers a visual, no-code dashboard for designing product bundles/feature access, but there is no general no-code builder for authentication flows themselves.",
+      "description": {
+        "en": "The Entitlements engine offers a visual, no-code dashboard for designing product bundles/feature access, but there is no general no-code builder for authentication flows themselves."
+      },
       "links": ["https://frontegg.com/product/entitlements"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "identity_proofing",
       "status": "not_supported",
-      "description": "No document-based identity verification or biometric liveness checking is documented.",
+      "description": {
+        "en": "No document-based identity verification or biometric liveness checking is documented."
+      },
       "plans": []
     },
     {
       "identifier": "decentralized_identity",
       "status": "not_supported",
-      "description": "No support for W3C Verifiable Credentials or DIDs is documented.",
+      "description": {
+        "en": "No support for W3C Verifiable Credentials or DIDs is documented."
+      },
       "plans": []
     },
     {
       "identifier": "billing_integration",
       "status": "partial",
-      "description": "Entitlements ties feature access to subscription Plans and supports free-trial provisioning, but this is subscription-tier gating logic rather than a full payment/billing system integration (e.g., Stripe sync).",
+      "description": {
+        "en": "Entitlements ties feature access to subscription Plans and supports free-trial provisioning, but this is subscription-tier gating logic rather than a full payment/billing system integration (e.g., Stripe sync)."
+      },
       "links": ["https://frontegg.com/product/entitlements"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "Frontegg.ai and AgentLink provide an identity/authorization layer purpose-built for AI agents: a hosted MCP server exposing chosen API tools (Agent Connector), plus Agent IAM enforcing step-up authentication, human-in-the-loop approvals, sensitive-data masking and RBAC for agent access.",
+      "description": {
+        "en": "Frontegg.ai and AgentLink provide an identity/authorization layer purpose-built for AI agents: a hosted MCP server exposing chosen API tools (Agent Connector), plus Agent IAM enforcing step-up authentication, human-in-the-loop approvals, sensitive-data masking and RBAC for agent access."
+      },
       "links": ["https://frontegg.com/product/agentlink", "https://frontegg.com/product/frontegg-ai"],
       "plans": ["Pay as You Go", "Enterprise"]
     },
@@ -827,7 +1029,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "partial",
       "category": "post_quantum_cryptography",
-      "description": "No vendor statement on PQC TLS support found. Frontegg's public API (api.frontegg.com) responds with 'server: CloudFront', indicating Frontegg is fronted by AWS CloudFront. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a documented Frontegg-specific claim.",
+      "description": {
+        "en": "No vendor statement on PQC TLS support found. Frontegg's public API (api.frontegg.com) responds with 'server: CloudFront', indicating Frontegg is fronted by AWS CloudFront. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a documented Frontegg-specific claim."
+      },
       "links": [
         "https://frontegg.com/trust-center/security",
         "https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-cloudfront-TLS-policy-post-quantum-support"
@@ -838,14 +1042,18 @@
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence Frontegg supports ML-DSA, SLH-DSA, or FN-DSA for JWT/SAML/OIDC signing.",
+      "description": {
+        "en": "No public evidence Frontegg supports ML-DSA, SLH-DSA, or FN-DSA for JWT/SAML/OIDC signing."
+      },
       "plans": []
     },
     {
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public PQC roadmap, blog post, or trust-center statement was found for Frontegg. Their trust center covers SOC 2 Type II, ISO 27001, and OWASP Top 10 practices but does not mention quantum readiness.",
+      "description": {
+        "en": "No public PQC roadmap, blog post, or trust-center statement was found for Frontegg. Their trust center covers SOC 2 Type II, ISO 27001, and OWASP Top 10 practices but does not mention quantum readiness."
+      },
       "links": ["https://frontegg.com/trust-center"],
       "plans": []
     },
@@ -853,21 +1061,18 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {
@@ -1007,7 +1212,9 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "Frontegg publishes a standard .well-known/openid-configuration discovery document per environment, found under Authentication → SSO → Identity Provider → OpenID Connect Endpoints.",
+        "description": {
+          "en": "Frontegg publishes a standard .well-known/openid-configuration discovery document per environment, found under Authentication → SSO → Identity Provider → OpenID Connect Endpoints."
+        },
         "links": ["https://developers.frontegg.com/ciam/guides/management/frontegg-idp/via-oidc"],
         "plans": ["Pay as You Go", "Enterprise"]
       },
@@ -1049,7 +1256,9 @@
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
-        "description": "Applications authenticate to Frontegg's token endpoint using a Client ID and API key/secret pair.",
+        "description": {
+          "en": "Applications authenticate to Frontegg's token endpoint using a Client ID and API key/secret pair."
+        },
         "links": ["https://developers.frontegg.com/ciam/guides/management/frontegg-idp/via-oidc"],
         "plans": ["Pay as You Go", "Enterprise"]
       },
@@ -1087,7 +1296,9 @@
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "description": "Frontegg enforces refresh token rotation with a cap of 100 active refresh tokens per API token; exceeding the cap invalidates the oldest token.",
+        "description": {
+          "en": "Frontegg enforces refresh token rotation with a cap of 100 active refresh tokens per API token; exceeding the cap invalidates the oldest token."
+        },
         "links": ["https://frontegg.com/blog/oauth-2-refresh-tokens"],
         "plans": ["Pay as You Go", "Enterprise"]
       },

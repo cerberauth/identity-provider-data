@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Wristband",
-  "abstract": "Multi-tenant authentication and authorization platform from the USA built for B2B SaaS applications. Provides hosted login and authentication workflows with password, magic link, social login, TOTP MFA with recovery codes, enterprise SSO (SAML 2.0, OIDC, Google Workspace, Microsoft Entra ID, Okta), JIT provisioning, RBAC with roles and permission boundaries, and custom token claims. Standard (free) includes 10,000 active users, 5 active tenants, and 20 active machines, with Pro adding custom domains, tenant white-labeling, watermark removal, and webhooks. SOC 2 Type II compliant, with HIPAA BAA available on the Premium plan.",
+  "abstract": {
+    "en": "Multi-tenant authentication and authorization platform from the USA built for B2B SaaS applications. Provides hosted login and authentication workflows with password, magic link, social login, TOTP MFA with recovery codes, enterprise SSO (SAML 2.0, OIDC, Google Workspace, Microsoft Entra ID, Okta), JIT provisioning, RBAC with roles and permission boundaries, and custom token claims. Standard (free) includes 10,000 active users, 5 active tenants, and 20 active machines, with Pro adding custom domains, tenant white-labeling, watermark removal, and webhooks. SOC 2 Type II compliant, with HIPAA BAA available on the Premium plan."
+  },
   "identifier": "wristband",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,11 +12,21 @@
   "icon": {
     "contentUrl": "https://www.wristband.dev/images/wristband_logo.svg"
   },
-  "website": "https://www.wristband.dev",
-  "documentationUrl": "https://docs.wristband.dev",
-  "changelogUrl": "https://docs.wristband.dev/changelog",
-  "statusPageUrl": "https://status.wristband.dev",
-  "communityUrl": "https://docs.wristband.dev/docs/support",
+  "website": {
+    "en": "https://www.wristband.dev"
+  },
+  "documentationUrl": {
+    "en": "https://docs.wristband.dev"
+  },
+  "changelogUrl": {
+    "en": "https://docs.wristband.dev/changelog"
+  },
+  "statusPageUrl": {
+    "en": "https://status.wristband.dev"
+  },
+  "communityUrl": {
+    "en": "https://docs.wristband.dev/docs/support"
+  },
   "github": "https://github.com/wristband-dev",
   "license": "Proprietary",
   "openSource": {
@@ -24,7 +36,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "Apitopia, Inc.",
-    "url": "https://www.wristband.dev"
+    "url": {
+      "en": "https://www.wristband.dev"
+    }
   },
   "headquarters": {
     "country": "US",
@@ -32,10 +46,14 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "10,000 active users, 5 active tenants, and 20 active machines included ($0.02/user, $0.50/tenant, $0.15/machine beyond)",
+    "freeTierLimit": {
+      "en": "10,000 active users, 5 active tenants, and 20 active machines included ($0.02/user, $0.50/tenant, $0.15/machine beyond)"
+    },
     "freeTierMau": 10000,
     "pricingModel": "mau",
-    "pricingUrl": "https://www.wristband.dev/pricing",
+    "pricingUrl": {
+      "en": "https://www.wristband.dev/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
@@ -43,7 +61,9 @@
     "plans": [
       {
         "name": "Standard",
-        "price": "Free ($0/month; 10K active users, 5 active tenants, and 20 active machines included, then $0.02/user, $0.50/tenant, $0.15/machine)",
+        "price": {
+          "en": "Free ($0/month; 10K active users, 5 active tenants, and 20 active machines included, then $0.02/user, $0.50/tenant, $0.15/machine)"
+        },
         "amount": 0,
         "deployment": "saas",
         "usage": {
@@ -58,7 +78,9 @@
       },
       {
         "name": "Pro",
-        "price": "$39/month (10K active users, 50 active tenants, and 20 active machines included, then $0.02/user, $0.50/tenant, $0.15/machine; custom domains, tenant white-labeling, watermark removal, webhooks)",
+        "price": {
+          "en": "$39/month (10K active users, 50 active tenants, and 20 active machines included, then $0.02/user, $0.50/tenant, $0.15/machine; custom domains, tenant white-labeling, watermark removal, webhooks)"
+        },
         "amount": 39,
         "period": "month",
         "deployment": "saas",
@@ -74,7 +96,9 @@
       },
       {
         "name": "Premium",
-        "price": "Custom (volume tenant and user discounts, dedicated Slack channel, support response SLAs, integration and migration assistance, HIPAA BAA)",
+        "price": {
+          "en": "Custom (volume tenant and user discounts, dedicated Slack channel, support response SLAs, integration and migration assistance, HIPAA BAA)"
+        },
         "deployment": "saas"
       }
     ]
@@ -84,8 +108,12 @@
   },
   "sla": {
     "uptimePercent": 99.9,
-    "url": "https://www.wristband.dev/pricing",
-    "scope": "All plans (higher custom SLA available on Premium plan)"
+    "url": {
+      "en": "https://www.wristband.dev/pricing"
+    },
+    "scope": {
+      "en": "All plans (higher custom SLA available on Premium plan)"
+    }
   },
   "supportChannels": ["email", "community", "slack"],
   "lastVerified": "2026-12-09",
@@ -179,14 +207,18 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "supported",
-      "description": "Email/username and password authentication managed by the Wristband Identity Provider.",
+      "description": {
+        "en": "Email/username and password authentication managed by the Wristband Identity Provider."
+      },
       "links": ["https://docs.wristband.dev/docs/passwords"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Social login via Apple, Bitbucket, GitHub, GitLab, Google, and Microsoft.",
+      "description": {
+        "en": "Social login via Apple, Bitbucket, GitHub, GitLab, Google, and Microsoft."
+      },
       "links": ["https://docs.wristband.dev/docs/social-identity-providers"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -208,7 +240,9 @@
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Passwordless one-time magic links sent to the user's email address with configurable expiration lifetime.",
+      "description": {
+        "en": "Passwordless one-time magic links sent to the user's email address with configurable expiration lifetime."
+      },
       "links": ["https://docs.wristband.dev/docs/magic-links"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -220,7 +254,9 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Time-based One-Time Password (TOTP) MFA using authenticator apps, configurable as required or optional.",
+      "description": {
+        "en": "Time-based One-Time Password (TOTP) MFA using authenticator apps, configurable as required or optional."
+      },
       "links": ["https://docs.wristband.dev/docs/multi-factor-authentication"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -252,7 +288,9 @@
     {
       "identifier": "recovery_code_mfa",
       "status": "supported",
-      "description": "Single-use backup recovery codes generated upon TOTP MFA enrollment.",
+      "description": {
+        "en": "Single-use backup recovery codes generated upon TOTP MFA enrollment."
+      },
       "links": ["https://docs.wristband.dev/docs/multi-factor-authentication"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -279,14 +317,18 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "OpenID Connect (OIDC) provider supporting Authorization Code flow, Discovery, JWKS, UserInfo, Token Introspection, and Token Revocation.",
+      "description": {
+        "en": "OpenID Connect (OIDC) provider supporting Authorization Code flow, Discovery, JWKS, UserInfo, Token Introspection, and Token Revocation."
+      },
       "links": ["https://docs.wristband.dev/reference/getopenidproviderconfigurationv1"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "partial",
-      "description": "Supports SAML 2.0 as a Service Provider for federating to enterprise Identity Providers; acting as a SAML 2.0 Identity Provider is not documented.",
+      "description": {
+        "en": "Supports SAML 2.0 as a Service Provider for federating to enterprise Identity Providers; acting as a SAML 2.0 Identity Provider is not documented."
+      },
       "links": ["https://docs.wristband.dev/docs/setting-up-custom-saml-sso"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -298,21 +340,27 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 Client Credentials grant for machine-to-machine authentication (20 active machines included, then $0.15/machine).",
+      "description": {
+        "en": "OAuth 2.0 Client Credentials grant for machine-to-machine authentication (20 active machines included, then $0.15/machine)."
+      },
       "links": ["https://docs.wristband.dev/docs/machine-authentication"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Enterprise SSO via OIDC for Google Workspace, Microsoft Entra ID, and Okta Workforce.",
+      "description": {
+        "en": "Enterprise SSO via OIDC for Google Workspace, Microsoft Entra ID, and Okta Workforce."
+      },
       "links": ["https://docs.wristband.dev/docs/enterprise-identity-providers"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Custom SAML 2.0 enterprise SSO connections configurable per tenant.",
+      "description": {
+        "en": "Custom SAML 2.0 enterprise SSO connections configurable per tenant."
+      },
       "links": ["https://docs.wristband.dev/docs/setting-up-custom-saml-sso"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -324,28 +372,36 @@
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Native Microsoft Entra ID enterprise SSO integration.",
+      "description": {
+        "en": "Native Microsoft Entra ID enterprise SSO integration."
+      },
       "links": ["https://docs.wristband.dev/docs/setting-up-microsoft-entra-enterprise-sso"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "partial",
-      "description": "No bulk import API; Wristband provides an official Python CSV import script and User APIs.",
+      "description": {
+        "en": "No bulk import API; Wristband provides an official Python CSV import script and User APIs."
+      },
       "links": ["https://docs.wristband.dev/docs/frequently-asked-questions"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "password_hash_import",
       "status": "not_supported",
-      "description": "Wristband does not support importing existing password hashes; users without a password can be prompted to reset their password on first login.",
+      "description": {
+        "en": "Wristband does not support importing existing password hashes; users without a password can be prompted to reset their password on first login."
+      },
       "links": ["https://docs.wristband.dev/docs/frequently-asked-questions"],
       "plans": []
     },
     {
       "identifier": "bulk_user_export",
       "status": "partial",
-      "description": "No bulk export API; Wristband provides an official Python CSV export script.",
+      "description": {
+        "en": "No bulk export API; Wristband provides an official Python CSV export script."
+      },
       "links": ["https://docs.wristband.dev/docs/frequently-asked-questions"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -387,7 +443,9 @@
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Just-in-Time (JIT) user provisioning for enterprise IdPs with attribute and role mapping.",
+      "description": {
+        "en": "Just-in-Time (JIT) user provisioning for enterprise IdPs with attribute and role mapping."
+      },
       "links": ["https://docs.wristband.dev/docs/jit-provisioning"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -409,56 +467,72 @@
     {
       "identifier": "user_blocking",
       "status": "supported",
-      "description": "Administrators can deactivate users (setting status to INACTIVE) to prevent authentication.",
+      "description": {
+        "en": "Administrators can deactivate users (setting status to INACTIVE) to prevent authentication."
+      },
       "links": ["https://docs.wristband.dev/docs/users"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Custom JSON user attributes via publicMetadata accessible by end users.",
+      "description": {
+        "en": "Custom JSON user attributes via publicMetadata accessible by end users."
+      },
       "links": ["https://docs.wristband.dev/docs/users"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "Admin-only custom JSON attributes via restrictedMetadata protected by the user:manage-restricted-metadata permission.",
+      "description": {
+        "en": "Admin-only custom JSON attributes via restrictedMetadata protected by the user:manage-restricted-metadata permission."
+      },
       "links": ["https://docs.wristband.dev/docs/users"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "metadata_size_limits",
       "status": "supported",
-      "description": "Documented constraints: 4 KB max JSON size, max nesting depth of 3 levels, and max 15 top-level fields per metadata object.",
+      "description": {
+        "en": "Documented constraints: 4 KB max JSON size, max nesting depth of 3 levels, and max 15 top-level fields per metadata object."
+      },
       "links": ["https://docs.wristband.dev/docs/users"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "user_search",
       "status": "supported",
-      "description": "Query Application Users and Query Tenant Users APIs with query expression filtering.",
+      "description": {
+        "en": "Query Application Users and Query Tenant Users APIs with query expression filtering."
+      },
       "links": ["https://docs.wristband.dev/reference/querytenantusersv1"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Role-Based Access Control with roles, permissions, permission groups, and permission boundaries for users and OAuth2 clients.",
+      "description": {
+        "en": "Role-Based Access Control with roles, permissions, permission groups, and permission boundaries for users and OAuth2 clients."
+      },
       "links": ["https://docs.wristband.dev/docs/rbac"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "First-class multi-tenant architecture (Standard, Global, and Standalone tenant types) with logical isolation and per-tenant configuration overrides.",
+      "description": {
+        "en": "First-class multi-tenant architecture (Standard, Global, and Standalone tenant types) with logical isolation and per-tenant configuration overrides."
+      },
       "links": ["https://docs.wristband.dev/docs/tenants"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
-      "description": "Configurable minimum length (8-64 characters) and character class requirements (lowercase, uppercase, numeric, special) per application or tenant.",
+      "description": {
+        "en": "Configurable minimum length (8-64 characters) and character class requirements (lowercase, uppercase, numeric, special) per application or tenant."
+      },
       "links": ["https://docs.wristband.dev/docs/passwords"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -485,14 +559,18 @@
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "OAuth 2.0 scopes and fine-grained RBAC permissions.",
+      "description": {
+        "en": "OAuth 2.0 scopes and fine-grained RBAC permissions."
+      },
       "links": ["https://docs.wristband.dev/docs/rbac"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "soc2_type2",
       "status": "supported",
-      "description": "SOC 2 Type II compliant; full report available via the Wristband Trust Center under NDA.",
+      "description": {
+        "en": "SOC 2 Type II compliant; full report available via the Wristband Trust Center under NDA."
+      },
       "links": ["https://docs.wristband.dev/docs/security-and-privacy"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -504,7 +582,9 @@
     {
       "identifier": "hipaa_baa",
       "status": "supported",
-      "description": "Signed Business Associate Agreements (BAAs) for HIPAA compliance available on the Premium plan.",
+      "description": {
+        "en": "Signed Business Associate Agreements (BAAs) for HIPAA compliance available on the Premium plan."
+      },
       "links": ["https://www.wristband.dev/pricing"],
       "plans": ["Premium"]
     },
@@ -526,14 +606,18 @@
     {
       "identifier": "gdpr_data_export",
       "status": "partial",
-      "description": "Supports data retrieval requests and CSV user export script.",
+      "description": {
+        "en": "Supports data retrieval requests and CSV user export script."
+      },
       "links": ["https://docs.wristband.dev/docs/security-and-privacy"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
-      "description": "User deletion API and data deletion request support.",
+      "description": {
+        "en": "User deletion API and data deletion request support."
+      },
       "links": ["https://docs.wristband.dev/docs/security-and-privacy"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -545,7 +629,9 @@
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "US region hosting (.us.wristband.dev); additional data residency regions are not documented.",
+      "description": {
+        "en": "US region hosting (.us.wristband.dev); additional data residency regions are not documented."
+      },
       "links": ["https://docs.wristband.dev/docs/domains-and-urls"],
       "values": ["US"],
       "plans": ["Standard", "Pro", "Premium"]
@@ -573,14 +659,18 @@
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "All stored data is encrypted at rest using AES-256 encryption.",
+      "description": {
+        "en": "All stored data is encrypted at rest using AES-256 encryption."
+      },
       "links": ["https://docs.wristband.dev/docs/security-and-privacy"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "All network traffic is encrypted end-to-end using TLS.",
+      "description": {
+        "en": "All network traffic is encrypted end-to-end using TLS."
+      },
       "links": ["https://docs.wristband.dev/docs/security-and-privacy"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -592,7 +682,9 @@
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "Built-in Google reCAPTCHA bot detection on Wristband-hosted login and signup pages.",
+      "description": {
+        "en": "Built-in Google reCAPTCHA bot detection on Wristband-hosted login and signup pages."
+      },
       "links": ["https://docs.wristband.dev/docs/bot-detection"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -609,7 +701,9 @@
     {
       "identifier": "breached_password_detection",
       "status": "supported",
-      "description": "Checks passwords against compromised-password data during creation and login, with optional forced password reset.",
+      "description": {
+        "en": "Checks passwords against compromised-password data during creation and login, with optional forced password reset."
+      },
       "links": ["https://docs.wristband.dev/docs/passwords"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -631,35 +725,45 @@
     {
       "identifier": "per_org_branding",
       "status": "supported",
-      "description": "Tenant-level page branding and email branding overrides with tenant white-labeling.",
+      "description": {
+        "en": "Tenant-level page branding and email branding overrides with tenant white-labeling."
+      },
       "links": ["https://docs.wristband.dev/docs/page-branding", "https://www.wristband.dev/pricing"],
       "plans": ["Pro", "Premium"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "supported",
-      "description": "Tenant-level MFA policy overrides to customize TOTP, recovery codes, and enrollment requirements per tenant.",
+      "description": {
+        "en": "Tenant-level MFA policy overrides to customize TOTP, recovery codes, and enrollment requirements per tenant."
+      },
       "links": ["https://docs.wristband.dev/docs/multi-factor-authentication"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Wristband-hosted login, signup, MFA, invitation, and password reset pages.",
+      "description": {
+        "en": "Wristband-hosted login, signup, MFA, invitation, and password reset pages."
+      },
       "links": ["https://docs.wristband.dev/docs/authentication-workflows"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "embedded_login",
       "status": "not_supported",
-      "description": "Wristband does not support embedded frontend widgets; applications use hosted pages or self-hosted UIs backed by Workflow APIs.",
+      "description": {
+        "en": "Wristband does not support embedded frontend widgets; applications use hosted pages or self-hosted UIs backed by Workflow APIs."
+      },
       "links": ["https://docs.wristband.dev/docs/frequently-asked-questions"],
       "plans": []
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Removes Wristband watermarks and enables tenant white-labeling on Pro and Premium plans.",
+      "description": {
+        "en": "Removes Wristband watermarks and enables tenant white-labeling on Pro and Premium plans."
+      },
       "links": ["https://www.wristband.dev/pricing"],
       "plans": ["Pro", "Premium"]
     },
@@ -671,7 +775,9 @@
     {
       "identifier": "prebuilt_ui_components",
       "status": "not_supported",
-      "description": "Wristband does not currently provide prebuilt embedded frontend UI widgets.",
+      "description": {
+        "en": "Wristband does not currently provide prebuilt embedded frontend UI widgets."
+      },
       "links": ["https://docs.wristband.dev/docs/frequently-asked-questions"],
       "plans": []
     },
@@ -683,14 +789,18 @@
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Official SDKs for ASP.NET Core, Django, Express, FastAPI, Go, NestJS, Next.js, React, Python, and TypeScript.",
+      "description": {
+        "en": "Official SDKs for ASP.NET Core, Django, Express, FastAPI, Go, NestJS, Next.js, React, Python, and TypeScript."
+      },
       "links": ["https://docs.wristband.dev/docs/auth-sdks-github"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "REST APIs for Resource Management and Authentication Workflows.",
+      "description": {
+        "en": "REST APIs for Resource Management and Authentication Workflows."
+      },
       "links": ["https://docs.wristband.dev/reference/introduction-to-our-apis"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -712,7 +822,9 @@
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Custom application domains, custom tenant domains, and custom email sending domains.",
+      "description": {
+        "en": "Custom application domains, custom tenant domains, and custom email sending domains."
+      },
       "links": ["https://docs.wristband.dev/docs/custom-domains", "https://www.wristband.dev/pricing"],
       "plans": ["Pro", "Premium"]
     },
@@ -734,14 +846,18 @@
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Svix-powered webhooks for tenant and user lifecycle events.",
+      "description": {
+        "en": "Svix-powered webhooks for tenant and user lifecycle events."
+      },
       "links": ["https://docs.wristband.dev/docs/webhooks-overview", "https://www.wristband.dev/pricing"],
       "plans": ["Pro", "Premium"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Page Branding Editor for customizing logos, colors, backgrounds, side panels, and embedded iframe content on hosted pages.",
+      "description": {
+        "en": "Page Branding Editor for customizing logos, colors, backgrounds, side panels, and embedded iframe content on hosted pages."
+      },
       "links": ["https://docs.wristband.dev/docs/page-branding"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -753,14 +869,18 @@
     {
       "identifier": "email_templates",
       "status": "partial",
-      "description": "Configurable email branding (logo, colors, sender details) and email policies (action link lifetime and destination URLs); full custom HTML email templates are not documented.",
+      "description": {
+        "en": "Configurable email branding (logo, colors, sender details) and email policies (action link lifetime and destination URLs); full custom HTML email templates are not documented."
+      },
       "links": ["https://docs.wristband.dev/docs/email-branding"],
       "plans": ["Standard", "Pro", "Premium"]
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Embed custom claims in access tokens, ID tokens, and UserInfo responses using path expressions.",
+      "description": {
+        "en": "Embed custom claims in access tokens, ID tokens, and UserInfo responses using path expressions."
+      },
       "links": ["https://docs.wristband.dev/docs/custom-token-claims"],
       "plans": ["Standard", "Pro", "Premium"]
     },
@@ -927,7 +1047,9 @@
       {
         "identifier": "jar_extension",
         "status": "not_supported",
-        "description": "The Authorize endpoint returns request_not_supported or request_uri_not_supported when request or request_uri parameters are provided.",
+        "description": {
+          "en": "The Authorize endpoint returns request_not_supported or request_uri_not_supported when request or request_uri parameters are provided."
+        },
         "links": ["https://docs.wristband.dev/reference/authorizev1"],
         "plans": []
       },
@@ -1010,7 +1132,9 @@
       {
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
-        "description": "Public clients omit the Authorization header and supply client_id in the request body.",
+        "description": {
+          "en": "Public clients omit the Authorization header and supply client_id in the request body."
+        },
         "links": ["https://docs.wristband.dev/reference/tokenv1"],
         "plans": ["Standard", "Pro", "Premium"]
       },
@@ -1050,7 +1174,9 @@
       {
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
-        "description": "The Authorize endpoint returns registration_not_supported if the registration parameter is provided.",
+        "description": {
+          "en": "The Authorize endpoint returns registration_not_supported if the registration parameter is provided."
+        },
         "links": ["https://docs.wristband.dev/reference/authorizev1"],
         "plans": []
       },
@@ -1062,14 +1188,18 @@
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "description": "Configurable per OAuth2 client (disabled by default).",
+        "description": {
+          "en": "Configurable per OAuth2 client (disabled by default)."
+        },
         "links": ["https://docs.wristband.dev/docs/oauth2-clients"],
         "plans": ["Standard", "Pro", "Premium"]
       },
       {
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
-        "description": "30-second refresh token reuse interval when refresh token rotation is enabled.",
+        "description": {
+          "en": "30-second refresh token reuse interval when refresh token rotation is enabled."
+        },
         "links": ["https://docs.wristband.dev/docs/oauth2-clients"],
         "plans": ["Standard", "Pro", "Premium"]
       },

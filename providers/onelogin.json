@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "OneLogin",
-  "abstract": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list.",
+  "abstract": {
+    "en": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list."
+  },
   "identifier": "onelogin",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,8 +12,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/onelogin.svg"
   },
-  "website": "https://www.onelogin.com",
-  "documentationUrl": "https://developers.onelogin.com",
+  "website": {
+    "en": "https://www.onelogin.com"
+  },
+  "documentationUrl": {
+    "en": "https://developers.onelogin.com"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -20,7 +26,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "One Identity",
-    "url": "https://www.oneidentity.com"
+    "url": {
+      "en": "https://www.oneidentity.com"
+    }
   },
   "foundedYear": 2009,
   "acquiredBy": {
@@ -30,13 +38,17 @@
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "per_user",
-    "pricingUrl": "https://www.onelogin.com/pricing",
+    "pricingUrl": {
+      "en": "https://www.onelogin.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Custom",
-        "price": "Quoted per user by sales"
+        "price": {
+          "en": "Quoted per user by sales"
+        }
       }
     ]
   },
@@ -135,7 +147,9 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "OpenID Connect API under /oidc/2.",
+      "description": {
+        "en": "OpenID Connect API under /oidc/2."
+      },
       "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
       "plans": ["Custom"]
     },
@@ -153,7 +167,9 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OIDC client credentials grant for machine-to-machine access.",
+      "description": {
+        "en": "OIDC client credentials grant for machine-to-machine access."
+      },
       "links": ["https://developers.onelogin.com/docs/openid-connect/api/client-credentials-grant/"],
       "plans": ["Custom"]
     },
@@ -689,7 +705,9 @@
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "S256 and plain.",
+        "description": {
+          "en": "S256 and plain."
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },
@@ -723,7 +741,9 @@
       {
         "identifier": "userinfo_endpoint",
         "status": "supported",
-        "description": "Served at /oidc/2/me.",
+        "description": {
+          "en": "Served at /oidc/2/me."
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },
@@ -748,7 +768,9 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "Per-subdomain document at /oidc/2/.well-known/openid-configuration.",
+        "description": {
+          "en": "Per-subdomain document at /oidc/2/.well-known/openid-configuration."
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },

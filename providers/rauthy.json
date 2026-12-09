@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Rauthy",
-  "abstract": "Open-source OpenID Connect and OAuth 2.0 provider written in Rust, small enough to run from a single binary with an embedded Hiqlite database or PostgreSQL. Supports passkey-only accounts, forced MFA, upstream login providers, SCIM v2, the device authorization grant, DPoP, dynamic and ephemeral (CIMD) clients, and RP-initiated and back-channel logout. Self-hosted only under Apache-2.0, maintained mostly by a single developer, with paid support by email and an independent security audit addressed in v0.32.1.",
+  "abstract": {
+    "en": "Open-source OpenID Connect and OAuth 2.0 provider written in Rust, small enough to run from a single binary with an embedded Hiqlite database or PostgreSQL. Supports passkey-only accounts, forced MFA, upstream login providers, SCIM v2, the device authorization grant, DPoP, dynamic and ephemeral (CIMD) clients, and RP-initiated and back-channel logout. Self-hosted only under Apache-2.0, maintained mostly by a single developer, with paid support by email and an independent security audit addressed in v0.32.1."
+  },
   "identifier": "rauthy",
   "status": "active",
   "deploymentModels": ["self_hosted"],
@@ -10,9 +12,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/rauthy.svg"
   },
-  "website": "https://github.com/sebadob/rauthy",
-  "documentationUrl": "https://sebadob.github.io/rauthy/",
-  "changelogUrl": "https://github.com/sebadob/rauthy/releases",
+  "website": {
+    "en": "https://github.com/sebadob/rauthy"
+  },
+  "documentationUrl": {
+    "en": "https://sebadob.github.io/rauthy/"
+  },
+  "changelogUrl": {
+    "en": "https://github.com/sebadob/rauthy/releases"
+  },
   "github": "https://github.com/sebadob/rauthy",
   "license": "Apache-2.0",
   "licenseUrl": "https://github.com/sebadob/rauthy/blob/main/LICENSE",
@@ -23,17 +31,23 @@
   "governance": "community",
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free and open source, no usage limits.",
+    "freeTierLimit": {
+      "en": "Free and open source, no usage limits."
+    },
     "pricingModel": "open-source",
     "hasEnterprisePlan": false,
     "contactSalesRequired": false,
     "plans": [
       {
         "name": "Open source",
-        "price": "Free"
+        "price": {
+          "en": "Free"
+        }
       }
     ],
-    "pricingUrl": "https://github.com/sebadob/rauthy"
+    "pricingUrl": {
+      "en": "https://github.com/sebadob/rauthy"
+    }
   },
   "hosting": {
     "selfHostRequirements": {
@@ -65,14 +79,18 @@
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Upstream authentication providers.",
+      "description": {
+        "en": "Upstream authentication providers."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "FIDO2 and WebAuthn, including passkey-only accounts.",
+      "description": {
+        "en": "FIDO2 and WebAuthn, including passkey-only accounts."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
@@ -114,7 +132,9 @@
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "Optional forced MFA for the Admin UI and per client.",
+      "description": {
+        "en": "Optional forced MFA for the Admin UI and per client."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
@@ -156,7 +176,9 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "Fully working OIDC and OAuth 2 provider.",
+      "description": {
+        "en": "Fully working OIDC and OAuth 2 provider."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
@@ -173,13 +195,14 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "Client credentials grant.",
       "plans": ["Open source"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Upstream authentication providers.",
+      "description": {
+        "en": "Upstream authentication providers."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
@@ -241,7 +264,9 @@
     {
       "identifier": "outbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM v2 for downstream clients.",
+      "description": {
+        "en": "SCIM v2 for downstream clients."
+      },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
     },
@@ -388,7 +413,9 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Self-hosted, with an embedded database or PostgreSQL.",
+      "description": {
+        "en": "Self-hosted, with an embedded database or PostgreSQL."
+      },
       "plans": ["Open source"]
     },
     {
@@ -504,7 +531,9 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "REST API and Admin UI.",
+      "description": {
+        "en": "REST API and Admin UI."
+      },
       "plans": ["Open source"]
     },
     {
@@ -682,7 +711,9 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
-        "description": "Device authorization grant for headless and IoT devices.",
+        "description": {
+          "en": "Device authorization grant for headless and IoT devices."
+        },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]
       },
@@ -704,7 +735,9 @@
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "Plus back-channel logout.",
+        "description": {
+          "en": "Plus back-channel logout."
+        },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]
       },
@@ -826,7 +859,9 @@
       {
         "identifier": "dynamic_client_registration",
         "status": "supported",
-        "description": "Dynamic Client Registration and ephemeral CIMD clients.",
+        "description": {
+          "en": "Dynamic Client Registration and ephemeral CIMD clients."
+        },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]
       },

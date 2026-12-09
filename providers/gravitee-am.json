@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Gravitee Access Management",
-  "abstract": "Open-source identity and access management server from Gravitee, written in Java, with an enterprise edition and a hosted offering. Acts as an OAuth 2.0 and OpenID Connect provider, a SAML 2.0 identity provider and service provider, and exposes UMA 2.0 and SCIM 2.0 services. Authenticates against LDAP and Active Directory, databases, social, OIDC and SAML providers, supports MFA, passwordless login and custom authentication flows built from policies. The community edition is limited to a single organization and environment.",
+  "abstract": {
+    "en": "Open-source identity and access management server from Gravitee, written in Java, with an enterprise edition and a hosted offering. Acts as an OAuth 2.0 and OpenID Connect provider, a SAML 2.0 identity provider and service provider, and exposes UMA 2.0 and SCIM 2.0 services. Authenticates against LDAP and Active Directory, databases, social, OIDC and SAML providers, supports MFA, passwordless login and custom authentication flows built from policies. The community edition is limited to a single organization and environment."
+  },
   "identifier": "gravitee-am",
   "aliases": ["Gravitee AM"],
   "status": "active",
@@ -11,9 +13,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/gravitee.svg"
   },
-  "website": "https://www.gravitee.io/products/access-management",
-  "documentationUrl": "https://documentation.gravitee.io/am",
-  "changelogUrl": "https://github.com/gravitee-io/gravitee-access-management/releases",
+  "website": {
+    "en": "https://www.gravitee.io/products/access-management"
+  },
+  "documentationUrl": {
+    "en": "https://documentation.gravitee.io/am"
+  },
+  "changelogUrl": {
+    "en": "https://github.com/gravitee-io/gravitee-access-management/releases"
+  },
   "github": "https://github.com/gravitee-io/gravitee-access-management",
   "license": "Apache-2.0",
   "licenseUrl": "https://github.com/gravitee-io/gravitee-access-management/blob/master/LICENSE.txt",
@@ -25,24 +33,34 @@
   "nationality": "France",
   "vendor": {
     "name": "Gravitee",
-    "url": "https://www.gravitee.io"
+    "url": {
+      "en": "https://www.gravitee.io"
+    }
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Community edition is free, with a single default organization and environment.",
+    "freeTierLimit": {
+      "en": "Community edition is free, with a single default organization and environment."
+    },
     "pricingModel": "open-source",
-    "pricingUrl": "https://www.gravitee.io/pricing",
+    "pricingUrl": {
+      "en": "https://www.gravitee.io/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Community",
-        "price": "Free",
+        "price": {
+          "en": "Free"
+        },
         "deployment": "self_hosted"
       },
       {
         "name": "Enterprise",
-        "price": "Contact sales",
+        "price": {
+          "en": "Contact sales"
+        },
         "deployment": "saas"
       }
     ]
@@ -76,14 +94,18 @@
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Social identity providers.",
+      "description": {
+        "en": "Social identity providers."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Passwordless login listed in the documentation.",
+      "description": {
+        "en": "Passwordless login listed in the documentation."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
@@ -171,7 +193,6 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 identity provider.",
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
@@ -200,7 +221,9 @@
     {
       "identifier": "active_directory_ldap",
       "status": "supported",
-      "description": "LDAP and Active Directory identity providers.",
+      "description": {
+        "en": "LDAP and Active Directory identity providers."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
@@ -247,7 +270,9 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 service in the Management API.",
+      "description": {
+        "en": "SCIM 2.0 service in the Management API."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
@@ -314,7 +339,9 @@
     {
       "identifier": "organizations_multitenancy",
       "status": "partial",
-      "description": "Organizations and environments, limited to one of each in the community edition.",
+      "description": {
+        "en": "Organizations and environments, limited to one of each in the community edition."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },
@@ -341,7 +368,9 @@
     {
       "identifier": "fine_grained_authorization",
       "status": "partial",
-      "description": "UMA 2.0 resource-based authorization.",
+      "description": {
+        "en": "UMA 2.0 resource-based authorization."
+      },
       "links": ["https://documentation.gravitee.io/am"],
       "plans": ["Community", "Enterprise"]
     },

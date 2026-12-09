@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Auth0",
-  "abstract": "Auth0 is a customer identity and access management (CIAM) platform that provides authentication, authorization, user management, security, and compliance features.",
+  "abstract": {
+    "en": "Auth0 is a customer identity and access management (CIAM) platform that provides authentication, authorization, user management, security, and compliance features."
+  },
   "identifier": "auth0",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,11 +12,21 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/auth0.svg"
   },
-  "website": "https://auth0.com",
-  "documentationUrl": "https://auth0.com/docs",
-  "changelogUrl": "https://auth0.com/changelog",
-  "statusPageUrl": "https://status.auth0.com",
-  "communityUrl": "https://community.auth0.com",
+  "website": {
+    "en": "https://auth0.com"
+  },
+  "documentationUrl": {
+    "en": "https://auth0.com/docs"
+  },
+  "changelogUrl": {
+    "en": "https://auth0.com/changelog"
+  },
+  "statusPageUrl": {
+    "en": "https://status.auth0.com"
+  },
+  "communityUrl": {
+    "en": "https://community.auth0.com"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -23,7 +35,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "Okta",
-    "url": "https://www.okta.com"
+    "url": {
+      "en": "https://www.okta.com"
+    }
   },
   "foundedYear": 2013,
   "headquarters": {
@@ -36,17 +50,23 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "25,000 MAU (B2C and B2B), 1 custom domain, 5 organizations, 1 enterprise connection",
+    "freeTierLimit": {
+      "en": "25,000 MAU (B2C and B2B), 1 custom domain, 5 organizations, 1 enterprise connection"
+    },
     "freeTierMau": 25000,
     "pricingModel": "mau",
-    "pricingUrl": "https://auth0.com/pricing",
+    "pricingUrl": {
+      "en": "https://auth0.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Free",
-        "price": "Free (up to 25,000 MAU)",
+        "price": {
+          "en": "Free (up to 25,000 MAU)"
+        },
         "amount": 0,
         "deployment": "saas",
         "usage": {
@@ -61,7 +81,9 @@
       },
       {
         "name": "B2C Essentials",
-        "price": "From $35/month for 500 MAU ($0.07 per MAU up to 50,000)",
+        "price": {
+          "en": "From $35/month for 500 MAU ($0.07 per MAU up to 50,000)"
+        },
         "deployment": "saas",
         "amount": 0,
         "usage": {
@@ -81,7 +103,9 @@
       },
       {
         "name": "B2C Professional",
-        "price": "From $240/month for 1,000 MAU (about $0.16 per MAU at 10,000, up to 20,000)",
+        "price": {
+          "en": "From $240/month for 1,000 MAU (about $0.16 per MAU at 10,000, up to 20,000)"
+        },
         "amount": 240,
         "period": "month",
         "deployment": "saas",
@@ -111,7 +135,9 @@
       },
       {
         "name": "B2B Essentials",
-        "price": "From $150/month for 500 MAU (about $0.21 per MAU at 10,000, up to 20,000)",
+        "price": {
+          "en": "From $150/month for 500 MAU (about $0.21 per MAU at 10,000, up to 20,000)"
+        },
         "deployment": "saas",
         "amount": 0,
         "usage": {
@@ -148,7 +174,9 @@
       },
       {
         "name": "B2B Professional",
-        "price": "From $800/month for 1,000 MAU (about $0.24 per MAU at 10,000)",
+        "price": {
+          "en": "From $800/month for 1,000 MAU (about $0.24 per MAU at 10,000)"
+        },
         "amount": 800,
         "period": "month",
         "deployment": "saas",
@@ -174,7 +202,9 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom (annual contract, 99.99% SLA, private cloud)",
+        "price": {
+          "en": "Custom (annual contract, 99.99% SLA, private cloud)"
+        },
         "deployment": "saas"
       }
     ],
@@ -185,8 +215,12 @@
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://auth0.com/docs/support/services-level-descriptions",
-    "scope": "Enterprise plans"
+    "url": {
+      "en": "https://auth0.com/docs/support/services-level-descriptions"
+    },
+    "scope": {
+      "en": "Enterprise plans"
+    }
   },
   "supportChannels": ["email", "chat", "community"],
   "lastVerified": "2026-09-21",
@@ -294,7 +328,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Standard database connection authentication with username/email and password. Auth0's primary built-in connection type.",
+      "description": {
+        "en": "Standard database connection authentication with username/email and password. Auth0's primary built-in connection type."
+      },
       "links": ["https://auth0.com/docs/authenticate/database-connections"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -302,7 +338,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "30+ built-in social providers (Google, Facebook, Apple, GitHub, LinkedIn, etc.) plus custom OAuth2/OIDC. Free plan limited to 2 social connections. Dashboard shows only 1 connection per social strategy; additional connections require Management API.",
+      "description": {
+        "en": "30+ built-in social providers (Google, Facebook, Apple, GitHub, LinkedIn, etc.) plus custom OAuth2/OIDC. Free plan limited to 2 social connections. Dashboard shows only 1 connection per social strategy; additional connections require Management API."
+      },
       "links": ["https://auth0.com/docs/authenticate/identity-providers/social-identity-providers"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -310,7 +348,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Passkeys (FIDO2/WebAuthn) supported as a primary factor for database connections. Custom Relying Party ID is in Early Access. Requires Identifier First authentication profile. Account recovery falls back to password reset.",
+      "description": {
+        "en": "Passkeys (FIDO2/WebAuthn) supported as a primary factor for database connections. Custom Relying Party ID is in Early Access. Requires Identifier First authentication profile. Account recovery falls back to password reset."
+      },
       "links": ["https://auth0.com/docs/authenticate/database-connections/passkeys"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -318,7 +358,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email OTP code works with Universal Login. Configurable expiry and code length. Locks out after 3 incorrect attempts.",
+      "description": {
+        "en": "Email OTP code works with Universal Login. Configurable expiry and code length. Locks out after 3 incorrect attempts."
+      },
       "links": ["https://auth0.com/docs/authenticate/passwordless"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -326,7 +368,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "SMS OTP passwordless login. Requires customer-configured Twilio or custom SMS provider for production. Auth0's built-in SMS provider is test-only. Rate limit of 10 messages/hour/user.",
+      "description": {
+        "en": "SMS OTP passwordless login. Requires customer-configured Twilio or custom SMS provider for production. Auth0's built-in SMS provider is test-only. Rate limit of 10 messages/hour/user."
+      },
       "links": ["https://auth0.com/docs/authenticate/passwordless/authentication-methods/sms-otp"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -334,7 +378,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "category": "authentication_methods",
-      "description": "Magic links are NOT supported with Universal Login (Auth0's recommended and actively developed login experience). Classic Login, which was the only way to use magic links, reached End of Life in July 2025. As of July 2025, magic link authentication is effectively unavailable for new or existing production deployments. Same-browser requirement also created mobile friction. Cannot combine with Passkeys/WebAuthn passwordless connections.",
+      "description": {
+        "en": "Magic links are NOT supported with Universal Login (Auth0's recommended and actively developed login experience). Classic Login, which was the only way to use magic links, reached End of Life in July 2025. As of July 2025, magic link authentication is effectively unavailable for new or existing production deployments. Same-browser requirement also created mobile friction. Cannot combine with Passkeys/WebAuthn passwordless connections."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/passwordless/authentication-methods/email-magic-link",
         "https://auth0.com/docs/authenticate/passwordless/passwordless-connection-limitations",
@@ -346,7 +392,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Authenticator app TOTP (Google Authenticator, Authy, etc.). Available on Essentials plan and above. Not included in the Free plan.",
+      "description": {
+        "en": "Authenticator app TOTP (Google Authenticator, Authy, etc.). Available on Essentials plan and above. Not included in the Free plan."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/multi-factor-authentication-factors/configure-otp-notifications-for-mfa"
       ],
@@ -356,7 +404,9 @@
       "identifier": "hotp_mfa",
       "status": "partial",
       "category": "mfa",
-      "description": "HOTP (counter-based OTP) is not natively supported as a standalone MFA factor. Auth0 focuses on TOTP. Custom implementation possible via Actions.",
+      "description": {
+        "en": "HOTP (counter-based OTP) is not natively supported as a standalone MFA factor. Auth0 focuses on TOTP. Custom implementation possible via Actions."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -364,7 +414,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Roaming authenticators (YubiKey, Titan Key) supported via WebAuthn. U2F is the predecessor spec; Auth0 implements the successor WebAuthn standard. Requires Professional plan or above.",
+      "description": {
+        "en": "Roaming authenticators (YubiKey, Titan Key) supported via WebAuthn. U2F is the predecessor spec; Auth0 implements the successor WebAuthn standard. Requires Professional plan or above."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/fido-authentication-with-webauthn/configure-webauthn-security-keys-for-mfa"
       ],
@@ -374,7 +426,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Touch ID, Face ID, Windows Hello as an MFA factor. Requires Professional plan or above (Enterprise MFA tier).",
+      "description": {
+        "en": "Touch ID, Face ID, Windows Hello as an MFA factor. Requires Professional plan or above (Enterprise MFA tier)."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication/fido-authentication-with-webauthn"],
       "plans": ["B2C Professional", "B2B Professional", "Enterprise"]
     },
@@ -382,7 +436,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Email OTP as an MFA factor. Cannot be the sole MFA factor if email is also the primary authentication channel. Requires external SMTP for production.",
+      "description": {
+        "en": "Email OTP as an MFA factor. Cannot be the sole MFA factor if email is also the primary authentication channel. Requires external SMTP for production."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/multi-factor-authentication-factors/configure-email-notifications-for-mfa"
       ],
@@ -392,7 +448,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "SMS OTP as a second factor. Rate limit of 10 messages/hour/user. Requires Twilio or custom provider for production use.",
+      "description": {
+        "en": "SMS OTP as a second factor. Rate limit of 10 messages/hour/user. Requires Twilio or custom provider for production use."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/multi-factor-authentication-factors/configure-sms-voice-notifications-mfa"
       ],
@@ -402,7 +460,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "One-time backup codes generated at MFA enrollment for account recovery. Supported alongside all MFA factors.",
+      "description": {
+        "en": "One-time backup codes generated at MFA enrollment for account recovery. Supported alongside all MFA factors."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication/multi-factor-authentication-factors"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -410,7 +470,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Push notifications via Auth0 Guardian app (iOS/Android) or Guardian SDK for custom branded apps. Requires Professional plan or above (Enterprise MFA tier).",
+      "description": {
+        "en": "Push notifications via Auth0 Guardian app (iOS/Android) or Guardian SDK for custom branded apps. Requires Professional plan or above (Enterprise MFA tier)."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/multi-factor-authentication-factors/configure-push-notifications-for-mfa"
       ],
@@ -420,12 +482,16 @@
       "identifier": "adaptive_mfa",
       "status": "partial",
       "category": "mfa",
-      "description": "ML-based confidence score evaluated at login using new device detection, impossible travel, and IP reputation signals. Requires Enterprise plan with Adaptive MFA add-on. Not supported for SAML IdP-initiated flows or ROPG. All users must have an email address.",
+      "description": {
+        "en": "ML-based confidence score evaluated at login using new device detection, impossible travel, and IP reputation signals. Requires Enterprise plan with Adaptive MFA add-on. Not supported for SAML IdP-initiated flows or ROPG. All users must have an email address."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication/adaptive-mfa"],
       "tier": "enterprise",
       "plans": ["Enterprise"],
       "addOn": {
-        "price": "Advanced Security add-on on Enterprise (custom)",
+        "price": {
+          "en": "Advanced Security add-on on Enterprise (custom)"
+        },
         "name": "Advanced Security"
       }
     },
@@ -433,7 +499,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "partial",
       "category": "mfa",
-      "description": "Cisco Duo integration supported but can only be used as the sole MFA factor — cannot be combined with other Auth0 MFA factors simultaneously. Requires Professional plan or above.",
+      "description": {
+        "en": "Cisco Duo integration supported but can only be used as the sole MFA factor — cannot be combined with other Auth0 MFA factors simultaneously. Requires Professional plan or above."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication/configure-cisco-duo-for-mfa"],
       "plans": ["B2C Professional", "B2B Professional", "Enterprise"]
     },
@@ -441,7 +509,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "category": "mfa",
-      "description": "Supported via Actions post-login triggers using acr_values claims. Not a dashboard toggle — requires developer implementation in JavaScript. Requires Essentials plan or above.",
+      "description": {
+        "en": "Supported via Actions post-login triggers using acr_values claims. Not a dashboard toggle — requires developer implementation in JavaScript. Requires Essentials plan or above."
+      },
       "links": ["https://auth0.com/docs/secure/multi-factor-authentication/step-up-authentication"],
       "plans": ["B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -449,7 +519,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "Core protocol — Auth0 is fundamentally built on OIDC/OAuth 2.0. OIDC Discovery supported. OpenID-certified.",
+      "description": {
+        "en": "Core protocol — Auth0 is fundamentally built on OIDC/OAuth 2.0. OIDC Discovery supported. OpenID-certified."
+      },
       "links": ["https://auth0.com/docs/authenticate/protocols/openid-connect-protocol"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -457,12 +529,16 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "Full SAML 2.0 support as both Identity Provider and Service Provider. Custom attribute mappings via Actions. Max 100 attributes, 1 KB names, 2 KB values, 10 KB total assertions. Cannot enable both SAML and WS-Fed addons on the same client application.",
+      "description": {
+        "en": "Full SAML 2.0 support as both Identity Provider and Service Provider. Custom attribute mappings via Actions. Max 100 attributes, 1 KB names, 2 KB values, 10 KB total assertions. Cannot enable both SAML and WS-Fed addons on the same client application."
+      },
       "links": ["https://auth0.com/docs/authenticate/protocols/saml"],
       "plans": ["Free", "B2B Essentials", "B2B Professional", "Enterprise"],
       "addOn": {
         "name": "Enterprise connections",
-        "price": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)",
+        "price": {
+          "en": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)"
+        },
         "amount": 100,
         "period": "month",
         "unit": "connection",
@@ -477,7 +553,9 @@
       "identifier": "ws_federation_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "Auto-assigned WS-Fed endpoints for every application. Cannot combine with SAML addon on the same client. Not compatible with the Organizations feature.",
+      "description": {
+        "en": "Auto-assigned WS-Fed endpoints for every application. Cannot combine with SAML addon on the same client. Not compatible with the Organizations feature."
+      },
       "links": ["https://auth0.com/docs/authenticate/protocols/ws-fed-protocol"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -489,7 +567,9 @@
       "plans": ["Free", "B2B Essentials", "B2B Professional", "Enterprise"],
       "addOn": {
         "name": "Enterprise connections",
-        "price": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)",
+        "price": {
+          "en": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)"
+        },
         "amount": 100,
         "period": "month",
         "unit": "connection",
@@ -508,7 +588,9 @@
       "plans": ["Free", "B2B Essentials", "B2B Professional", "Enterprise"],
       "addOn": {
         "name": "Enterprise connections",
-        "price": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)",
+        "price": {
+          "en": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)"
+        },
         "amount": 100,
         "period": "month",
         "unit": "connection",
@@ -523,7 +605,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Supported via on-premises AD/LDAP Connector agent. Supports Kerberos SSO for seamless desktop login. Not recommended for customer-side installation in B2B scenarios.",
+      "description": {
+        "en": "Supported via on-premises AD/LDAP Connector agent. Supports Kerberos SSO for seamless desktop login. Not recommended for customer-side installation in B2B scenarios."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers/active-directory-ldap"
       ],
@@ -533,14 +617,18 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Native connection type supporting OIDC and SAML federation with Microsoft Entra ID (formerly Azure AD).",
+      "description": {
+        "en": "Native connection type supporting OIDC and SAML federation with Microsoft Entra ID (formerly Azure AD)."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers/azure-active-directory/v2"
       ],
       "plans": ["Free", "B2B Essentials", "B2B Professional", "Enterprise"],
       "addOn": {
         "name": "Enterprise connections",
-        "price": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)",
+        "price": {
+          "en": "$100/month per extra enterprise connection (3 included on B2B Essentials, 5 on B2B Professional, 1 on Free not extendable)"
+        },
         "amount": 100,
         "period": "month",
         "unit": "connection",
@@ -555,7 +643,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "category": "user_management",
-      "description": "JSON format import via Management API. Max 500 KB file size per job and 2 concurrent jobs (429 error if exceeded). Recommended batch size is ~1,000 users. Import job data auto-deleted after 24 hours.",
+      "description": {
+        "en": "JSON format import via Management API. Max 500 KB file size per job and 2 concurrent jobs (429 error if exceeded). Recommended batch size is ~1,000 users. Import job data auto-deleted after 24 hours."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-imports"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -563,7 +653,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "category": "user_management",
-      "description": "Supported hash formats: bcrypt ($2a$/$2b$/$2y$, NOT $2$ or $2x$), argon2, PBKDF2, scrypt, SHA1/256/512, MD4/MD5, HMAC, LDAP, custom PHC format. bcrypt processes max 72 bytes. The crypt scheme is NOT supported.",
+      "description": {
+        "en": "Supported hash formats: bcrypt ($2a$/$2b$/$2y$, NOT $2$ or $2x$), argon2, PBKDF2, scrypt, SHA1/256/512, MD4/MD5, HMAC, LDAP, custom PHC format. bcrypt processes max 72 bytes. The crypt scheme is NOT supported."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-import-schema"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -571,7 +663,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "category": "user_management",
-      "description": "JSON (NDJSON) and CSV export via Management API. Must convert NDJSON to JSON for re-import compatibility. Field selection supported. Export format sometimes incompatible with import schema (community-reported).",
+      "description": {
+        "en": "JSON (NDJSON) and CSV export via Management API. Must convert NDJSON to JSON for re-import compatibility. Field selection supported. Export format sometimes incompatible with import schema (community-reported)."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-exports"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -579,7 +673,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No native bulk update or delete operations. All user modifications require individual per-user Management API calls subject to rate limits (2–50 RPS depending on plan).",
+      "description": {
+        "en": "No native bulk update or delete operations. All user modifications require individual per-user Management API calls subject to rate limits (2–50 RPS depending on plan)."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-imports"],
       "plans": []
     },
@@ -587,7 +683,9 @@
       "identifier": "upsert_on_import",
       "status": "partial",
       "category": "user_management",
-      "description": "Available but slower than insert-only mode. Does NOT merge metadata on upsert — existing metadata is completely overwritten.",
+      "description": {
+        "en": "Available but slower than insert-only mode. Does NOT merge metadata on upsert — existing metadata is completely overwritten."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-imports"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -595,7 +693,9 @@
       "identifier": "legacy_username_import",
       "status": "partial",
       "category": "user_management",
-      "description": "Usernames are restricted to alphanumeric characters plus @._+- (max 128 characters). Usernames with accents or special symbols require cleaning or mapping. A specific knowledge base article covers the workaround.",
+      "description": {
+        "en": "Usernames are restricted to alphanumeric characters plus @._+- (max 128 characters). Usernames with accents or special symbols require cleaning or mapping. A specific knowledge base article covers the workaround."
+      },
       "links": [
         "https://support.auth0.com/center/s/article/How-to-Import-Legacy-Usernames-with-Non-Allowed-Characters",
         "https://auth0.com/docs/authenticate/database-connections/require-username"
@@ -606,7 +706,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "supported",
       "category": "user_management",
-      "description": "Phone SMS/voice and email OTP MFA enrollments can be included during bulk user import.",
+      "description": {
+        "en": "Phone SMS/voice and email OTP MFA enrollments can be included during bulk user import."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/bulk-user-imports"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -614,7 +716,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "category": "user_management",
-      "description": "SCIM 2.0 inbound provisioning from enterprise IdPs (Azure AD, Okta, etc.) into Auth0. Now available on all plans including Free.",
+      "description": {
+        "en": "SCIM 2.0 inbound provisioning from enterprise IdPs (Azure AD, Okta, etc.) into Auth0. Now available on all plans including Free."
+      },
       "links": ["https://auth0.com/docs/authenticate/protocols/scim"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -622,7 +726,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No native outbound SCIM provisioning from Auth0 to third-party applications. Requires custom implementation via Actions or external tooling.",
+      "description": {
+        "en": "No native outbound SCIM provisioning from Auth0 to third-party applications. Requires custom implementation via Actions or external tooling."
+      },
       "links": [
         "https://community.auth0.com/t/enable-outbound-scim-provisioning-to-sync-users-and-roles-from-auth0-to-a-third-party-application/182503"
       ],
@@ -632,7 +738,9 @@
       "identifier": "scim_groups",
       "status": "partial",
       "category": "user_management",
-      "description": "SCIM Group sync is currently in Limited Early Access — not generally available. Critical for enterprise B2B access control use cases.",
+      "description": {
+        "en": "SCIM Group sync is currently in Limited Early Access — not generally available. Critical for enterprise B2B access control use cases."
+      },
       "links": ["https://auth0.com/docs/authenticate/protocols/scim"],
       "betaStatus": "preview",
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
@@ -641,7 +749,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "category": "user_management",
-      "description": "Automatic user creation in Auth0 on first enterprise SSO login. Configurable via connection settings.",
+      "description": {
+        "en": "Automatic user creation in Auth0 on first enterprise SSO login. Configurable via connection settings."
+      },
       "links": ["https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -649,7 +759,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "category": "user_management",
-      "description": "Users migrated on first login from a custom database connection without forcing password resets. Legacy database must remain accessible online. One-at-a-time migration pace. Cannot easily combine with Organizations feature. No automatic completion notification.",
+      "description": {
+        "en": "Users migrated on first login from a custom database connection without forcing password resets. Legacy database must remain accessible online. One-at-a-time migration pace. Cannot easily combine with Organizations feature. No automatic completion notification."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-migration/configure-automatic-migration-from-your-database"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -657,7 +769,9 @@
       "identifier": "self_service_profile_management",
       "status": "partial",
       "category": "user_management",
-      "description": "No built-in profile management portal. Developers must build a custom UI. The My Account API (/me endpoints) is in Limited Early Access. Management API can be used server-side.",
+      "description": {
+        "en": "No built-in profile management portal. Developers must build a custom UI. The My Account API (/me endpoints) is in Limited Early Access. Management API can be used server-side."
+      },
       "links": [
         "https://auth0.com/docs/api/myaccount/",
         "https://auth0.com/docs/get-started/architecture-scenarios/business-to-consumer/profile-management"
@@ -669,7 +783,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "category": "user_management",
-      "description": "Supported via Management API. Metadata from the secondary account is discarded upon linking — must manually merge before calling the link endpoint. No automatic profile merging. Both accounts must be authenticated first. setPrimaryUser can only be called once per transaction in Actions.",
+      "description": {
+        "en": "Supported via Management API. Metadata from the secondary account is discarded upon linking — must manually merge before calling the link endpoint. No automatic profile merging. Both accounts must be authenticated first. setPrimaryUser can only be called once per transaction in Actions."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-accounts/user-account-linking"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -677,7 +793,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "category": "user_management",
-      "description": "Users can be blocked via Dashboard or API. Blocked users can still trigger password reset emails (no native prevention without custom logic). No auto-inactivity blocking. Brute force protection blocks by IP, not per individual account.",
+      "description": {
+        "en": "Users can be blocked via Dashboard or API. Blocked users can still trigger password reset emails (no native prevention without custom logic). No auto-inactivity blocking. Brute force protection blocks by IP, not per individual account."
+      },
       "links": [
         "https://auth0.com/docs/manage-users/user-accounts/block-and-unblock-users",
         "https://community.auth0.com/t/prevent-password-reset-for-blocked-users/42466"
@@ -688,7 +806,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "User-editable custom attributes. Signup API limit: 10 string fields, max 500 characters each. Field names cannot contain . or $. 16 MB total combined metadata limit. 1 MB searchable limit — profiles exceeding 1 MB have attributes over 256 chars excluded from search index.",
+      "description": {
+        "en": "User-editable custom attributes. Signup API limit: 10 string fields, max 500 characters each. Field names cannot contain . or $. 16 MB total combined metadata limit. 1 MB searchable limit — profiles exceeding 1 MB have attributes over 256 chars excluded from search index."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-accounts/metadata/metadata-fields-data"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -696,7 +816,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "Admin-only custom attributes not editable by end users. Cannot contain reserved properties (blocked, email, identities, password_hash, etc.). Subject to combined 16 MB total metadata limit.",
+      "description": {
+        "en": "Admin-only custom attributes not editable by end users. Cannot contain reserved properties (blocked, email, identities, password_hash, etc.). Subject to combined 16 MB total metadata limit."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-accounts/metadata"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -704,7 +826,9 @@
       "identifier": "metadata_size_limits",
       "status": "partial",
       "category": "user_management",
-      "description": "Combined metadata hard limits: 16 MB total, 1 MB searchable, 32 KB per Actions session. Recommended to keep individual fields under 2 KB for search performance. These overlapping limits are a common source of production surprises.",
+      "description": {
+        "en": "Combined metadata hard limits: 16 MB total, 1 MB searchable, 32 KB per Actions session. Recommended to keep individual fields under 2 KB for search performance. These overlapping limits are a common source of production surprises."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-accounts/metadata/metadata-fields-data"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -712,7 +836,9 @@
       "identifier": "user_search",
       "status": "partial",
       "category": "user_management",
-      "description": "Lucene query syntax. Max 1,000 results returned (10 pages × 100). 2-second query timeout (returns 503 on exceed). No wildcards or ranges on metadata fields. ~72 OR terms maximum before errors. Not suitable for login flows or event-driven polling.",
+      "description": {
+        "en": "Lucene query syntax. Max 1,000 results returned (10 pages × 100). 2-second query timeout (returns 503 on exceed). No wildcards or ranges on metadata fields. ~72 OR terms maximum before errors. Not suitable for login flows or event-driven polling."
+      },
       "links": [
         "https://auth0.com/docs/manage-users/user-search/user-search-query-syntax",
         "https://auth0.com/docs/manage-users/user-search/user-search-best-practices"
@@ -723,7 +849,9 @@
       "identifier": "rbac",
       "status": "supported",
       "category": "user_management",
-      "description": "Supported with hard limits: 1,000 roles per tenant, 50 roles per user, 1,000 permissions per user. No built-in fine-grained ABAC. Large permission sets can cause access tokens to exceed HTTP header size limits. RBAC per organization excluded from B2B Free plan.",
+      "description": {
+        "en": "Supported with hard limits: 1,000 roles per tenant, 50 roles per user, 1,000 permissions per user. No built-in fine-grained ABAC. Large permission sets can cause access tokens to exceed HTTP header size limits. RBAC per organization excluded from B2B Free plan."
+      },
       "links": [
         "https://auth0.com/docs/manage-users/access-control/rbac",
         "https://auth0.com/docs/troubleshoot/customer-support/operational-policies/entity-limit-policy"
@@ -734,7 +862,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "category": "user_management",
-      "description": "100,000 orgs per tenant (expandable to 2M on Enterprise). 10 connections per org, 50 role assignments per org member. Universal Login only — not compatible with ROPG, Device Flow, or WS-Federation. No per-org custom domains.",
+      "description": {
+        "en": "100,000 orgs per tenant (expandable to 2M on Enterprise). 10 connections per org, 50 role assignments per org member. Universal Login only — not compatible with ROPG, Device Flow, or WS-Federation. No per-org custom domains."
+      },
       "links": ["https://auth0.com/docs/manage-users/organizations/organizations-overview"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -742,7 +872,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "category": "user_management",
-      "description": "5 preset OWASP-aligned password strength levels. Cannot enforce 4-of-4 character type requirements (max 3-of-4). Cannot fully customize beyond preset levels without custom code. Existing passwords are not retroactively re-evaluated on policy changes. Effective max length limited by bcrypt's 72-byte processing cap.",
+      "description": {
+        "en": "5 preset OWASP-aligned password strength levels. Cannot enforce 4-of-4 character type requirements (max 3-of-4). Cannot fully customize beyond preset levels without custom code. Existing passwords are not retroactively re-evaluated on policy changes. Effective max length limited by bcrypt's 72-byte processing cap."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/database-connections/password-strength",
         "https://community.auth0.com/t/feature-request-password-policy-require-4-of-4-requirements/68992"
@@ -753,7 +885,9 @@
       "identifier": "username_restrictions",
       "status": "partial",
       "category": "user_management",
-      "description": "Usernames restricted to alphanumeric plus @._+- characters, auto-converted to lowercase, max 128 characters. No accent marks or other special characters. Legacy usernames with disallowed characters require workarounds during import.",
+      "description": {
+        "en": "Usernames restricted to alphanumeric plus @._+- characters, auto-converted to lowercase, max 128 characters. No accent marks or other special characters. Legacy usernames with disallowed characters require workarounds during import."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/database-connections/require-username",
         "https://support.auth0.com/center/s/article/How-to-Import-Legacy-Usernames-with-Non-Allowed-Characters"
@@ -764,7 +898,9 @@
       "identifier": "progressive_profiling",
       "status": "supported",
       "category": "user_management",
-      "description": "Visual no-code Forms builder for collecting data during authentication flows. 500 Forms and 500 Flows per tenant. Supports conditional logic and external API calls.",
+      "description": {
+        "en": "Visual no-code Forms builder for collecting data during authentication flows. 500 Forms and 500 Flows per tenant. Supports conditional logic and external API calls."
+      },
       "links": ["https://auth0.com/docs/manage-users/user-accounts/user-profiles/progressive-profiling"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -772,7 +908,9 @@
       "identifier": "soc2_type2",
       "status": "supported",
       "category": "compliance",
-      "description": "Annually audited, covering all 5 Trust Services Criteria.",
+      "description": {
+        "en": "Annually audited, covering all 5 Trust Services Criteria."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -780,7 +918,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "category": "compliance",
-      "description": "Cloud information security and privacy controls. Annually audited.",
+      "description": {
+        "en": "Cloud information security and privacy controls. Annually audited."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -788,7 +928,9 @@
       "identifier": "hipaa_baa",
       "status": "partial",
       "category": "compliance",
-      "description": "HIPAA BAA is available upon request for Enterprise plans. Auth0 acts as a Business Associate under HIPAA/HITECH. BAA is not available for Azure-hosted deployments. Contact account team via the Support Center to request the agreement.",
+      "description": {
+        "en": "HIPAA BAA is available upon request for Enterprise plans. Auth0 acts as a Business Associate under HIPAA/HITECH. BAA is not available for Azure-hosted deployments. Contact account team via the Support Center to request the agreement."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -797,7 +939,9 @@
       "identifier": "pci_dss",
       "status": "partial",
       "category": "compliance",
-      "description": "PCI DSS compliance available as an add-on for Auth0 Private Cloud deployment. Annual independent audit. Attestation of Compliance (AOC) and SAQ-D available upon request via the Support Center. Enterprise plan only.",
+      "description": {
+        "en": "PCI DSS compliance available as an add-on for Auth0 Private Cloud deployment. Annual independent audit. Attestation of Compliance (AOC) and SAQ-D available upon request via the Support Center. Enterprise plan only."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -806,7 +950,9 @@
       "identifier": "csa_star",
       "status": "supported",
       "category": "compliance",
-      "description": "Cloud Security Alliance STAR Gold certification for cloud security practices.",
+      "description": {
+        "en": "Cloud Security Alliance STAR Gold certification for cloud security practices."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -814,7 +960,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "category": "compliance",
-      "description": "User data export (Article 20) available via Dashboard or Management API in JSON format.",
+      "description": {
+        "en": "User data export (Article 20) available via Dashboard or Management API in JSON format."
+      },
       "links": [
         "https://auth0.com/docs/secure/data-privacy-and-compliance/gdpr/gdpr-right-to-access-correct-and-erase-data"
       ],
@@ -824,7 +972,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "category": "compliance",
-      "description": "User deletion supported via Dashboard or Management API. Customer is responsible for removing user data stored in external systems, logs, or backups.",
+      "description": {
+        "en": "User deletion supported via Dashboard or Management API. Customer is responsible for removing user data stored in external systems, logs, or backups."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance/gdpr"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -832,7 +982,9 @@
       "identifier": "consent_management",
       "status": "partial",
       "category": "compliance",
-      "description": "OAuth consent dialog supported for third-party application scopes. No dedicated consent management module for custom consent purposes (marketing opt-in, ToS acceptance). Custom consent must be stored in user_metadata or an external system. Auth0 Forms can handle Terms of Service acceptance flows.",
+      "description": {
+        "en": "OAuth consent dialog supported for third-party application scopes. No dedicated consent management module for custom consent purposes (marketing opt-in, ToS acceptance). Custom consent must be stored in user_metadata or an external system. Auth0 Forms can handle Terms of Service acceptance flows."
+      },
       "links": [
         "https://auth0.com/docs/get-started/applications/third-party-applications/user-consent-and-third-party-applications"
       ],
@@ -842,7 +994,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "category": "compliance",
-      "description": "Public cloud tenants available in US, EU, Australia, Japan, UK, and Canada. Tenant region is selected at creation and cannot be changed. Each region uses region-specific subdomains (e.g., [au|ca|eu|jp|uk].auth0.com).",
+      "description": {
+        "en": "Public cloud tenants available in US, EU, Australia, Japan, UK, and Canada. Tenant region is selected at creation and cannot be changed. Each region uses region-specific subdomains (e.g., [au|ca|eu|jp|uk].auth0.com)."
+      },
       "links": [
         "https://auth0.com/docs/troubleshoot/customer-support/operational-policies/public-cloud-service-endpoints"
       ],
@@ -853,7 +1007,9 @@
       "identifier": "private_cloud_deployment",
       "status": "partial",
       "category": "compliance",
-      "description": "Single-tenant Private Cloud deployment on AWS (13+ regions) or Azure (60+ regions). Enterprise add-on with separate pricing.",
+      "description": {
+        "en": "Single-tenant Private Cloud deployment on AWS (13+ regions) or Azure (60+ regions). Enterprise add-on with separate pricing."
+      },
       "links": ["https://auth0.com/docs/deploy-monitor/deploy-private-cloud"],
       "values": ["AWS", "Azure"],
       "tier": "enterprise",
@@ -863,7 +1019,9 @@
       "identifier": "audit_log_retention",
       "status": "partial",
       "category": "security",
-      "description": "Log retention is critically short: Free = 1 day, Essentials = 5 days, Professional = 10 days, Enterprise = 30 days. No option to extend retention within Auth0 on lower tiers. Log streaming to external SIEM is required for any compliance use case.",
+      "description": {
+        "en": "Log retention is critically short: Free = 1 day, Essentials = 5 days, Professional = 10 days, Enterprise = 30 days. No option to extend retention within Auth0 on lower tiers. Log streaming to external SIEM is required for any compliance use case."
+      },
       "links": ["https://auth0.com/docs/deploy-monitor/logs/log-data-retention"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -871,7 +1029,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "category": "security",
-      "description": "Stream logs to Splunk, Datadog, Amazon EventBridge, Azure Event Grid, Sumo Logic, and custom webhooks. At-least-once delivery guarantee. PII masking/hashing supported. Not available on the Free plan.",
+      "description": {
+        "en": "Stream logs to Splunk, Datadog, Amazon EventBridge, Azure Event Grid, Sumo Logic, and custom webhooks. At-least-once delivery guarantee. PII masking/hashing supported. Not available on the Free plan."
+      },
       "links": ["https://auth0.com/docs/customize/log-streams"],
       "plans": ["B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -879,7 +1039,9 @@
       "identifier": "security_center",
       "status": "partial",
       "category": "security",
-      "description": "Near real-time threat monitoring dashboard with custom alert configuration. Available on B2B Professional plan and above for B2B; Enterprise only for B2C.",
+      "description": {
+        "en": "Near real-time threat monitoring dashboard with custom alert configuration. Available on B2B Professional plan and above for B2B; Enterprise only for B2C."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection"],
       "plans": ["Enterprise"]
     },
@@ -887,7 +1049,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "category": "security",
-      "description": "AES-256 GCM envelope encryption for all stored data and backups.",
+      "description": {
+        "en": "AES-256 GCM envelope encryption for all stored data and backups."
+      },
       "links": ["https://auth0.com/docs/secure/highly-regulated-identity/customer-managed-keys"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -895,7 +1059,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "category": "security",
-      "description": "TLS 1.2 or higher required for all connections to Auth0 endpoints. Cipher suites include ECDHE/AES-GCM variants. TLS 1.2 weak cipher suites reach end-of-support June 2026. mTLS (mutual TLS) also supported for client authentication.",
+      "description": {
+        "en": "TLS 1.2 or higher required for all connections to Auth0 endpoints. Cipher suites include ECDHE/AES-GCM variants. TLS 1.2 weak cipher suites reach end-of-support June 2026. mTLS (mutual TLS) also supported for client authentication."
+      },
       "links": ["https://auth0.com/docs/customize/custom-domains/self-managed-certificates/tls-ssl"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -903,7 +1069,9 @@
       "identifier": "customer_managed_keys",
       "status": "partial",
       "category": "security",
-      "description": "FIPS 140-2 Level 3 HSM-backed key management. Key rotation via Management API. Requires Enterprise plan with Highly Regulated Identity add-on.",
+      "description": {
+        "en": "FIPS 140-2 Level 3 HSM-backed key management. Key rotation via Management API. Requires Enterprise plan with Highly Regulated Identity add-on."
+      },
       "links": ["https://auth0.com/docs/secure/highly-regulated-identity/customer-managed-keys"],
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -912,7 +1080,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "category": "security",
-      "description": "ML-based detection with Auth Challenge (CAPTCHA-free), reCAPTCHA, hCaptcha, and Friendly Captcha. Enhanced bot detection requires Professional plan or above. IP allowlist supports up to 100 entries.",
+      "description": {
+        "en": "ML-based detection with Auth Challenge (CAPTCHA-free), reCAPTCHA, hCaptcha, and Friendly Captcha. Enhanced bot detection requires Professional plan or above. IP allowlist supports up to 100 entries."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection/bot-detection"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -920,7 +1090,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "category": "security",
-      "description": "Blocks a single IP address after a configurable number of failed login attempts. Enabled by default on all plans. Blocks by IP only — no per-account lockout mechanism.",
+      "description": {
+        "en": "Blocks a single IP address after a configurable number of failed login attempts. Enabled by default on all plans. Blocks by IP only — no per-account lockout mechanism."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection/brute-force-protection"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -928,7 +1100,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "category": "security",
-      "description": "Detects and throttles rapid login or signup attempts from a single IP address. Available on all paid plans.",
+      "description": {
+        "en": "Detects and throttles rapid login or signup attempts from a single IP address. Available on all paid plans."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection/suspicious-ip-throttling"],
       "plans": ["B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -936,7 +1110,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "category": "security",
-      "description": "Checks user credentials against publicly known breach databases. Configurable to block signups, block logins, or notify users. Not available on Free plan. Standard detection uses public breach data only (not real-time dark web monitoring).",
+      "description": {
+        "en": "Checks user credentials against publicly known breach databases. Configurable to block signups, block logins, or notify users. Not available on Free plan. Standard detection uses public breach data only (not real-time dark web monitoring)."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection/breached-password-detection"],
       "plans": ["B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -944,7 +1120,9 @@
       "identifier": "credential_guard",
       "status": "partial",
       "category": "security",
-      "description": "Proactive continuous dark web monitoring for compromised credentials. Enterprise add-on with separate pricing beyond standard breached password detection.",
+      "description": {
+        "en": "Proactive continuous dark web monitoring for compromised credentials. Enterprise add-on with separate pricing beyond standard breached password detection."
+      },
       "links": ["https://auth0.com/docs/secure/attack-protection/breached-password-detection"],
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -953,7 +1131,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "category": "security",
-      "description": "Up to 10 ACL rules supporting IPv4/IPv6, geographic filtering, and JA3/JA4 TLS fingerprints. Currently in Early Access. Requires Enterprise plan with Attack Protection add-on.",
+      "description": {
+        "en": "Up to 10 ACL rules supporting IPv4/IPv6, geographic filtering, and JA3/JA4 TLS fingerprints. Currently in Early Access. Requires Enterprise plan with Attack Protection add-on."
+      },
       "links": ["https://auth0.com/docs/secure/tenant-access-control-list/use-cases"],
       "tier": "enterprise",
       "betaStatus": "preview",
@@ -963,7 +1143,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "category": "developer_integration",
-      "description": "45+ official SDKs across 12+ languages and frameworks: JavaScript, React, Angular, Vue, Next.js, Node.js, Python (Django, FastAPI), Java (Spring Boot), .NET (ASP.NET), Go, PHP (Laravel), Ruby (Rails), Swift (iOS), Kotlin/Android, React Native, Flutter (community). Separate Management API SDKs for server-side use.",
+      "description": {
+        "en": "45+ official SDKs across 12+ languages and frameworks: JavaScript, React, Angular, Vue, Next.js, Node.js, Python (Django, FastAPI), Java (Spring Boot), .NET (ASP.NET), Go, PHP (Laravel), Ruby (Rails), Swift (iOS), Kotlin/Android, React Native, Flutter (community). Separate Management API SDKs for server-side use."
+      },
       "links": ["https://auth0.com/docs/libraries"],
       "values": [
         "JavaScript",
@@ -990,7 +1172,9 @@
       "identifier": "management_api",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Full CRUD REST API for all tenant resources. Rate limits: 2 RPS (Free), 15 RPS (Paid), 50 RPS (Enterprise). 24-hour access token expiry. No TypeScript SDK for Management API.",
+      "description": {
+        "en": "Full CRUD REST API for all tenant resources. Rate limits: 2 RPS (Free), 15 RPS (Paid), 50 RPS (Enterprise). 24-hour access token expiry. No TypeScript SDK for Management API."
+      },
       "links": [
         "https://auth0.com/docs/api/management/v2",
         "https://auth0.com/docs/troubleshoot/customer-support/operational-policies/rate-limit-policy"
@@ -1001,7 +1185,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "partial",
       "category": "developer_integration",
-      "description": "300 req/min on Free, 100 RPS on paid plans. 20 login attempts/min per IP before throttling to 10. Burst multiplier add-ons (2x–4x) available for Enterprise.",
+      "description": {
+        "en": "300 req/min on Free, 100 RPS on paid plans. 20 login attempts/min per IP before throttling to 10. Burst multiplier add-ons (2x–4x) available for Enterprise."
+      },
       "links": ["https://auth0.com/docs/troubleshoot/customer-support/operational-policies/rate-limit-policy"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1009,7 +1195,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Event-driven extensibility with 8+ triggers (Post-Login, Pre/Post-Registration, M2M, Post-Change Password, Send Phone Message, Custom Token Exchange, Custom Email Provider). Node.js only — no TypeScript support. 20-second execution limit per Action. Max 100 KB per Action code. Cache: 20 entries, 4 KB values, 24-hour persistence. Secrets: 128-char keys, 4,096-char values. Full npm registry access. Concurrency: 5 (Free), 25 (Self-Service), 500 (Enterprise).",
+      "description": {
+        "en": "Event-driven extensibility with 8+ triggers (Post-Login, Pre/Post-Registration, M2M, Post-Change Password, Send Phone Message, Custom Token Exchange, Custom Email Provider). Node.js only — no TypeScript support. 20-second execution limit per Action. Max 100 KB per Action code. Cache: 20 entries, 4 KB values, 24-hour persistence. Secrets: 128-char keys, 4,096-char values. Full npm registry access. Concurrency: 5 (Free), 25 (Self-Service), 500 (Enterprise)."
+      },
       "links": [
         "https://auth0.com/docs/customize/actions/flows-and-triggers",
         "https://auth0.com/docs/customize/actions/limitations"
@@ -1020,7 +1208,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "Actions runtime is Node.js only. TypeScript is not supported — code must be written in plain JavaScript. This is increasingly out of step with modern JavaScript ecosystem norms.",
+      "description": {
+        "en": "Actions runtime is Node.js only. TypeScript is not supported — code must be written in plain JavaScript. This is increasingly out of step with modern JavaScript ecosystem norms."
+      },
       "links": ["https://auth0.com/docs/customize/actions/limitations"],
       "plans": []
     },
@@ -1028,7 +1218,9 @@
       "identifier": "rules_deprecated",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "Rules were deprecated in May 2023, became read-only in November 2024, and reach End of Life on November 18, 2026. Some functionality (e.g., SAML custom attribute mapping to app_metadata, upstream IdP token passing) has no equivalent in Actions — a known migration gap.",
+      "description": {
+        "en": "Rules were deprecated in May 2023, became read-only in November 2024, and reach End of Life on November 18, 2026. Some functionality (e.g., SAML custom attribute mapping to app_metadata, upstream IdP token passing) has no equivalent in Actions — a known migration gap."
+      },
       "links": [
         "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations",
         "https://auth0.com/blog/preparing-for-rules-and-hooks-end-of-life/",
@@ -1040,7 +1232,9 @@
       "identifier": "hooks_deprecated",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "Hooks followed the same deprecation timeline as Rules. All Hooks functionality has been migrated to Actions triggers. EOL November 18, 2026.",
+      "description": {
+        "en": "Hooks followed the same deprecation timeline as Rules. All Hooks functionality has been migrated to Actions triggers. EOL November 18, 2026."
+      },
       "links": [
         "https://auth0.com/docs/customize/hooks",
         "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations"
@@ -1051,7 +1245,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Custom domains supported on all plans (Free requires credit card on file). Only 1 custom domain per tenant — per-organization custom domains are not supported. Auth0-managed TLS certificates on paid plans; self-managed certificates require Enterprise. Social provider dev keys do not work with custom domains.",
+      "description": {
+        "en": "Custom domains supported on all plans (Free requires credit card on file). Only 1 custom domain per tenant — per-organization custom domains are not supported. Auth0-managed TLS certificates on paid plans; self-managed certificates require Enterprise. Social provider dev keys do not work with custom domains."
+      },
       "links": [
         "https://auth0.com/docs/customize/custom-domains",
         "https://auth0.com/docs/customize/custom-domains/self-managed-certificates"
@@ -1062,7 +1258,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Official auth0-deploy-cli npm package for full tenant configuration export and import as YAML or JSON. Supports multi-environment workflows and CI/CD pipeline integration. Can be destructive — testing on dev tenants is strongly recommended.",
+      "description": {
+        "en": "Official auth0-deploy-cli npm package for full tenant configuration export and import as YAML or JSON. Supports multi-environment workflows and CI/CD pipeline integration. Can be destructive — testing on dev tenants is strongly recommended."
+      },
       "links": ["https://github.com/auth0/auth0-deploy-cli"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1070,7 +1268,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Official auth0/auth0 Terraform provider with 28+ resource types covering all major tenant entities. Supports Terraform 1.5+. Auto-generation via auth0 tf generate CLI command.",
+      "description": {
+        "en": "Official auth0/auth0 Terraform provider with 28+ resource types covering all major tenant entities. Supports Terraform 1.5+. Auto-generation via auth0 tf generate CLI command."
+      },
       "links": [
         "https://auth0.com/docs/deploy-monitor/auth0-terraform-provider",
         "https://registry.terraform.io/providers/auth0/auth0/latest/docs"
@@ -1081,7 +1281,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Connect Auth0 to any legacy user store via 5 configurable scripts (Login, Create, Verify, Change Password, Get User). 20-second script execution limit, recommended max 100 KB. Built-in templates for MySQL, PostgreSQL, SQL Server, and MongoDB. Auth0 IP ranges must be allowlisted. Requires Professional plan or above.",
+      "description": {
+        "en": "Connect Auth0 to any legacy user store via 5 configurable scripts (Login, Create, Verify, Change Password, Get User). 20-second script execution limit, recommended max 100 KB. Built-in templates for MySQL, PostgreSQL, SQL Server, and MongoDB. Auth0 IP ranges must be allowlisted. Requires Professional plan or above."
+      },
       "links": ["https://auth0.com/docs/best-practices/custom-database-connection-and-action-script-best-practices"],
       "plans": ["B2C Professional", "B2B Professional", "Enterprise"]
     },
@@ -1089,7 +1291,9 @@
       "identifier": "native_webhooks",
       "status": "partial",
       "category": "developer_integration",
-      "description": "No native event webhook system. Webhooks are implemented either via Custom Log Streams (async, post-event) or Actions (sync, in-flow). Log stream webhooks have retry logic but are not traditional push webhooks.",
+      "description": {
+        "en": "No native event webhook system. Webhooks are implemented either via Custom Log Streams (async, post-event) or Actions (sync, in-flow). Log stream webhooks have retry logic but are not traditional push webhooks."
+      },
       "links": ["https://auth0.com/docs/customize/log-streams/custom-log-streams"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1097,7 +1301,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Three tiers of customization: no-code theme editor (all plans), page templates with Liquid syntax (requires custom domain), and Advanced Custom UI Layer (ACUL) full client-rendered SDK (Early Access). Classic Login is deprecated and reached EOL in July 2025. Universal Login always defaults to the sign-in screen — cannot default to sign-up.",
+      "description": {
+        "en": "Three tiers of customization: no-code theme editor (all plans), page templates with Liquid syntax (requires custom domain), and Advanced Custom UI Layer (ACUL) full client-rendered SDK (Early Access). Classic Login is deprecated and reached EOL in July 2025. Universal Login always defaults to the sign-in screen — cannot default to sign-up."
+      },
       "links": ["https://auth0.com/docs/customize/login-pages/universal-login/customize-themes"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1105,7 +1311,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "category": "developer_integration",
-      "description": "External SMTP or custom email provider required for production email sending (verification, password reset, MFA). Auth0's built-in email sending is limited and not suitable for production.",
+      "description": {
+        "en": "External SMTP or custom email provider required for production email sending (verification, password reset, MFA). Auth0's built-in email sending is limited and not suitable for production."
+      },
       "links": ["https://auth0.com/docs/customize/email"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1113,7 +1321,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "category": "developer_integration",
-      "description": "10+ template types with HTML and Liquid syntax. Only 1 template per type — per-application branding requires Liquid conditionals. ~64 KB practical template size limit.",
+      "description": {
+        "en": "10+ template types with HTML and Liquid syntax. Only 1 template per type — per-application branding requires Liquid conditionals. ~64 KB practical template size limit."
+      },
       "links": ["https://auth0.com/docs/customize/email/email-templates"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1121,7 +1331,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Custom claims added to access and ID tokens via Actions using api.accessToken.setCustomClaim(). Both namespaced and non-namespaced claims now supported. Up to 1,000 custom scopes per API resource server.",
+      "description": {
+        "en": "Custom claims added to access and ID tokens via Actions using api.accessToken.setCustomClaim(). Both namespaced and non-namespaced claims now supported. Up to 1,000 custom scopes per API resource server."
+      },
       "links": ["https://auth0.com/docs/troubleshoot/product-lifecycle/past-migrations/custom-claims-migration"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1129,7 +1341,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "category": "authentication_methods",
-      "description": "Auth0 does not support anonymous/guest authentication. Users must always authenticate with a registered credential. Workarounds require custom M2M tokens or external logic.",
+      "description": {
+        "en": "Auth0 does not support anonymous/guest authentication. Users must always authenticate with a registered credential. Workarounds require custom M2M tokens or external logic."
+      },
       "links": ["https://community.auth0.com/t/anonymous-user-flow/73792"],
       "plans": []
     },
@@ -1137,7 +1351,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "OAuth 2.0 Client Credentials grant for M2M. M2M app token requests are counted and billed. Free tier includes 1,000 tokens/month.",
+      "description": {
+        "en": "OAuth 2.0 Client Credentials grant for M2M. M2M app token requests are counted and billed. Free tier includes 1,000 tokens/month."
+      },
       "links": ["https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-credentials-flow"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1145,7 +1361,9 @@
       "identifier": "abac",
       "status": "partial",
       "category": "access_control",
-      "description": "Attribute-based policies can be implemented via Actions rules and token claims, but there is no native ABAC policy engine. Available via OpenFGA on Enterprise.",
+      "description": {
+        "en": "Attribute-based policies can be implemented via Actions rules and token claims, but there is no native ABAC policy engine. Available via OpenFGA on Enterprise."
+      },
       "links": ["https://auth0.com/docs/manage-users/access-control"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1153,7 +1371,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "category": "access_control",
-      "description": "Auth0 FGA is powered by OpenFGA (open-source Zanzibar implementation). Available as an Enterprise add-on.",
+      "description": {
+        "en": "Auth0 FGA is powered by OpenFGA (open-source Zanzibar implementation). Available as an Enterprise add-on."
+      },
       "links": ["https://auth0.com/fine-grained-authorization"],
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -1162,7 +1382,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "category": "access_control",
-      "description": "Define API resource servers with scopes and permissions. Integrate with RBAC and token claims for authorization.",
+      "description": {
+        "en": "Define API resource servers with scopes and permissions. Integrate with RBAC and token claims for authorization."
+      },
       "links": ["https://auth0.com/docs/get-started/apis"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1170,7 +1392,9 @@
       "identifier": "device_fingerprinting",
       "status": "partial",
       "category": "security",
-      "description": "Device tracking is available via the Security Center and Adaptive MFA on Enterprise plans. Adaptive MFA uses new device detection and impossible travel signals. No dedicated device fingerprinting API; third-party integrations (e.g., Fingerprint.com) can add device fingerprints to user profiles via Actions.",
+      "description": {
+        "en": "Device tracking is available via the Security Center and Adaptive MFA on Enterprise plans. Adaptive MFA uses new device detection and impossible travel signals. No dedicated device fingerprinting API; third-party integrations (e.g., Fingerprint.com) can add device fingerprints to user profiles via Actions."
+      },
       "links": [
         "https://auth0.com/docs/secure/multi-factor-authentication/adaptive-mfa",
         "https://auth0.com/docs/secure/attack-protection"
@@ -1182,7 +1406,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "category": "multi_tenancy",
-      "description": "Per-organization logo, primary color, and background color via the Organizations API. Custom domain per org requires a workaround.",
+      "description": {
+        "en": "Per-organization logo, primary color, and background color via the Organizations API. Custom domain per org requires a workaround."
+      },
       "links": ["https://auth0.com/docs/manage-users/organizations/login-flows-for-organizations"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1190,7 +1416,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "category": "multi_tenancy",
-      "description": "MFA policies can be enforced per organization via Actions and organization-level configuration. Enterprise plan required.",
+      "description": {
+        "en": "MFA policies can be enforced per organization via Actions and organization-level configuration. Enterprise plan required."
+      },
       "tier": "enterprise",
       "plans": ["Enterprise"]
     },
@@ -1198,7 +1426,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Auth0's Advanced Custom UI Layer (ACUL) allows embedding the auth flow via a client-rendered React SDK. Classic embedded login was deprecated.",
+      "description": {
+        "en": "Auth0's Advanced Custom UI Layer (ACUL) allows embedding the auth flow via a client-rendered React SDK. Classic embedded login was deprecated."
+      },
       "links": ["https://auth0.com/docs/customize/login-pages/universal-login"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1206,7 +1436,9 @@
       "identifier": "white_label",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Full white-labeling with custom domain, custom branding, and removal of Auth0 branding is possible on paid plans.",
+      "description": {
+        "en": "Full white-labeling with custom domain, custom branding, and removal of Auth0 branding is possible on paid plans."
+      },
       "links": ["https://auth0.com/docs/customize/custom-domains"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1214,7 +1446,9 @@
       "identifier": "localization",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Universal Login supports 40+ languages via text dictionaries. Custom locale overrides supported.",
+      "description": {
+        "en": "Universal Login supports 40+ languages via text dictionaries. Custom locale overrides supported."
+      },
       "links": ["https://auth0.com/docs/customize/login-pages/universal-login/customize-text-elements"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1222,7 +1456,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Auth0 provides the Lock embeddable widget and SDK-driven Universal Login. Auth0 recommends Universal Login over Lock for new implementations. React components also available via the Advanced Custom UI Layer (ACUL) for embedded flows. Lock Passwordless is separately deprecated.",
+      "description": {
+        "en": "Auth0 provides the Lock embeddable widget and SDK-driven Universal Login. Auth0 recommends Universal Login over Lock for new implementations. React components also available via the Advanced Custom UI Layer (ACUL) for embedded flows. Lock Passwordless is separately deprecated."
+      },
       "links": [
         "https://auth0.com/docs/authenticate/login/auth0-universal-login",
         "https://auth0.com/docs/libraries/lock"
@@ -1233,7 +1469,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Universal Login is Auth0's centrally hosted login page. Customizable via themes, templates, or ACUL.",
+      "description": {
+        "en": "Universal Login is Auth0's centrally hosted login page. Customizable via themes, templates, or ACUL."
+      },
       "links": ["https://auth0.com/docs/authenticate/login/auth0-universal-login"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1241,7 +1479,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "category": "analytics",
-      "description": "Dashboard with login success/failure rates, active users, and sign-up trends. Available on Professional plan and above.",
+      "description": {
+        "en": "Dashboard with login success/failure rates, active users, and sign-up trends. Available on Professional plan and above."
+      },
       "links": ["https://auth0.com/docs/deploy-monitor/monitor"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1249,7 +1489,9 @@
       "identifier": "nocode_flow_builder",
       "status": "partial",
       "category": "advanced",
-      "description": "Auth0 Forms (Progressive Profiling) and Actions provide event-driven extensibility, but no visual drag-and-drop flow orchestration engine.",
+      "description": {
+        "en": "Auth0 Forms (Progressive Profiling) and Actions provide event-driven extensibility, but no visual drag-and-drop flow orchestration engine."
+      },
       "links": ["https://auth0.com/docs/customize/forms"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
@@ -1257,21 +1499,27 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "category": "advanced",
-      "description": "Auth0 does not offer native built-in identity document verification or biometric liveness proofing. Identity verification is supported via third-party integrations in the Auth0 Marketplace (such as Persona, Veriff, Trulioo, and IDology).",
+      "description": {
+        "en": "Auth0 does not offer native built-in identity document verification or biometric liveness proofing. Identity verification is supported via third-party integrations in the Auth0 Marketplace (such as Persona, Veriff, Trulioo, and IDology)."
+      },
       "plans": []
     },
     {
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "category": "advanced",
-      "description": "Auth0 does not natively support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or decentralized wallet-based authentication flows.",
+      "description": {
+        "en": "Auth0 does not natively support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or decentralized wallet-based authentication flows."
+      },
       "plans": []
     },
     {
       "identifier": "billing_integration",
       "status": "not_supported",
       "category": "advanced",
-      "description": "Auth0 does not offer native billing or subscription management integration. Organizations requiring billing must integrate third-party solutions (e.g., Stripe, Stigg) alongside Auth0.",
+      "description": {
+        "en": "Auth0 does not offer native billing or subscription management integration. Organizations requiring billing must integrate third-party solutions (e.g., Stripe, Stigg) alongside Auth0."
+      },
       "links": ["https://auth0.com/blog/auth0-stigg-integration/"],
       "plans": []
     },
@@ -1279,7 +1527,9 @@
       "identifier": "fedramp",
       "status": "not_supported",
       "category": "compliance",
-      "description": "Auth0 (the developer CIAM platform) is not FedRAMP authorized. FedRAMP High JAB authorization is held separately by Okta for Government, a dedicated workforce identity product.",
+      "description": {
+        "en": "Auth0 (the developer CIAM platform) is not FedRAMP authorized. FedRAMP High JAB authorization is held separately by Okta for Government, a dedicated workforce identity product."
+      },
       "links": ["https://auth0.com/docs/secure/data-privacy-and-compliance"],
       "plans": []
     },
@@ -1287,7 +1537,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "category": "advanced",
-      "description": "Auth0 Auth for MCP is generally available (May 2026). Enables OAuth 2.1-based authentication and authorization for MCP servers and AI agents. Supports On-Behalf-Of (OBO) token exchange, Client ID Metadata Document (CIMD) registration, resource identifier support per MCP spec, and Token Vault for managing third-party API credentials (Google, Microsoft, Jira). Users authenticate via existing IdPs and delegate scoped permissions to agents.",
+      "description": {
+        "en": "Auth0 Auth for MCP is generally available (May 2026). Enables OAuth 2.1-based authentication and authorization for MCP servers and AI agents. Supports On-Behalf-Of (OBO) token exchange, Client ID Metadata Document (CIMD) registration, resource identifier support per MCP spec, and Token Vault for managing third-party API credentials (Google, Microsoft, Jira). Users authenticate via existing IdPs and delegate scoped permissions to agents."
+      },
       "links": [
         "https://auth0.com/ai/docs/auth-for-mcp",
         "https://auth0.com/blog/auth0-auth-for-mcp-servers-generally-available/"
@@ -1298,7 +1550,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public statement found on post-quantum TLS support for Auth0's authentication endpoints. Auth0's own architecture blog documents its public cloud running on AWS behind AWS ALB/NLB/ELB and internal NGINX proxies, not behind CloudFront or Cloudflare by default. No evidence AWS ALB's opt-in PQ-TLS listener policy (GA November 2025) has been enabled by Auth0.",
+      "description": {
+        "en": "No public statement found on post-quantum TLS support for Auth0's authentication endpoints. Auth0's own architecture blog documents its public cloud running on AWS behind AWS ALB/NLB/ELB and internal NGINX proxies, not behind CloudFront or Cloudflare by default. No evidence AWS ALB's opt-in PQ-TLS listener policy (GA November 2025) has been enabled by Auth0."
+      },
       "links": [
         "https://auth0.com/blog/auth0-architecture-running-in-multiple-cloud-providers-and-regions/",
         "https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls"
@@ -1309,7 +1563,9 @@
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Auth0 signs ID tokens/JWTs with RS256 (or HS256); no ML-DSA/SLH-DSA option is documented. Auth0's community forum has open, unanswered questions asking whether JOSE will ever support PQC signature algorithms, confirming no current support.",
+      "description": {
+        "en": "Auth0 signs ID tokens/JWTs with RS256 (or HS256); no ML-DSA/SLH-DSA option is documented. Auth0's community forum has open, unanswered questions asking whether JOSE will ever support PQC signature algorithms, confirming no current support."
+      },
       "links": [
         "https://community.auth0.com/t/will-jwt-support-pqc-post-quantum-cryptography-replace-rsa-and-ecdsa-as-a-new-standard/192970"
       ],
@@ -1319,7 +1575,9 @@
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "Auth0 published one educational blog post explaining PQC concepts (NIST FIPS 203/204/205, ML-KEM/ML-DSA/SLH-DSA), written by a member of Auth0's IAM-Core-Crypto team, but it contains no Auth0-specific migration timeline, roadmap, or platform commitment - no product roadmap statement found.",
+      "description": {
+        "en": "Auth0 published one educational blog post explaining PQC concepts (NIST FIPS 203/204/205, ML-KEM/ML-DSA/SLH-DSA), written by a member of Auth0's IAM-Core-Crypto team, but it contains no Auth0-specific migration timeline, roadmap, or platform commitment - no product roadmap statement found."
+      },
       "links": ["https://auth0.com/blog/post-quantum-cryptography/"],
       "plans": []
     },
@@ -1327,7 +1585,9 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Auth0 supports classical encryption algorithms (AES-GCM, RSA-OAEP) for tokens and data at rest, but does not support Post-Quantum KEMs (such as ML-KEM / Kyber) or Hybrid HPKE (RFC 9180).",
+      "description": {
+        "en": "Auth0 supports classical encryption algorithms (AES-GCM, RSA-OAEP) for tokens and data at rest, but does not support Post-Quantum KEMs (such as ML-KEM / Kyber) or Hybrid HPKE (RFC 9180)."
+      },
       "links": [
         "https://auth0.com/docs/secure/security-guidance/data-security",
         "https://auth0.com/blog/post-quantum-cryptography/"
@@ -1338,7 +1598,9 @@
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Auth0 custom domains and mTLS configurations use standard classical X.509 RSA and ECDSA certificates. Post-quantum or hybrid certificates are not supported.",
+      "description": {
+        "en": "Auth0 custom domains and mTLS configurations use standard classical X.509 RSA and ECDSA certificates. Post-quantum or hybrid certificates are not supported."
+      },
       "links": [
         "https://auth0.com/docs/customize/custom-domains/self-managed-certificates/tls-ssl",
         "https://auth0.com/blog/post-quantum-cryptography/"
@@ -1349,7 +1611,9 @@
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Auth0 does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS).",
+      "description": {
+        "en": "Auth0 does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS)."
+      },
       "links": ["https://auth0.com/blog/post-quantum-cryptography/", "https://csrc.nist.gov/pubs/sp/800/208/final"],
       "plans": []
     },
@@ -1491,7 +1755,9 @@
       {
         "identifier": "token_revocation_endpoint",
         "status": "partial",
-        "description": "Auth0 support only revocation of refresh tokens",
+        "description": {
+          "en": "Auth0 support only revocation of refresh tokens"
+        },
         "links": ["https://auth0.com/docs/api/authentication#revoke-refresh-token"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
@@ -1515,7 +1781,9 @@
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "partial",
-        "description": "Supports through OpenID Connect Discovery",
+        "description": {
+          "en": "Supports through OpenID Connect Discovery"
+        },
         "links": ["https://auth0.com/docs/get-started/applications/configure-applications-with-oidc-discovery"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },

@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "SSOJet",
-  "abstract": "Enterprise SSO layer for B2B SaaS, built in the USA. Adds SAML and OIDC single sign-on to 100+ identity providers, SCIM directory sync, a self-serve IT admin portal and audit logs without replacing an existing login system such as Auth0, Firebase or Cognito. Also offers its own hosted login with passkeys, magic links, email and SMS codes, social login and MFA, organizations with RBAC, webhooks and M2M authentication. The Free plan has unlimited users and organizations but no SSO or SCIM connections; the Business plan is priced per connection, and Enterprise adds a dedicated private cloud and data residency. SaaS only.",
+  "abstract": {
+    "en": "Enterprise SSO layer for B2B SaaS, built in the USA. Adds SAML and OIDC single sign-on to 100+ identity providers, SCIM directory sync, a self-serve IT admin portal and audit logs without replacing an existing login system such as Auth0, Firebase or Cognito. Also offers its own hosted login with passkeys, magic links, email and SMS codes, social login and MFA, organizations with RBAC, webhooks and M2M authentication. The Free plan has unlimited users and organizations but no SSO or SCIM connections; the Business plan is priced per connection, and Enterprise adds a dedicated private cloud and data residency. SaaS only."
+  },
   "identifier": "ssojet",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,8 +12,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/ssojet.svg"
   },
-  "website": "https://ssojet.com",
-  "documentationUrl": "https://ssojet.com/docs/en/",
+  "website": {
+    "en": "https://ssojet.com"
+  },
+  "documentationUrl": {
+    "en": "https://ssojet.com/docs/en/"
+  },
   "github": "https://github.com/ssojet",
   "repositories": [
     {
@@ -39,7 +45,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "SSOJet",
-    "url": "https://ssojet.com"
+    "url": {
+      "en": "https://ssojet.com"
+    }
   },
   "foundedYear": 2024,
   "headquarters": {
@@ -48,9 +56,13 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free forever: unlimited users, MAUs and organizations, but no SSO or SCIM connections",
+    "freeTierLimit": {
+      "en": "Free forever: unlimited users, MAUs and organizations, but no SSO or SCIM connections"
+    },
     "pricingModel": "subscription",
-    "pricingUrl": "https://ssojet.com/pricing/",
+    "pricingUrl": {
+      "en": "https://ssojet.com/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
@@ -59,7 +71,9 @@
     "plans": [
       {
         "name": "Free",
-        "price": "Free",
+        "price": {
+          "en": "Free"
+        },
         "amount": 0,
         "limits": {
           "connections": 0
@@ -67,18 +81,26 @@
       },
       {
         "name": "Business",
-        "price": "From $79/month billed annually ($99 billed monthly) for 2 connections, about $39.50 per extra connection (10 connections $334/month, 100 connections $2,548/month). SAML, OIDC and SCIM each count as one connection; unlimited MAUs. 50% off for 12 months for qualified startups, non-profits and open-source projects"
+        "price": {
+          "en": "From $79/month billed annually ($99 billed monthly) for 2 connections, about $39.50 per extra connection (10 connections $334/month, 100 connections $2,548/month). SAML, OIDC and SCIM each count as one connection; unlimited MAUs. 50% off for 12 months for qualified startups, non-profits and open-source projects"
+        }
       },
       {
         "name": "Enterprise",
-        "price": "Custom (unlimited SSO and SCIM connections, dedicated private cloud, 11 data regions, 99.99% uptime SLA, 1-hour support SLA)"
+        "price": {
+          "en": "Custom (unlimited SSO and SCIM connections, dedicated private cloud, 11 data regions, 99.99% uptime SLA, 1-hour support SLA)"
+        }
       }
     ]
   },
   "sla": {
     "uptimePercent": 99.99,
-    "url": "https://ssojet.com/pricing/",
-    "scope": "Enterprise plan"
+    "url": {
+      "en": "https://ssojet.com/pricing/"
+    },
+    "scope": {
+      "en": "Enterprise plan"
+    }
   },
   "supportChannels": ["email", "community"],
   "migrationTools": [
@@ -117,35 +139,39 @@
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Google, Microsoft, GitHub, Apple, Slack, Discord, LinkedIn, Facebook, GitLab, Amazon, Hugging Face and X, plus Google One Tap. Included on the Free plan.",
+      "description": {
+        "en": "Google, Microsoft, GitHub, Apple, Slack, Discord, LinkedIn, Facebook, GitLab, Amazon, Hugging Face and X, plus Google One Tap. Included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/authentication/social-authentication"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Phishing-resistant WebAuthn passkey login. Included on the Free plan.",
+      "description": {
+        "en": "Phishing-resistant WebAuthn passkey login. Included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/authentication/passkeys-authentication"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Passwordless login with one-time email codes.",
       "links": ["https://ssojet.com/docs/en/authentication/one-time-email-otp"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
-      "description": "Passwordless login with one-time SMS codes.",
       "links": ["https://ssojet.com/docs/en/authentication/one-time-sms-otp"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "supported",
-      "description": "Passwordless email sign-in with one-time links. Included on the Free plan.",
+      "description": {
+        "en": "Passwordless email sign-in with one-time links. Included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/authentication/magicklink"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -157,7 +183,9 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Authenticator apps are listed as an MFA factor. The page does not use the term TOTP.",
+      "description": {
+        "en": "Authenticator apps are listed as an MFA factor. The page does not use the term TOTP."
+      },
       "links": ["https://ssojet.com/docs/en/authentication/mfa"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -174,7 +202,9 @@
     {
       "identifier": "webauthn_mfa",
       "status": "partial",
-      "description": "Passkeys are listed as an MFA factor \"where applicable\". WebAuthn security keys are not named.",
+      "description": {
+        "en": "Passkeys are listed as an MFA factor \"where applicable\". WebAuthn security keys are not named."
+      },
       "links": ["https://ssojet.com/docs/en/authentication/mfa"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -216,7 +246,9 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "SSOJet hosts the login and signs ID and access tokens as JWTs with RS256. Apps integrate through OIDC guides for Next.js, React, Angular, Vue, Node.js, Express, Go, Python, PHP, iOS and Android.",
+      "description": {
+        "en": "SSOJet hosts the login and signs ID and access tokens as JWTs with RS256. Apps integrate through OIDC guides for Next.js, React, Angular, Vue, Node.js, Express, Go, Python, PHP, iOS and Android."
+      },
       "links": ["https://ssojet.com/docs/en/getting-started", "https://ssojet.com/docs/en/references/jwks"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -233,7 +265,9 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 client credentials flow, enabled per application under grant types. The pricing page lists M2M auth on the Enterprise plan only, while its FAQ mentions it on Business.",
+      "description": {
+        "en": "OAuth 2.0 client credentials flow, enabled per application under grant types. The pricing page lists M2M auth on the Enterprise plan only, while its FAQ mentions it on Business."
+      },
       "links": [
         "https://ssojet.com/docs/en/authentication/machine-to-machine-authentication",
         "https://ssojet.com/pricing/"
@@ -243,12 +277,16 @@
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "Enterprise SSO connections to customer OIDC identity providers. Each SSO or SCIM connection is billed as one connection.",
+      "description": {
+        "en": "Enterprise SSO connections to customer OIDC identity providers. Each SSO or SCIM connection is billed as one connection."
+      },
       "links": ["https://ssojet.com/docs/en/enterprise-sso/oidc-configuration", "https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"],
       "addOn": {
         "name": "SSO and SCIM connections",
-        "price": "About $39.50/month per extra connection (2 included)",
+        "price": {
+          "en": "About $39.50/month per extra connection (2 included)"
+        },
         "amount": 39.5,
         "period": "month",
         "unit": "connection",
@@ -259,12 +297,16 @@
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "SAML 2.0 enterprise SSO with SP-initiated and IdP-initiated flows and signed assertions. Guides for Okta, Entra ID, Google Workspace, OneLogin, CyberArk and Duo. Not available on the Free plan.",
+      "description": {
+        "en": "SAML 2.0 enterprise SSO with SP-initiated and IdP-initiated flows and signed assertions. Guides for Okta, Entra ID, Google Workspace, OneLogin, CyberArk and Duo. Not available on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/enterprise-sso", "https://docs.ssojet.com/en/how-to-guides/sso/overview/"],
       "plans": ["Business", "Enterprise"],
       "addOn": {
         "name": "SSO and SCIM connections",
-        "price": "About $39.50/month per extra connection (2 included)",
+        "price": {
+          "en": "About $39.50/month per extra connection (2 included)"
+        },
         "amount": 39.5,
         "period": "month",
         "unit": "connection",
@@ -280,12 +322,16 @@
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Microsoft Entra ID is a documented SAML SSO and SCIM identity provider integration.",
+      "description": {
+        "en": "Microsoft Entra ID is a documented SAML SSO and SCIM identity provider integration."
+      },
       "links": ["https://ssojet.com/docs/en/enterprise-sso"],
       "plans": ["Business", "Enterprise"],
       "addOn": {
         "name": "SSO and SCIM connections",
-        "price": "About $39.50/month per extra connection (2 included)",
+        "price": {
+          "en": "About $39.50/month per extra connection (2 included)"
+        },
         "amount": 39.5,
         "period": "month",
         "unit": "connection",
@@ -331,12 +377,16 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
-      "description": "SCIM 2.0 server with a base URL and bearer token to hand to the customer IT admin. Handles user create, update and deactivate. Guides for Okta, OneLogin, Entra ID, JumpCloud and CyberArk.",
+      "description": {
+        "en": "SCIM 2.0 server with a base URL and bearer token to hand to the customer IT admin. Handles user create, update and deactivate. Guides for Okta, OneLogin, Entra ID, JumpCloud and CyberArk."
+      },
       "links": ["https://ssojet.com/docs/en/scim", "https://docs.ssojet.com/en/how-to-guides/scim/okta-scim/"],
       "plans": ["Business", "Enterprise"],
       "addOn": {
         "name": "SSO and SCIM connections",
-        "price": "About $39.50/month per extra connection (2 included)",
+        "price": {
+          "en": "About $39.50/month per extra connection (2 included)"
+        },
         "amount": 39.5,
         "period": "month",
         "unit": "connection",
@@ -352,12 +402,16 @@
     {
       "identifier": "scim_groups",
       "status": "supported",
-      "description": "Group create, update and membership change events are handled.",
+      "description": {
+        "en": "Group create, update and membership change events are handled."
+      },
       "links": ["https://ssojet.com/docs/en/scim"],
       "plans": ["Business", "Enterprise"],
       "addOn": {
         "name": "SSO and SCIM connections",
-        "price": "About $39.50/month per extra connection (2 included)",
+        "price": {
+          "en": "About $39.50/month per extra connection (2 included)"
+        },
         "amount": 39.5,
         "period": "month",
         "unit": "connection",
@@ -368,7 +422,9 @@
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Just-in-time provisioning on the Business plan and above.",
+      "description": {
+        "en": "Just-in-time provisioning on the Business plan and above."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"]
     },
@@ -415,14 +471,18 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Per-organization role-based access control, included on the Free plan.",
+      "description": {
+        "en": "Per-organization role-based access control, included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/organizations", "https://ssojet.com/pricing/"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Organizations model multi-tenant identity, member roles and admin access. The Free plan has unlimited organizations.",
+      "description": {
+        "en": "Organizations model multi-tenant identity, member roles and admin access. The Free plan has unlimited organizations."
+      },
       "links": ["https://ssojet.com/docs/en/organizations"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -459,21 +519,27 @@
     {
       "identifier": "soc2_type2",
       "status": "supported",
-      "description": "SSOJet claims SOC 2 Type II. The pricing page lists SOC 2 as included on Enterprise only.",
+      "description": {
+        "en": "SSOJet claims SOC 2 Type II. The pricing page lists SOC 2 as included on Enterprise only."
+      },
       "links": ["https://ssojet.com/docs/en/references/security-compliances", "https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "iso_27001",
       "status": "partial",
-      "description": "The homepage and pricing page list ISO 27001 on Enterprise, but the security page only says \"ISO 27001 alignment\".",
+      "description": {
+        "en": "The homepage and pricing page list ISO 27001 on Enterprise, but the security page only says \"ISO 27001 alignment\"."
+      },
       "links": ["https://ssojet.com/docs/en/references/security-compliances", "https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "hipaa_baa",
       "status": "supported",
-      "description": "HIPAA/BAA is included on Enterprise and sold as an add-on on Business.",
+      "description": {
+        "en": "HIPAA/BAA is included on Enterprise and sold as an add-on on Business."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
@@ -510,21 +576,27 @@
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Data residency in 11 regions on the Enterprise plan.",
+      "description": {
+        "en": "Data residency in 11 regions on the Enterprise plan."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Dedicated private cloud with Dev, Staging and Prod environments on the Enterprise plan.",
+      "description": {
+        "en": "Dedicated private cloud with Dev, Staging and Prod environments on the Enterprise plan."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
     {
       "identifier": "audit_log_retention",
       "status": "partial",
-      "description": "Audit logs track authentication attempts, admin actions and configuration changes, and can be exported on demand. No retention period is published.",
+      "description": {
+        "en": "Audit logs track authentication attempts, admin actions and configuration changes, and can be exported on demand. No retention period is published."
+      },
       "links": ["https://ssojet.com/docs/en/references/security-compliances", "https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"]
     },
@@ -541,14 +613,18 @@
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "Listed under security controls, without algorithm details.",
+      "description": {
+        "en": "Listed under security controls, without algorithm details."
+      },
       "links": ["https://ssojet.com/docs/en/references/security-compliances"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "Listed under security controls, without protocol details.",
+      "description": {
+        "en": "Listed under security controls, without protocol details."
+      },
       "links": ["https://ssojet.com/docs/en/references/security-compliances"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -560,7 +636,9 @@
     {
       "identifier": "bot_detection",
       "status": "supported",
-      "description": "Bot protection is included on the Free plan.",
+      "description": {
+        "en": "Bot protection is included on the Free plan."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -587,14 +665,18 @@
     {
       "identifier": "tenant_acl",
       "status": "supported",
-      "description": "IP and country allowlists on the Business plan and above.",
+      "description": {
+        "en": "IP and country allowlists on the Business plan and above."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"]
     },
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device fingerprinting and fraud detection on the Enterprise plan.",
+      "description": {
+        "en": "Device fingerprinting and fraud detection on the Enterprise plan."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Enterprise"]
     },
@@ -611,7 +693,9 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "Branded hosted login page on a custom domain, included on the Free plan.",
+      "description": {
+        "en": "Branded hosted login page on a custom domain, included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/getting-started", "https://ssojet.com/pricing/"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -623,7 +707,9 @@
     {
       "identifier": "white_label",
       "status": "partial",
-      "description": "Branded login page, team widget and IT admin portal. Whitelabel APIs are Enterprise only.",
+      "description": {
+        "en": "Branded login page, team widget and IT admin portal. Whitelabel APIs are Enterprise only."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -645,14 +731,18 @@
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Guides and SDKs for Next.js, React, Angular, Vue, Node.js, Express, Go, Python, PHP, iOS and Android, plus Ruby and .NET mentioned on the homepage.",
+      "description": {
+        "en": "Guides and SDKs for Next.js, React, Angular, Vue, Node.js, Express, Go, Python, PHP, iOS and Android, plus Ruby and .NET mentioned on the homepage."
+      },
       "links": ["https://ssojet.com/docs/en/getting-started", "https://github.com/ssojet"],
       "plans": ["Free", "Business", "Enterprise"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "REST API with JSON responses and a separate API reference site.",
+      "description": {
+        "en": "REST API with JSON responses and a separate API reference site."
+      },
       "links": ["https://api-docs.ssojet.com/"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -674,7 +764,9 @@
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Custom domain (CNAME) for the hosted login and admin portal.",
+      "description": {
+        "en": "Custom domain (CNAME) for the hosted login and admin portal."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"]
     },
@@ -696,7 +788,9 @@
     {
       "identifier": "native_webhooks",
       "status": "supported",
-      "description": "Webhooks and an events system with event types and consumption guides. Included on the Free plan.",
+      "description": {
+        "en": "Webhooks and an events system with event types and consumption guides. Included on the Free plan."
+      },
       "links": ["https://ssojet.com/docs/en/integrations/webhooks", "https://ssojet.com/docs/en/events"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -713,7 +807,9 @@
     {
       "identifier": "email_templates",
       "status": "supported",
-      "description": "Custom email templates on the Business plan and above.",
+      "description": {
+        "en": "Custom email templates on the Business plan and above."
+      },
       "links": ["https://ssojet.com/pricing/"],
       "plans": ["Business", "Enterprise"]
     },
@@ -745,7 +841,9 @@
     {
       "identifier": "agentic_identity",
       "status": "partial",
-      "description": "Remote MCP server, agent skills and an LLM integration guide help developers and AI agents implement SSOJet. Authorization flows for MCP servers were not verified.",
+      "description": {
+        "en": "Remote MCP server, agent skills and an LLM integration guide help developers and AI agents implement SSOJet. Authorization flows for MCP servers were not verified."
+      },
       "links": ["https://github.com/ssojet/remote-mcp-ssojet", "https://github.com/ssojet/skills"],
       "plans": ["Free", "Business", "Enterprise"]
     },
@@ -809,21 +907,27 @@
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "description": "Documented through OIDC login and callback flows for web, SPA and native apps (AppAuth).",
+        "description": {
+          "en": "Documented through OIDC login and callback flows for web, SPA and native apps (AppAuth)."
+        },
         "links": ["https://ssojet.com/docs/en/getting-started"],
         "plans": ["Free", "Business", "Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "description": "Refresh tokens have a dedicated reference page.",
+        "description": {
+          "en": "Refresh tokens have a dedicated reference page."
+        },
         "links": ["https://ssojet.com/docs/en/references/refresh-tokens"],
         "plans": ["Free", "Business", "Enterprise"]
       },
       {
         "identifier": "client_credentials_grant",
         "status": "supported",
-        "description": "Enabled per application under grant types. Tokens are issued by POST https://api.ssojet.com/api/v1/oauth2/token with expires_in 3600.",
+        "description": {
+          "en": "Enabled per application under grant types. Tokens are issued by POST https://api.ssojet.com/api/v1/oauth2/token with expires_in 3600."
+        },
         "links": ["https://ssojet.com/docs/en/authentication/machine-to-machine-authentication"],
         "plans": ["Free", "Business", "Enterprise"]
       },
@@ -870,7 +974,9 @@
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "PKCE-based browser login is documented for React apps.",
+        "description": {
+          "en": "PKCE-based browser login is documented for React apps."
+        },
         "links": ["https://ssojet.com/docs/en/getting-started"],
         "plans": ["Free", "Business", "Enterprise"]
       },
@@ -897,7 +1003,9 @@
       {
         "identifier": "token_endpoint",
         "status": "supported",
-        "description": "Served at https://api.ssojet.com/api/v1/oauth2/token.",
+        "description": {
+          "en": "Served at https://api.ssojet.com/api/v1/oauth2/token."
+        },
         "links": ["https://ssojet.com/docs/en/authentication/machine-to-machine-authentication"],
         "plans": ["Free", "Business", "Enterprise"]
       },
@@ -924,7 +1032,9 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "Per-project document at https://{project}.auth.ssojet.com/.well-known/openid-configuration, with keys at /.well-known/jwks.json.",
+        "description": {
+          "en": "Per-project document at https://{project}.auth.ssojet.com/.well-known/openid-configuration, with keys at /.well-known/jwks.json."
+        },
         "links": ["https://ssojet.com/docs/en/references/jwks"],
         "plans": ["Free", "Business", "Enterprise"]
       },
@@ -971,7 +1081,9 @@
       {
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "partial",
-        "description": "Client credentials are sent in a JSON request body. HTTP Basic and form-encoded bodies are not documented.",
+        "description": {
+          "en": "Client credentials are sent in a JSON request body. HTTP Basic and form-encoded bodies are not documented."
+        },
         "links": ["https://ssojet.com/docs/en/authentication/machine-to-machine-authentication"],
         "plans": ["Free", "Business", "Enterprise"]
       },

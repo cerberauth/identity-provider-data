@@ -1,7 +1,9 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Duende IdentityServer",
-  "abstract": "Proprietary, self-hosted OpenID Connect/OAuth 2.1 and SAML 2.0 framework for ASP.NET Core, from Duende Software (USA), the commercial successor to IdentityServer4. Primarily a developer-first token service and authorization server rather than an out-of-the-box CIAM product: authentication UI, user store, MFA, and branding are built as part of your own ASP.NET Core application, using either the optional Duende User Management add-on or a custom store. FAPI 2.0 certified conformance. Edition-based subscription licensing (Lite, Standard, Advanced, Custom); free for development/testing and for qualifying open-source/small-company use under Community Edition.",
+  "abstract": {
+    "en": "Proprietary, self-hosted OpenID Connect/OAuth 2.1 and SAML 2.0 framework for ASP.NET Core, from Duende Software (USA), the commercial successor to IdentityServer4. Primarily a developer-first token service and authorization server rather than an out-of-the-box CIAM product: authentication UI, user store, MFA, and branding are built as part of your own ASP.NET Core application, using either the optional Duende User Management add-on or a custom store. FAPI 2.0 certified conformance. Edition-based subscription licensing (Lite, Standard, Advanced, Custom); free for development/testing and for qualifying open-source/small-company use under Community Edition."
+  },
   "identifier": "duende",
   "aliases": ["IdentityServer"],
   "status": "active",
@@ -11,10 +13,18 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/duende.svg"
   },
-  "website": "https://duendesoftware.com",
-  "documentationUrl": "https://docs.duendesoftware.com/identityserver/",
-  "changelogUrl": "https://github.com/DuendeSoftware/products/releases",
-  "communityUrl": "https://github.com/DuendeSoftware/community/discussions",
+  "website": {
+    "en": "https://duendesoftware.com"
+  },
+  "documentationUrl": {
+    "en": "https://docs.duendesoftware.com/identityserver/"
+  },
+  "changelogUrl": {
+    "en": "https://github.com/DuendeSoftware/products/releases"
+  },
+  "communityUrl": {
+    "en": "https://github.com/DuendeSoftware/community/discussions"
+  },
   "github": "https://github.com/DuendeSoftware",
   "repositories": [
     {
@@ -37,7 +47,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "Duende Software",
-    "url": "https://duendesoftware.com"
+    "url": {
+      "en": "https://duendesoftware.com"
+    }
   },
   "foundedYear": 2020,
   "headquarters": {
@@ -45,34 +57,46 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free for development, testing, and personal projects; Community Edition available for qualifying organizations",
+    "freeTierLimit": {
+      "en": "Free for development, testing, and personal projects; Community Edition available for qualifying organizations"
+    },
     "pricingModel": "subscription",
-    "pricingUrl": "https://duendesoftware.com/pricing",
+    "pricingUrl": {
+      "en": "https://duendesoftware.com/pricing"
+    },
     "hasEnterprisePlan": false,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Lite",
-        "price": "$5,750/year (1 deployment, 2 client IDs, 2 BFF front-ends, 10,000 User Management users)",
+        "price": {
+          "en": "$5,750/year (1 deployment, 2 client IDs, 2 BFF front-ends, 10,000 User Management users)"
+        },
         "amount": 5750,
         "period": "year"
       },
       {
         "name": "Standard",
-        "price": "$12,500/year (1 deployment, 10 client IDs, 10 BFF front-ends, 100,000 User Management users)",
+        "price": {
+          "en": "$12,500/year (1 deployment, 10 client IDs, 10 BFF front-ends, 100,000 User Management users)"
+        },
         "amount": 12500,
         "period": "year"
       },
       {
         "name": "Advanced",
-        "price": "$24,900/year (2 deployments, 30 client IDs, 30 BFF front-ends, 500,000 User Management users, SAML/Automatic Key Management/FGSC included)",
+        "price": {
+          "en": "$24,900/year (2 deployments, 30 client IDs, 30 BFF front-ends, 500,000 User Management users, SAML/Automatic Key Management/FGSC included)"
+        },
         "amount": 24900,
         "period": "year"
       },
       {
         "name": "Custom",
-        "price": "Custom (unlimited scale, enhanced support)"
+        "price": {
+          "en": "Custom (unlimited scale, enhanced support)"
+        }
       }
     ]
   },
@@ -94,47 +118,61 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "supported",
-      "description": "Built in via the optional Duende User Management SDK, or via a custom ASP.NET Core Identity/user store.",
+      "description": {
+        "en": "Built in via the optional Duende User Management SDK, or via a custom ASP.NET Core Identity/user store."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "supported",
-      "description": "Any external OIDC/OAuth provider (Google, Microsoft, Facebook, etc.) via standard ASP.NET Core external authentication handlers.",
+      "description": {
+        "en": "Any external OIDC/OAuth provider (Google, Microsoft, Facebook, etc.) via standard ASP.NET Core external authentication handlers."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/login/external/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "WebAuthn/passkeys are part of the Duende User Management passwordless-first authentication layer.",
+      "description": {
+        "en": "WebAuthn/passkeys are part of the Duende User Management passwordless-first authentication layer."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "supported",
-      "description": "Email OTP is included in Duende User Management's passwordless layer.",
+      "description": {
+        "en": "Email OTP is included in Duende User Management's passwordless layer."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "partial",
-      "description": "No native SMS carrier/OTP integration is documented; requires plugging in a custom notification service.",
+      "description": {
+        "en": "No native SMS carrier/OTP integration is documented; requires plugging in a custom notification service."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "magic_link_authentication",
       "status": "partial",
-      "description": "Achievable by customizing the email OTP delivery in Duende User Management, but there is no dedicated magic-link authenticator.",
+      "description": {
+        "en": "Achievable by customizing the email OTP delivery in Duende User Management, but there is no dedicated magic-link authenticator."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "anonymous_authentication",
       "status": "not_supported",
-      "description": "IdentityServer issues tokens for authenticated subjects; anonymous/guest sessions are not a built-in concept.",
+      "description": {
+        "en": "IdentityServer issues tokens for authenticated subjects; anonymous/guest sessions are not a built-in concept."
+      },
       "plans": []
     },
     {
@@ -146,13 +184,17 @@
     {
       "identifier": "hotp_mfa",
       "status": "unknown",
-      "description": "Not documented separately from TOTP.",
+      "description": {
+        "en": "Not documented separately from TOTP."
+      },
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "Covered by the WebAuthn/passkey support in Duende User Management.",
+      "description": {
+        "en": "Covered by the WebAuthn/passkey support in Duende User Management."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
@@ -164,45 +206,59 @@
     {
       "identifier": "email_code_mfa",
       "status": "supported",
-      "description": "Email OTP can be used as a second factor in a custom authentication flow.",
+      "description": {
+        "en": "Email OTP can be used as a second factor in a custom authentication flow."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "phone_code_mfa",
       "status": "partial",
-      "description": "No native SMS provider; requires a custom notification service.",
+      "description": {
+        "en": "No native SMS provider; requires a custom notification service."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "recovery_code_mfa",
       "status": "supported",
-      "description": "Recovery codes are included in the Duende User Management passwordless layer.",
+      "description": {
+        "en": "Recovery codes are included in the Duende User Management passwordless layer."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "push_notification_mfa",
       "status": "not_supported",
-      "description": "No native push MFA; typically added via a third-party integration such as Authsignal or Duo.",
+      "description": {
+        "en": "No native push MFA; typically added via a third-party integration such as Authsignal or Duo."
+      },
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "partial",
-      "description": "No built-in risk engine, but the authorization interaction pipeline is extensible enough to build custom risk-based MFA logic.",
+      "description": {
+        "en": "No built-in risk engine, but the authorization interaction pipeline is extensible enough to build custom risk-based MFA logic."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/reference/endpoints/authorize/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
-      "description": "No first-party Duo integration; achieved via third-party plugins such as Authsignal.",
+      "description": {
+        "en": "No first-party Duo integration; achieved via third-party plugins such as Authsignal."
+      },
       "plans": []
     },
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "ACR values and custom interaction logic support step-up authentication, a well-established IdentityServer pattern.",
+      "description": {
+        "en": "ACR values and custom interaction logic support step-up authentication, a well-established IdentityServer pattern."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/reference/endpoints/authorize/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -215,7 +271,9 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "SAML 2.0 Identity Provider and Service Provider roles, available as an add-on/higher edition.",
+      "description": {
+        "en": "SAML 2.0 Identity Provider and Service Provider roles, available as an add-on/higher edition."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -227,59 +285,77 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "Client credentials grant is a core, primary use case.",
+      "description": {
+        "en": "Client credentials grant is a core, primary use case."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/fundamentals/clients/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "External OIDC authentication handler for federating with any OpenID Connect provider.",
+      "description": {
+        "en": "External OIDC authentication handler for federating with any OpenID Connect provider."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/login/external/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "SAML 2.0 Service Provider role for federating with SAML identity providers (add-on).",
+      "description": {
+        "en": "SAML 2.0 Service Provider role for federating with SAML identity providers (add-on)."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "partial",
-      "description": "No native LDAP connector; integrates via a custom user store implementation or Windows Authentication.",
+      "description": {
+        "en": "No native LDAP connector; integrates via a custom user store implementation or Windows Authentication."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Azure AD/Entra ID federation via the external OIDC authentication handler.",
+      "description": {
+        "en": "Azure AD/Entra ID federation via the external OIDC authentication handler."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/login/external/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "partial",
-      "description": "No dedicated bulk-import tool; achievable by writing directly to the configured user store or via IMembershipAdmin scripting.",
+      "description": {
+        "en": "No dedicated bulk-import tool; achievable by writing directly to the configured user store or via IMembershipAdmin scripting."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "password_hash_import",
       "status": "partial",
-      "description": "Feasible when migrating to a custom user store that can accept pre-hashed passwords, but not a documented built-in feature.",
+      "description": {
+        "en": "Feasible when migrating to a custom user store that can accept pre-hashed passwords, but not a documented built-in feature."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "bulk_user_export",
       "status": "partial",
-      "description": "Achievable via direct data-store queries; no dedicated export API.",
+      "description": {
+        "en": "Achievable via direct data-store queries; no dedicated export API."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "bulk_user_update_delete",
       "status": "supported",
-      "description": "Programmatic membership management via the IMembershipAdmin interface.",
+      "description": {
+        "en": "Programmatic membership management via the IMembershipAdmin interface."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -291,7 +367,9 @@
     {
       "identifier": "legacy_username_import",
       "status": "partial",
-      "description": "Depends entirely on the custom user store used to wrap a legacy system.",
+      "description": {
+        "en": "Depends entirely on the custom user store used to wrap a legacy system."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
@@ -302,7 +380,9 @@
     {
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
-      "description": "No built-in SCIM server; third-party products (e.g. LoginRadius) can bridge SCIM provisioning.",
+      "description": {
+        "en": "No built-in SCIM server; third-party products (e.g. LoginRadius) can bridge SCIM provisioning."
+      },
       "plans": []
     },
     {
@@ -318,82 +398,106 @@
     {
       "identifier": "jit_provisioning",
       "status": "supported",
-      "description": "Just-in-time provisioning on first external login is a standard pattern with the external authentication handler pipeline.",
+      "description": {
+        "en": "Just-in-time provisioning on first external login is a standard pattern with the external authentication handler pipeline."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/login/external/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "lazy_migration",
       "status": "partial",
-      "description": "Achievable via a custom user store/validator that proxies credential checks to a legacy system on first login.",
+      "description": {
+        "en": "Achievable via a custom user store/validator that proxies credential checks to a legacy system on first login."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
-      "description": "Duende User Management provides profile, credential, and MFA device self-service via its SDK.",
+      "description": {
+        "en": "Duende User Management provides profile, credential, and MFA device self-service via its SDK."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "account_linking",
       "status": "supported",
-      "description": "Linking external logins to a local account is a standard ASP.NET Core Identity/IdentityServer pattern.",
+      "description": {
+        "en": "Linking external logins to a local account is a standard ASP.NET Core Identity/IdentityServer pattern."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/login/external/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "user_blocking",
       "status": "supported",
-      "description": "Accounts can be locked/disabled via IMembershipAdmin.",
+      "description": {
+        "en": "Accounts can be locked/disabled via IMembershipAdmin."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Extensible user profile and custom claims via the profile service and Duende User Management.",
+      "description": {
+        "en": "Extensible user profile and custom claims via the profile service and Duende User Management."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "Client model supports a free-form Properties dictionary for custom client metadata.",
+      "description": {
+        "en": "Client model supports a free-form Properties dictionary for custom client metadata."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/fundamentals/clients/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "metadata_size_limits",
       "status": "unknown",
-      "description": "Depends on the configured data store (e.g. EF Core column sizes); no universal documented limit.",
+      "description": {
+        "en": "Depends on the configured data store (e.g. EF Core column sizes); no universal documented limit."
+      },
       "plans": []
     },
     {
       "identifier": "user_search",
       "status": "supported",
-      "description": "Query API via IMembershipAdmin.",
+      "description": {
+        "en": "Query API via IMembershipAdmin."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Roles and groups from Duende User Management, mapped into scopes and claims.",
+      "description": {
+        "en": "Roles and groups from Duende User Management, mapped into scopes and claims."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "partial",
-      "description": "Multi-issuer support lets one deployment serve multiple tenant issuer URLs (edition-restricted), but there is no built-in organization-management UI.",
+      "description": {
+        "en": "Multi-issuer support lets one deployment serve multiple tenant issuer URLs (edition-restricted), but there is no built-in organization-management UI."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
-      "description": "Configurable password policy in Duende User Management.",
+      "description": {
+        "en": "Configurable password policy in Duende User Management."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -405,45 +509,59 @@
     {
       "identifier": "progressive_profiling",
       "status": "partial",
-      "description": "Achievable by customizing the login/consent UI to conditionally collect additional attributes; no dedicated built-in feature.",
+      "description": {
+        "en": "Achievable by customizing the login/consent UI to conditionally collect additional attributes; no dedicated built-in feature."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "abac",
       "status": "partial",
-      "description": "Attribute-based rules can be implemented via custom claims and ASP.NET Core authorization policies, but there is no built-in ABAC engine.",
+      "description": {
+        "en": "Attribute-based rules can be implemented via custom claims and ASP.NET Core authorization policies, but there is no built-in ABAC engine."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "fine_grained_authorization",
       "status": "partial",
-      "description": "Scopes and custom claims provide coarse-to-medium granularity; fine-grained/relationship-based authorization requires integrating an external engine (e.g. OpenFGA).",
+      "description": {
+        "en": "Scopes and custom claims provide coarse-to-medium granularity; fine-grained/relationship-based authorization requires integrating an external engine (e.g. OpenFGA)."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "Core use case: scoped access-token issuance for API protection.",
+      "description": {
+        "en": "Core use case: scoped access-token issuance for API protection."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/fundamentals/clients/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "soc2_type2",
       "status": "not_supported",
-      "description": "Duende IdentityServer is self-hosted software, not a Duende-operated service, so traditional vendor SOC 2 attestation does not apply; the customer's own deployment is what gets certified.",
+      "description": {
+        "en": "Duende IdentityServer is self-hosted software, not a Duende-operated service, so traditional vendor SOC 2 attestation does not apply; the customer's own deployment is what gets certified."
+      },
       "links": ["https://duendesoftware.com/products/frequently-asked-questions"],
       "plans": []
     },
     {
       "identifier": "iso_27001",
       "status": "not_supported",
-      "description": "Same self-hosted reasoning as SOC 2: certification applies to the customer's deployment, not a Duende-run service.",
+      "description": {
+        "en": "Same self-hosted reasoning as SOC 2: certification applies to the customer's deployment, not a Duende-run service."
+      },
       "plans": []
     },
     {
       "identifier": "hipaa_baa",
       "status": "not_supported",
-      "description": "No BAA is offered since Duende does not host or process customer data.",
+      "description": {
+        "en": "No BAA is offered since Duende does not host or process customer data."
+      },
       "plans": []
     },
     {
@@ -464,48 +582,62 @@
     {
       "identifier": "gdpr_data_export",
       "status": "supported",
-      "description": "Because deployment and data storage are entirely customer-controlled, export tooling is built by the operator against their own store.",
+      "description": {
+        "en": "Because deployment and data storage are entirely customer-controlled, export tooling is built by the operator against their own store."
+      },
       "links": ["https://duendesoftware.com/use-case-compliance-security-ready-identity"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
-      "description": "User deletion available via IMembershipAdmin; full control over storage supports erasure workflows.",
+      "description": {
+        "en": "User deletion available via IMembershipAdmin; full control over storage supports erasure workflows."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "consent_management",
       "status": "supported",
-      "description": "Built-in OAuth/OIDC consent screen for scope-based authorization, audited by the server.",
+      "description": {
+        "en": "Built-in OAuth/OIDC consent screen for scope-based authorization, audited by the server."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/reference/endpoints/authorize/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Self-hosted; deployable in any region the operator chooses.",
+      "description": {
+        "en": "Self-hosted; deployable in any region the operator chooses."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Runs as a standard ASP.NET Core application: on-premises, Docker, Kubernetes, or any cloud (AWS, Azure, GCP).",
+      "description": {
+        "en": "Runs as a standard ASP.NET Core application: on-premises, Docker, Kubernetes, or any cloud (AWS, Azure, GCP)."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/deployment/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "audit_log_retention",
       "status": "supported",
-      "description": "Structured eventing system (IEventSink) supports building audit trails for regulated industries; retention is operator-configured.",
+      "description": {
+        "en": "Structured eventing system (IEventSink) supports building audit trails for regulated industries; retention is operator-configured."
+      },
       "links": ["https://duendesoftware.com/blog/20260317-developing-audit-logs-with-duende-identityserver-events"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "Custom IEventSink implementations can stream events to external log/SIEM systems.",
+      "description": {
+        "en": "Custom IEventSink implementations can stream events to external log/SIEM systems."
+      },
       "links": ["https://duendesoftware.com/blog/20260317-developing-audit-logs-with-duende-identityserver-events"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -517,19 +649,25 @@
     {
       "identifier": "encryption_at_rest",
       "status": "partial",
-      "description": "Depends on the operator's chosen data store (database-level TDE, disk encryption); not a built-in IdentityServer feature.",
+      "description": {
+        "en": "Depends on the operator's chosen data store (database-level TDE, disk encryption); not a built-in IdentityServer feature."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "TLS is the standard, recommended deployment configuration.",
+      "description": {
+        "en": "TLS is the standard, recommended deployment configuration."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "customer_managed_keys",
       "status": "supported",
-      "description": "Self-hosted signing key management, optionally via the Automatic Key Management add-on or a custom key management service (e.g. Azure Key Vault, HSM).",
+      "description": {
+        "en": "Self-hosted signing key management, optionally via the Automatic Key Management add-on or a custom key management service (e.g. Azure Key Vault, HSM)."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -541,13 +679,17 @@
     {
       "identifier": "brute_force_protection",
       "status": "partial",
-      "description": "Not built in by default; typically added via ASP.NET Core rate-limiting middleware or a custom validator.",
+      "description": {
+        "en": "Not built in by default; typically added via ASP.NET Core rate-limiting middleware or a custom validator."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
-      "description": "Requires custom middleware; no built-in IP-based throttling.",
+      "description": {
+        "en": "Requires custom middleware; no built-in IP-based throttling."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
@@ -573,150 +715,196 @@
     {
       "identifier": "per_org_branding",
       "status": "partial",
-      "description": "Achievable by writing per-client conditional theming into the custom login UI; no built-in per-tenant theming system.",
+      "description": {
+        "en": "Achievable by writing per-client conditional theming into the custom login UI; no built-in per-tenant theming system."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "partial",
-      "description": "Achievable via ACR values/client-specific policy in custom authentication logic; not a built-in per-org policy engine.",
+      "description": {
+        "en": "Achievable via ACR values/client-specific policy in custom authentication logic; not a built-in per-org policy engine."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "description": "The IdentityServer host includes its own Razor Pages-based login UI (typically derived from the Quickstart UI template).",
+      "description": {
+        "en": "The IdentityServer host includes its own Razor Pages-based login UI (typically derived from the Quickstart UI template)."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "embedded_login",
       "status": "partial",
-      "description": "The Backend for Frontend (BFF) pattern avoids some cross-origin redirect friction, but classic embedded (non-redirect) login is discouraged by design.",
+      "description": {
+        "en": "The Backend for Frontend (BFF) pattern avoids some cross-origin redirect friction, but classic embedded (non-redirect) login is discouraged by design."
+      },
       "links": ["https://duendesoftware.com/products/identityserver"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "The login/consent/logout UI is your own ASP.NET Core application code, fully customizable.",
+      "description": {
+        "en": "The login/consent/logout UI is your own ASP.NET Core application code, fully customizable."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "localization",
       "status": "partial",
-      "description": "Left to the operator's custom UI implementation using standard ASP.NET Core localization; no first-party localized templates are shipped.",
+      "description": {
+        "en": "Left to the operator's custom UI implementation using standard ASP.NET Core localization; no first-party localized templates are shipped."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "prebuilt_ui_components",
       "status": "partial",
-      "description": "The Quickstart UI is a reference/sample implementation to start from, not a polished component library.",
+      "description": {
+        "en": "The Quickstart UI is a reference/sample implementation to start from, not a polished component library."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "login_analytics",
       "status": "partial",
-      "description": "No built-in dashboard; structured events can feed external analytics/observability tooling.",
+      "description": {
+        "en": "No built-in dashboard; structured events can feed external analytics/observability tooling."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "partial",
-      "description": "Primarily a .NET/ASP.NET Core server framework; client-side apps use any standard OIDC library rather than first-party mobile/JS SDKs.",
+      "description": {
+        "en": "Primarily a .NET/ASP.NET Core server framework; client-side apps use any standard OIDC library rather than first-party mobile/JS SDKs."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "management_api",
       "status": "partial",
-      "description": "Configuration is typically managed via EF Core store/DB directly or custom admin tooling; the DCR endpoint provides API-driven client registration but there is no comprehensive first-party management API for all resources.",
+      "description": {
+        "en": "Configuration is typically managed via EF Core store/DB directly or custom admin tooling; the DCR endpoint provides API-driven client registration but there is no comprehensive first-party management API for all resources."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/configuration/dcr/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "authentication_api_rate_limits",
       "status": "partial",
-      "description": "Not built in by default; added via ASP.NET Core rate-limiting middleware.",
+      "description": {
+        "en": "Not built in by default; added via ASP.NET Core rate-limiting middleware."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "actions_extensibility",
       "status": "supported",
-      "description": "Extensive C# extensibility: custom profile services, event sinks, validators, extension grants, and interaction services.",
+      "description": {
+        "en": "Extensive C# extensibility: custom profile services, event sinks, validators, extension grants, and interaction services."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "not_supported",
-      "description": "Extensibility is C#/.NET code running in-process; there is no separate JavaScript/TypeScript runtime for server-side logic.",
+      "description": {
+        "en": "Extensibility is C#/.NET code running in-process; there is no separate JavaScript/TypeScript runtime for server-side logic."
+      },
       "plans": []
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Self-hosted deployment supports any custom domain.",
+      "description": {
+        "en": "Self-hosted deployment supports any custom domain."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "deploy_cli",
       "status": "partial",
-      "description": "Deployed like any ASP.NET Core app via the standard dotnet CLI, Docker, or Kubernetes tooling; no dedicated Duende deployment CLI.",
+      "description": {
+        "en": "Deployed like any ASP.NET Core app via the standard dotnet CLI, Docker, or Kubernetes tooling; no dedicated Duende deployment CLI."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/deployment/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "terraform_provider",
       "status": "not_supported",
-      "description": "No official Terraform provider is published for Duende IdentityServer.",
+      "description": {
+        "en": "No official Terraform provider is published for Duende IdentityServer."
+      },
       "plans": []
     },
     {
       "identifier": "custom_database_connections",
       "status": "supported",
-      "description": "Entity Framework Core configuration/operational stores support SQL Server, PostgreSQL, MySQL, SQLite, and other EF Core providers; custom stores are also pluggable.",
+      "description": {
+        "en": "Entity Framework Core configuration/operational stores support SQL Server, PostgreSQL, MySQL, SQLite, and other EF Core providers; custom stores are also pluggable."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "native_webhooks",
       "status": "partial",
-      "description": "Custom IEventSink implementations can push events to any endpoint, but there is no first-party webhook configuration UI.",
+      "description": {
+        "en": "Custom IEventSink implementations can push events to any endpoint, but there is no first-party webhook configuration UI."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "universal_login_customization",
       "status": "supported",
-      "description": "Full HTML/CSS/Razor customization since the login/consent UI is part of the operator's own application.",
+      "description": {
+        "en": "Full HTML/CSS/Razor customization since the login/consent UI is part of the operator's own application."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/ui/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "custom_email_provider",
       "status": "supported",
-      "description": "Duende User Management allows plugging in a custom email/notification sender for OTP and account emails.",
+      "description": {
+        "en": "Duende User Management allows plugging in a custom email/notification sender for OTP and account emails."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/usermanagement/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "email_templates",
       "status": "supported",
-      "description": "Fully customizable since email content is generated by the operator's own application code.",
+      "description": {
+        "en": "Fully customizable since email content is generated by the operator's own application code."
+      },
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims added via a custom IProfileService implementation.",
+      "description": {
+        "en": "Custom claims added via a custom IProfileService implementation."
+      },
       "links": ["https://docs.duendesoftware.com/identityserver/"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
     {
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
-      "description": "Authentication and authorization logic is configured in C# code; there is no visual/no-code flow builder.",
+      "description": {
+        "en": "Authentication and authorization logic is configured in C# code; there is no visual/no-code flow builder."
+      },
       "plans": []
     },
     {
@@ -737,7 +925,9 @@
     {
       "identifier": "agentic_identity",
       "status": "partial",
-      "description": "Duende markets an emerging 'AI' capability area and RFC 8693 token exchange for securing AI-agent and machine workflows, but this is less mature than dedicated agentic-identity products.",
+      "description": {
+        "en": "Duende markets an emerging 'AI' capability area and RFC 8693 token exchange for securing AI-agent and machine workflows, but this is less mature than dedicated agentic-identity products."
+      },
       "links": ["https://duendesoftware.com/products/capabilities/ai"],
       "plans": ["Lite", "Standard", "Advanced", "Custom"]
     },
@@ -745,7 +935,9 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "Duende's own blog post on PQC in .NET 10 covers ML-KEM only as a general-purpose key-establishment primitive and application-level signing; it explicitly does not discuss TLS 1.3 hybrid key exchange for Kestrel/ASP.NET Core, and TLS termination for IdentityServer deployments is typically handled by the hosting environment, not documented as an IdentityServer feature.",
+      "description": {
+        "en": "Duende's own blog post on PQC in .NET 10 covers ML-KEM only as a general-purpose key-establishment primitive and application-level signing; it explicitly does not discuss TLS 1.3 hybrid key exchange for Kestrel/ASP.NET Core, and TLS termination for IdentityServer deployments is typically handled by the hosting environment, not documented as an IdentityServer feature."
+      },
       "links": ["https://duendesoftware.com/blog/20260514-post-quantum-cryptography-in-dotnet-10"],
       "plans": []
     },
@@ -753,7 +945,9 @@
       "identifier": "pq_signature_algorithms",
       "status": "partial",
       "category": "post_quantum_cryptography",
-      "description": "Duende's official blog (May 2026) demonstrates using .NET 10's new ML-DSA/SLH-DSA/Composite ML-DSA APIs for token signing, noting IdentityServer's automatic key management is 'algorithm-agnostic' and thus architecturally compatible - presented as a developer guide, not an announced shipped feature. Separately, an independent third-party library, Strathweb.Dilithium (not an official Duende product, since 2023), plugs into IdentityServer's automatic key management to sign tokens with CRYSTALS-Dilithium and publish PQ public keys via JWKS, per a draft IETF JOSE PQC spec.",
+      "description": {
+        "en": "Duende's official blog (May 2026) demonstrates using .NET 10's new ML-DSA/SLH-DSA/Composite ML-DSA APIs for token signing, noting IdentityServer's automatic key management is 'algorithm-agnostic' and thus architecturally compatible - presented as a developer guide, not an announced shipped feature. Separately, an independent third-party library, Strathweb.Dilithium (not an official Duende product, since 2023), plugs into IdentityServer's automatic key management to sign tokens with CRYSTALS-Dilithium and publish PQ public keys via JWKS, per a draft IETF JOSE PQC spec."
+      },
       "links": [
         "https://duendesoftware.com/blog/20260514-post-quantum-cryptography-in-dotnet-10",
         "https://www.strathweb.com/2023/03/post-quantum-token-signing-with-dilithium-using-duende-identity-server/",
@@ -765,7 +959,9 @@
       "identifier": "pq_migration_roadmap",
       "status": "partial",
       "category": "post_quantum_cryptography",
-      "description": "Duende published a dedicated blog post, 'Post-Quantum Cryptography in .NET 10: A Practical Guide' (May 2026), discussing harvest-now-decrypt-later risk and encouraging early experimentation with .NET 10's PQC APIs within IdentityServer's algorithm-agnostic key management. It contains no committed timeline, version target, or formal roadmap for native/first-class PQC support in the product itself.",
+      "description": {
+        "en": "Duende published a dedicated blog post, 'Post-Quantum Cryptography in .NET 10: A Practical Guide' (May 2026), discussing harvest-now-decrypt-later risk and encouraging early experimentation with .NET 10's PQC APIs within IdentityServer's algorithm-agnostic key management. It contains no committed timeline, version target, or formal roadmap for native/first-class PQC support in the product itself."
+      },
       "links": [
         "https://duendesoftware.com/blog/20260514-post-quantum-cryptography-in-dotnet-10",
         "https://docs.duendesoftware.com/identityserver/deployment/fips-compliance/"
@@ -776,21 +972,18 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {
@@ -823,7 +1016,9 @@
       {
         "identifier": "implicit_grant",
         "status": "supported",
-        "description": "Supported via the OIDC 'Multiple Response Types' spec (e.g. id_token, id_token token) but discouraged in favor of authorization code with PKCE.",
+        "description": {
+          "en": "Supported via the OIDC 'Multiple Response Types' spec (e.g. id_token, id_token token) but discouraged in favor of authorization code with PKCE."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
@@ -842,14 +1037,18 @@
       {
         "identifier": "par_extension",
         "status": "supported",
-        "description": "Pushed Authorization Requests available on Business (legacy), Enterprise (legacy), Standard, Advanced, and Custom editions; not included in Community Edition.",
+        "description": {
+          "en": "Pushed Authorization Requests available on Business (legacy), Enterprise (legacy), Standard, Advanced, and Custom editions; not included in Community Edition."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "rar_extension",
         "status": "not_supported",
-        "description": "Rich Authorization Requests (RFC 9396) are not listed among supported specifications.",
+        "description": {
+          "en": "Rich Authorization Requests (RFC 9396) are not listed among supported specifications."
+        },
         "plans": []
       },
       {
@@ -867,7 +1066,9 @@
       {
         "identifier": "password_grant",
         "status": "partial",
-        "description": "Resource Owner Password Credentials grant can still be enabled per client but is deprecated per OAuth 2.1 and discouraged in current guidance.",
+        "description": {
+          "en": "Resource Owner Password Credentials grant can still be enabled per client but is deprecated per OAuth 2.1 and discouraged in current guidance."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/tokens/password-grant/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
@@ -892,14 +1093,18 @@
       {
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "supported",
-        "description": "Client-Initiated Backchannel Authentication is available on Enterprise (legacy), Standard, Advanced, and Custom editions.",
+        "description": {
+          "en": "Client-Initiated Backchannel Authentication is available on Enterprise (legacy), Standard, Advanced, and Custom editions."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/ui/ciba/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "partial",
-        "description": "Not a built-in grant, but the extension grant validator model allows implementing custom JWT bearer grants.",
+        "description": {
+          "en": "Not a built-in grant, but the extension grant validator model allows implementing custom JWT bearer grants."
+        },
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
@@ -952,7 +1157,9 @@
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
-        "description": "RFC 8414 Authorization Server Metadata implemented in v7.4.",
+        "description": {
+          "en": "RFC 8414 Authorization Server Metadata implemented in v7.4."
+        },
         "links": [
           "https://duendesoftware.com/blog/20251202-duende-identityserver-v74-release-now-available-securing-the-age-of-ai-and-dotnet-10-lts"
         ],
@@ -980,7 +1187,9 @@
       {
         "identifier": "select_account_prompt",
         "status": "unknown",
-        "description": "Not explicitly documented as a distinct supported prompt value.",
+        "description": {
+          "en": "Not explicitly documented as a distinct supported prompt value."
+        },
         "plans": []
       },
       {
@@ -1009,48 +1218,62 @@
       {
         "identifier": "client_secret_jwt_token_endpoint_auth",
         "status": "not_supported",
-        "description": "Documentation only lists client_secret_basic, client_secret_post, private_key_jwt, and mTLS; HMAC-based client_secret_jwt is not documented.",
+        "description": {
+          "en": "Documentation only lists client_secret_basic, client_secret_post, private_key_jwt, and mTLS; HMAC-based client_secret_jwt is not documented."
+        },
         "plans": []
       },
       {
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "supported",
-        "description": "Recommended over shared secrets.",
+        "description": {
+          "en": "Recommended over shared secrets."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/tokens/client-authentication/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "supported",
-        "description": "Mutual TLS (RFC 8705) client authentication and certificate-bound tokens, recommended alongside private_key_jwt.",
+        "description": {
+          "en": "Mutual TLS (RFC 8705) client authentication and certificate-bound tokens, recommended alongside private_key_jwt."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/tokens/client-authentication/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "dynamic_client_registration",
         "status": "supported",
-        "description": "RFC 7591-based registration endpoint (/connect/dcr) available on Business (legacy), Enterprise (legacy), Standard, Advanced, and Custom editions via the Duende.IdentityServer.Configuration package.",
+        "description": {
+          "en": "RFC 7591-based registration endpoint (/connect/dcr) available on Business (legacy), Enterprise (legacy), Standard, Advanced, and Custom editions via the Duende.IdentityServer.Configuration package."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/configuration/dcr/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "dynamic_client_registration_management",
         "status": "partial",
-        "description": "Registration covers a mixture of standardized and IdentityServer-specific client metadata; full RFC 7592 read/update/delete management is not explicitly documented as built-in.",
+        "description": {
+          "en": "Registration covers a mixture of standardized and IdentityServer-specific client metadata; full RFC 7592 read/update/delete management is not explicitly documented as built-in."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/reference/dcr/models/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "description": "Configurable per client via RefreshTokenUsage (OneTimeOnly rotates the token, ReUse does not). ReUse has been the default since v7.0.",
+        "description": {
+          "en": "Configurable per client via RefreshTokenUsage (OneTimeOnly rotates the token, ReUse does not). ReUse has been the default since v7.0."
+        },
         "links": ["https://duendesoftware.com/blog/20240405-refresh-token-reuse"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "refresh_token_rotation_grace_period",
         "status": "partial",
-        "description": "No built-in grace period policy by default (a consumed rotated token is rejected), but the AcceptConsumedTokenAsync extensibility point plus ConsumedTokenCleanupDelay allow implementing a custom grace window.",
+        "description": {
+          "en": "No built-in grace period policy by default (a consumed rotated token is rejected), but the AcceptConsumedTokenAsync extensibility point plus ConsumedTokenCleanupDelay allow implementing a custom grace window."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/reference/services/refresh-token-service/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
@@ -1063,14 +1286,18 @@
       {
         "identifier": "dpop",
         "status": "supported",
-        "description": "Available on Enterprise (legacy), Standard, Advanced, and Custom editions.",
+        "description": {
+          "en": "Available on Enterprise (legacy), Standard, Advanced, and Custom editions."
+        },
         "links": ["https://docs.duendesoftware.com/identityserver/overview/specs/"],
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
       },
       {
         "identifier": "fapi_1_0_baseline",
         "status": "not_supported",
-        "description": "Duende IdentityServer's certified conformance targets FAPI 2.0; FAPI 1.0 is not listed among supported specifications.",
+        "description": {
+          "en": "Duende IdentityServer's certified conformance targets FAPI 2.0; FAPI 1.0 is not listed among supported specifications."
+        },
         "plans": []
       },
       {
@@ -1081,7 +1308,9 @@
       {
         "identifier": "fapi_2_0_security_profile",
         "status": "supported",
-        "description": "Conformance-tested against the OpenID Foundation FAPI 2.0 suite since v7.3, with an automated Financial-Grade Security and Conformance report starting in v8.0.",
+        "description": {
+          "en": "Conformance-tested against the OpenID Foundation FAPI 2.0 suite since v7.3, with an automated Financial-Grade Security and Conformance report starting in v8.0."
+        },
         "links": ["https://duendesoftware.com/blog/20250814-duende-identityserver-7-3-release-fapi"],
         "sinceVersion": "7.3",
         "plans": ["Lite", "Standard", "Advanced", "Custom"]
@@ -1094,7 +1323,9 @@
       {
         "identifier": "jarm",
         "status": "not_supported",
-        "description": "JWT-secured authorization requests (JAR) are supported, but JWT-secured authorization responses (JARM) are not documented as supported.",
+        "description": {
+          "en": "JWT-secured authorization requests (JAR) are supported, but JWT-secured authorization responses (JARM) are not documented as supported."
+        },
         "plans": []
       }
     ],
