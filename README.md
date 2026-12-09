@@ -6,7 +6,7 @@
 
 Compare identity providers: features, pricing, licensing and OpenID Connect support.
 
-An open dataset comparing 70 identity providers (Auth0, Okta, Keycloak, Clerk, Cognito, Entra ID, Ory,
+An open dataset comparing 72 identity providers (Auth0, Okta, Keycloak, Clerk, Cognito, Entra ID, Ory,
 Zitadel…): IAM / CIAM features, pricing, licensing, self-hosting and OpenID Connect support.
 
 The data is open and maintained by [CerberAuth](https://www.cerberauth.com). It powers the benchmarks
