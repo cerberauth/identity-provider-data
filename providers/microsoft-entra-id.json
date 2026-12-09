@@ -1,18 +1,26 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
-  "name": "Microsoft Entra External ID",
-  "abstract": "Azure-native IAM platform (successor to Azure AD B2C). Simple per-MAU consumption pricing with a 50K free tier. FedRAMP High authorized with deep Microsoft ecosystem integration.",
+  "name": "Microsoft Entra ID",
+  "abstract": "Microsoft's cloud identity and access management service for employees, formerly Azure Active Directory. Provides single sign-on, MFA, passwordless sign-in, Conditional Access, hybrid identity with on-premises Active Directory and B2B collaboration with guests. Entra ID Free is included with Azure and Microsoft 365, P1 is $7 and P2 is $10 per user per month. ID Governance ($7) and the Entra Suite ($12) are sold on top of P1. Customer-facing apps are covered by Microsoft Entra External ID.",
   "identifier": "microsoft-entra-id",
-  "aliases": ["Azure AD B2C", "Azure AD External Identities"],
+  "aliases": ["Azure Active Directory", "Azure AD", "Microsoft Entra"],
   "status": "active",
-  "deploymentModels": ["saas"],
-  "targetAudience": ["b2c", "b2b", "workforce", "ciam"],
-  "tags": ["microsoft", "azure", "customer-identity", "conditional-access"],
+  "deploymentModels": ["saas", "hybrid"],
+  "targetAudience": ["workforce"],
+  "tags": [
+    "microsoft",
+    "azure",
+    "azure-ad",
+    "workforce-identity",
+    "enterprise-sso",
+    "conditional-access",
+    "hybrid-identity"
+  ],
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/microsoft-entra-id.svg"
   },
-  "website": "https://learn.microsoft.com/en-us/entra/external-id/",
-  "documentationUrl": "https://learn.microsoft.com/en-us/entra/external-id/",
+  "website": "https://www.microsoft.com/en-us/security/business/microsoft-entra",
+  "documentationUrl": "https://learn.microsoft.com/en-us/entra/identity/",
   "changelogUrl": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
   "communityUrl": "https://techcommunity.microsoft.com/category/microsoft-entra",
   "license": "Proprietary",
@@ -32,42 +40,59 @@
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "50,000 MAU/month",
-    "freeTierMau": 50000,
-    "pricingModel": "mau",
-    "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/active-directory/external-identities/",
+    "freeTierLimit": "Entra ID Free is included with Azure, Microsoft 365 and other Microsoft cloud subscriptions",
+    "pricingModel": "per_user",
+    "pricingUrl": "https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing",
     "hasEnterprisePlan": false,
     "contactSalesRequired": false,
     "currency": "USD",
     "plans": [
       {
         "name": "Free",
-        "price": "Free (50K MAU)",
+        "price": "Free (included with Azure and Microsoft 365 subscriptions)",
         "amount": 0,
-        "usage": {
-          "metric": "mau",
-          "included": 50000
-        }
+        "deployment": "saas"
       },
       {
         "name": "P1",
-        "price": "$0.0325/MAU"
+        "price": "$7/user/month (annual billing)",
+        "amount": 0,
+        "deployment": "saas",
+        "usage": {
+          "metric": "user",
+          "rates": [
+            {
+              "amount": 7
+            }
+          ]
+        }
       },
       {
         "name": "P2",
-        "price": "$0.0650/MAU"
+        "price": "$10/user/month (annual billing)",
+        "amount": 0,
+        "deployment": "saas",
+        "usage": {
+          "metric": "user",
+          "rates": [
+            {
+              "amount": 10
+            }
+          ]
+        }
       }
-    ]
+    ],
+    "pricingLastVerified": "2026-11-26"
   },
   "hosting": {
-    "regions": ["US", "EU", "AU", "JP", "CA", "IN", "BR", "APAC"]
+    "regions": ["US", "EU", "MEA", "APAC", "AU", "JP"]
   },
   "sla": {
     "uptimePercent": 99.99,
     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/99-99-uptime-for-azure-active-directory/1999628",
-    "scope": "Entra ID paid editions"
+    "scope": "Entra ID paid editions (P1 and P2)"
   },
-  "lastVerified": "2026-09-21",
+  "lastVerified": "2026-11-26",
   "sdks": [
     {
       "language": "JavaScript",
@@ -117,54 +142,42 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
-      "plans": ["Free", "P1", "P2"]
-    },
-    {
-      "identifier": "social_sign_in_authentication",
-      "status": "supported",
-      "description": "Google, Facebook, Apple, custom OIDC/SAML providers.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
-      "plans": ["Free", "P1", "P2"]
-    },
-    {
-      "identifier": "passkey_authentication",
-      "status": "supported",
-      "description": "Passkeys (in Microsoft Authenticator) are now supported for external tenant customers.",
-      "links": [
         "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
       ],
       "plans": ["Free", "P1", "P2"]
     },
     {
-      "identifier": "email_passwordless_authentication",
+      "identifier": "social_sign_in_authentication",
+      "status": "partial",
+      "description": "Google, Facebook and Microsoft accounts for B2B collaboration guests only. Employees sign in with work accounts or federated enterprise identity providers.",
+      "links": ["https://learn.microsoft.com/en-us/entra/external-id/identity-providers"],
+      "plans": ["Free", "P1", "P2"]
+    },
+    {
+      "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Email OTP passwordless sign-in.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
+      "description": "Passkeys (FIDO2 security keys, Microsoft Authenticator, Windows Hello) as a phishing-resistant sign-in method.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-passkey-fido2"],
+      "plans": ["Free", "P1", "P2"]
+    },
+    {
+      "identifier": "email_passwordless_authentication",
+      "status": "partial",
+      "description": "Email one-time passcode for B2B guests and self-service password reset only, not for employee sign-in.",
+      "links": ["https://learn.microsoft.com/en-us/entra/external-id/one-time-passcode"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "phone_passwordless_authentication",
-      "status": "supported",
-      "description": "Phone OTP via SMS. Billed per SMS transaction.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
-      "plans": ["Free", "P1", "P2"]
+      "status": "partial",
+      "description": "SMS-based sign-in is aimed at first-line workers and is enabled per user or group.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-sms-signin"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "magic_link_authentication",
-      "status": "supported",
-      "description": "Email OTP-based magic link sign-in.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "plans": []
     },
     {
       "identifier": "anonymous_authentication",
@@ -174,7 +187,7 @@
     {
       "identifier": "totp_mfa",
       "status": "supported",
-      "description": "Authenticator app TOTP MFA is supported.",
+      "description": "Microsoft Authenticator, third-party authenticator apps and OATH hardware tokens.",
       "links": [
         "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
       ],
@@ -183,79 +196,77 @@
     {
       "identifier": "hotp_mfa",
       "status": "not_supported",
+      "description": "OATH hardware tokens are TOTP only.",
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "supported",
-      "description": "FIDO2 security keys are supported.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
-      ],
+      "description": "FIDO2 security keys.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-passkey-fido2"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "WebAuthn MFA is supported.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
-      ],
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-passkey-fido2"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "email_code_mfa",
-      "status": "supported",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
-      ],
+      "status": "partial",
+      "description": "Email OTP is available for self-service password reset and B2B guests, not as a general MFA method for members.",
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "phone_code_mfa",
       "status": "supported",
-      "description": "Per-transaction SMS cost.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
-      ],
+      "description": "SMS and voice call verification. Security defaults on Free only allow Microsoft Authenticator.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/licensing#authentication"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "recovery_code_mfa",
-      "status": "not_supported",
-      "description": "Recovery codes are not available for external tenant customers.",
-      "plans": []
+      "status": "partial",
+      "description": "Temporary Access Pass provides time-limited one-time or multi-use passcodes for onboarding and recovery.",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass"
+      ],
+      "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "push_notification_mfa",
       "status": "supported",
-      "description": "Microsoft Authenticator Push MFA is supported.",
+      "description": "Microsoft Authenticator push notifications with number matching.",
       "links": [
-        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app"
       ],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "adaptive_mfa",
-      "status": "partial",
-      "description": "Risk-based MFA via Conditional Access policies.",
+      "status": "supported",
+      "description": "Conditional Access policies on user, device, location and application. Risk-based policies need Entra ID P2.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
-      "plans": ["Free", "P1", "P2"]
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "cisco_duo_mfa",
-      "status": "not_supported",
-      "description": "Cisco Duo is not a supported MFA method for external tenant customers.",
-      "plans": []
+      "status": "supported",
+      "description": "Duo and other third-party providers plug in as external authentication methods, which are evaluated by Conditional Access.",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-external-method-provider"
+      ],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "MFA step-up via Conditional Access authentication context (auth context IDs c1–c99). Require MFA only for sensitive operations.",
+      "description": "Conditional Access authentication context lets apps require stronger authentication for sensitive operations.",
       "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-cloud-apps#authentication-context"
       ],
-      "plans": ["Free", "P1", "P2"]
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "oidc_protocol",
@@ -272,72 +283,68 @@
     {
       "identifier": "ws_federation_protocol",
       "status": "supported",
-      "description": "WS-Federation supported as an identity provider federation option. Enables federation with on-premises ADFS and WS-Fed identity providers.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
+      "description": "WS-Federation for apps such as SharePoint, plus federation with AD FS and other WS-Fed identity providers.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/ws-federation"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 client credentials flow.",
+      "description": "OAuth 2.0 client credentials flow, managed identities and workload identity federation. No per-token charge in workforce tenants (Workload ID premium features are $3 per workload identity per month).",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "oidc_federation",
-      "status": "supported",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-custom-oidc-federation-customers"
-      ],
+      "status": "partial",
+      "description": "Federation with Google and Facebook for B2B guests, and workload identity federation with external OIDC issuers. Custom OIDC federation for employees is not offered.",
+      "links": ["https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
+      "description": "SAML/WS-Fed federation with external identity providers for domains and B2B guests.",
+      "links": ["https://learn.microsoft.com/en-us/entra/external-id/direct-federation"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "supported",
-      "description": "Active Directory integration via Azure AD Connect and federation.",
+      "description": "Hybrid identity with Microsoft Entra Connect and Cloud Sync (free). LDAP access needs Microsoft Entra Domain Services, which is billed separately per hour.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "azure_ad_integration",
       "status": "supported",
-      "description": "Native Microsoft Entra ID (Azure AD) integration as part of the Microsoft identity platform.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/whatis"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "bulk_user_import",
       "status": "supported",
-      "description": "Bulk operations via Microsoft Graph API.",
-      "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
+      "description": "Bulk create from CSV in the admin center, Microsoft Graph and API-driven provisioning.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/users/users-bulk-add"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "password_hash_import",
-      "status": "partial",
-      "description": "Password hash import via Graph API bulk operations.",
-      "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "description": "Password hashes cannot be imported. Passwords are set in clear text or reset.",
+      "plans": []
     },
     {
       "identifier": "bulk_user_export",
       "status": "supported",
-      "description": "Export users via Microsoft Graph API.",
+      "description": "Bulk download of users from the admin center and Microsoft Graph.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/users/users-bulk-download"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "bulk_user_update_delete",
       "status": "supported",
-      "description": "Bulk updates and deletes via Microsoft Graph API.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/users/users-bulk-delete"],
       "plans": ["Free", "P1", "P2"]
     },
     {
@@ -352,67 +359,77 @@
     },
     {
       "identifier": "mfa_enrollment_import",
+      "status": "partial",
+      "description": "Authentication methods (phone, email) can be registered for users through the Microsoft Graph authentication methods API.",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-methods-activity"
+      ],
+      "plans": ["Free", "P1", "P2"]
+    },
+    {
+      "identifier": "inbound_scim_provisioning",
+      "status": "partial",
+      "description": "API-driven inbound provisioning accepts SCIM bulk requests from HR and other systems. Entra ID is not a general SCIM server.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-concepts"],
+      "plans": ["P1", "P2"]
+    },
+    {
+      "identifier": "outbound_scim_provisioning",
+      "status": "supported",
+      "description": "Automatic user provisioning to SaaS apps via SCIM. Group provisioning and on-premises apps need P1.",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/use-scim-to-provision-users-and-groups"
+      ],
+      "plans": ["Free", "P1", "P2"]
+    },
+    {
+      "identifier": "scim_groups",
+      "status": "supported",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/use-scim-to-provision-users-and-groups"
+      ],
+      "plans": ["P1", "P2"]
+    },
+    {
+      "identifier": "jit_provisioning",
       "status": "unknown",
       "plans": []
     },
     {
-      "identifier": "inbound_scim_provisioning",
-      "status": "not_supported",
-      "description": "SCIM provisioning is not available for external tenants.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/"],
-      "plans": []
-    },
-    {
-      "identifier": "outbound_scim_provisioning",
-      "status": "not_supported",
-      "plans": []
-    },
-    {
-      "identifier": "scim_groups",
-      "status": "not_supported",
-      "plans": []
-    },
-    {
-      "identifier": "jit_provisioning",
-      "status": "supported",
-      "description": "Just-in-time user creation via federated identity providers.",
-      "plans": ["Free", "P1", "P2"]
-    },
-    {
       "identifier": "lazy_migration",
-      "status": "partial",
-      "description": "User migration via custom authentication extensions.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "plans": []
     },
     {
       "identifier": "self_service_profile_management",
       "status": "supported",
-      "description": "Self-service profile management via the My Account portal.",
-      "links": ["https://myaccount.microsoft.com"],
+      "description": "My Account portal for profile, security info, devices and password.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/users/users-self-service"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "account_linking",
-      "status": "partial",
-      "description": "Identity linking between local and federated accounts.",
-      "plans": ["Free", "P1", "P2"]
+      "status": "unknown",
+      "plans": []
     },
     {
       "identifier": "user_blocking",
       "status": "supported",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "user_metadata",
       "status": "supported",
-      "description": "Custom user attributes via Microsoft Graph extensionAttributes.",
-      "links": ["https://learn.microsoft.com/en-us/graph/extensibility-overview"],
+      "description": "Extension attributes, directory extensions and custom security attributes.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
+      "description": "App roles, extension attributes and custom security attributes.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-app-roles-in-apps"],
       "plans": ["Free", "P1", "P2"]
     },
     {
@@ -423,50 +440,47 @@
     {
       "identifier": "user_search",
       "status": "supported",
-      "description": "Full-featured user search via Microsoft Graph API.",
-      "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
+      "description": "Microsoft Graph $filter and $search.",
+      "links": ["https://learn.microsoft.com/en-us/graph/api/user-list"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "rbac",
       "status": "supported",
+      "description": "App roles and built-in directory roles are free. Custom roles need P1.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "partial",
-      "description": "Multi-tenancy via separate external tenants. No built-in B2B organization abstraction within a tenant.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/overview-customers-ciam"],
+      "description": "Multitenant organizations and B2B collaboration. Cross-tenant synchronization needs P1.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "supported",
+      "description": "Global banned password list for all tenants. Custom banned list needs P1.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/concept-password-ban-bad"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "username_restrictions",
       "status": "supported",
-      "description": "Username (alias) sign-in is available. Flexible regex-based validation — default accepts any string that doesn't look like an email; custom regex patterns configurable via admin center or Graph API. Username must be unique and cannot match email format.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
-      ],
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/plan-connect-userprincipalname"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "progressive_profiling",
-      "status": "partial",
-      "description": "Progressive profiling via custom user flows.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-define-custom-attributes"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "plans": []
     },
     {
       "identifier": "abac",
-      "status": "partial",
-      "description": "Attribute-based access control via Conditional Access policies.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
+      "status": "supported",
+      "description": "Custom security attributes with attribute-based access control conditions on Azure role assignments.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
@@ -477,6 +491,7 @@
     {
       "identifier": "api_authorization",
       "status": "supported",
+      "description": "OAuth 2.0 scopes, app roles and admin consent.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview"],
       "plans": ["Free", "P1", "P2"]
     },
@@ -528,45 +543,47 @@
     {
       "identifier": "consent_management",
       "status": "partial",
-      "description": "OAuth 2.0 consent framework for app permissions.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview"],
+      "description": "OAuth 2.0 consent framework for app permissions. Terms of use attestation needs P1.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/terms-of-use"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Multiple Azure regions; additional geo options (AU, JP) as add-ons.",
-      "links": ["https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"],
-      "values": ["US", "EU", "AU", "JP", "CA", "IN", "BR", "AP"],
-      "plans": ["Free", "P1", "P2"]
+      "description": "Data location is chosen when the tenant is created and cannot be changed. Geographies: North America, EMEA, Asia/Pacific, Australia, Japan and Worldwide. US Government and China sovereign clouds are separate instances.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/data-residency"],
+      "plans": ["Free", "P1", "P2"],
+      "values": ["US", "EU", "MEA", "APAC", "AU", "JP"]
     },
     {
       "identifier": "private_cloud_deployment",
-      "status": "supported",
-      "description": "Azure Government and sovereign cloud deployments available.",
-      "links": ["https://learn.microsoft.com/en-us/azure/azure-government/"],
-      "values": ["Azure"],
+      "status": "partial",
+      "description": "Sovereign clouds for US Government and China (operated by 21Vianet). No dedicated or customer-hosted deployment.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/data-residency"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "audit_log_retention",
       "status": "supported",
+      "description": "Audit and sign-in logs are kept 7 days on Free and 30 days on P1 and P2. Longer retention by exporting to Azure Monitor.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "supported",
-      "description": "Stream to Azure Monitor, Azure Event Hubs, and Azure Log Analytics.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"],
-      "plans": ["Free", "P1", "P2"]
+      "description": "Diagnostic settings stream logs to Azure Monitor, Event Hubs, Log Analytics and storage accounts. Needs P1 or P2.",
+      "links": [
+        "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs"
+      ],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "security_center",
       "status": "supported",
-      "description": "Microsoft Entra ID Protection provides threat monitoring.",
+      "description": "Microsoft Entra ID Protection with risky users, risky sign-ins and risk detections. Limited reports on Free and P1.",
       "links": ["https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection"],
-      "plans": ["Free", "P1", "P2"]
+      "plans": ["P2"]
     },
     {
       "identifier": "encryption_at_rest",
@@ -581,170 +598,165 @@
     {
       "identifier": "customer_managed_keys",
       "status": "not_supported",
-      "description": "Customer-managed keys are not available for External ID external tenant data.",
+      "description": "Directory data is encrypted with Microsoft-managed keys.",
       "plans": []
     },
     {
       "identifier": "bot_detection",
-      "status": "supported",
-      "description": "Bot detection via Cloudflare WAF and Akamai WAF partner integrations. Provides DDoS protection, bot detection, and OWASP Top 10 filtering.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-waf-integration",
-        "https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-akamai-integration"
-      ],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "plans": []
     },
     {
       "identifier": "brute_force_protection",
       "status": "supported",
-      "description": "Smart Lockout protects against brute force attacks.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-mfasettings"],
+      "description": "Smart Lockout.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-smart-lockout"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
-      "description": "IP-based risk detection via Conditional Access.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
-      "plans": ["Free", "P1", "P2"]
+      "description": "ID Protection risk detections for anonymous and malicious IP addresses. Location-based Conditional Access is available with P1.",
+      "links": ["https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks"],
+      "plans": ["P2"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "partial",
-      "description": "Password ban list against known weak/breached passwords.",
+      "description": "Banned password list blocks commonly used and compromised passwords. Leaked-credentials risk detection needs P2.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/concept-password-ban-bad"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "credential_guard",
-      "status": "not_supported",
-      "description": "Microsoft Entra ID Protection (which includes leaked credential detection) is explicitly not available for external tenants.",
-      "plans": []
+      "status": "supported",
+      "description": "ID Protection leaked credentials detection, which finds credentials posted on the dark web.",
+      "links": ["https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks"],
+      "plans": ["P2"]
     },
     {
       "identifier": "tenant_acl",
-      "status": "partial",
-      "description": "IP-based location conditions are available in Conditional Access for external tenants. WAF integration (Cloudflare, Akamai) provides additional network-level ACL. Not a native tenant ACL feature.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "supported",
+      "description": "Named locations and Conditional Access policies on IP ranges and countries.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "device_fingerprinting",
       "status": "partial",
-      "description": "Device compliance and registration via Microsoft Intune integration.",
+      "description": "Device registration and compliance signals in Conditional Access. No behavioural fingerprinting.",
       "links": [
-        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device"
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions"
       ],
-      "plans": ["Free", "P1", "P2"]
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "per_org_branding",
-      "status": "supported",
-      "description": "Per-tenant company branding with logo, background, and colors.",
+      "status": "partial",
+      "description": "Company branding per tenant, with per-language branding. Needs P1 or an Office 365 license.",
       "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
-      "plans": ["Free", "P1", "P2"]
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "supported",
-      "description": "Per-tenant MFA enforcement via Conditional Access policies.",
-      "links": [
-        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-all-users-mfa"
-      ],
-      "plans": ["Free", "P1", "P2"]
+      "description": "Conditional Access policies per group or application, and cross-tenant access settings for B2B organizations.",
+      "links": ["https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
+      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "embedded_login",
-      "status": "supported",
-      "description": "Native Authentication SDK for iOS and Android enables embedded login without redirects.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-native-authentication"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "description": "No native authentication API in workforce tenants. Sign-in runs in the browser or the system broker through MSAL.",
+      "plans": []
     },
     {
       "identifier": "white_label",
-      "status": "supported",
-      "description": "Full brand customization with custom domain and Microsoft branding removed.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "partial",
+      "description": "Company branding of the sign-in pages. Microsoft branding stays on the experience.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "localization",
       "status": "supported",
-      "description": "Support for 40+ languages in hosted login pages.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
+      "description": "Sign-in pages are localized and branding can be set per language.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "prebuilt_ui_components",
-      "status": "supported",
-      "description": "MSAL SDKs and Microsoft-hosted UX components.",
+      "status": "partial",
+      "description": "MSAL libraries (including MSAL React) wrap the Microsoft-hosted sign-in. No embeddable sign-in UI.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "login_analytics",
       "status": "supported",
-      "description": "Sign-in logs and usage reports via Azure Monitor.",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-monitoring-health"],
-      "plans": ["Free", "P1", "P2"]
+      "description": "Sign-in logs, usage and insights, and workbooks.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-usage-insights-report"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "MSAL libraries for .NET, Java, JavaScript, Python, iOS, Android, Go, and more.",
+      "description": "MSAL libraries for .NET, Java, JavaScript, Python, Go, iOS, Android and more.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "Full Microsoft Graph API for identity management.",
-      "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
+      "description": "Microsoft Graph API.",
+      "links": ["https://learn.microsoft.com/en-us/graph/overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
-      "description": "Documented limits: 200 req/s per tenant, 20 req/s per IP. Token issuance varies by flow (sign-up: 6 requests, sign-in: 4). Telephony: 100 SMS per IP per 15 min, 500 per tenant per 15 min.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/reference-service-limits"],
+      "description": "Documented service limits and Microsoft Graph throttling guidance.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity/users/directory-service-limits-restrictions"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "actions_extensibility",
       "status": "partial",
-      "description": "Custom authentication extensions via REST API calls at specific points in the flow.",
+      "description": "Custom authentication extensions call a REST API at token issuance and other events. Not a hosted code pipeline.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "typescript_in_actions",
       "status": "supported",
-      "description": "Custom extensions are REST APIs — any language including TypeScript supported.",
+      "description": "Extension endpoints are plain REST APIs, so any language works, including TypeScript on Azure Functions.",
+      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-custom-url-domain"],
+      "description": "Verified custom domains for user principal names and email. The sign-in URL stays on Microsoft domains.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/add-custom-domain"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "deploy_cli",
       "status": "not_supported",
-      "description": "No dedicated deploy CLI for External ID. Configuration is managed via Microsoft Entra admin center, Azure CLI, Microsoft Graph API, or PowerShell.",
+      "description": "No dedicated deploy CLI. Configuration is managed through the admin center, Microsoft Graph, PowerShell and the Entra tenant configuration (preview) snapshots.",
       "plans": []
     },
     {
       "identifier": "terraform_provider",
       "status": "supported",
-      "description": "AzureRM and AzureAD Terraform providers cover Entra resources.",
-      "links": ["https://registry.terraform.io/providers/hashicorp/azuread/latest/docs"],
+      "description": "azuread and Microsoft Graph Terraform providers.",
+      "links": ["https://registry.terraform.io/providers/hashicorp/azuread/latest"],
       "plans": ["Free", "P1", "P2"]
     },
     {
@@ -755,51 +767,53 @@
     {
       "identifier": "native_webhooks",
       "status": "partial",
-      "description": "REST API connectors in user flows fire HTTP calls at specific points in the auth flow.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions"],
+      "description": "Microsoft Graph change notifications and log streaming to Event Hubs. No per-event webhooks configured in the admin center.",
+      "links": ["https://learn.microsoft.com/en-us/graph/change-notifications-overview"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "universal_login_customization",
-      "status": "supported",
-      "description": "Fully customizable company branding for login pages.",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "partial",
+      "description": "Company branding with custom CSS, text and images.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "custom_email_provider",
-      "status": "supported",
-      "description": "Custom email provider via the emailOtpSend custom authentication extension event. Supports any email provider (Azure Communication Services, SendGrid, etc.).",
-      "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-email-otp-get-started"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "not_supported",
+      "plans": []
     },
     {
       "identifier": "email_templates",
-      "status": "supported",
-      "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-customize-branding-customers"],
-      "plans": ["Free", "P1", "P2"]
+      "status": "partial",
+      "description": "Banner logo and background color of verification emails through company branding. No template editing.",
+      "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims mapping via optional claims and custom authentication extensions.",
+      "description": "Optional claims, claims mapping policies and custom claims providers.",
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims"],
       "plans": ["Free", "P1", "P2"]
     },
     {
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
+      "description": "Lifecycle Workflows exist for joiner/mover/leaver but are an Entra ID Governance product, not a login flow builder.",
       "plans": []
     },
     {
       "identifier": "identity_proofing",
-      "status": "not_supported",
-      "plans": []
+      "status": "partial",
+      "description": "Identity verification profiles and Verified ID with partner providers. Face Check is a paid add-on.",
+      "links": ["https://learn.microsoft.com/en-us/entra/verified-id/decentralized-identifier-overview"],
+      "plans": ["P1", "P2"]
     },
     {
       "identifier": "decentralized_identity",
-      "status": "partial",
-      "description": "Microsoft Entra Verified ID is a separate service for W3C Verifiable Credentials.",
+      "status": "supported",
+      "description": "Microsoft Entra Verified ID is included with every Entra ID subscription. Face Check is a premium add-on.",
       "links": ["https://learn.microsoft.com/en-us/entra/verified-id/decentralized-identifier-overview"],
       "plans": ["Free", "P1", "P2"]
     },
@@ -811,9 +825,8 @@
     {
       "identifier": "agentic_identity",
       "status": "partial",
-      "description": "Microsoft Entra Agent ID (Preview, announced Ignite 2025) provides first-class identity constructs for AI agents: OAuth 2.0 client credentials and on-behalf-of flows, lifecycle management, Conditional Access for agents, and Identity Protection.",
-      "links": ["https://learn.microsoft.com/en-us/entra/agent-id/"],
-      "betaStatus": "preview",
+      "description": "Microsoft Entra Agent ID gives AI agents their own identities. Conditional Access and ID Protection for agents need a Microsoft Agent 365 license.",
+      "links": ["https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id"],
       "plans": ["Free", "P1", "P2"]
     },
     {
@@ -915,9 +928,10 @@
       },
       {
         "identifier": "password_grant",
-        "status": "deprecated",
+        "status": "partial",
         "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth-ropc"],
-        "plans": ["Free", "P1", "P2"]
+        "plans": ["Free", "P1", "P2"],
+        "description": "Resource owner password credentials works only for accounts without MFA and is discouraged. Use the authorization code flow with PKCE instead."
       },
       {
         "identifier": "refresh_token_grant",
@@ -1167,11 +1181,11 @@
         "plans": []
       }
     ],
-    "discoveryUrl": "https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration",
     "certified": {
       "profile": "Basic, Implicit, Config, Form Post",
       "version": "Azure Active Directory V2",
       "certificationUrl": "https://openid.net/wordpress-content/uploads/2019/01/Microsoft-Azure_AD_v2-OP-Basic-07-Dec-2018.zip"
-    }
+    },
+    "discoveryUrl": "https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration"
   }
 }
