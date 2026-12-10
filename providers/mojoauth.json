@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "MojoAuth",
   "abstract": {
-    "en": "Passwordless authentication service from the USA for consumer apps, behind a single API and hosted login page. It covers email OTP, magic links, SMS and WhatsApp OTP, passkeys (FIDO2/WebAuthn), authenticator-app OTP, One Tap and social login with any OpenID Connect provider, plus MFA, webhooks and a custom domain. Applications can use MojoAuth as an OpenID Provider (authorization code with PKCE) or as a SAML 2.0 identity provider, and enterprise SSO guides exist for Okta, Entra ID, Google Workspace and others. SDKs cover web frameworks, iOS, Android, Node.js, Go, .NET, Java and PHP. The Free plan covers 25,000 monthly active users, Business Pro scales by MAU, and Enterprise runs on a private cloud with RBAC, adaptive MFA and a 99.99% SLA."
+    "en": "Passwordless authentication service from the USA for consumer apps, behind a single API and hosted login page. It covers email OTP, magic links, SMS and WhatsApp OTP, passkeys (FIDO2/WebAuthn), authenticator-app OTP, One Tap and social login with any OpenID Connect provider, plus MFA, webhooks and a custom domain. Applications can use MojoAuth as an OpenID Provider (authorization code with PKCE) or as a SAML 2.0 identity provider, and enterprise SSO guides exist for Okta, Entra ID, Google Workspace and others. SDKs cover web frameworks, iOS, Android, Node.js, Go, .NET, Java and PHP. The Free plan covers 25,000 monthly active users, Business Pro scales by MAU, and Enterprise runs on a private cloud with RBAC, adaptive MFA and a 99.99% SLA.",
+    "es": "Servicio de autenticación sin contraseña de EE. UU. para aplicaciones de consumo, con una única API y una página de inicio de sesión alojada. Cubre OTP por correo electrónico, enlaces mágicos, OTP por SMS y WhatsApp, passkeys (FIDO2/WebAuthn), OTP de aplicación de autenticación, One Tap e inicio de sesión social con cualquier proveedor de OpenID Connect, además de MFA, webhooks y dominio personalizado. Las aplicaciones pueden usar MojoAuth como OpenID Provider (código de autorización con PKCE) o como proveedor de identidad SAML 2.0, y existen guías de SSO empresarial para Okta, Entra ID, Google Workspace y otros. Los SDK cubren frameworks web, iOS, Android, Node.js, Go, .NET, Java y PHP. El plan Free cubre 25 000 usuarios activos mensuales, Business Pro escala según los MAU y Enterprise funciona en una nube privada con RBAC, MFA adaptativa y un SLA del 99,99 %.",
+    "ja": "米国発のコンシューマーアプリ向けパスワードレス認証サービスで、単一の API とホスト型ログインページを備えています。メール OTP、マジックリンク、SMS および WhatsApp OTP、パスキー(FIDO2/WebAuthn)、認証アプリ OTP、One Tap、任意の OpenID Connect プロバイダーとのソーシャルログインに加え、MFA、Webhook、カスタムドメインに対応します。アプリケーションは MojoAuth を OpenID Provider(PKCE 付き認可コード)または SAML 2.0 ID プロバイダーとして利用でき、Okta、Entra ID、Google Workspace などとのエンタープライズ SSO ガイドが用意されています。SDK は Web フレームワーク、iOS、Android、Node.js、Go、.NET、Java、PHP に対応しています。Free プランは月間アクティブユーザー 25,000 人まで、Business Pro は MAU に応じて拡張でき、Enterprise はプライベートクラウドで稼働し、RBAC、アダプティブ MFA、99.99% の SLA を備えています。"
   },
   "identifier": "mojoauth",
   "status": "active",
@@ -106,13 +108,17 @@
       "en": "https://mojoauth.com/pricing"
     },
     "scope": {
-      "en": "Business Pro (99.99% on Enterprise)"
+      "en": "Business Pro (99.99% on Enterprise)",
+      "es": "Business Pro (99,99 % en Enterprise)",
+      "ja": "Business Pro(Enterprise では 99.99%)"
     }
   },
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "25,000 monthly active users"
+      "en": "25,000 monthly active users",
+      "es": "25 000 usuarios activos mensuales",
+      "ja": "月間アクティブユーザー 25,000 人"
     },
     "freeTierMau": 25000,
     "pricingModel": "mau",
@@ -128,7 +134,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (up to 25,000 MAU, unlimited total users)"
+          "en": "Free (up to 25,000 MAU, unlimited total users)",
+          "es": "Gratis (hasta 25 000 MAU, usuarios totales ilimitados)",
+          "ja": "無料(最大 25,000 MAU、総ユーザー数は無制限)"
         },
         "amount": 0,
         "usage": {
@@ -140,7 +148,9 @@
       {
         "name": "Business Pro",
         "price": {
-          "en": "From $120/month for 25,000 MAU, $200 for 50,000, $380 for 100,000, $900 for 250,000, $1,700 for 500,000, $3,200 for 1,000,000 and $6,000 for 2,000,000 (usage above the tier is $0.06 per MAU)"
+          "en": "From $120/month for 25,000 MAU, $200 for 50,000, $380 for 100,000, $900 for 250,000, $1,700 for 500,000, $3,200 for 1,000,000 and $6,000 for 2,000,000 (usage above the tier is $0.06 per MAU)",
+          "es": "Desde $120/mes por 25 000 MAU, $200 por 50 000, $380 por 100 000, $900 por 250 000, $1,700 por 500 000, $3,200 por 1 000 000 y $6,000 por 2 000 000 (el uso por encima del nivel cuesta $0.06 por MAU)",
+          "ja": "25,000 MAU で月額 $120 から、50,000 で $200、100,000 で $380、250,000 で $900、500,000 で $1,700、1,000,000 で $3,200、2,000,000 で $6,000(ティアを超える使用分は 1 MAU あたり $0.06)"
         },
         "amount": 120,
         "period": "month",
@@ -171,7 +181,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (private cloud, no MAU cap, up to 15,000 requests per second)"
+          "en": "Custom (private cloud, no MAU cap, up to 15,000 requests per second)",
+          "es": "Personalizado (nube privada, sin límite de MAU, hasta 15 000 solicitudes por segundo)",
+          "ja": "カスタム(プライベートクラウド、MAU 上限なし、最大で毎秒 15,000 リクエスト)"
         }
       }
     ]
@@ -250,7 +262,9 @@
       "identifier": "username_and_password_authentication",
       "status": "partial",
       "description": {
-        "en": "Password login is offered mainly to ease migration, alongside the passwordless methods."
+        "en": "Password login is offered mainly to ease migration, alongside the passwordless methods.",
+        "es": "El inicio de sesión con contraseña se ofrece principalmente para facilitar la migración, junto con los métodos sin contraseña.",
+        "ja": "パスワードログインは、主に移行を容易にするために、パスワードレス方式と並んで提供されています。"
       },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -259,7 +273,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Google, Apple and Facebook are built in, plus GitHub, LinkedIn, Microsoft, X, Slack and Discord, and any OpenID Connect provider as a custom social login. The Free plan only includes Google and Facebook."
+        "en": "Google, Apple and Facebook are built in, plus GitHub, LinkedIn, Microsoft, X, Slack and Discord, and any OpenID Connect provider as a custom social login. The Free plan only includes Google and Facebook.",
+        "es": "Google, Apple y Facebook están integrados, además de GitHub, LinkedIn, Microsoft, X, Slack y Discord, y cualquier proveedor de OpenID Connect como inicio de sesión social personalizado. El plan Free solo incluye Google y Facebook.",
+        "ja": "Google、Apple、Facebook が組み込まれているほか、GitHub、LinkedIn、Microsoft、X、Slack、Discord、およびカスタムソーシャルログインとしての任意の OpenID Connect プロバイダーに対応します。Free プランには Google と Facebook のみが含まれます。"
       },
       "links": [
         "https://mojoauth.com/docs/authentication/social-login/",
@@ -271,7 +287,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn passkeys with Face ID, Touch ID or a device PIN."
+        "en": "FIDO2/WebAuthn passkeys with Face ID, Touch ID or a device PIN.",
+        "es": "Passkeys FIDO2/WebAuthn con Face ID, Touch ID o un PIN del dispositivo.",
+        "ja": "Face ID、Touch ID、またはデバイス PIN による FIDO2/WebAuthn パスキー。"
       },
       "links": ["https://mojoauth.com/docs/authentication/integrate-passkeys/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -280,7 +298,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP, available on every plan."
+        "en": "Email OTP, available on every plan.",
+        "es": "OTP por correo electrónico, disponible en todos los planes.",
+        "ja": "メール OTP。すべてのプランで利用できます。"
       },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -289,7 +309,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "SMS OTP on Business Pro and above. WhatsApp OTP is an Enterprise-only channel."
+        "en": "SMS OTP on Business Pro and above. WhatsApp OTP is an Enterprise-only channel.",
+        "es": "OTP por SMS en Business Pro y superiores. El OTP por WhatsApp es un canal exclusivo de Enterprise.",
+        "ja": "SMS OTP は Business Pro 以上で利用できます。WhatsApp OTP は Enterprise 限定のチャネルです。"
       },
       "links": ["https://mojoauth.com/docs/authentication/add-sms-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -298,7 +320,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Magic links by email, available on every plan."
+        "en": "Magic links by email, available on every plan.",
+        "es": "Enlaces mágicos por correo electrónico, disponibles en todos los planes.",
+        "ja": "メールによるマジックリンク。すべてのプランで利用できます。"
       },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -312,7 +336,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Authenticator-app OTP (Google Authenticator, Authy)."
+        "en": "Authenticator-app OTP (Google Authenticator, Authy).",
+        "es": "OTP de aplicación de autenticación (Google Authenticator, Authy).",
+        "ja": "認証アプリ OTP(Google Authenticator、Authy)。"
       },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -321,7 +347,9 @@
       "identifier": "hotp_mfa",
       "status": "supported",
       "description": {
-        "en": "HOTP is listed as an Enterprise feature on the pricing page."
+        "en": "HOTP is listed as an Enterprise feature on the pricing page.",
+        "es": "HOTP figura como función de Enterprise en la página de precios.",
+        "ja": "HOTP は、料金ページで Enterprise の機能として記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -330,7 +358,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn hardware security keys are listed as a second factor."
+        "en": "FIDO2/WebAuthn hardware security keys are listed as a second factor.",
+        "es": "Las llaves de seguridad de hardware FIDO2/WebAuthn figuran como segundo factor.",
+        "ja": "FIDO2/WebAuthn ハードウェアセキュリティキーが、第 2 要素として記載されています。"
       },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -339,7 +369,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Passkeys are listed as a second factor."
+        "en": "Passkeys are listed as a second factor.",
+        "es": "Los passkeys figuran como segundo factor.",
+        "ja": "パスキーが第 2 要素として記載されています。"
       },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -354,7 +386,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Codes sent by SMS to the registered phone number."
+        "en": "Codes sent by SMS to the registered phone number.",
+        "es": "Códigos enviados por SMS al número de teléfono registrado.",
+        "ja": "登録済みの電話番号に SMS で送信されるコード。"
       },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -363,7 +397,9 @@
       "identifier": "recovery_code_mfa",
       "status": "partial",
       "description": {
-        "en": "Recovery codes are mentioned as part of MFA enrollment but not documented as a method of their own."
+        "en": "Recovery codes are mentioned as part of MFA enrollment but not documented as a method of their own.",
+        "es": "Los códigos de recuperación se mencionan como parte del registro de MFA, pero no están documentados como método propio.",
+        "ja": "リカバリーコードは MFA 登録の一部として言及されていますが、独立した方式としてはドキュメント化されていません。"
       },
       "links": ["https://mojoauth.com/docs/secure-authentication/multi-factor-authentication/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -377,7 +413,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Adaptive, risk-based MFA is listed as an Enterprise feature."
+        "en": "Adaptive, risk-based MFA is listed as an Enterprise feature.",
+        "es": "La MFA adaptativa basada en riesgo figura como función de Enterprise.",
+        "ja": "アダプティブなリスクベース MFA は、Enterprise の機能として記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -391,7 +429,9 @@
       "identifier": "step_up_authentication",
       "status": "partial",
       "description": {
-        "en": "OTP can be added as a step-up check on top of an existing login. No dedicated step-up API is documented."
+        "en": "OTP can be added as a step-up check on top of an existing login. No dedicated step-up API is documented.",
+        "es": "Se puede añadir un OTP como comprobación de step-up sobre un inicio de sesión existente. No hay documentada ninguna API de step-up específica.",
+        "ja": "既存のログインに加えて、ステップアップチェックとして OTP を追加できます。専用のステップアップ API はドキュメント化されていません。"
       },
       "links": ["https://mojoauth.com/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -400,7 +440,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "MojoAuth acts as an OpenID Provider for OIDC applications: authorization code with PKCE, refresh tokens, discovery, JWKS and UserInfo."
+        "en": "MojoAuth acts as an OpenID Provider for OIDC applications: authorization code with PKCE, refresh tokens, discovery, JWKS and UserInfo.",
+        "es": "MojoAuth actúa como OpenID Provider para aplicaciones OIDC: código de autorización con PKCE, refresh tokens, discovery, JWKS y UserInfo.",
+        "ja": "MojoAuth は OIDC アプリケーション向けの OpenID Provider として動作します。PKCE 付き認可コード、リフレッシュトークン、ディスカバリー、JWKS、UserInfo に対応します。"
       },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -409,7 +451,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "MojoAuth acts as a SAML 2.0 identity provider (Applications as IdP): SP and IdP-initiated SSO, single logout, attribute mapping, NameID formats, and assertion and response signing and encryption."
+        "en": "MojoAuth acts as a SAML 2.0 identity provider (Applications as IdP): SP and IdP-initiated SSO, single logout, attribute mapping, NameID formats, and assertion and response signing and encryption.",
+        "es": "MojoAuth actúa como proveedor de identidad SAML 2.0 (Applications as IdP): SSO iniciado por SP y por IdP, cierre de sesión único, mapeo de atributos, formatos NameID, y firma y cifrado de aserciones y respuestas.",
+        "ja": "MojoAuth は SAML 2.0 ID プロバイダー(Applications as IdP)として動作します。SP 開始および IdP 開始の SSO、シングルログアウト、属性マッピング、NameID 形式、アサーションおよびレスポンスの署名と暗号化に対応します。"
       },
       "links": ["https://mojoauth.com/docs/applications/saml-connections/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -428,7 +472,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Social login works with any OpenID Connect provider through custom social login."
+        "en": "Social login works with any OpenID Connect provider through custom social login.",
+        "es": "El inicio de sesión social funciona con cualquier proveedor de OpenID Connect mediante el inicio de sesión social personalizado.",
+        "ja": "ソーシャルログインは、カスタムソーシャルログインを通じて任意の OpenID Connect プロバイダーで動作します。"
       },
       "links": ["https://mojoauth.com/docs/authentication/add-custom-social-login/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -447,7 +493,9 @@
       "identifier": "azure_ad_integration",
       "status": "partial",
       "description": {
-        "en": "Entra ID (Azure AD) is one of the 11 enterprise SSO integrations with a dedicated guide."
+        "en": "Entra ID (Azure AD) is one of the 11 enterprise SSO integrations with a dedicated guide.",
+        "es": "Entra ID (Azure AD) es una de las 11 integraciones de SSO empresarial con una guía específica.",
+        "ja": "Entra ID(Azure AD)は、専用ガイドのある 11 のエンタープライズ SSO 連携の 1 つです。"
       },
       "links": ["https://mojoauth.com/docs/sso-integrations/overview"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -456,7 +504,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "CSV import in the dashboard for smaller datasets and a REST API for larger or automated migrations."
+        "en": "CSV import in the dashboard for smaller datasets and a REST API for larger or automated migrations.",
+        "es": "Importación CSV en el panel para conjuntos de datos pequeños y una API REST para migraciones más grandes o automatizadas.",
+        "ja": "小規模なデータセット向けにダッシュボードでの CSV インポート、大規模または自動化された移行向けに REST API を提供します。"
       },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -465,7 +515,9 @@
       "identifier": "password_hash_import",
       "status": "partial",
       "description": {
-        "en": "Possible according to the migration overview, but only through support and depending on a compatible hashing algorithm."
+        "en": "Possible according to the migration overview, but only through support and depending on a compatible hashing algorithm.",
+        "es": "Posible según la descripción general de migración, pero solo a través del soporte y dependiendo de un algoritmo de hash compatible.",
+        "ja": "移行の概要によれば可能ですが、サポートを通じてのみで、互換性のあるハッシュアルゴリズムが前提となります。"
       },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -519,7 +571,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Progressive migration runs the old and new login side by side. Guides exist for Auth0, Cognito, Firebase, Azure B2C, Stytch and Akamai."
+        "en": "Progressive migration runs the old and new login side by side. Guides exist for Auth0, Cognito, Firebase, Azure B2C, Stytch and Akamai.",
+        "es": "La migración progresiva ejecuta el inicio de sesión antiguo y el nuevo en paralelo. Existen guías para Auth0, Cognito, Firebase, Azure B2C, Stytch y Akamai.",
+        "ja": "段階的な移行では、旧ログインと新ログインを並行して稼働させます。Auth0、Cognito、Firebase、Azure B2C、Stytch、Akamai 向けのガイドがあります。"
       },
       "links": ["https://mojoauth.com/docs/data-migration/migration-overview/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -533,7 +587,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Links several identities into one account."
+        "en": "Links several identities into one account.",
+        "es": "Vincula varias identidades en una sola cuenta.",
+        "ja": "複数の ID を 1 つのアカウントにリンクします。"
       },
       "links": ["https://mojoauth.com/docs/authentication/account-linking/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -567,7 +623,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Roles and permissions are listed as an Enterprise feature."
+        "en": "Roles and permissions are listed as an Enterprise feature.",
+        "es": "Los roles y permisos figuran como función de Enterprise.",
+        "ja": "ロールとアクセス許可は、Enterprise の機能として記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -611,7 +669,9 @@
       "identifier": "soc2_type2",
       "status": "supported",
       "description": {
-        "en": "SOC 2 Type II is stated on the website and pricing page."
+        "en": "SOC 2 Type II is stated on the website and pricing page.",
+        "es": "SOC 2 Type II se indica en el sitio web y en la página de precios.",
+        "ja": "SOC 2 Type II は、Web サイトと料金ページに記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -620,7 +680,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "description": {
-        "en": "ISO 27001 is stated on the website and pricing page."
+        "en": "ISO 27001 is stated on the website and pricing page.",
+        "es": "ISO 27001 se indica en el sitio web y en la página de precios.",
+        "ja": "ISO 27001 は、Web サイトと料金ページに記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -629,7 +691,9 @@
       "identifier": "hipaa_baa",
       "status": "supported",
       "description": {
-        "en": "A HIPAA BAA is part of the Enterprise plan."
+        "en": "A HIPAA BAA is part of the Enterprise plan.",
+        "es": "Un HIPAA BAA forma parte del plan Enterprise.",
+        "ja": "HIPAA BAA は Enterprise プランに含まれます。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -638,7 +702,9 @@
       "identifier": "pci_dss",
       "status": "supported",
       "description": {
-        "en": "PCI DSS is listed among the compliance claims."
+        "en": "PCI DSS is listed among the compliance claims.",
+        "es": "PCI DSS figura entre las declaraciones de cumplimiento.",
+        "ja": "PCI DSS は、コンプライアンスに関する主張の 1 つとして記載されています。"
       },
       "links": ["https://mojoauth.com/llms-full.txt"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -667,7 +733,9 @@
       "identifier": "consent_management",
       "status": "partial",
       "description": {
-        "en": "OIDC applications show a consent screen unless skip consent is enabled. No wider consent management is documented."
+        "en": "OIDC applications show a consent screen unless skip consent is enabled. No wider consent management is documented.",
+        "es": "Las aplicaciones OIDC muestran una pantalla de consentimiento salvo que se habilite omitir el consentimiento. No se documenta una gestión de consentimiento más amplia.",
+        "ja": "OIDC アプリケーションでは、同意のスキップが有効でない限り同意画面が表示されます。それ以上の包括的な同意管理はドキュメント化されていません。"
       },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -676,7 +744,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Standard cloud data residency in the US, EU and Asia-Pacific."
+        "en": "Standard cloud data residency in the US, EU and Asia-Pacific.",
+        "es": "Residencia de datos en la nube estándar en EE. UU., la UE y Asia-Pacífico.",
+        "ja": "米国、EU、アジア太平洋における標準的なクラウドのデータレジデンシー。"
       },
       "links": ["https://mojoauth.com/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -685,7 +755,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Enterprise runs on a dedicated private cloud."
+        "en": "Enterprise runs on a dedicated private cloud.",
+        "es": "Enterprise funciona en una nube privada dedicada.",
+        "ja": "Enterprise は専用のプライベートクラウド上で稼働します。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -709,7 +781,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "Tokens and data are stated to be encrypted at rest."
+        "en": "Tokens and data are stated to be encrypted at rest.",
+        "es": "Se indica que los tokens y los datos se cifran en reposo.",
+        "ja": "トークンとデータは保存時に暗号化されると記載されています。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -718,7 +792,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "Tokens and data are stated to be encrypted in transit, and webhooks recommend HTTPS."
+        "en": "Tokens and data are stated to be encrypted in transit, and webhooks recommend HTTPS.",
+        "es": "Se indica que los tokens y los datos se cifran en tránsito, y para los webhooks se recomienda HTTPS.",
+        "ja": "トークンとデータは転送時に暗号化されると記載されており、Webhook には HTTPS が推奨されています。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -732,7 +808,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "Bot detection has its own Attack Prevention page. Enhanced attack protection, with bot protection and risk detection, starts at Business Pro and the Free plan only gets basic protection."
+        "en": "Bot detection has its own Attack Prevention page. Enhanced attack protection, with bot protection and risk detection, starts at Business Pro and the Free plan only gets basic protection.",
+        "es": "La detección de bots tiene su propia página de Attack Prevention. La protección avanzada contra ataques, con protección contra bots y detección de riesgos, empieza en Business Pro y el plan Free solo obtiene protección básica.",
+        "ja": "ボット検出には専用の Attack Prevention ページがあります。ボット保護とリスク検出を備えた拡張攻撃防御は Business Pro から利用でき、Free プランでは基本的な保護のみとなります。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -741,7 +819,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Brute-force protection has its own Attack Prevention page."
+        "en": "Brute-force protection has its own Attack Prevention page.",
+        "es": "La protección contra fuerza bruta tiene su propia página de Attack Prevention.",
+        "ja": "ブルートフォース対策には専用の Attack Prevention ページがあります。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -750,7 +830,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Suspicious IP throttling has its own Attack Prevention page."
+        "en": "Suspicious IP throttling has its own Attack Prevention page.",
+        "es": "La limitación de IP sospechosas tiene su propia página de Attack Prevention.",
+        "ja": "不審な IP のスロットリングには専用の Attack Prevention ページがあります。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -759,7 +841,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "description": {
-        "en": "Breached password detection has its own Attack Prevention page."
+        "en": "Breached password detection has its own Attack Prevention page.",
+        "es": "La detección de contraseñas filtradas tiene su propia página de Attack Prevention.",
+        "ja": "漏えいパスワードの検出には専用の Attack Prevention ページがあります。"
       },
       "links": ["https://mojoauth.com/docs/attack-prevention/oidc-security/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -778,7 +862,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "description": {
-        "en": "Device fingerprinting is listed as an Enterprise feature."
+        "en": "Device fingerprinting is listed as an Enterprise feature.",
+        "es": "La huella de dispositivo figura como función de Enterprise.",
+        "ja": "デバイスフィンガープリントは、Enterprise の機能として記載されています。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -797,7 +883,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted login page on every plan, plus a JavaScript widget loaded from a CDN."
+        "en": "Hosted login page on every plan, plus a JavaScript widget loaded from a CDN.",
+        "es": "Página de inicio de sesión alojada en todos los planes, además de un widget de JavaScript cargado desde una CDN.",
+        "ja": "すべてのプランでホスト型ログインページを利用できるほか、CDN から読み込まれる JavaScript ウィジェットも利用できます。"
       },
       "links": ["https://mojoauth.com/docs/hosted-login-page/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -806,7 +894,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "A JavaScript widget and SDKs let the login flow live inside the application."
+        "en": "A JavaScript widget and SDKs let the login flow live inside the application.",
+        "es": "Un widget de JavaScript y los SDK permiten que el flujo de inicio de sesión resida dentro de la aplicación.",
+        "ja": "JavaScript ウィジェットと SDK により、ログインフローをアプリケーション内に組み込めます。"
       },
       "links": ["https://mojoauth.com/docs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -815,7 +905,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-label, including the APIs, is an Enterprise feature. Business Pro covers the custom domain and branded templates."
+        "en": "Full white-label, including the APIs, is an Enterprise feature. Business Pro covers the custom domain and branded templates.",
+        "es": "La marca blanca completa, incluidas las API, es una función de Enterprise. Business Pro cubre el dominio personalizado y las plantillas con la marca del cliente.",
+        "ja": "API を含む完全なホワイトラベルは Enterprise の機能です。Business Pro はカスタムドメインとブランド化されたテンプレートに対応します。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Enterprise"]
@@ -839,7 +931,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Claims SDKs in 22+ languages. Documented ones include .NET, Android, Go, iOS, Java, Node.js and PHP, with quickstarts for React, Angular, Vue, Svelte, Next.js, Flutter and React Native."
+        "en": "Claims SDKs in 22+ languages. Documented ones include .NET, Android, Go, iOS, Java, Node.js and PHP, with quickstarts for React, Angular, Vue, Svelte, Next.js, Flutter and React Native.",
+        "es": "Afirma ofrecer SDK en más de 22 lenguajes. Los documentados incluyen .NET, Android, Go, iOS, Java, Node.js y PHP, con guías de inicio rápido para React, Angular, Vue, Svelte, Next.js, Flutter y React Native.",
+        "ja": "22 以上の言語の SDK を提供すると謳っています。ドキュメント化されているものには .NET、Android、Go、iOS、Java、Node.js、PHP があり、React、Angular、Vue、Svelte、Next.js、Flutter、React Native 向けのクイックスタートがあります。"
       },
       "links": ["https://mojoauth.com/docs/sdks/nodejs/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -848,7 +942,9 @@
       "identifier": "management_api",
       "status": "partial",
       "description": {
-        "en": "REST API reference covering the authentication and user endpoints."
+        "en": "REST API reference covering the authentication and user endpoints.",
+        "es": "Referencia de API REST que cubre los endpoints de autenticación y de usuarios.",
+        "ja": "認証エンドポイントとユーザーエンドポイントを網羅する REST API リファレンス。"
       },
       "links": ["https://mojoauth.com/docs/api-reference"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -872,7 +968,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "One custom subdomain per project through a CNAME and TXT record, with an automatically issued and renewed certificate. Not available on Free."
+        "en": "One custom subdomain per project through a CNAME and TXT record, with an automatically issued and renewed certificate. Not available on Free.",
+        "es": "Un subdominio personalizado por proyecto mediante un registro CNAME y TXT, con un certificado emitido y renovado automáticamente. No disponible en Free.",
+        "ja": "CNAME と TXT レコードにより、プロジェクトごとに 1 つのカスタムサブドメインを使用でき、証明書は自動的に発行・更新されます。Free では利用できません。"
       },
       "links": ["https://mojoauth.com/docs/custom-domain/"],
       "plans": ["Business Pro", "Enterprise"]
@@ -896,7 +994,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Webhooks for user.created, user.updated, user.deleted, passkey and login events, signed with HMAC-SHA256 and retried with exponential backoff."
+        "en": "Webhooks for user.created, user.updated, user.deleted, passkey and login events, signed with HMAC-SHA256 and retried with exponential backoff.",
+        "es": "Webhooks para user.created, user.updated, user.deleted, eventos de passkey y de inicio de sesión, firmados con HMAC-SHA256 y reintentados con retroceso exponencial.",
+        "ja": "user.created、user.updated、user.deleted、パスキー、ログインイベントの Webhook。HMAC-SHA256 で署名され、指数バックオフで再試行されます。"
       },
       "links": ["https://mojoauth.com/docs/webhooks/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -905,7 +1005,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Branding of the hosted login page."
+        "en": "Branding of the hosted login page.",
+        "es": "Imagen de marca de la página de inicio de sesión alojada.",
+        "ja": "ホスト型ログインページのブランディング。"
       },
       "links": ["https://mojoauth.com/docs/branding/branding/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -914,7 +1016,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Branded email templates are sent through a custom SMTP provider."
+        "en": "Branded email templates are sent through a custom SMTP provider.",
+        "es": "Las plantillas de correo con la marca del cliente se envían a través de un proveedor SMTP personalizado.",
+        "ja": "ブランド化されたメールテンプレートは、カスタム SMTP プロバイダー経由で送信されます。"
       },
       "links": ["https://mojoauth.com/pricing"],
       "plans": ["Business Pro", "Enterprise"]
@@ -923,7 +1027,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Customizable email, SMS and WhatsApp templates."
+        "en": "Customizable email, SMS and WhatsApp templates.",
+        "es": "Plantillas de correo electrónico, SMS y WhatsApp personalizables.",
+        "ja": "カスタマイズ可能なメール、SMS、WhatsApp のテンプレート。"
       },
       "links": ["https://mojoauth.com/docs/branding/branding/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -932,7 +1038,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims map a user field or a constant value to a claim name. Reserved claims such as iss, sub, aud, exp, iat, auth_time and nonce are blocked."
+        "en": "Custom claims map a user field or a constant value to a claim name. Reserved claims such as iss, sub, aud, exp, iat, auth_time and nonce are blocked.",
+        "es": "Los claims personalizados asignan un campo de usuario o un valor constante a un nombre de claim. Los claims reservados como iss, sub, aud, exp, iat, auth_time y nonce están bloqueados.",
+        "ja": "カスタムクレームは、ユーザーのフィールドまたは定数値をクレーム名にマッピングします。iss、sub、aud、exp、iat、auth_time、nonce などの予約済みクレームはブロックされます。"
       },
       "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -946,7 +1054,9 @@
       "identifier": "identity_proofing",
       "status": "partial",
       "description": {
-        "en": "Identity verification integrations for document and liveness checks."
+        "en": "Identity verification integrations for document and liveness checks.",
+        "es": "Integraciones de verificación de identidad para comprobaciones de documentos y de prueba de vida.",
+        "ja": "ドキュメントおよびライブネスチェック向けの本人確認連携。"
       },
       "links": ["https://mojoauth.com/llms-full.txt"],
       "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1027,7 +1137,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Enabled per OIDC application, with PKCE."
+          "en": "Enabled per OIDC application, with PKCE.",
+          "es": "Se habilita por aplicación OIDC, con PKCE.",
+          "ja": "OIDC アプリケーションごとに有効化し、PKCE を使用します。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1036,7 +1148,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Enabled per OIDC application through the refresh_token grant type."
+          "en": "Enabled per OIDC application through the refresh_token grant type.",
+          "es": "Se habilita por aplicación OIDC mediante el tipo de concesión refresh_token.",
+          "ja": "OIDC アプリケーションごとに、refresh_token グラントタイプを通じて有効化します。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1045,7 +1159,9 @@
         "identifier": "client_credentials_grant",
         "status": "not_supported",
         "description": {
-          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+          "en": "The OIDC application settings only offer authorization_code and refresh_token.",
+          "es": "La configuración de la aplicación OIDC solo ofrece authorization_code y refresh_token.",
+          "ja": "OIDC アプリケーション設定では、authorization_code と refresh_token のみが選択できます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
@@ -1054,7 +1170,9 @@
         "identifier": "implicit_grant",
         "status": "not_supported",
         "description": {
-          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+          "en": "The OIDC application settings only offer authorization_code and refresh_token.",
+          "es": "La configuración de la aplicación OIDC solo ofrece authorization_code y refresh_token.",
+          "ja": "OIDC アプリケーション設定では、authorization_code と refresh_token のみが選択できます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
@@ -1073,7 +1191,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "not_supported",
         "description": {
-          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+          "en": "The OIDC application settings only offer authorization_code and refresh_token.",
+          "es": "La configuración de la aplicación OIDC solo ofrece authorization_code y refresh_token.",
+          "ja": "OIDC アプリケーション設定では、authorization_code と refresh_token のみが選択できます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
@@ -1092,7 +1212,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "The OIDC application settings only offer authorization_code and refresh_token."
+          "en": "The OIDC application settings only offer authorization_code and refresh_token.",
+          "es": "La configuración de la aplicación OIDC solo ofrece authorization_code y refresh_token.",
+          "ja": "OIDC アプリケーション設定では、authorization_code と refresh_token のみが選択できます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": []
@@ -1101,7 +1223,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "/oauth/logout with client_id, checked against the registered post-logout redirect URLs."
+          "en": "/oauth/logout with client_id, checked against the registered post-logout redirect URLs.",
+          "es": "/oauth/logout con client_id, validado contra las URL de redirección posteriores al cierre de sesión registradas.",
+          "ja": "client_id を指定した /oauth/logout。登録済みのログアウト後リダイレクト URL と照合されます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1110,7 +1234,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "PKCE with the S256 method, and the OIDC security page states it is mandated. Public clients rely on it instead of a secret."
+          "en": "PKCE with the S256 method, and the OIDC security page states it is mandated. Public clients rely on it instead of a secret.",
+          "es": "PKCE con el método S256, y la página de seguridad de OIDC indica que es obligatorio. Los clientes públicos dependen de él en lugar de un secreto.",
+          "ja": "S256 方式の PKCE。OIDC セキュリティページには必須であると記載されています。パブリッククライアントはシークレットの代わりにこれに依存します。"
         },
         "links": [
           "https://mojoauth.com/docs/applications/oidc-applications/",
@@ -1155,7 +1281,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "/oauth/userinfo, with openid, profile, email and phone scopes."
+          "en": "/oauth/userinfo, with openid, profile, email and phone scopes.",
+          "es": "/oauth/userinfo, con los scopes openid, profile, email y phone.",
+          "ja": "/oauth/userinfo。openid、profile、email、phone スコープに対応します。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1179,7 +1307,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "/.well-known/openid-configuration, with keys at /.well-known/jwks.json."
+          "en": "/.well-known/openid-configuration, with keys at /.well-known/jwks.json.",
+          "es": "/.well-known/openid-configuration, con las claves en /.well-known/jwks.json.",
+          "ja": "/.well-known/openid-configuration。鍵は /.well-known/jwks.json にあります。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1203,7 +1333,9 @@
         "identifier": "consent_prompt",
         "status": "partial",
         "description": {
-          "en": "A consent screen is shown unless skip consent is enabled on the application."
+          "en": "A consent screen is shown unless skip consent is enabled on the application.",
+          "es": "Se muestra una pantalla de consentimiento salvo que se habilite omitir el consentimiento en la aplicación.",
+          "ja": "アプリケーションで同意のスキップが有効でない限り、同意画面が表示されます。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1222,7 +1354,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Public clients leave out the secret and send the PKCE code_verifier."
+          "en": "Public clients leave out the secret and send the PKCE code_verifier.",
+          "es": "Los clientes públicos omiten el secreto y envían el code_verifier de PKCE.",
+          "ja": "パブリッククライアントはシークレットを省略し、PKCE の code_verifier を送信します。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]
@@ -1236,7 +1370,9 @@
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "The documented token request sends client_id and client_secret in the POST body."
+          "en": "The documented token request sends client_id and client_secret in the POST body.",
+          "es": "La solicitud de token documentada envía client_id y client_secret en el cuerpo del POST.",
+          "ja": "ドキュメント化されたトークンリクエストでは、POST ボディで client_id と client_secret を送信します。"
         },
         "links": ["https://mojoauth.com/docs/applications/oidc-applications/"],
         "plans": ["Free", "Business Pro", "Enterprise"]

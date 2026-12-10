@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Rauthy",
   "abstract": {
-    "en": "Open-source OpenID Connect and OAuth 2.0 provider written in Rust, small enough to run from a single binary with an embedded Hiqlite database or PostgreSQL. Supports passkey-only accounts, forced MFA, upstream login providers, SCIM v2, the device authorization grant, DPoP, dynamic and ephemeral (CIMD) clients, and RP-initiated and back-channel logout. Self-hosted only under Apache-2.0, maintained mostly by a single developer, with paid support by email and an independent security audit addressed in v0.32.1."
+    "en": "Open-source OpenID Connect and OAuth 2.0 provider written in Rust, small enough to run from a single binary with an embedded Hiqlite database or PostgreSQL. Supports passkey-only accounts, forced MFA, upstream login providers, SCIM v2, the device authorization grant, DPoP, dynamic and ephemeral (CIMD) clients, and RP-initiated and back-channel logout. Self-hosted only under Apache-2.0, maintained mostly by a single developer, with paid support by email and an independent security audit addressed in v0.32.1.",
+    "es": "Proveedor de OpenID Connect y OAuth 2.0 de código abierto escrito en Rust, lo bastante pequeño como para ejecutarse desde un único binario con una base de datos Hiqlite integrada o PostgreSQL. Admite cuentas solo con passkey, MFA obligatoria, proveedores de inicio de sesión upstream, SCIM v2, la device authorization grant, DPoP, clientes dinámicos y efímeros (CIMD), y cierre de sesión iniciado por el RP y por canal posterior (back-channel). Solo autoalojado bajo Apache-2.0, mantenido principalmente por un único desarrollador, con soporte de pago por correo electrónico y una auditoría de seguridad independiente abordada en la v0.32.1.",
+    "ja": "Rust で書かれたオープンソースの OpenID Connect および OAuth 2.0 プロバイダー。組み込みの Hiqlite データベースまたは PostgreSQL を使用して、単一のバイナリから実行できるほど小規模です。パスキー専用アカウント、強制 MFA、アップストリームのログインプロバイダー、SCIM v2、デバイス認可グラント、DPoP、動的および一時的（CIMD）クライアント、RP-Initiated ログアウトおよびバックチャネルログアウトをサポートします。Apache-2.0 の下でのセルフホスト専用で、主に単独の開発者によってメンテナンスされており、メールによる有償サポートと、v0.32.1 で対応された独立したセキュリティ監査があります。"
   },
   "identifier": "rauthy",
   "status": "active",
@@ -32,7 +34,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Free and open source, no usage limits."
+      "en": "Free and open source, no usage limits.",
+      "es": "Gratuito y de código abierto, sin límites de uso.",
+      "ja": "無料のオープンソースで、利用上限はありません。"
     },
     "pricingModel": "open-source",
     "hasEnterprisePlan": false,
@@ -41,7 +45,9 @@
       {
         "name": "Open source",
         "price": {
-          "en": "Free"
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料"
         }
       }
     ],
@@ -80,7 +86,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Upstream authentication providers."
+        "en": "Upstream authentication providers.",
+        "es": "Proveedores de autenticación upstream.",
+        "ja": "アップストリームの認証プロバイダー。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -89,7 +97,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO2 and WebAuthn, including passkey-only accounts."
+        "en": "FIDO2 and WebAuthn, including passkey-only accounts.",
+        "es": "FIDO2 y WebAuthn, incluidas las cuentas solo con passkey.",
+        "ja": "FIDO2 と WebAuthn（パスキー専用アカウントを含む）。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -133,7 +143,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Optional forced MFA for the Admin UI and per client."
+        "en": "Optional forced MFA for the Admin UI and per client.",
+        "es": "MFA obligatoria opcional para la interfaz de administración y por cliente.",
+        "ja": "管理 UI およびクライアントごとに、任意で MFA を強制できます。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -177,7 +189,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "Fully working OIDC and OAuth 2 provider."
+        "en": "Fully working OIDC and OAuth 2 provider.",
+        "es": "Proveedor de OIDC y OAuth 2 plenamente funcional.",
+        "ja": "完全に動作する OIDC および OAuth 2 プロバイダー。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -201,7 +215,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Upstream authentication providers."
+        "en": "Upstream authentication providers.",
+        "es": "Proveedores de autenticación upstream.",
+        "ja": "アップストリームの認証プロバイダー。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -265,7 +281,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "SCIM v2 for downstream clients."
+        "en": "SCIM v2 for downstream clients.",
+        "es": "SCIM v2 para clientes downstream.",
+        "ja": "ダウンストリームクライアント向けの SCIM v2。"
       },
       "links": ["https://github.com/sebadob/rauthy"],
       "plans": ["Open source"]
@@ -414,7 +432,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted, with an embedded database or PostgreSQL."
+        "en": "Self-hosted, with an embedded database or PostgreSQL.",
+        "es": "Autoalojado, con una base de datos integrada o PostgreSQL.",
+        "ja": "セルフホスト型で、組み込みデータベースまたは PostgreSQL を使用します。"
       },
       "plans": ["Open source"]
     },
@@ -532,7 +552,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "REST API and Admin UI."
+        "en": "REST API and Admin UI.",
+        "es": "API REST e interfaz de administración.",
+        "ja": "REST API と管理 UI。"
       },
       "plans": ["Open source"]
     },
@@ -712,7 +734,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "Device authorization grant for headless and IoT devices."
+          "en": "Device authorization grant for headless and IoT devices.",
+          "es": "Device authorization grant para dispositivos sin interfaz e IoT.",
+          "ja": "ヘッドレスデバイスおよび IoT デバイス向けのデバイス認可グラント。"
         },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]
@@ -736,7 +760,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "Plus back-channel logout."
+          "en": "Plus back-channel logout.",
+          "es": "Además, cierre de sesión por canal posterior (back-channel).",
+          "ja": "さらにバックチャネルログアウトもサポートします。"
         },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]
@@ -860,7 +886,9 @@
         "identifier": "dynamic_client_registration",
         "status": "supported",
         "description": {
-          "en": "Dynamic Client Registration and ephemeral CIMD clients."
+          "en": "Dynamic Client Registration and ephemeral CIMD clients.",
+          "es": "Registro dinámico de clientes y clientes efímeros CIMD.",
+          "ja": "動的クライアント登録と一時的な CIMD クライアント。"
         },
         "links": ["https://github.com/sebadob/rauthy"],
         "plans": ["Open source"]

@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Authress",
   "abstract": {
-    "en": "Hosted login and access control API from Rhosys AG, in Switzerland. It combines a hosted login box (social, passwordless, passkeys, MFA and per-tenant enterprise SSO) with fine-grained, resource-based authorization built on roles, permissions and access records. It also covers service clients and API keys, EdDSA-signed JWTs, an audit trail and a Terraform provider. Pricing is pay-per-call with no seat or MAU minimum, and an open-source local test instance is available for development."
+    "en": "Hosted login and access control API from Rhosys AG, in Switzerland. It combines a hosted login box (social, passwordless, passkeys, MFA and per-tenant enterprise SSO) with fine-grained, resource-based authorization built on roles, permissions and access records. It also covers service clients and API keys, EdDSA-signed JWTs, an audit trail and a Terraform provider. Pricing is pay-per-call with no seat or MAU minimum, and an open-source local test instance is available for development.",
+    "es": "API de inicio de sesión alojado y control de acceso de Rhosys AG, en Suiza. Combina un cuadro de inicio de sesión alojado (social, sin contraseña, passkeys, MFA y SSO empresarial por tenant) con una autorización detallada basada en recursos, construida sobre roles, permisos y registros de acceso. También incluye clientes de servicio y claves de API, JWT firmados con EdDSA, un registro de auditoría y un proveedor de Terraform. El precio es de pago por llamada, sin mínimo de usuarios ni de MAU, y hay disponible una instancia de pruebas local de código abierto para desarrollo.",
+    "ja": "スイスの Rhosys AG が提供する、ホスト型ログインとアクセス制御の API です。ホスト型ログインボックス（ソーシャル、パスワードレス、パスキー、MFA、テナントごとのエンタープライズ SSO）と、ロール、パーミッション、アクセスレコードに基づくきめ細かなリソースベースの認可を組み合わせています。さらに、サービスクライアントと API キー、EdDSA で署名された JWT、監査証跡、Terraform プロバイダーにも対応しています。料金は呼び出し単位の従量課金で、シート数や MAU の最低条件はなく、開発用にオープンソースのローカルテストインスタンスを利用できます。"
   },
   "identifier": "authress",
   "status": "active",
@@ -59,7 +61,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "First 1,000 billable calls free. Only authentication and authorization calls are billable."
+      "en": "First 1,000 billable calls free. Only authentication and authorization calls are billable.",
+      "es": "Las primeras 1.000 llamadas facturables son gratuitas. Solo las llamadas de autenticación y autorización son facturables.",
+      "ja": "最初の 1,000 件の課金対象呼び出しは無料。課金対象は認証と認可の呼び出しのみです。"
     },
     "pricingModel": "usage",
     "pricingUrl": {
@@ -72,7 +76,9 @@
       {
         "name": "Pay as you go",
         "price": {
-          "en": "$0.0012 per billable call, billed monthly, no minimum spend and no enterprise surcharge"
+          "en": "$0.0012 per billable call, billed monthly, no minimum spend and no enterprise surcharge",
+          "es": "$0.0012 por llamada facturable, facturación mensual, sin gasto mínimo y sin recargo empresarial",
+          "ja": "課金対象の呼び出し 1 回あたり $0.0012、月次請求、最低利用額なし、エンタープライズ向けの割増料金なし"
         }
       }
     ]
@@ -83,7 +89,9 @@
       "en": "https://authress.io"
     },
     "scope": {
-      "en": "Default regions"
+      "en": "Default regions",
+      "es": "Regiones predeterminadas",
+      "ja": "デフォルトのリージョン"
     }
   },
   "supportChannels": ["email", "community"],
@@ -148,7 +156,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Email and password login, listed among the connection types of the hosted login."
+        "en": "Email and password login, listed among the connection types of the hosted login.",
+        "es": "Inicio de sesión con correo electrónico y contraseña, incluido entre los tipos de conexión del inicio de sesión alojado.",
+        "ja": "メールアドレスとパスワードによるログイン。ホスト型ログインの接続タイプの一つとして記載されています。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authentication/user-authentication"],
       "plans": ["Pay as you go"]
@@ -157,7 +167,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Federated social providers, with no limit on the number of connections."
+        "en": "Federated social providers, with no limit on the number of connections.",
+        "es": "Proveedores sociales federados, sin límite en el número de conexiones.",
+        "ja": "フェデレーションによるソーシャルプロバイダー。接続数に上限はありません。"
       },
       "links": [
         "https://authress.io",
@@ -169,7 +181,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Passkeys (FIDO2 over WebAuthn) as a first factor, enabled per login connection."
+        "en": "Passkeys (FIDO2 over WebAuthn) as a first factor, enabled per login connection.",
+        "es": "Passkeys (FIDO2 sobre WebAuthn) como primer factor, activadas por conexión de inicio de sesión.",
+        "ja": "パスキー（WebAuthn 上の FIDO2）を第一要素として利用でき、ログイン接続ごとに有効化できます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication/adding-multifactor-authentication",
@@ -181,7 +195,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "partial",
       "description": {
-        "en": "Magic links sent by email. An email one-time code was not found in the docs."
+        "en": "Magic links sent by email. An email one-time code was not found in the docs.",
+        "es": "Enlaces mágicos enviados por correo electrónico. No se encontró en la documentación un código de un solo uso por correo electrónico.",
+        "ja": "メールで送信されるマジックリンク。メールのワンタイムコードはドキュメントで確認できませんでした。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication",
@@ -198,7 +214,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Magic link login, plus a custom passwordless login flow."
+        "en": "Magic link login, plus a custom passwordless login flow.",
+        "es": "Inicio de sesión con enlace mágico, además de un flujo de inicio de sesión sin contraseña personalizado.",
+        "ja": "マジックリンクによるログインと、カスタムのパスワードレスログインフロー。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication",
@@ -215,7 +233,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "TOTP authenticator apps can be added to any connection, social connections included."
+        "en": "TOTP authenticator apps can be added to any connection, social connections included.",
+        "es": "Se pueden añadir aplicaciones de autenticación TOTP a cualquier conexión, incluidas las conexiones sociales.",
+        "ja": "TOTP 認証アプリは、ソーシャル接続を含むあらゆる接続に追加できます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication/adding-multifactor-authentication"
@@ -236,7 +256,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Security keys such as YubiKeys and passkeys as a second factor. Users can register several keys."
+        "en": "Security keys such as YubiKeys and passkeys as a second factor. Users can register several keys.",
+        "es": "Llaves de seguridad como las YubiKeys y passkeys como segundo factor. Los usuarios pueden registrar varias llaves.",
+        "ja": "YubiKey などのセキュリティキーやパスキーを第二要素として利用できます。ユーザーは複数のキーを登録できます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication/adding-multifactor-authentication"
@@ -282,7 +304,9 @@
       "identifier": "oidc_protocol",
       "status": "partial",
       "description": {
-        "en": "Access tokens are EdDSA-signed JWTs with a JWKS endpoint, and login is driven through the Authress login SDK. The standard OIDC authorization code flow and token endpoint are not documented."
+        "en": "Access tokens are EdDSA-signed JWTs with a JWKS endpoint, and login is driven through the Authress login SDK. The standard OIDC authorization code flow and token endpoint are not documented.",
+        "es": "Los tokens de acceso son JWT firmados con EdDSA con un endpoint JWKS, y el inicio de sesión se gestiona mediante el SDK de inicio de sesión de Authress. El flujo estándar de código de autorización de OIDC y el endpoint de tokens no están documentados.",
+        "ja": "アクセストークンは JWKS エンドポイントを備えた EdDSA 署名の JWT で、ログインは Authress ログイン SDK を通じて行います。標準の OIDC 認可コードフローとトークンエンドポイントについてはドキュメントに記載がありません。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/validating-jwts",
@@ -304,7 +328,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "Service clients with access keys for service-to-service calls and customer API keys. They are described as OAuth2 compatible."
+        "en": "Service clients with access keys for service-to-service calls and customer API keys. They are described as OAuth2 compatible.",
+        "es": "Clientes de servicio con claves de acceso para llamadas entre servicios y claves de API para clientes. Se describen como compatibles con OAuth2.",
+        "ja": "サービス間呼び出し用のアクセスキーを持つサービスクライアントと、顧客向け API キー。OAuth2 互換と説明されています。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authorization/service-clients",
@@ -316,7 +342,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Identity connections for any OIDC or OAuth2 provider, plus OIDC trusted identities for cloud and CI/CD workloads."
+        "en": "Identity connections for any OIDC or OAuth2 provider, plus OIDC trusted identities for cloud and CI/CD workloads.",
+        "es": "Conexiones de identidad para cualquier proveedor OIDC u OAuth2, además de identidades de confianza OIDC para cargas de trabajo en la nube y de CI/CD.",
+        "ja": "任意の OIDC または OAuth2 プロバイダー向けの ID 接続と、クラウドや CI/CD ワークロード向けの OIDC 信頼済み ID。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/connecting-providers-idp",
@@ -328,7 +356,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML is listed among the SSO integrations on the homepage. The tenant docs only detail OIDC and OAuth connections."
+        "en": "SAML is listed among the SSO integrations on the homepage. The tenant docs only detail OIDC and OAuth connections.",
+        "es": "SAML figura entre las integraciones de SSO en la página de inicio. La documentación de tenants solo detalla las conexiones OIDC y OAuth.",
+        "ja": "SAML はホームページの SSO 連携の一覧に記載されています。テナントのドキュメントでは OIDC と OAuth の接続のみが詳しく説明されています。"
       },
       "links": ["https://authress.io", "https://authress.io/knowledge-base/docs/authentication/tenants"],
       "plans": ["Pay as you go"]
@@ -382,7 +412,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "unknown",
       "description": {
-        "en": "SCIM and IdP syncing are listed as supported login strategies, but no setup guide was found."
+        "en": "SCIM and IdP syncing are listed as supported login strategies, but no setup guide was found.",
+        "es": "SCIM y la sincronización con IdP figuran como estrategias de inicio de sesión compatibles, pero no se encontró ninguna guía de configuración.",
+        "ja": "SCIM と IdP 同期はサポートされるログイン方式として記載されていますが、セットアップガイドは見つかりませんでした。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authentication/user-authentication"],
       "plans": []
@@ -416,7 +448,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "User accounts can be linked, with multiple sessions per device."
+        "en": "User accounts can be linked, with multiple sessions per device.",
+        "es": "Las cuentas de usuario se pueden vincular, con varias sesiones por dispositivo.",
+        "ja": "ユーザーアカウントをリンクでき、1 台のデバイスで複数のセッションを持てます。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authentication/linked-user-accounts"],
       "plans": ["Pay as you go"]
@@ -450,7 +484,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Built-in and custom roles bundle permissions, granted to users through access records."
+        "en": "Built-in and custom roles bundle permissions, granted to users through access records.",
+        "es": "Los roles integrados y personalizados agrupan permisos, que se conceden a los usuarios mediante registros de acceso.",
+        "ja": "組み込みロールとカスタムロールがパーミッションをまとめ、アクセスレコードを通じてユーザーに付与されます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authorization/permissions",
@@ -462,7 +498,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Tenants separate the users of each customer, each with its own SSO connection, email-domain or subdomain routing, and tenant-scoped tokens."
+        "en": "Tenants separate the users of each customer, each with its own SSO connection, email-domain or subdomain routing, and tenant-scoped tokens.",
+        "es": "Los tenants separan los usuarios de cada cliente, cada uno con su propia conexión SSO, enrutamiento por dominio de correo electrónico o subdominio, y tokens con ámbito de tenant.",
+        "ja": "テナントにより顧客ごとにユーザーを分離します。各テナントには専用の SSO 接続、メールドメインまたはサブドメインによるルーティング、テナントスコープのトークンがあります。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authentication/tenants"],
       "plans": ["Pay as you go"]
@@ -491,7 +529,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Resource-based access control on nested resource URIs and permissions, with object-level access and access control as code."
+        "en": "Resource-based access control on nested resource URIs and permissions, with object-level access and access control as code.",
+        "es": "Control de acceso basado en recursos sobre URI de recursos anidados y permisos, con acceso a nivel de objeto y control de acceso como código.",
+        "ja": "ネストされたリソース URI とパーミッションに基づくリソースベースのアクセス制御。オブジェクトレベルのアクセスと、コードによるアクセス制御に対応しています。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authorization",
@@ -503,7 +543,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Permission checks against a user, a resource and a permission, through the SDKs or the REST API."
+        "en": "Permission checks against a user, a resource and a permission, through the SDKs or the REST API.",
+        "es": "Comprobaciones de permisos sobre un usuario, un recurso y un permiso, mediante los SDK o la API REST.",
+        "ja": "ユーザー、リソース、パーミッションに対するパーミッションチェックを、SDK または REST API で実行できます。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authorization"],
       "plans": ["Pay as you go"]
@@ -557,7 +599,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "User data residency is set per identity connection. The list of regions is only shown in the management portal."
+        "en": "User data residency is set per identity connection. The list of regions is only shown in the management portal.",
+        "es": "La residencia de los datos de usuario se define por conexión de identidad. La lista de regiones solo se muestra en el portal de administración.",
+        "ja": "ユーザーデータの所在地は ID 接続ごとに設定します。リージョンの一覧は管理ポータルにのみ表示されます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication/selecting-data-residencies"
@@ -578,7 +622,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Access changes are captured in an audit trail that can be streamed to a SIEM through AWS EventBridge."
+        "en": "Access changes are captured in an audit trail that can be streamed to a SIEM through AWS EventBridge.",
+        "es": "Los cambios de acceso se registran en un registro de auditoría que se puede transmitir a un SIEM mediante AWS EventBridge.",
+        "ja": "アクセスの変更は監査証跡に記録され、AWS EventBridge を通じて SIEM にストリーミングできます。"
       },
       "links": ["https://authress.io/knowledge-base/docs/account-management/aws-event-bridge-audit-trail"],
       "plans": ["Pay as you go"]
@@ -654,7 +700,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted login box with custom domain support."
+        "en": "Hosted login box with custom domain support.",
+        "es": "Cuadro de inicio de sesión alojado con compatibilidad con dominios personalizados.",
+        "ja": "カスタムドメインに対応したホスト型ログインボックス。"
       },
       "links": ["https://authress.io/knowledge-base/docs/authentication/user-authentication"],
       "plans": ["Pay as you go"]
@@ -673,7 +721,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "The login UI is translated into 26+ languages."
+        "en": "The login UI is translated into 26+ languages.",
+        "es": "La interfaz de inicio de sesión está traducida a más de 26 idiomas.",
+        "ja": "ログイン UI は 26 以上の言語に翻訳されています。"
       },
       "links": ["https://authress.io"],
       "plans": ["Pay as you go"]
@@ -682,7 +732,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Customizable React components for user management and role changes."
+        "en": "Customizable React components for user management and role changes.",
+        "es": "Componentes de React personalizables para la gestión de usuarios y los cambios de roles.",
+        "ja": "ユーザー管理とロール変更のためのカスタマイズ可能な React コンポーネント。"
       },
       "links": ["https://github.com/Authress/component-library.js"],
       "plans": ["Pay as you go"]
@@ -696,7 +748,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "SDKs for JavaScript, Python, C#, Go, Ruby, PHP, Kotlin and Rust, plus a login SDK and React Native library."
+        "en": "SDKs for JavaScript, Python, C#, Go, Ruby, PHP, Kotlin and Rust, plus a login SDK and React Native library.",
+        "es": "SDK para JavaScript, Python, C#, Go, Ruby, PHP, Kotlin y Rust, además de un SDK de inicio de sesión y una biblioteca para React Native.",
+        "ja": "JavaScript、Python、C#、Go、Ruby、PHP、Kotlin、Rust 向けの SDK に加え、ログイン SDK と React Native ライブラリ。"
       },
       "links": ["https://github.com/Authress"],
       "plans": ["Pay as you go"]
@@ -705,7 +759,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "REST API with an interactive reference, and a management portal."
+        "en": "REST API with an interactive reference, and a management portal.",
+        "es": "API REST con una referencia interactiva y un portal de administración.",
+        "ja": "インタラクティブなリファレンスを備えた REST API と、管理ポータル。"
       },
       "links": ["https://authress.io/app/#/api"],
       "plans": ["Pay as you go"]
@@ -729,7 +785,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "A custom domain is recommended and used for API calls and as the token issuer. It needs a CNAME record."
+        "en": "A custom domain is recommended and used for API calls and as the token issuer. It needs a CNAME record.",
+        "es": "Se recomienda un dominio personalizado, que se usa para las llamadas a la API y como emisor de tokens. Requiere un registro CNAME.",
+        "ja": "カスタムドメインが推奨されており、API 呼び出しとトークン発行者として使用されます。CNAME レコードが必要です。"
       },
       "links": ["https://authress.io/knowledge-base/docs/introduction/getting-started-with-authress"],
       "plans": ["Pay as you go"]
@@ -743,7 +801,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "description": {
-        "en": "Official Terraform provider, plus a Pulumi provider."
+        "en": "Official Terraform provider, plus a Pulumi provider.",
+        "es": "Proveedor oficial de Terraform, además de un proveedor de Pulumi.",
+        "ja": "公式の Terraform プロバイダーと、Pulumi プロバイダー。"
       },
       "links": ["https://github.com/Authress/terraform-provider-authress"],
       "plans": ["Pay as you go"]
@@ -762,7 +822,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "The login box can be customized."
+        "en": "The login box can be customized.",
+        "es": "El cuadro de inicio de sesión se puede personalizar.",
+        "ja": "ログインボックスをカスタマイズできます。"
       },
       "links": [
         "https://authress.io/knowledge-base/docs/authentication/user-authentication/customizing-your-login-box"
@@ -875,7 +937,9 @@
         "identifier": "refresh_token_grant",
         "status": "unknown",
         "description": {
-          "en": "Sessions use a proprietary authress-session token, rotated on every use, instead of OAuth refresh tokens."
+          "en": "Sessions use a proprietary authress-session token, rotated on every use, instead of OAuth refresh tokens.",
+          "es": "Las sesiones usan un token propietario authress-session, que se rota en cada uso, en lugar de tokens de actualización de OAuth.",
+          "ja": "セッションには OAuth のリフレッシュトークンではなく、独自の authress-session トークンを使用し、使用のたびにローテーションされます。"
         },
         "links": ["https://authress.io/knowledge-base/docs/authentication/user-authentication/user-sessions"],
         "plans": []
@@ -884,7 +948,9 @@
         "identifier": "client_credentials_grant",
         "status": "unknown",
         "description": {
-          "en": "Service clients are described as OAuth2 compatible, with a client ID and a secret created from an access key. The grant itself is not documented."
+          "en": "Service clients are described as OAuth2 compatible, with a client ID and a secret created from an access key. The grant itself is not documented.",
+          "es": "Los clientes de servicio se describen como compatibles con OAuth2, con un ID de cliente y un secreto creados a partir de una clave de acceso. El grant en sí no está documentado.",
+          "ja": "サービスクライアントは OAuth2 互換と説明されており、アクセスキーから作成されるクライアント ID とシークレットを持ちます。グラントそのものについてはドキュメントに記載がありません。"
         },
         "links": ["https://authress.io/knowledge-base/docs/authorization/service-clients"],
         "plans": []
@@ -983,7 +1049,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "unknown",
         "description": {
-          "en": "Public keys are served under /.well-known/openid-configuration/jwks on the account domain. The discovery document itself was not confirmed."
+          "en": "Public keys are served under /.well-known/openid-configuration/jwks on the account domain. The discovery document itself was not confirmed.",
+          "es": "Las claves públicas se sirven en /.well-known/openid-configuration/jwks en el dominio de la cuenta. No se confirmó el documento de descubrimiento en sí.",
+          "ja": "公開鍵はアカウントドメインの /.well-known/openid-configuration/jwks で提供されます。ディスカバリードキュメント自体は確認できませんでした。"
         },
         "links": ["https://authress.io/knowledge-base/docs/authentication/validating-jwts"],
         "plans": []

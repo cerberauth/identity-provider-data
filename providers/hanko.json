@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Hanko",
   "abstract": {
-    "en": "Open-source authentication and user management built around passkeys, with passwords, email passcodes, TOTP and security-key MFA, social sign-in and SAML enterprise SSO. Authentication runs through a flow API, embedded Hanko Elements web components and a frontend SDK, with session JWTs verified by your backend through a JWKS endpoint. It is not an OpenID Provider: it consumes OIDC and SAML identity providers and issues its own tokens. Webhooks, custom JWT claims, an Admin API, and organizations with roles cover integration. Available as Hanko Cloud (Starter, Pro and Enterprise plans, hosted in Germany) or self-hosted under AGPL-3.0, with the frontend packages under MIT."
+    "en": "Open-source authentication and user management built around passkeys, with passwords, email passcodes, TOTP and security-key MFA, social sign-in and SAML enterprise SSO. Authentication runs through a flow API, embedded Hanko Elements web components and a frontend SDK, with session JWTs verified by your backend through a JWKS endpoint. It is not an OpenID Provider: it consumes OIDC and SAML identity providers and issues its own tokens. Webhooks, custom JWT claims, an Admin API, and organizations with roles cover integration. Available as Hanko Cloud (Starter, Pro and Enterprise plans, hosted in Germany) or self-hosted under AGPL-3.0, with the frontend packages under MIT.",
+    "es": "Autenticación y gestión de usuarios de código abierto basada en passkeys, con contraseñas, códigos de acceso por correo electrónico, TOTP y MFA con llave de seguridad, inicio de sesión social y SSO empresarial SAML. La autenticación se ejecuta mediante una API de flujo, los componentes web Hanko Elements incrustados y un SDK de frontend, con JWT de sesión verificados por su backend mediante un endpoint JWKS. No es un proveedor OpenID: consume proveedores de identidad OIDC y SAML y emite sus propios tokens. Webhooks, claims JWT personalizados, una API de administración y organizaciones con roles cubren la integración. Disponible como Hanko Cloud (planes Starter, Pro y Enterprise, alojado en Alemania) o autoalojado bajo AGPL-3.0, con los paquetes de frontend bajo MIT.",
+    "ja": "パスキーを中心に構築されたオープンソースの認証およびユーザー管理で、パスワード、メールパスコード、TOTP、セキュリティキーによるMFA、ソーシャルサインイン、SAMLエンタープライズSSOに対応します。認証は、フローAPI、組み込みのHanko Elements Webコンポーネント、フロントエンドSDKを通じて行われ、セッションJWTはバックエンドがJWKSエンドポイント経由で検証します。OpenID Providerではなく、OIDCおよびSAMLのIDプロバイダーを利用し、独自のトークンを発行します。連携には、Webhook、カスタムJWTクレーム、Admin API、ロールを備えた組織が用意されています。Hanko Cloud（Starter、Pro、Enterpriseプラン、ドイツでホスト）として、またはAGPL-3.0のもとでのセルフホストとして利用でき、フロントエンドパッケージはMITライセンスです。"
   },
   "identifier": "hanko",
   "status": "active",
@@ -69,7 +71,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (self-hosted) / 10,000 MAU (Starter cloud)"
+      "en": "Unlimited (self-hosted) / 10,000 MAU (Starter cloud)",
+      "es": "Ilimitado (autoalojado) / 10,000 MAU (Starter en la nube)",
+      "ja": "無制限（セルフホスト）/ 10,000 MAU（Starterクラウド）"
     },
     "freeTierMau": 10000,
     "pricingModel": "mau",
@@ -84,7 +88,9 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted)"
+          "en": "Free (self-hosted)",
+          "es": "Gratis (autoalojado)",
+          "ja": "無料(セルフホスト)"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -92,7 +98,9 @@
       {
         "name": "Starter",
         "price": {
-          "en": "Free (10,000 MAU)"
+          "en": "Free (10,000 MAU)",
+          "es": "Gratis (10,000 MAU)",
+          "ja": "無料（10,000 MAU）"
         },
         "amount": 0,
         "deployment": "saas",
@@ -105,7 +113,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "$29/month with 10,000 MAU included, then $0.01 per additional MAU"
+          "en": "$29/month with 10,000 MAU included, then $0.01 per additional MAU",
+          "es": "$29/mes con 10,000 MAU incluidos, luego $0.01 por MAU adicional",
+          "ja": "$29/月（10,000 MAU込み）、以降は追加のMAUごとに$0.01"
         },
         "amount": 29,
         "period": "month",
@@ -123,7 +133,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom"
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム"
         },
         "deployment": "saas"
       }
@@ -143,7 +155,9 @@
       "en": "https://www.hanko.io/pricing"
     },
     "scope": {
-      "en": "Enterprise plan"
+      "en": "Enterprise plan",
+      "es": "Plan Enterprise",
+      "ja": "Enterprise プラン"
     }
   },
   "supportChannels": ["email", "community", "slack"],
@@ -173,7 +187,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Password sign-in with an optional username next to the email identifier. Disabled by default on self-hosted instances and enabled with password.enabled."
+        "en": "Password sign-in with an optional username next to the email identifier. Disabled by default on self-hosted instances and enabled with password.enabled.",
+        "es": "Inicio de sesión con contraseña con un nombre de usuario opcional junto al identificador de correo electrónico. Deshabilitado de forma predeterminada en instancias autoalojadas y se habilita con password.enabled.",
+        "ja": "メールの識別子に加えて、任意のユーザー名でのパスワードサインインです。セルフホストのインスタンスではデフォルトで無効で、password.enabledで有効にします。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#enabling-password-authentication"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -182,7 +198,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Built-in Apple, Discord, Facebook, GitHub, Google, LinkedIn and Microsoft providers, plus custom OAuth 2.0 and OIDC providers."
+        "en": "Built-in Apple, Discord, Facebook, GitHub, Google, LinkedIn and Microsoft providers, plus custom OAuth 2.0 and OIDC providers.",
+        "es": "Proveedores integrados de Apple, Discord, Facebook, GitHub, Google, LinkedIn y Microsoft, además de proveedores OAuth 2.0 y OIDC personalizados.",
+        "ja": "Apple、Discord、Facebook、GitHub、Google、LinkedIn、Microsoftの組み込みプロバイダーに加え、カスタムのOAuth 2.0およびOIDCプロバイダーに対応します。"
       },
       "links": [
         "https://docs.hanko.io/guides/social-sso/google",
@@ -194,7 +212,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Passkeys are the default method, backed by a FIDO2 / WebAuthn server. The number of passkeys per user is configurable (10 by default)."
+        "en": "Passkeys are the default method, backed by a FIDO2 / WebAuthn server. The number of passkeys per user is configurable (10 by default).",
+        "es": "Las passkeys son el método predeterminado, respaldadas por un servidor FIDO2 / WebAuthn. El número de passkeys por usuario es configurable (10 de forma predeterminada).",
+        "ja": "パスキーがデフォルトの方式で、FIDO2 / WebAuthnサーバーに支えられています。ユーザーあたりのパスキー数は設定可能です（デフォルトは10）。"
       },
       "links": ["https://docs.hanko.io/introduction"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -203,7 +223,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email passcodes (one-time codes) for sign-in, email verification and password recovery. Passcodes expire after 300 seconds by default."
+        "en": "Email passcodes (one-time codes) for sign-in, email verification and password recovery. Passcodes expire after 300 seconds by default.",
+        "es": "Códigos de acceso por correo electrónico (códigos de un solo uso) para el inicio de sesión, la verificación del correo electrónico y la recuperación de contraseñas. Los códigos de acceso caducan tras 300 segundos de forma predeterminada.",
+        "ja": "サインイン、メール確認、パスワード回復のためのメールパスコード（ワンタイムコード）です。パスコードのデフォルトの有効期限は300秒です。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -212,7 +234,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "No SMS delivery. Email and username are the only login identifiers."
+        "en": "No SMS delivery. Email and username are the only login identifiers.",
+        "es": "Sin envío de SMS. El correo electrónico y el nombre de usuario son los únicos identificadores de inicio de sesión.",
+        "ja": "SMS配信はありません。ログイン識別子はメールとユーザー名のみです。"
       },
       "plans": []
     },
@@ -230,7 +254,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "TOTP authenticator apps as a second factor."
+        "en": "TOTP authenticator apps as a second factor.",
+        "es": "Aplicaciones de autenticación TOTP como segundo factor.",
+        "ja": "第2要素としてのTOTP認証アプリです。"
       },
       "links": ["https://docs.hanko.io/guides/session-management"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -249,7 +275,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Security keys as a second factor, with a configurable attestation preference and limit per user."
+        "en": "Security keys as a second factor, with a configurable attestation preference and limit per user.",
+        "es": "Llaves de seguridad como segundo factor, con una preferencia de atestación y un límite por usuario configurables.",
+        "ja": "第2要素としてのセキュリティキーで、アテステーション設定とユーザーあたりの上限を設定できます。"
       },
       "links": ["https://docs.hanko.io/guides/session-management"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -263,7 +291,9 @@
       "identifier": "phone_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No SMS delivery."
+        "en": "No SMS delivery.",
+        "es": "Sin envío de SMS.",
+        "ja": "SMS配信はありません。"
       },
       "plans": []
     },
@@ -271,7 +301,9 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "The MFA flows only offer TOTP and security keys. There is no recovery code step."
+        "en": "The MFA flows only offer TOTP and security keys. There is no recovery code step.",
+        "es": "Los flujos de MFA solo ofrecen TOTP y llaves de seguridad. No hay ningún paso de código de recuperación.",
+        "ja": "MFAフローはTOTPとセキュリティキーのみを提供します。リカバリーコードのステップはありません。"
       },
       "plans": []
     },
@@ -299,7 +331,9 @@
       "identifier": "oidc_protocol",
       "status": "not_supported",
       "description": {
-        "en": "Hanko is not an OpenID Provider. It issues its own RS256 session JWTs and exposes a JWKS endpoint, but has no authorization, token or discovery endpoint."
+        "en": "Hanko is not an OpenID Provider. It issues its own RS256 session JWTs and exposes a JWKS endpoint, but has no authorization, token or discovery endpoint.",
+        "es": "Hanko no es un proveedor OpenID. Emite sus propios JWT de sesión RS256 y expone un endpoint JWKS, pero no tiene endpoint de autorización, de token ni de descubrimiento.",
+        "ja": "HankoはOpenID Providerではありません。独自のRS256セッションJWTを発行しJWKSエンドポイントを公開しますが、認可、トークン、ディスカバリーのエンドポイントはありません。"
       },
       "links": ["https://docs.hanko.io/guides/session-management"],
       "plans": []
@@ -308,14 +342,18 @@
       "identifier": "saml2_protocol",
       "status": "partial",
       "description": {
-        "en": "Service provider only. Hanko signs users in through external SAML 2.0 identity providers and cannot act as a SAML identity provider."
+        "en": "Service provider only. Hanko signs users in through external SAML 2.0 identity providers and cannot act as a SAML identity provider.",
+        "es": "Solo proveedor de servicios. Hanko inicia la sesión de los usuarios mediante proveedores de identidad SAML 2.0 externos y no puede actuar como proveedor de identidad SAML.",
+        "ja": "サービスプロバイダーのみです。Hankoは外部のSAML 2.0 IDプロバイダーを通じてユーザーをサインインさせ、SAML IDプロバイダーとして機能することはできません。"
       },
       "links": ["https://docs.hanko.io/guides/enterprise-sso/introduction", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Enterprise"],
       "addOn": {
         "name": "SAML SSO",
         "price": {
-          "en": "$49/month per SAML SSO connection"
+          "en": "$49/month per SAML SSO connection",
+          "es": "$49/mes por conexión SAML SSO",
+          "ja": "SAML SSO接続あたり$49/月"
         },
         "amount": 49,
         "period": "month",
@@ -332,7 +370,9 @@
       "identifier": "machine_to_machine",
       "status": "not_supported",
       "description": {
-        "en": "No OAuth 2.0 client credentials grant. Backends call the Admin API with an API key."
+        "en": "No OAuth 2.0 client credentials grant. Backends call the Admin API with an API key.",
+        "es": "Sin concesión de credenciales de cliente de OAuth 2.0. Los backends llaman a la API de administración con una clave de API.",
+        "ja": "OAuth 2.0クライアントクレデンシャルグラントはありません。バックエンドはAPIキーでAdmin APIを呼び出します。"
       },
       "links": ["https://docs.hanko.io/api-reference/admin/introduction"],
       "plans": []
@@ -341,7 +381,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Custom OIDC providers with OIDC Discovery or manually configured endpoints, next to the built-in social providers."
+        "en": "Custom OIDC providers with OIDC Discovery or manually configured endpoints, next to the built-in social providers.",
+        "es": "Proveedores OIDC personalizados con OIDC Discovery o endpoints configurados manualmente, junto a los proveedores sociales integrados.",
+        "ja": "組み込みのソーシャルプロバイダーに加えて、OIDC Discoveryまたは手動で設定したエンドポイントを使用するカスタムOIDCプロバイダーに対応します。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#custom-oauthoidc-providers"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -350,14 +392,18 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 enterprise SSO with domain-based routing, tested with Okta, Auth0, Microsoft Entra ID and Google Workspace. On Hanko Cloud, attribute mapping, Single Logout and metadata file upload are not available, only a metadata URL."
+        "en": "SAML 2.0 enterprise SSO with domain-based routing, tested with Okta, Auth0, Microsoft Entra ID and Google Workspace. On Hanko Cloud, attribute mapping, Single Logout and metadata file upload are not available, only a metadata URL.",
+        "es": "SSO empresarial SAML 2.0 con enrutamiento basado en dominio, probado con Okta, Auth0, Microsoft Entra ID y Google Workspace. En Hanko Cloud no están disponibles la asignación de atributos, Single Logout ni la carga de archivos de metadatos, solo una URL de metadatos.",
+        "ja": "ドメインベースのルーティングを備えたSAML 2.0エンタープライズSSOで、Okta、Auth0、Microsoft Entra ID、Google Workspaceでテスト済みです。Hanko Cloudでは、属性マッピング、シングルログアウト、メタデータファイルのアップロードは利用できず、メタデータURLのみ利用できます。"
       },
       "links": ["https://docs.hanko.io/guides/enterprise-sso/introduction", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Enterprise"],
       "addOn": {
         "name": "SAML SSO",
         "price": {
-          "en": "$49/month per SAML SSO connection"
+          "en": "$49/month per SAML SSO connection",
+          "es": "$49/mes por conexión SAML SSO",
+          "ja": "SAML SSO接続あたり$49/月"
         },
         "amount": 49,
         "period": "month",
@@ -374,7 +420,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Sign in with Microsoft, and a guide for SAML SSO with Microsoft Entra ID."
+        "en": "Sign in with Microsoft, and a guide for SAML SSO with Microsoft Entra ID.",
+        "es": "Inicio de sesión con Microsoft y una guía para SSO SAML con Microsoft Entra ID.",
+        "ja": "Microsoftでのサインインと、Microsoft Entra IDとのSAML SSOに関するガイドです。"
       },
       "links": [
         "https://docs.hanko.io/guides/enterprise-sso/entra",
@@ -386,7 +434,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "The hanko user import command loads a JSON file in a single transaction."
+        "en": "The hanko user import command loads a JSON file in a single transaction.",
+        "es": "El comando hanko user import carga un archivo JSON en una sola transacción.",
+        "ja": "hanko user importコマンドは、JSONファイルを単一のトランザクションで読み込みます。"
       },
       "links": [
         "https://github.com/teamhanko/hanko/blob/main/backend/README.md#user-import",
@@ -398,7 +448,9 @@
       "identifier": "password_hash_import",
       "status": "partial",
       "description": {
-        "en": "The import file accepts a password credential per user. The supported hash formats are not documented."
+        "en": "The import file accepts a password credential per user. The supported hash formats are not documented.",
+        "es": "El archivo de importación acepta una credencial de contraseña por usuario. Los formatos de hash admitidos no están documentados.",
+        "ja": "インポートファイルは、ユーザーごとにパスワード資格情報を受け付けます。サポートされるハッシュ形式は文書化されていません。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#user-import"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -407,7 +459,9 @@
       "identifier": "bulk_user_export",
       "status": "partial",
       "description": {
-        "en": "Users can be listed through the Admin API, without password hashes or TOTP secrets. A complete export has to be requested from Hanko."
+        "en": "Users can be listed through the Admin API, without password hashes or TOTP secrets. A complete export has to be requested from Hanko.",
+        "es": "Los usuarios se pueden listar mediante la API de administración, sin hashes de contraseñas ni secretos TOTP. Hay que solicitar a Hanko una exportación completa.",
+        "ja": "ユーザーはAdmin APIで一覧取得できますが、パスワードハッシュやTOTPシークレットは含まれません。完全なエクスポートはHankoに依頼する必要があります。"
       },
       "links": [
         "https://docs.hanko.io/community-support/faq",
@@ -424,7 +478,9 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "description": {
-        "en": "The whole import is aborted when a user_id already exists in the target tenant."
+        "en": "The whole import is aborted when a user_id already exists in the target tenant.",
+        "es": "Toda la importación se aborta cuando un user_id ya existe en el inquilino de destino.",
+        "ja": "対象テナントに同じuser_idがすでに存在する場合、インポート全体が中止されます。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#user-import"],
       "plans": []
@@ -438,7 +494,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "supported",
       "description": {
-        "en": "The import file accepts TOTP secrets and WebAuthn credentials, including passkeys and MFA credentials."
+        "en": "The import file accepts TOTP secrets and WebAuthn credentials, including passkeys and MFA credentials.",
+        "es": "El archivo de importación acepta secretos TOTP y credenciales WebAuthn, incluidas passkeys y credenciales MFA.",
+        "ja": "インポートファイルは、パスキーやMFA資格情報を含む、TOTPシークレットとWebAuthn資格情報を受け付けます。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#user-import"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -462,7 +520,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "An account is created on the first SAML or social sign-in unless self-service account creation is disabled."
+        "en": "An account is created on the first SAML or social sign-in unless self-service account creation is disabled.",
+        "es": "Se crea una cuenta en el primer inicio de sesión SAML o social, salvo que la creación de cuentas por autoservicio esté deshabilitada.",
+        "ja": "セルフサービスでのアカウント作成が無効になっていない限り、初回のSAMLまたはソーシャルサインイン時にアカウントが作成されます。"
       },
       "links": ["https://docs.hanko.io/guides/enterprise-sso/introduction"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -476,7 +536,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "The Profile component lets users manage emails, username, password, passkeys, MFA credentials and active sessions."
+        "en": "The Profile component lets users manage emails, username, password, passkeys, MFA credentials and active sessions.",
+        "es": "El componente Profile permite a los usuarios gestionar correos electrónicos, nombre de usuario, contraseña, passkeys, credenciales MFA y sesiones activas.",
+        "ja": "Profileコンポーネントにより、ユーザーはメール、ユーザー名、パスワード、パスキー、MFA資格情報、アクティブなセッションを管理できます。"
       },
       "links": ["https://docs.hanko.io/guides/hanko-elements/profile-component"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -485,7 +547,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Automatic linking by email address, controlled per provider with allow_linking. Email verification is recommended to avoid account takeover."
+        "en": "Automatic linking by email address, controlled per provider with allow_linking. Email verification is recommended to avoid account takeover.",
+        "es": "Vinculación automática por dirección de correo electrónico, controlada por proveedor con allow_linking. Se recomienda la verificación del correo electrónico para evitar la apropiación de cuentas.",
+        "ja": "メールアドレスによる自動リンクで、プロバイダーごとにallow_linkingで制御します。アカウント乗っ取りを避けるため、メール確認を推奨します。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#account-linking"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -499,7 +563,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Private, public and unsafe metadata. Unsafe metadata is writable by the end user, the other two only through the Admin API."
+        "en": "Private, public and unsafe metadata. Unsafe metadata is writable by the end user, the other two only through the Admin API.",
+        "es": "Metadatos privados, públicos y no seguros. Los metadatos no seguros pueden ser modificados por el usuario final; los otros dos, solo mediante la API de administración.",
+        "ja": "プライベート、パブリック、アンセーフのメタデータです。アンセーフメタデータはエンドユーザーが書き込み可能で、他の2つはAdmin API経由でのみ書き込めます。"
       },
       "links": ["https://docs.hanko.io/guides/user-data/user-metadata"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -508,7 +574,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Private metadata is only readable and writable through the Admin API. Public metadata is readable by the client but only writable through the Admin API."
+        "en": "Private metadata is only readable and writable through the Admin API. Public metadata is readable by the client but only writable through the Admin API.",
+        "es": "Los metadatos privados solo se pueden leer y escribir mediante la API de administración. Los metadatos públicos los puede leer el cliente, pero solo se pueden escribir mediante la API de administración.",
+        "ja": "プライベートメタデータは、Admin API経由でのみ読み書きできます。パブリックメタデータはクライアントから読み取れますが、書き込みはAdmin API経由のみです。"
       },
       "links": ["https://docs.hanko.io/guides/user-data/user-metadata"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -517,7 +585,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "Each metadata type is limited to 3,000 characters of compact JSON."
+        "en": "Each metadata type is limited to 3,000 characters of compact JSON.",
+        "es": "Cada tipo de metadatos está limitado a 3,000 caracteres de JSON compacto.",
+        "ja": "各メタデータタイプは、コンパクトなJSONで3,000文字に制限されています。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#user-metadata"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -526,7 +596,9 @@
       "identifier": "user_search",
       "status": "partial",
       "description": {
-        "en": "The Admin API list endpoint filters by user ID and email and sorts by creation date. There is no search on username or metadata."
+        "en": "The Admin API list endpoint filters by user ID and email and sorts by creation date. There is no search on username or metadata.",
+        "es": "El endpoint de listado de la API de administración filtra por ID de usuario y correo electrónico y ordena por fecha de creación. No hay búsqueda por nombre de usuario ni por metadatos.",
+        "ja": "Admin APIの一覧エンドポイントは、ユーザーIDとメールでフィルターし、作成日時で並べ替えます。ユーザー名やメタデータでの検索はできません。"
       },
       "links": ["https://docs.hanko.io/api-reference/admin/user-management/get-a-list-of-users"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -535,7 +607,9 @@
       "identifier": "rbac",
       "status": "partial",
       "description": {
-        "en": "Roles are scoped to organizations and managed through the Admin API. A session can check its own roles through the public API. There is no dashboard UI documented for it."
+        "en": "Roles are scoped to organizations and managed through the Admin API. A session can check its own roles through the public API. There is no dashboard UI documented for it.",
+        "es": "Los roles tienen como ámbito las organizaciones y se gestionan mediante la API de administración. Una sesión puede comprobar sus propios roles mediante la API pública. No hay documentada ninguna interfaz de panel para ello.",
+        "ja": "ロールは組織にスコープされ、Admin APIで管理されます。セッションは、パブリックAPIを通じて自身のロールを確認できます。これに対応するダッシュボードUIは文書化されていません。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#organizations-and-roles"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -544,7 +618,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Organizations, memberships and role bindings through the Admin API, plus a multi-tenancy mode for self-hosted instances. Organization endpoints do not emit audit logs or webhooks yet."
+        "en": "Organizations, memberships and role bindings through the Admin API, plus a multi-tenancy mode for self-hosted instances. Organization endpoints do not emit audit logs or webhooks yet.",
+        "es": "Organizaciones, pertenencias y asignaciones de roles mediante la API de administración, además de un modo multiinquilino para instancias autoalojadas. Los endpoints de organización aún no emiten registros de auditoría ni webhooks.",
+        "ja": "Admin APIによる組織、メンバーシップ、ロールバインディングに加え、セルフホストのインスタンス向けのマルチテナンシーモードがあります。組織エンドポイントは、まだ監査ログやWebhookを出力しません。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#organizations-and-roles"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -553,7 +629,9 @@
       "identifier": "password_strength_policy",
       "status": "partial",
       "description": {
-        "en": "Only a minimum length is configurable (password.min_length, 8 by default)."
+        "en": "Only a minimum length is configurable (password.min_length, 8 by default).",
+        "es": "Solo se puede configurar una longitud mínima (password.min_length, 8 de forma predeterminada).",
+        "ja": "設定できるのは最小長のみです（password.min_length、デフォルトは8）。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -562,7 +640,9 @@
       "identifier": "username_restrictions",
       "status": "partial",
       "description": {
-        "en": "Minimum and maximum length are configurable (3 and 32 by default)."
+        "en": "Minimum and maximum length are configurable (3 and 32 by default).",
+        "es": "La longitud mínima y máxima son configurables (3 y 32 de forma predeterminada).",
+        "ja": "最小長と最大長を設定できます（デフォルトは3と32）。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -581,7 +661,9 @@
       "identifier": "fine_grained_authorization",
       "status": "not_supported",
       "description": {
-        "en": "Not built in. A guide covers integrating Permit.io."
+        "en": "Not built in. A guide covers integrating Permit.io.",
+        "es": "No está integrado. Una guía cubre la integración de Permit.io.",
+        "ja": "組み込みではありません。Permit.ioの統合を扱ったガイドがあります。"
       },
       "links": ["https://docs.hanko.io/integrations/permit"],
       "plans": []
@@ -590,7 +672,9 @@
       "identifier": "api_authorization",
       "status": "partial",
       "description": {
-        "en": "Backends validate the session JWT or call the session validation endpoint. There are no OAuth scopes, only organization roles and custom claims."
+        "en": "Backends validate the session JWT or call the session validation endpoint. There are no OAuth scopes, only organization roles and custom claims.",
+        "es": "Los backends validan el JWT de sesión o llaman al endpoint de validación de sesión. No hay ámbitos de OAuth, solo roles de organización y claims personalizados.",
+        "ja": "バックエンドはセッションJWTを検証するか、セッション検証エンドポイントを呼び出します。OAuthスコープはなく、組織ロールとカスタムクレームのみです。"
       },
       "links": [
         "https://docs.hanko.io/guides/session-management",
@@ -607,7 +691,9 @@
       "identifier": "iso_27001",
       "status": "planned",
       "description": {
-        "en": "Listed as in progress on the Hanko Trust Center."
+        "en": "Listed as in progress on the Hanko Trust Center.",
+        "es": "Indicado como en curso en el Hanko Trust Center.",
+        "ja": "Hankoトラストセンターでは、対応中として記載されています。"
       },
       "links": ["https://trust.hanko.io"],
       "plans": []
@@ -636,7 +722,9 @@
       "identifier": "gdpr_data_export",
       "status": "partial",
       "description": {
-        "en": "User data is retrievable through the Admin API, without password hashes or TOTP secrets. The complete dataset has to be requested from Hanko."
+        "en": "User data is retrievable through the Admin API, without password hashes or TOTP secrets. The complete dataset has to be requested from Hanko.",
+        "es": "Los datos de usuario se pueden recuperar mediante la API de administración, sin hashes de contraseñas ni secretos TOTP. Hay que solicitar a Hanko el conjunto de datos completo.",
+        "ja": "ユーザーデータはAdmin APIで取得できますが、パスワードハッシュやTOTPシークレットは含まれません。完全なデータセットはHankoに依頼する必要があります。"
       },
       "links": ["https://docs.hanko.io/community-support/faq"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -645,7 +733,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Users can delete their own account when account.allow_deletion is enabled, and the Admin API deletes users. The Trust Center lists GDPR as compliant."
+        "en": "Users can delete their own account when account.allow_deletion is enabled, and the Admin API deletes users. The Trust Center lists GDPR as compliant.",
+        "es": "Los usuarios pueden eliminar su propia cuenta cuando account.allow_deletion está habilitado, y la API de administración elimina usuarios. El Trust Center indica el cumplimiento del RGPD.",
+        "ja": "account.allow_deletionが有効な場合、ユーザーは自分のアカウントを削除でき、Admin APIでもユーザーを削除できます。トラストセンターではGDPRに準拠していると記載されています。"
       },
       "links": [
         "https://docs.hanko.io/api-reference/admin/user-management/delete-a-user-by-id",
@@ -662,7 +752,9 @@
       "identifier": "region_deployment",
       "status": "partial",
       "description": {
-        "en": "Hanko Cloud only runs in the AWS Frankfurt region in Germany. Self-hosted instances can run in any region."
+        "en": "Hanko Cloud only runs in the AWS Frankfurt region in Germany. Self-hosted instances can run in any region.",
+        "es": "Hanko Cloud solo se ejecuta en la región AWS de Fráncfort, en Alemania. Las instancias autoalojadas pueden ejecutarse en cualquier región.",
+        "ja": "Hanko Cloudは、ドイツのAWSフランクフルトリージョンでのみ稼働します。セルフホストのインスタンスは任意のリージョンで実行できます。"
       },
       "links": ["https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -671,7 +763,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Private Cloud is part of the Enterprise plan."
+        "en": "Private Cloud is part of the Enterprise plan.",
+        "es": "Private Cloud forma parte del plan Enterprise.",
+        "ja": "プライベートクラウドはEnterpriseプランに含まれます。"
       },
       "links": ["https://www.hanko.io/pricing"],
       "plans": ["Enterprise"]
@@ -680,7 +774,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "API operations are recorded in an audit log that can be stored in the database with a configurable retention (720 hours by default) and listed through the Admin API. The Enterprise plan has extended retention."
+        "en": "API operations are recorded in an audit log that can be stored in the database with a configurable retention (720 hours by default) and listed through the Admin API. The Enterprise plan has extended retention.",
+        "es": "Las operaciones de la API se registran en un registro de auditoría que se puede almacenar en la base de datos con una retención configurable (720 horas de forma predeterminada) y listar mediante la API de administración. El plan Enterprise ofrece una retención ampliada.",
+        "ja": "API操作は監査ログに記録され、保持期間を設定（デフォルトは720時間）してデータベースに保存し、Admin APIで一覧取得できます。Enterpriseプランでは保持期間が延長されます。"
       },
       "links": [
         "https://github.com/teamhanko/hanko/blob/main/backend/README.md#audit-logs",
@@ -692,7 +788,9 @@
       "identifier": "audit_log_streaming",
       "status": "partial",
       "description": {
-        "en": "Self-hosted instances write audit events to stdout by default, for collection by an external log pipeline. There is no built-in SIEM streaming."
+        "en": "Self-hosted instances write audit events to stdout by default, for collection by an external log pipeline. There is no built-in SIEM streaming.",
+        "es": "Las instancias autoalojadas escriben los eventos de auditoría en stdout de forma predeterminada, para que los recoja un pipeline de registros externo. No hay streaming SIEM integrado.",
+        "ja": "セルフホストのインスタンスは、デフォルトで監査イベントをstdoutに書き込み、外部のログパイプラインで収集します。組み込みのSIEMストリーミングはありません。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#audit-logs"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -726,7 +824,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Rate limiting on the passcode, password, OTP and token endpoints (3 attempts per minute by default), per user and IP, with an in-memory or Redis store."
+        "en": "Rate limiting on the passcode, password, OTP and token endpoints (3 attempts per minute by default), per user and IP, with an in-memory or Redis store.",
+        "es": "Limitación de velocidad en los endpoints de código de acceso, contraseña, OTP y token (3 intentos por minuto de forma predeterminada), por usuario e IP, con un almacén en memoria o Redis.",
+        "ja": "パスコード、パスワード、OTP、トークンの各エンドポイントに対する、ユーザーとIPごと（デフォルトで1分あたり3回の試行）のレート制限で、インメモリまたはRedisのストアを使用します。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#rate-limiting"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -770,7 +870,9 @@
       "identifier": "hosted_login_page",
       "status": "not_supported",
       "description": {
-        "en": "The login UI runs inside your application, through Hanko Elements or a custom client for the Flow API. Hanko does not host a login page."
+        "en": "The login UI runs inside your application, through Hanko Elements or a custom client for the Flow API. Hanko does not host a login page.",
+        "es": "La interfaz de inicio de sesión se ejecuta dentro de su aplicación, mediante Hanko Elements o un cliente personalizado para la API de flujo. Hanko no aloja una página de inicio de sesión.",
+        "ja": "ログインUIは、Hanko ElementsまたはFlow API用のカスタムクライアントを通じて、お客様のアプリケーション内で動作します。Hankoはログインページをホストしません。"
       },
       "links": [
         "https://docs.hanko.io/guides/hanko-elements/introduction",
@@ -782,7 +884,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Hanko Elements web components and the Frontend SDK, or the Flow API for fully custom UIs."
+        "en": "Hanko Elements web components and the Frontend SDK, or the Flow API for fully custom UIs.",
+        "es": "Componentes web Hanko Elements y el SDK de frontend, o la API de flujo para interfaces totalmente personalizadas.",
+        "ja": "Hanko ElementsのWebコンポーネントとフロントエンドSDK、または完全にカスタムなUI向けのFlow APIです。"
       },
       "links": [
         "https://docs.hanko.io/guides/hanko-elements/introduction",
@@ -794,7 +898,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Hanko Elements are MIT-licensed and their appearance is customizable, and the backend can be self-hosted."
+        "en": "Hanko Elements are MIT-licensed and their appearance is customizable, and the backend can be self-hosted.",
+        "es": "Hanko Elements tiene licencia MIT y su apariencia es personalizable, y el backend se puede autoalojar.",
+        "ja": "Hanko ElementsはMITライセンスで、外観をカスタマイズでき、バックエンドもセルフホストできます。"
       },
       "links": ["https://docs.hanko.io/guides/hanko-elements/customize-appearance"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -803,7 +909,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Built-in translations for Hanko Elements, with support for custom translations."
+        "en": "Built-in translations for Hanko Elements, with support for custom translations.",
+        "es": "Traducciones integradas para Hanko Elements, con compatibilidad para traducciones personalizadas.",
+        "ja": "Hanko Elements の組み込み翻訳。カスタム翻訳にも対応しています。"
       },
       "links": ["https://docs.hanko.io/guides/hanko-elements/translations"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -812,7 +920,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Hanko Elements: auth, login, registration, profile and events web components that work with any framework."
+        "en": "Hanko Elements: auth, login, registration, profile and events web components that work with any framework.",
+        "es": "Hanko Elements: componentes web de autenticación, inicio de sesión, registro, perfil y eventos que funcionan con cualquier framework.",
+        "ja": "Hanko Elements：あらゆるフレームワークで動作する、認証、ログイン、登録、プロフィール、イベント用の Web コンポーネントです。"
       },
       "links": ["https://docs.hanko.io/guides/hanko-elements/introduction"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -821,7 +931,9 @@
       "identifier": "login_analytics",
       "status": "partial",
       "description": {
-        "en": "Hanko Cloud is described as including analytics. The available reports are not documented."
+        "en": "Hanko Cloud is described as including analytics. The available reports are not documented.",
+        "es": "Se indica que Hanko Cloud incluye analítica. Los informes disponibles no están documentados.",
+        "ja": "Hanko Cloud にはアナリティクスが含まれるとされていますが、利用可能なレポートについては文書化されていません。"
       },
       "links": ["https://docs.hanko.io/community-support/faq"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -830,7 +942,9 @@
       "identifier": "sdk_coverage",
       "status": "partial",
       "description": {
-        "en": "JavaScript Frontend SDK and Hanko Elements, with quickstarts for Next.js, Nuxt, Remix, SvelteKit, React, Vue, Angular, Solid and Svelte, and backend guides for Go, JavaScript, Java, Python and Rust. Mobile SDKs are not available yet."
+        "en": "JavaScript Frontend SDK and Hanko Elements, with quickstarts for Next.js, Nuxt, Remix, SvelteKit, React, Vue, Angular, Solid and Svelte, and backend guides for Go, JavaScript, Java, Python and Rust. Mobile SDKs are not available yet.",
+        "es": "SDK de frontend para JavaScript y Hanko Elements, con guías de inicio rápido para Next.js, Nuxt, Remix, SvelteKit, React, Vue, Angular, Solid y Svelte, y guías de backend para Go, JavaScript, Java, Python y Rust. Los SDK para móviles aún no están disponibles.",
+        "ja": "JavaScript Frontend SDK と Hanko Elements を提供し、Next.js、Nuxt、Remix、SvelteKit、React、Vue、Angular、Solid、Svelte のクイックスタートと、Go、JavaScript、Java、Python、Rust 向けのバックエンドガイドがあります。モバイル SDK はまだ提供されていません。"
       },
       "links": ["https://docs.hanko.io/quickstarts/overview"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -839,7 +953,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Admin API with API key authentication and an OpenAPI specification. It covers users, emails, passwords, passkeys, TOTP, sessions, metadata, webhooks, organizations, roles and audit logs. Admin API access is part of the Pro plan on Hanko Cloud."
+        "en": "Admin API with API key authentication and an OpenAPI specification. It covers users, emails, passwords, passkeys, TOTP, sessions, metadata, webhooks, organizations, roles and audit logs. Admin API access is part of the Pro plan on Hanko Cloud.",
+        "es": "API de administración con autenticación mediante clave de API y una especificación OpenAPI. Cubre usuarios, correos electrónicos, contraseñas, passkeys, TOTP, sesiones, metadatos, webhooks, organizaciones, roles y registros de auditoría. El acceso a la API de administración forma parte del plan Pro en Hanko Cloud.",
+        "ja": "API キー認証と OpenAPI 仕様を備えた Admin API。ユーザー、メール、パスワード、パスキー、TOTP、セッション、メタデータ、Webhook、組織、ロール、監査ログを対象とします。Admin API へのアクセスは Hanko Cloud の Pro プランに含まれます。"
       },
       "links": ["https://docs.hanko.io/api-reference/admin/introduction", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Pro", "Enterprise"]
@@ -848,7 +964,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "partial",
       "description": {
-        "en": "Limits are configurable per endpoint family. The limits that apply on Hanko Cloud are not published."
+        "en": "Limits are configurable per endpoint family. The limits that apply on Hanko Cloud are not published.",
+        "es": "Los límites son configurables por familia de endpoints. Los límites que se aplican en Hanko Cloud no se publican.",
+        "ja": "制限はエンドポイントファミリーごとに設定できます。Hanko Cloud で適用される制限は公開されていません。"
       },
       "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#rate-limiting"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -857,7 +975,9 @@
       "identifier": "actions_extensibility",
       "status": "partial",
       "description": {
-        "en": "Webhooks and session JWT templates. There are no inline custom code hooks."
+        "en": "Webhooks and session JWT templates. There are no inline custom code hooks.",
+        "es": "Webhooks y plantillas de JWT de sesión. No hay hooks de código personalizado en línea.",
+        "ja": "Webhook とセッション JWT テンプレート。インラインのカスタムコードフックはありません。"
       },
       "links": [
         "https://docs.hanko.io/guides/webhooks",
@@ -869,7 +989,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "No inline code execution, only webhooks and JWT templates."
+        "en": "No inline code execution, only webhooks and JWT templates.",
+        "es": "No hay ejecución de código en línea, solo webhooks y plantillas de JWT.",
+        "ja": "インラインコードの実行はできず、Webhook と JWT テンプレートのみです。"
       },
       "plans": []
     },
@@ -877,7 +999,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Included in every plan, including the free Starter plan."
+        "en": "Included in every plan, including the free Starter plan.",
+        "es": "Incluido en todos los planes, incluido el plan gratuito Starter.",
+        "ja": "無料の Starter プランを含むすべてのプランに含まれます。"
       },
       "links": ["https://docs.hanko.io/guides/custom-domain/custom-domain", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Starter", "Pro", "Enterprise"]
@@ -901,7 +1025,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "HTTP callbacks carrying a signed JWT for user, email, username, login and custom claim events, with parent and sub-event filtering. Webhooks are part of the Pro plan on Hanko Cloud."
+        "en": "HTTP callbacks carrying a signed JWT for user, email, username, login and custom claim events, with parent and sub-event filtering. Webhooks are part of the Pro plan on Hanko Cloud.",
+        "es": "Callbacks HTTP que incluyen un JWT firmado para eventos de usuario, correo electrónico, nombre de usuario, inicio de sesión y claims personalizados, con filtrado por evento principal y subevento. Los webhooks forman parte del plan Pro en Hanko Cloud.",
+        "ja": "ユーザー、メール、ユーザー名、ログイン、カスタムクレームの各イベントについて、署名付き JWT を伴う HTTP コールバックを送信し、親イベントとサブイベントによるフィルタリングに対応します。Webhook は Hanko Cloud の Pro プランに含まれます。"
       },
       "links": ["https://docs.hanko.io/guides/webhooks", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Pro", "Enterprise"]
@@ -910,7 +1036,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Hanko Elements appearance can be customized, and the Flow API allows fully custom login pages."
+        "en": "Hanko Elements appearance can be customized, and the Flow API allows fully custom login pages.",
+        "es": "La apariencia de Hanko Elements se puede personalizar, y la Flow API permite páginas de inicio de sesión totalmente personalizadas.",
+        "ja": "Hanko Elements の外観をカスタマイズでき、Flow API を使えばログインページを完全にカスタムできます。"
       },
       "links": [
         "https://docs.hanko.io/guides/hanko-elements/customize-appearance",
@@ -922,7 +1050,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Emails can be sent through your own SMTP server. Custom SMTP is part of the Pro plan on Hanko Cloud."
+        "en": "Emails can be sent through your own SMTP server. Custom SMTP is part of the Pro plan on Hanko Cloud.",
+        "es": "Los correos electrónicos se pueden enviar a través de su propio servidor SMTP. El SMTP personalizado forma parte del plan Pro en Hanko Cloud.",
+        "ja": "独自の SMTP サーバー経由でメールを送信できます。カスタム SMTP は Hanko Cloud の Pro プランに含まれます。"
       },
       "links": ["https://docs.hanko.io/guides/email-delivery/custom-smtp-server", "https://www.hanko.io/pricing"],
       "plans": ["Open Source", "Pro", "Enterprise"]
@@ -937,7 +1067,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Session JWT templates (Go text/template) add custom claims from user data and metadata. Tenant-defined custom claims can be mapped from SAML and OIDC connections."
+        "en": "Session JWT templates (Go text/template) add custom claims from user data and metadata. Tenant-defined custom claims can be mapped from SAML and OIDC connections.",
+        "es": "Las plantillas de JWT de sesión (Go text/template) añaden claims personalizados a partir de los datos y metadatos del usuario. Los claims personalizados definidos por el tenant se pueden mapear desde conexiones SAML y OIDC.",
+        "ja": "セッション JWT テンプレート（Go text/template）により、ユーザーデータとメタデータからカスタムクレームを追加できます。テナントが定義したカスタムクレームは、SAML および OIDC 接続からマッピングできます。"
       },
       "links": [
         "https://docs.hanko.io/guides/session-management",
@@ -1031,7 +1163,9 @@
         "identifier": "authorization_code_grant",
         "status": "not_supported",
         "description": {
-          "en": "Hanko is not an OpenID Provider. It acts as an OIDC and OAuth 2.0 client for social and custom providers and issues its own session JWTs. Third-party sign-in uses the authorization code flow as a relying party only."
+          "en": "Hanko is not an OpenID Provider. It acts as an OIDC and OAuth 2.0 client for social and custom providers and issues its own session JWTs. Third-party sign-in uses the authorization code flow as a relying party only.",
+          "es": "Hanko no es un proveedor de OpenID. Actúa como cliente OIDC y OAuth 2.0 para proveedores sociales y personalizados, y emite sus propios JWT de sesión. El inicio de sesión de terceros usa el flujo de código de autorización únicamente como relying party.",
+          "ja": "Hanko は OpenID Provider ではありません。ソーシャルおよびカスタムプロバイダー向けの OIDC および OAuth 2.0 クライアントとして動作し、独自のセッション JWT を発行します。サードパーティのサインインでは、リライングパーティーとしてのみ認可コードフローを使用します。"
         },
         "links": ["https://github.com/teamhanko/hanko/blob/main/backend/README.md#social-connections"],
         "plans": []
@@ -1040,7 +1174,9 @@
         "identifier": "refresh_token_grant",
         "status": "not_supported",
         "description": {
-          "en": "Sessions are JWTs backed by a server-side session, with no refresh token mechanism."
+          "en": "Sessions are JWTs backed by a server-side session, with no refresh token mechanism.",
+          "es": "Las sesiones son JWT respaldados por una sesión en el servidor, sin mecanismo de refresh token.",
+          "ja": "セッションはサーバー側セッションに裏付けられた JWT であり、リフレッシュトークンの仕組みはありません。"
         },
         "links": ["https://docs.hanko.io/guides/session-management"],
         "plans": []
@@ -1059,7 +1195,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "not_supported",
         "description": {
-          "en": "The token_exchange endpoint of the Flow API turns a one-time token from a social login into a session. It is not RFC 8693."
+          "en": "The token_exchange endpoint of the Flow API turns a one-time token from a social login into a session. It is not RFC 8693.",
+          "es": "El endpoint token_exchange de la Flow API convierte un token de un solo uso de un inicio de sesión social en una sesión. No es RFC 8693.",
+          "ja": "Flow API の token_exchange エンドポイントは、ソーシャルログインのワンタイムトークンをセッションに変換します。RFC 8693 ではありません。"
         },
         "links": ["https://docs.hanko.io/api-reference/flow/token-exchange"],
         "plans": []
@@ -1093,7 +1231,9 @@
         "identifier": "rp_initiated_logout",
         "status": "not_supported",
         "description": {
-          "en": "Sessions end through a Hanko-specific logout endpoint, not an OIDC end_session_endpoint."
+          "en": "Sessions end through a Hanko-specific logout endpoint, not an OIDC end_session_endpoint.",
+          "es": "Las sesiones finalizan a través de un endpoint de cierre de sesión específico de Hanko, no de un end_session_endpoint de OIDC.",
+          "ja": "セッションは、OIDC の end_session_endpoint ではなく、Hanko 独自のログアウトエンドポイントで終了します。"
         },
         "links": ["https://docs.hanko.io/api-reference/public/user-management/log-out-the-current-user"],
         "plans": []
@@ -1127,7 +1267,9 @@
         "identifier": "token_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Tokens are issued by the Flow API and validated through the session validation endpoint, not an OAuth 2.0 token endpoint."
+          "en": "Tokens are issued by the Flow API and validated through the session validation endpoint, not an OAuth 2.0 token endpoint.",
+          "es": "Los tokens los emite la Flow API y se validan mediante el endpoint de validación de sesión, no un endpoint de tokens de OAuth 2.0.",
+          "ja": "トークンは Flow API によって発行され、セッション検証エンドポイントで検証されます。OAuth 2.0 のトークンエンドポイントではありません。"
         },
         "links": ["https://docs.hanko.io/guides/session-management"],
         "plans": []
@@ -1136,7 +1278,9 @@
         "identifier": "userinfo_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "The /me endpoint returns the current user ID, it is not an OIDC userinfo endpoint."
+          "en": "The /me endpoint returns the current user ID, it is not an OIDC userinfo endpoint.",
+          "es": "El endpoint /me devuelve el ID del usuario actual; no es un endpoint userinfo de OIDC.",
+          "ja": "/me エンドポイントは現在のユーザー ID を返しますが、OIDC の userinfo エンドポイントではありません。"
         },
         "links": ["https://docs.hanko.io/api-reference/public/user-management/get-the-current-user-id"],
         "plans": []
@@ -1160,7 +1304,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Only a JWKS endpoint (/.well-known/jwks.json) is exposed, for verifying session JWT signatures. There is no openid-configuration document."
+          "en": "Only a JWKS endpoint (/.well-known/jwks.json) is exposed, for verifying session JWT signatures. There is no openid-configuration document.",
+          "es": "Solo se expone un endpoint JWKS (/.well-known/jwks.json), para verificar las firmas de los JWT de sesión. No hay documento openid-configuration.",
+          "ja": "セッション JWT の署名を検証するための JWKS エンドポイント（/.well-known/jwks.json）のみが公開されています。openid-configuration ドキュメントはありません。"
         },
         "links": ["https://docs.hanko.io/api-reference/public/well-known/get-json-web-key-set"],
         "plans": []

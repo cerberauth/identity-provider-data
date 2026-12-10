@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Kinde",
   "abstract": {
-    "en": "Developer-first CIAM platform built for modern SaaS. Ships authentication, billing, and access management in one SDK. Notable for making enterprise SSO (SAML) available on all paid plans rather than behind enterprise contracts, and a generous 10,500 MAU free tier."
+    "en": "Developer-first CIAM platform built for modern SaaS. Ships authentication, billing, and access management in one SDK. Notable for making enterprise SSO (SAML) available on all paid plans rather than behind enterprise contracts, and a generous 10,500 MAU free tier.",
+    "es": "Plataforma CIAM pensada primero para desarrolladores y creada para el SaaS moderno. Incluye autenticación, facturación y gestión de accesos en un único SDK. Destaca por ofrecer el SSO empresarial (SAML) en todos los planes de pago en lugar de reservarlo a contratos empresariales, y por un generoso nivel gratuito de 10 500 MAU.",
+    "ja": "最新の SaaS 向けに作られた、開発者ファーストの CIAM プラットフォーム。認証、課金、アクセス管理を 1 つの SDK で提供します。エンタープライズ SSO（SAML）を、エンタープライズ契約の背後に置かずにすべての有料プランで利用できる点と、10,500 MAU の充実した無料枠が特長です。"
   },
   "identifier": "kinde",
   "status": "active",
@@ -48,7 +50,8 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "10,500 MAU"
+      "en": "10,500 MAU",
+      "es": "10 500 MAU"
     },
     "freeTierMau": 10500,
     "pricingModel": "mau",
@@ -62,7 +65,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (10,500 MAU, 1 SSO connection, 1-day audit logs)"
+          "en": "Free (10,500 MAU, 1 SSO connection, 1-day audit logs)",
+          "es": "Gratis (10 500 MAU, 1 conexión SSO, registros de auditoría de 1 día)",
+          "ja": "無料（10,500 MAU、SSO 接続 1 件、監査ログ 1 日分）"
         },
         "amount": 0,
         "deployment": "saas",
@@ -75,7 +80,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "$25/month; 10,500 MAU included, then $0.0175 per MAU"
+          "en": "$25/month; 10,500 MAU included, then $0.0175 per MAU",
+          "es": "$25/mes; 10 500 MAU incluidos, después $0.0175 por MAU",
+          "ja": "$25/月。10,500 MAU を含み、超過分は 1 MAU あたり $0.0175"
         },
         "amount": 25,
         "period": "month",
@@ -93,7 +100,9 @@
       {
         "name": "Plus",
         "price": {
-          "en": "$75/month; 10,500 MAU included, then $0.0163 per MAU; unlimited SSO connections"
+          "en": "$75/month; 10,500 MAU included, then $0.0163 per MAU; unlimited SSO connections",
+          "es": "$75/mes; 10 500 MAU incluidos, después $0.0163 por MAU; conexiones SSO ilimitadas",
+          "ja": "$75/月。10,500 MAU を含み、超過分は 1 MAU あたり $0.0163。SSO 接続は無制限"
         },
         "amount": 75,
         "period": "month",
@@ -111,7 +120,9 @@
       {
         "name": "Scale",
         "price": {
-          "en": "$250/month; 10,500 MAU included, then $0.0151 per MAU; SCIM directories, 30-day logs"
+          "en": "$250/month; 10,500 MAU included, then $0.0151 per MAU; SCIM directories, 30-day logs",
+          "es": "$250/mes; 10 500 MAU incluidos, después $0.0151 por MAU; directorios SCIM, registros de 30 días",
+          "ja": "$250/月。10,500 MAU を含み、超過分は 1 MAU あたり $0.0151。SCIM ディレクトリ、30 日間のログ"
         },
         "amount": 250,
         "period": "month",
@@ -129,7 +140,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (SLA, dedicated support)"
+          "en": "Custom (SLA, dedicated support)",
+          "es": "Personalizado (SLA, soporte dedicado)",
+          "ja": "カスタム（SLA、専任サポート）"
         },
         "deployment": "saas"
       }
@@ -233,7 +246,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Email and password authentication with 8-character minimum and top 1,000,000 common passwords blocked."
+        "en": "Email and password authentication with 8-character minimum and top 1,000,000 common passwords blocked.",
+        "es": "Autenticación con correo electrónico y contraseña con mínimo de 8 caracteres y bloqueo de las 1 000 000 de contraseñas más comunes.",
+        "ja": "最小 8 文字のメールとパスワードによる認証で、よく使われるパスワード上位 1,000,000 件をブロックします。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -242,7 +257,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Google, GitHub, Microsoft, Apple, Discord, and more. Accounts are automatically linked across providers that share a verified email address."
+        "en": "Google, GitHub, Microsoft, Apple, Discord, and more. Accounts are automatically linked across providers that share a verified email address.",
+        "es": "Google, GitHub, Microsoft, Apple, Discord y más. Las cuentas se vinculan automáticamente entre proveedores que comparten una dirección de correo electrónico verificada.",
+        "ja": "Google、GitHub、Microsoft、Apple、Discord など。確認済みのメールアドレスを共有するプロバイダー間で、アカウントが自動的にリンクされます。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -251,7 +268,9 @@
       "identifier": "passkey_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Passkey authentication is in development and listed on Kinde's roadmap but not yet available."
+        "en": "Passkey authentication is in development and listed on Kinde's roadmap but not yet available.",
+        "es": "La autenticación con passkeys está en desarrollo y figura en la hoja de ruta de Kinde, pero aún no está disponible.",
+        "ja": "パスキー認証は開発中で、Kinde のロードマップに記載されていますが、まだ利用できません。"
       },
       "links": ["https://updates.kinde.com/"],
       "plans": ["Pro", "Plus", "Scale", "Enterprise"]
@@ -260,7 +279,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP is Kinde's default authentication method for new businesses. Users receive a one-time code via email."
+        "en": "Email OTP is Kinde's default authentication method for new businesses. Users receive a one-time code via email.",
+        "es": "El OTP por correo electrónico es el método de autenticación predeterminado de Kinde para las nuevas empresas. Los usuarios reciben un código de un solo uso por correo electrónico.",
+        "ja": "メール OTP は、新規ビジネス向けの Kinde のデフォルトの認証方式です。ユーザーはメールでワンタイムコードを受け取ります。"
       },
       "links": ["https://docs.kinde.com/authenticate/authentication-methods/passwordless-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -269,7 +290,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "SMS OTP via Twilio integration. Users enter their phone number and receive a one-time code via SMS."
+        "en": "SMS OTP via Twilio integration. Users enter their phone number and receive a one-time code via SMS.",
+        "es": "OTP por SMS mediante la integración con Twilio. Los usuarios introducen su número de teléfono y reciben un código de un solo uso por SMS.",
+        "ja": "Twilio 連携による SMS OTP。ユーザーは電話番号を入力し、SMS でワンタイムコードを受け取ります。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -278,7 +301,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Email magic code (one-time link/code) for passwordless sign-in."
+        "en": "Email magic code (one-time link/code) for passwordless sign-in.",
+        "es": "Código mágico por correo electrónico (enlace/código de un solo uso) para el inicio de sesión sin contraseña.",
+        "ja": "パスワードレスサインイン向けのメールマジックコード（ワンタイムリンク/コード）。"
       },
       "links": ["https://docs.kinde.com/authenticate/authentication-methods/passwordless-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -293,7 +318,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Authenticator app TOTP (Google Authenticator, Authy, 1Password, etc.)."
+        "en": "Authenticator app TOTP (Google Authenticator, Authy, 1Password, etc.).",
+        "es": "TOTP con aplicación de autenticación (Google Authenticator, Authy, 1Password, etc.).",
+        "ja": "認証アプリの TOTP（Google Authenticator、Authy、1Password など）。"
       },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -308,7 +335,9 @@
       "identifier": "u2f_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Hardware security keys are not supported. Passkeys (which would cover WebAuthn) are still on the roadmap."
+        "en": "Hardware security keys are not supported. Passkeys (which would cover WebAuthn) are still on the roadmap.",
+        "es": "Las llaves de seguridad de hardware no son compatibles. Las passkeys (que cubrirían WebAuthn) siguen en la hoja de ruta.",
+        "ja": "ハードウェアセキュリティキーはサポートされていません。パスキー（WebAuthn をカバーする見込み）は、まだロードマップ上にあります。"
       },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": []
@@ -317,7 +346,9 @@
       "identifier": "webauthn_mfa",
       "status": "not_supported",
       "description": {
-        "en": "WebAuthn-based MFA is not available. Passkeys are on the roadmap but not yet shipped."
+        "en": "WebAuthn-based MFA is not available. Passkeys are on the roadmap but not yet shipped.",
+        "es": "La MFA basada en WebAuthn no está disponible. Las passkeys están en la hoja de ruta, pero aún no se han lanzado.",
+        "ja": "WebAuthn ベースの MFA は利用できません。パスキーはロードマップ上にありますが、まだ提供されていません。"
       },
       "links": ["https://updates.kinde.com/"],
       "plans": []
@@ -338,7 +369,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Backup recovery codes offered to users at first MFA enrollment. Can be disabled via dashboard toggle."
+        "en": "Backup recovery codes offered to users at first MFA enrollment. Can be disabled via dashboard toggle.",
+        "es": "Códigos de recuperación de respaldo ofrecidos a los usuarios en el primer registro de MFA. Se pueden deshabilitar mediante un interruptor del panel.",
+        "ja": "最初の MFA 登録時に、バックアップ用のリカバリーコードがユーザーに提供されます。ダッシュボードのトグルで無効化できます。"
       },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/about-multi-factor-authentication/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -365,7 +398,9 @@
       "identifier": "step_up_authentication",
       "status": "partial",
       "description": {
-        "en": "Achievable via the Pre-MFA workflow trigger, which allows custom logic to enforce additional verification before sensitive actions. No built-in step-up UI."
+        "en": "Achievable via the Pre-MFA workflow trigger, which allows custom logic to enforce additional verification before sensitive actions. No built-in step-up UI.",
+        "es": "Se puede lograr mediante el disparador de workflow Pre-MFA, que permite lógica personalizada para exigir una verificación adicional antes de acciones sensibles. No hay interfaz de step-up integrada.",
+        "ja": "Pre-MFA ワークフロートリガー経由で実現できます。これにより、機密性の高い操作の前に追加の検証を強制するカスタムロジックを実行できます。組み込みのステップアップ UI はありません。"
       },
       "links": ["https://docs.kinde.com/workflows/example-workflows/pre-mfa-workflow/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -380,7 +415,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 as Identity Provider for enterprise SSO. Available on Plus plan and above — notably not gated behind an enterprise contract."
+        "en": "SAML 2.0 as Identity Provider for enterprise SSO. Available on Plus plan and above — notably not gated behind an enterprise contract.",
+        "es": "SAML 2.0 como proveedor de identidad para SSO empresarial. Disponible en el plan Plus y superiores; notablemente, no está reservado a un contrato empresarial.",
+        "ja": "エンタープライズ SSO 向けの、ID プロバイダーとしての SAML 2.0。Plus プラン以上で利用でき、エンタープライズ契約の背後に置かれていない点が特筆されます。"
       },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -401,7 +438,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Any OAuth 2.0 compatible identity provider can be connected as an enterprise SSO connection. Available on Plus plan and above."
+        "en": "Any OAuth 2.0 compatible identity provider can be connected as an enterprise SSO connection. Available on Plus plan and above.",
+        "es": "Cualquier proveedor de identidad compatible con OAuth 2.0 se puede conectar como conexión SSO empresarial. Disponible en el plan Plus y superiores.",
+        "ja": "OAuth 2.0 互換の任意の ID プロバイダーを、エンタープライズ SSO 接続として接続できます。Plus プラン以上で利用できます。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -410,7 +449,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "Per-organization SAML SSO enterprise connections. Available on Plus plan and above."
+        "en": "Per-organization SAML SSO enterprise connections. Available on Plus plan and above.",
+        "es": "Conexiones empresariales SAML SSO por organización. Disponible en el plan Plus y superiores.",
+        "ja": "組織ごとの SAML SSO エンタープライズ接続。Plus プラン以上で利用できます。"
       },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -419,7 +460,9 @@
       "identifier": "active_directory_ldap",
       "status": "not_supported",
       "description": {
-        "en": "No native LDAP/Active Directory protocol support. Microsoft Entra ID can be connected via OAuth 2.0 or SAML enterprise connection."
+        "en": "No native LDAP/Active Directory protocol support. Microsoft Entra ID can be connected via OAuth 2.0 or SAML enterprise connection.",
+        "es": "No hay compatibilidad nativa con el protocolo LDAP/Active Directory. Microsoft Entra ID se puede conectar mediante una conexión empresarial OAuth 2.0 o SAML.",
+        "ja": "LDAP/Active Directory プロトコルのネイティブサポートはありません。Microsoft Entra ID は、OAuth 2.0 または SAML のエンタープライズ接続で接続できます。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": []
@@ -428,7 +471,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID via OAuth 2.0 and WS-Fed options as a social/enterprise connection. Available on Plus plan and above for SAML."
+        "en": "Microsoft Entra ID via OAuth 2.0 and WS-Fed options as a social/enterprise connection. Available on Plus plan and above for SAML.",
+        "es": "Microsoft Entra ID mediante OAuth 2.0 y opciones WS-Fed como conexión social/empresarial. Disponible en el plan Plus y superiores para SAML.",
+        "ja": "ソーシャル/エンタープライズ接続としての、OAuth 2.0 と WS-Fed のオプションによる Microsoft Entra ID。SAML は Plus プラン以上で利用できます。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -437,7 +482,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Import users via CSV or NDJSON file upload (max 49MB). Kinde also provides migration guides from Auth0, Firebase, Okta, and other providers."
+        "en": "Import users via CSV or NDJSON file upload (max 49MB). Kinde also provides migration guides from Auth0, Firebase, Okta, and other providers.",
+        "es": "Importe usuarios mediante la carga de un archivo CSV o NDJSON (máx. 49 MB). Kinde también ofrece guías de migración desde Auth0, Firebase, Okta y otros proveedores.",
+        "ja": "CSV または NDJSON ファイル（最大 49MB）のアップロードでユーザーをインポートします。Kinde は、Auth0、Firebase、Okta などのプロバイダーからの移行ガイドも提供しています。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -446,7 +493,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import password hashes in bcrypt, crypt, sha256, md5, and WordPress formats with configurable salt positioning."
+        "en": "Import password hashes in bcrypt, crypt, sha256, md5, and WordPress formats with configurable salt positioning.",
+        "es": "Importe hashes de contraseña en los formatos bcrypt, crypt, sha256, md5 y WordPress con posición del salt configurable.",
+        "ja": "bcrypt、crypt、sha256、md5、WordPress 形式のパスワードハッシュをインポートでき、ソルトの位置を設定できます。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -461,7 +510,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
       "description": {
-        "en": "Bulk update and delete are not supported. Individual user operations are available via the Management API. Bulk update via re-import is explicitly blocked — re-imported records for existing users are ignored."
+        "en": "Bulk update and delete are not supported. Individual user operations are available via the Management API. Bulk update via re-import is explicitly blocked — re-imported records for existing users are ignored.",
+        "es": "La actualización y eliminación masivas no son compatibles. Las operaciones individuales de usuario están disponibles mediante la Management API. La actualización masiva mediante reimportación está bloqueada de forma explícita: los registros reimportados de usuarios existentes se ignoran.",
+        "ja": "一括更新と一括削除はサポートされていません。個別のユーザー操作は Management API で利用できます。再インポートによる一括更新は明示的にブロックされており、既存ユーザーの再インポートされたレコードは無視されます。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": []
@@ -470,7 +521,9 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "description": {
-        "en": "No upsert semantics. Re-importing records for existing users is silently ignored — changes to already-imported users will not be applied."
+        "en": "No upsert semantics. Re-importing records for existing users is silently ignored — changes to already-imported users will not be applied.",
+        "es": "No hay semántica de upsert. La reimportación de registros de usuarios existentes se ignora silenciosamente: los cambios en usuarios ya importados no se aplicarán.",
+        "ja": "アップサートのセマンティクスはありません。既存ユーザーのレコードを再インポートしても、通知なく無視されます。インポート済みのユーザーに対する変更は適用されません。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": []
@@ -479,7 +532,9 @@
       "identifier": "legacy_username_import",
       "status": "supported",
       "description": {
-        "en": "Username restrictions are not as strict as some providers; import supports a wide range of legacy user data formats."
+        "en": "Username restrictions are not as strict as some providers; import supports a wide range of legacy user data formats.",
+        "es": "Las restricciones de nombre de usuario no son tan estrictas como en algunos proveedores; la importación admite una amplia variedad de formatos de datos de usuarios heredados.",
+        "ja": "ユーザー名の制限は、一部のプロバイダーほど厳格ではありません。インポートは、幅広いレガシーユーザーデータ形式に対応しています。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-in-bulk/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -488,7 +543,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "supported",
       "description": {
-        "en": "MFA enrollments and settings are preserved when migrating users from supported providers (Auth0, Firebase, Okta)."
+        "en": "MFA enrollments and settings are preserved when migrating users from supported providers (Auth0, Firebase, Okta).",
+        "es": "Las inscripciones y los ajustes de MFA se conservan al migrar usuarios desde proveedores compatibles (Auth0, Firebase, Okta).",
+        "ja": "サポート対象のプロバイダー（Auth0、Firebase、Okta）からユーザーを移行する際に、MFA の登録と設定が保持されます。"
       },
       "links": ["https://docs.kinde.com/manage-users/add-and-edit/import-users-from-auth0/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -497,13 +554,17 @@
       "identifier": "inbound_scim_provisioning",
       "status": "partial",
       "description": {
-        "en": "SCIM inbound provisioning is on the roadmap and listed as 'coming soon' for Scale plan and above."
+        "en": "SCIM inbound provisioning is on the roadmap and listed as 'coming soon' for Scale plan and above.",
+        "es": "El aprovisionamiento SCIM entrante está en la hoja de ruta y figura como 'próximamente' para el plan Scale y superiores.",
+        "ja": "SCIM インバウンドプロビジョニングはロードマップ上にあり、Scale プラン以上向けに「coming soon」と記載されています。"
       },
       "links": ["https://updates.kinde.com/board/integrate-scim-identity-management"],
       "plans": ["Scale", "Enterprise"],
       "addOn": {
         "price": {
-          "en": "$65/month per extra directory (3 included)"
+          "en": "$65/month per extra directory (3 included)",
+          "es": "$65/mes por directorio adicional (3 incluidos)",
+          "ja": "追加ディレクトリ 1 件につき $65/月（3 件を含む）"
         },
         "amount": 65,
         "period": "month",
@@ -525,7 +586,9 @@
       "plans": ["Scale", "Enterprise"],
       "addOn": {
         "price": {
-          "en": "$65/month per extra directory (3 included)"
+          "en": "$65/month per extra directory (3 included)",
+          "es": "$65/mes por directorio adicional (3 incluidos)",
+          "ja": "追加ディレクトリ 1 件につき $65/月（3 件を含む）"
         },
         "amount": 65,
         "period": "month",
@@ -538,7 +601,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Users are automatically created on first login via enterprise SSO connections."
+        "en": "Users are automatically created on first login via enterprise SSO connections.",
+        "es": "Los usuarios se crean automáticamente en el primer inicio de sesión mediante conexiones SSO empresariales.",
+        "ja": "エンタープライズ SSO 接続による初回ログイン時に、ユーザーが自動的に作成されます。"
       },
       "links": ["https://docs.kinde.com/authenticate/enterprise-connections/custom-saml/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -547,7 +612,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Drip-feed/trickle migration supported via the User Pre-Registration workflow: check credentials against a legacy database before creating the user in Kinde, enabling zero-downtime password migration without forced resets."
+        "en": "Drip-feed/trickle migration supported via the User Pre-Registration workflow: check credentials against a legacy database before creating the user in Kinde, enabling zero-downtime password migration without forced resets.",
+        "es": "Migración gradual (drip-feed/trickle) compatible mediante el workflow User Pre-Registration: comprueba las credenciales en una base de datos heredada antes de crear el usuario en Kinde, lo que permite migrar contraseñas sin tiempo de inactividad y sin restablecimientos forzados.",
+        "ja": "User Pre-Registration ワークフローによるドリップフィード/トリクル移行をサポートします。Kinde でユーザーを作成する前にレガシーデータベースで資格情報を確認することで、強制リセットなしにダウンタイムゼロでパスワードを移行できます。"
       },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -562,7 +629,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Kinde automatically links accounts across different authentication providers when they share the same verified email address."
+        "en": "Kinde automatically links accounts across different authentication providers when they share the same verified email address.",
+        "es": "Kinde vincula automáticamente cuentas entre distintos proveedores de autenticación cuando comparten la misma dirección de correo electrónico verificada.",
+        "ja": "Kinde は、確認済みの同じメールアドレスを共有している場合、異なる認証プロバイダー間でアカウントを自動的にリンクします。"
       },
       "links": ["https://docs.kinde.com/authenticate/about-auth/authentication-methods/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -577,7 +646,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom user properties stored per user via Kinde's Properties feature."
+        "en": "Custom user properties stored per user via Kinde's Properties feature.",
+        "es": "Propiedades de usuario personalizadas almacenadas por usuario mediante la función Properties de Kinde.",
+        "ja": "Kinde の Properties 機能により、ユーザーごとにカスタムユーザープロパティを保存します。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -586,7 +657,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Application-level properties and feature flags stored per user or organization."
+        "en": "Application-level properties and feature flags stored per user or organization.",
+        "es": "Propiedades a nivel de aplicación e indicadores de funciones almacenados por usuario u organización.",
+        "ja": "アプリケーションレベルのプロパティとフィーチャーフラグを、ユーザーまたは組織ごとに保存します。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -607,7 +680,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Roles and permissions with per-organization assignment. Custom roles available on Pro plan and above."
+        "en": "Roles and permissions with per-organization assignment. Custom roles available on Pro plan and above.",
+        "es": "Roles y permisos con asignación por organización. Roles personalizados disponibles en el plan Pro y superiores.",
+        "ja": "組織ごとの割り当てに対応したロールと権限。カスタムロールは Pro プラン以上で利用できます。"
       },
       "links": ["https://docs.kinde.com/manage-users/roles-and-permissions/user-roles/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -616,7 +691,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Full B2B organizations model with member management, roles, invitations, and per-org SSO configuration."
+        "en": "Full B2B organizations model with member management, roles, invitations, and per-org SSO configuration.",
+        "es": "Modelo B2B completo de organizaciones con gestión de miembros, roles, invitaciones y configuración de SSO por organización.",
+        "ja": "メンバー管理、ロール、招待、組織ごとの SSO 設定を備えた、完全な B2B 組織モデル。"
       },
       "links": ["https://docs.kinde.com/build/organizations/add-and-manage-organizations/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -625,7 +702,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "8-character minimum enforced; top 1,000,000 most common passwords are blocked globally."
+        "en": "8-character minimum enforced; top 1,000,000 most common passwords are blocked globally.",
+        "es": "Se aplica un mínimo de 8 caracteres; las 1 000 000 de contraseñas más comunes están bloqueadas globalmente.",
+        "ja": "最小 8 文字が強制され、最もよく使われるパスワード上位 1,000,000 件がグローバルにブロックされます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -640,7 +719,9 @@
       "identifier": "progressive_profiling",
       "status": "partial",
       "description": {
-        "en": "Custom sign-up fields can be configured. Full conditional progressive profiling flows require custom workflow logic."
+        "en": "Custom sign-up fields can be configured. Full conditional progressive profiling flows require custom workflow logic.",
+        "es": "Se pueden configurar campos de registro personalizados. Los flujos completos de perfilado progresivo condicional requieren lógica de workflow personalizada.",
+        "ja": "カスタムのサインアップフィールドを設定できます。条件付きの完全なプログレッシブプロファイリングフローには、カスタムのワークフローロジックが必要です。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -659,7 +740,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 scopes and audience-based API authorization. API scopes available on Plus plan and above."
+        "en": "OAuth 2.0 scopes and audience-based API authorization. API scopes available on Plus plan and above.",
+        "es": "Autorización de API basada en ámbitos de OAuth 2.0 y en audience. Ámbitos de API disponibles en el plan Plus y superiores.",
+        "ja": "OAuth 2.0 スコープとオーディエンスベースの API 認可。API スコープは Plus プラン以上で利用できます。"
       },
       "links": ["https://docs.kinde.com/developer-tools/your-apis/register-manage-apis/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -668,7 +751,9 @@
       "identifier": "soc2_type2",
       "status": "supported",
       "description": {
-        "en": "SOC 2 Type II certified (AssuranceLab). Full report available on Scale and Enterprise plans."
+        "en": "SOC 2 Type II certified (AssuranceLab). Full report available on Scale and Enterprise plans.",
+        "es": "Certificado SOC 2 Type II (AssuranceLab). Informe completo disponible en los planes Scale y Enterprise.",
+        "ja": "SOC 2 Type II 認証取得済み（AssuranceLab）。完全なレポートは Scale および Enterprise プランで利用できます。"
       },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -677,7 +762,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "description": {
-        "en": "ISO 27001:2022 certified by Compass Assurance Services. Certificate downloadable from Kinde's trust center."
+        "en": "ISO 27001:2022 certified by Compass Assurance Services. Certificate downloadable from Kinde's trust center.",
+        "es": "Certificado ISO 27001:2022 por Compass Assurance Services. Certificado descargable desde el centro de confianza de Kinde.",
+        "ja": "Compass Assurance Services による ISO 27001:2022 認証取得済み。証明書は Kinde のトラストセンターからダウンロードできます。"
       },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -686,7 +773,9 @@
       "identifier": "hipaa_baa",
       "status": "supported",
       "description": {
-        "en": "Kinde is HIPAA compliant and acts as a Business Associate. BAAs available upon request."
+        "en": "Kinde is HIPAA compliant and acts as a Business Associate. BAAs available upon request.",
+        "es": "Kinde cumple con HIPAA y actúa como Business Associate. BAA disponibles bajo petición.",
+        "ja": "Kinde は HIPAA に準拠しており、ビジネスアソシエイトとして活動します。BAA はご要望に応じて提供されます。"
       },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -695,7 +784,9 @@
       "identifier": "pci_dss",
       "status": "partial",
       "description": {
-        "en": "Kinde currently uses a third-party SAQ-A approach for payment processing. Preparing SAQ for full PCI DSS compliance as billing features expand. Not yet holding a QSA-issued ROC."
+        "en": "Kinde currently uses a third-party SAQ-A approach for payment processing. Preparing SAQ for full PCI DSS compliance as billing features expand. Not yet holding a QSA-issued ROC.",
+        "es": "Kinde utiliza actualmente un enfoque SAQ-A de terceros para el procesamiento de pagos. Se está preparando el SAQ para el cumplimiento completo de PCI DSS a medida que se amplían las funciones de facturación. Aún no dispone de un ROC emitido por un QSA.",
+        "ja": "Kinde は現在、決済処理にサードパーティの SAQ-A アプローチを使用しています。課金機能の拡大に合わせて、完全な PCI DSS 準拠に向けた SAQ を準備中です。QSA 発行の ROC はまだ保有していません。"
       },
       "links": ["https://docs.kinde.com/trust-center/privacy-and-compliance/compliance/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -732,7 +823,9 @@
       "identifier": "region_deployment",
       "status": "not_supported",
       "description": {
-        "en": "Kinde is a SaaS-only product with no data residency region selection for customers."
+        "en": "Kinde is a SaaS-only product with no data residency region selection for customers.",
+        "es": "Kinde es un producto exclusivamente SaaS, sin selección de región de residencia de datos para los clientes.",
+        "ja": "Kinde は SaaS のみの製品で、顧客がデータレジデンシーのリージョンを選択することはできません。"
       },
       "plans": []
     },
@@ -745,7 +838,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Retention varies by plan: Free (1 day), Pro (7 days), Plus (14 days), Scale (30 days), Enterprise (contact sales)."
+        "en": "Retention varies by plan: Free (1 day), Pro (7 days), Plus (14 days), Scale (30 days), Enterprise (contact sales).",
+        "es": "La retención varía según el plan: Free (1 día), Pro (7 días), Plus (14 días), Scale (30 días), Enterprise (contacte con ventas).",
+        "ja": "保持期間はプランによって異なります。Free（1 日）、Pro（7 日）、Plus（14 日）、Scale（30 日）、Enterprise（営業担当にお問い合わせください）。"
       },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -754,7 +849,9 @@
       "identifier": "audit_log_streaming",
       "status": "not_supported",
       "description": {
-        "en": "Audit logs are viewable in the Kinde dashboard only. Real-time streaming to external SIEM is not available; webhook delivery covers user events but not a full audit stream."
+        "en": "Audit logs are viewable in the Kinde dashboard only. Real-time streaming to external SIEM is not available; webhook delivery covers user events but not a full audit stream.",
+        "es": "Los registros de auditoría solo se pueden ver en el panel de Kinde. No está disponible el streaming en tiempo real a un SIEM externo; la entrega por webhook cubre los eventos de usuario, pero no un flujo de auditoría completo.",
+        "ja": "監査ログは Kinde ダッシュボードでのみ閲覧できます。外部 SIEM へのリアルタイムストリーミングは利用できません。Webhook 配信はユーザーイベントをカバーしますが、完全な監査ストリームではありません。"
       },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": []
@@ -763,7 +860,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Kinde dashboard."
+        "en": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Kinde dashboard.",
+        "es": "No hay un panel dedicado de monitorización de amenazas ni de centro de seguridad. Las funciones de seguridad están distribuidas por el panel de Kinde.",
+        "ja": "専用の脅威監視やセキュリティセンターのダッシュボードはありません。セキュリティ機能は Kinde ダッシュボード全体に分散しています。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
@@ -778,7 +877,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "TLS 1.2 and 1.3 enforced on all public-facing endpoints with AES-GCM and ChaCha20-Poly1305 cipher suites."
+        "en": "TLS 1.2 and 1.3 enforced on all public-facing endpoints with AES-GCM and ChaCha20-Poly1305 cipher suites.",
+        "es": "TLS 1.2 y 1.3 aplicados en todos los endpoints públicos con suites de cifrado AES-GCM y ChaCha20-Poly1305.",
+        "ja": "AES-GCM と ChaCha20-Poly1305 の暗号スイートにより、すべての公開エンドポイントで TLS 1.2 と 1.3 が強制されます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -793,7 +894,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "AWS WAF blocks traffic matching OWASP threat rules and known malicious IPs. Customers can add Cloudflare Turnstile for CAPTCHA on custom domains."
+        "en": "AWS WAF blocks traffic matching OWASP threat rules and known malicious IPs. Customers can add Cloudflare Turnstile for CAPTCHA on custom domains.",
+        "es": "AWS WAF bloquea el tráfico que coincide con las reglas de amenazas de OWASP y las IP maliciosas conocidas. Los clientes pueden añadir Cloudflare Turnstile como CAPTCHA en dominios personalizados.",
+        "ja": "AWS WAF が、OWASP の脅威ルールに一致するトラフィックと既知の悪意ある IP をブロックします。お客様は、カスタムドメインで CAPTCHA 用に Cloudflare Turnstile を追加できます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -802,7 +905,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Accounts are automatically locked out after 5 consecutive failed login attempts."
+        "en": "Accounts are automatically locked out after 5 consecutive failed login attempts.",
+        "es": "Las cuentas se bloquean automáticamente tras 5 intentos de inicio de sesión fallidos consecutivos.",
+        "ja": "ログインの連続失敗が 5 回に達すると、アカウントが自動的にロックアウトされます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -811,7 +916,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Application-level rate limiting restricts connections from individual IPs across API, admin, and authentication endpoints."
+        "en": "Application-level rate limiting restricts connections from individual IPs across API, admin, and authentication endpoints.",
+        "es": "La limitación de tasa a nivel de aplicación restringe las conexiones desde IP individuales en los endpoints de API, administración y autenticación.",
+        "ja": "アプリケーションレベルのレート制限により、API、管理、認証の各エンドポイントで、個々の IP からの接続が制限されます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -820,7 +927,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "description": {
-        "en": "Kinde checks passwords against known breach databases and warns users about compromised credentials."
+        "en": "Kinde checks passwords against known breach databases and warns users about compromised credentials.",
+        "es": "Kinde comprueba las contraseñas frente a bases de datos de filtraciones conocidas y advierte a los usuarios sobre credenciales comprometidas.",
+        "ja": "Kinde は既知の漏えいデータベースに対してパスワードをチェックし、侵害された資格情報についてユーザーに警告します。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -829,7 +938,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "No standalone dark web monitoring product. Breached password detection at sign-up/sign-in is covered separately."
+        "en": "No standalone dark web monitoring product. Breached password detection at sign-up/sign-in is covered separately.",
+        "es": "No hay un producto independiente de monitorización de la dark web. La detección de contraseñas filtradas en el registro y el inicio de sesión se cubre por separado.",
+        "ja": "単体のダークウェブ監視製品はありません。サインアップ/サインイン時の漏えいパスワード検出は、別途提供されています。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
@@ -838,7 +949,9 @@
       "identifier": "tenant_acl",
       "status": "not_supported",
       "description": {
-        "en": "No user-configurable IP-based ACLs or geo-blocking. Kinde applies internal WAF rules via AWS WAF."
+        "en": "No user-configurable IP-based ACLs or geo-blocking. Kinde applies internal WAF rules via AWS WAF.",
+        "es": "No hay ACL basadas en IP ni bloqueo geográfico configurables por el usuario. Kinde aplica reglas WAF internas mediante AWS WAF.",
+        "ja": "ユーザーが設定できる IP ベースの ACL や地域ブロックはありません。Kinde は AWS WAF を通じて内部の WAF ルールを適用しています。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": []
@@ -847,7 +960,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "description": {
-        "en": "Device fingerprinting is used internally during authentication to prevent session hijacking between different browsers or devices."
+        "en": "Device fingerprinting is used internally during authentication to prevent session hijacking between different browsers or devices.",
+        "es": "La huella digital de dispositivo se usa internamente durante la autenticación para evitar el secuestro de sesiones entre distintos navegadores o dispositivos.",
+        "ja": "デバイスフィンガープリンティングは、異なるブラウザーやデバイス間でのセッションハイジャックを防ぐため、認証時に内部的に使用されます。"
       },
       "links": ["https://docs.kinde.com/get-started/learn-about-kinde/kinde-product-security/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -856,7 +971,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Custom domains and branding can be configured per organization."
+        "en": "Custom domains and branding can be configured per organization.",
+        "es": "Los dominios personalizados y la marca se pueden configurar por organización.",
+        "ja": "カスタムドメインとブランディングは、組織ごとに設定できます。"
       },
       "links": ["https://docs.kinde.com/build/organizations/add-and-manage-organizations/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -865,7 +982,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "MFA can be enforced at the organization level on Scale plan and above, with the ability to exclude certain roles or connection types."
+        "en": "MFA can be enforced at the organization level on Scale plan and above, with the ability to exclude certain roles or connection types.",
+        "es": "La MFA se puede exigir a nivel de organización en el plan Scale y superiores, con la posibilidad de excluir determinados roles o tipos de conexión.",
+        "ja": "MFA は Scale プラン以上で組織レベルで強制でき、特定のロールや接続タイプを除外することもできます。"
       },
       "links": ["https://docs.kinde.com/authenticate/multi-factor-auth/mfa-per-org/"],
       "plans": ["Plus", "Scale", "Enterprise"]
@@ -874,7 +993,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Kinde provides a centrally hosted authentication page by default."
+        "en": "Kinde provides a centrally hosted authentication page by default.",
+        "es": "Kinde proporciona de forma predeterminada una página de autenticación alojada de forma centralizada.",
+        "ja": "Kinde は、デフォルトで一元的にホストされる認証ページを提供します。"
       },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -883,7 +1004,9 @@
       "identifier": "embedded_login",
       "status": "partial",
       "description": {
-        "en": "SDKs for 21+ frameworks include pre-built auth components. The primary flow is redirect-based (hosted page); fully embedded no-redirect login is not a first-class feature."
+        "en": "SDKs for 21+ frameworks include pre-built auth components. The primary flow is redirect-based (hosted page); fully embedded no-redirect login is not a first-class feature.",
+        "es": "Los SDK para más de 21 frameworks incluyen componentes de autenticación predefinidos. El flujo principal se basa en redirección (página alojada); el inicio de sesión totalmente integrado sin redirección no es una función de primer nivel.",
+        "ja": "21 以上のフレームワーク向け SDK に、構築済みの認証コンポーネントが含まれています。主なフローはリダイレクトベース（ホストページ）で、リダイレクトなしの完全な埋め込みログインは第一級の機能ではありません。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -892,7 +1015,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Custom domain for auth pages; Kinde branding removal available on paid plans."
+        "en": "Custom domain for auth pages; Kinde branding removal available on paid plans.",
+        "es": "Dominio personalizado para las páginas de autenticación; la eliminación de la marca de Kinde está disponible en los planes de pago.",
+        "ja": "認証ページ用のカスタムドメイン。Kinde ブランディングの削除は有料プランで利用できます。"
       },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -901,7 +1026,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Supports English (en/en-US/en-AU/en-GB), Dutch, German, Polish, Hebrew, Italian, French, Malay, Spanish, Russian, Portuguese (Brazilian), Norwegian, and Swedish on user-facing auth pages."
+        "en": "Supports English (en/en-US/en-AU/en-GB), Dutch, German, Polish, Hebrew, Italian, French, Malay, Spanish, Russian, Portuguese (Brazilian), Norwegian, and Swedish on user-facing auth pages.",
+        "es": "Admite inglés (en/en-US/en-AU/en-GB), neerlandés, alemán, polaco, hebreo, italiano, francés, malayo, español, ruso, portugués (brasileño), noruego y sueco en las páginas de autenticación de cara al usuario.",
+        "ja": "ユーザー向けの認証ページで、英語（en/en-US/en-AU/en-GB）、オランダ語、ドイツ語、ポーランド語、ヘブライ語、イタリア語、フランス語、マレー語、スペイン語、ロシア語、ポルトガル語（ブラジル）、ノルウェー語、スウェーデン語をサポートしています。"
       },
       "links": ["https://docs.kinde.com/design/content-customization/set-language-for-pages/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -910,7 +1037,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Official SDKs for 21+ frameworks including React, JavaScript, Angular, Next.js, Vue, iOS, Android, Flutter, React Native, and Expo."
+        "en": "Official SDKs for 21+ frameworks including React, JavaScript, Angular, Next.js, Vue, iOS, Android, Flutter, React Native, and Expo.",
+        "es": "SDK oficiales para más de 21 frameworks, incluidos React, JavaScript, Angular, Next.js, Vue, iOS, Android, Flutter, React Native y Expo.",
+        "ja": "React、JavaScript、Angular、Next.js、Vue、iOS、Android、Flutter、React Native、Expo を含む 21 以上のフレームワーク向けの公式 SDK。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -919,7 +1048,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "Dashboard analytics for authentication events, active users, sign-up/sign-in trends."
+        "en": "Dashboard analytics for authentication events, active users, sign-up/sign-in trends.",
+        "es": "Analítica en el panel de eventos de autenticación, usuarios activos y tendencias de registro e inicio de sesión.",
+        "ja": "認証イベント、アクティブユーザー、サインアップ/サインインの傾向を示すダッシュボードアナリティクス。"
       },
       "links": ["https://docs.kinde.com/manage-users/view-activity/view-audit-log/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -928,7 +1059,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "21+ official SDKs with TypeScript definitions throughout. Backends: .NET, Go, Python, Node.js, Express, Next.js, Java, Ruby, PHP, Elixir. Frontend: React, JavaScript, Angular. Mobile: iOS, Android, Flutter, React Native, Expo."
+        "en": "21+ official SDKs with TypeScript definitions throughout. Backends: .NET, Go, Python, Node.js, Express, Next.js, Java, Ruby, PHP, Elixir. Frontend: React, JavaScript, Angular. Mobile: iOS, Android, Flutter, React Native, Expo.",
+        "es": "Más de 21 SDK oficiales con definiciones de TypeScript en todos ellos. Backends: .NET, Go, Python, Node.js, Express, Next.js, Java, Ruby, PHP, Elixir. Frontend: React, JavaScript, Angular. Móvil: iOS, Android, Flutter, React Native, Expo.",
+        "ja": "全体に TypeScript の型定義を備えた 21 以上の公式 SDK。バックエンド：.NET、Go、Python、Node.js、Express、Next.js、Java、Ruby、PHP、Elixir。フロントエンド：React、JavaScript、Angular。モバイル：iOS、Android、Flutter、React Native、Expo。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -949,7 +1082,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Workflows execute custom TypeScript/JavaScript at 9 trigger points: user pre-registration, post-authentication, token generation, M2M token generation, pre-MFA, new password, existing password, plan selection, plan cancellation. Code syncs from a connected Git repository."
+        "en": "Workflows execute custom TypeScript/JavaScript at 9 trigger points: user pre-registration, post-authentication, token generation, M2M token generation, pre-MFA, new password, existing password, plan selection, plan cancellation. Code syncs from a connected Git repository.",
+        "es": "Los workflows ejecutan TypeScript/JavaScript personalizado en 9 puntos de activación: prerregistro de usuario, posautenticación, generación de tokens, generación de tokens M2M, pre-MFA, nueva contraseña, contraseña existente, selección de plan y cancelación de plan. El código se sincroniza desde un repositorio Git conectado.",
+        "ja": "Workflows は、ユーザーの事前登録、認証後、トークン生成、M2M トークン生成、Pre-MFA、新しいパスワード、既存のパスワード、プラン選択、プラン解約の 9 つのトリガーポイントで、カスタムの TypeScript/JavaScript を実行します。コードは接続された Git リポジトリから同期されます。"
       },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -958,7 +1093,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "description": {
-        "en": "Kinde Workflows natively support TypeScript, synced from a connected Git repository and run in your IDE."
+        "en": "Kinde Workflows natively support TypeScript, synced from a connected Git repository and run in your IDE.",
+        "es": "Los workflows de Kinde admiten TypeScript de forma nativa, sincronizados desde un repositorio Git conectado y ejecutados en su IDE.",
+        "ja": "Kinde Workflows は TypeScript をネイティブにサポートしており、接続された Git リポジトリから同期され、お使いの IDE で実行されます。"
       },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -973,7 +1110,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "Kinde CLI supports infrastructure-as-code workflows for managing environments, feature flags, and permissions via version control."
+        "en": "Kinde CLI supports infrastructure-as-code workflows for managing environments, feature flags, and permissions via version control.",
+        "es": "La CLI de Kinde admite flujos de trabajo de infraestructura como código para gestionar entornos, indicadores de funciones y permisos mediante control de versiones.",
+        "ja": "Kinde CLI は、バージョン管理を通じて環境、フィーチャーフラグ、権限を管理する Infrastructure as Code のワークフローをサポートします。"
       },
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
     },
@@ -981,7 +1120,9 @@
       "identifier": "terraform_provider",
       "status": "partial",
       "description": {
-        "en": "A community-maintained Terraform provider (axatol/kinde) is available on the Terraform Registry. No official Kinde-maintained provider."
+        "en": "A community-maintained Terraform provider (axatol/kinde) is available on the Terraform Registry. No official Kinde-maintained provider.",
+        "es": "Hay disponible un proveedor de Terraform mantenido por la comunidad (axatol/kinde) en el Terraform Registry. No hay un proveedor oficial mantenido por Kinde.",
+        "ja": "コミュニティがメンテナンスしている Terraform プロバイダー（axatol/kinde）が Terraform Registry で利用できます。Kinde が公式にメンテナンスしているプロバイダーはありません。"
       },
       "links": ["https://registry.terraform.io/providers/axatol/kinde/latest"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -990,7 +1131,9 @@
       "identifier": "custom_database_connections",
       "status": "partial",
       "description": {
-        "en": "Achievable via the lazy migration / drip-feed pattern using the User Pre-Registration workflow to proxy credentials against an external database. No dedicated 'custom database connection' UI as in Auth0."
+        "en": "Achievable via the lazy migration / drip-feed pattern using the User Pre-Registration workflow to proxy credentials against an external database. No dedicated 'custom database connection' UI as in Auth0.",
+        "es": "Se puede lograr mediante el patrón de migración diferida (lazy migration)/drip-feed, usando el workflow User Pre-Registration para hacer de proxy de las credenciales contra una base de datos externa. No hay una interfaz dedicada de 'conexión de base de datos personalizada' como en Auth0.",
+        "ja": "User Pre-Registration ワークフローを使い、外部データベースに対して資格情報をプロキシする、遅延移行/ドリップフィードのパターンで実現できます。Auth0 のような専用の「カスタムデータベース接続」UI はありません。"
       },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -999,7 +1142,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Webhook delivery for user events with JWT-signed payloads, idempotency headers, and automatic retry. Free plan: 1 webhook; Pro and above: unlimited."
+        "en": "Webhook delivery for user events with JWT-signed payloads, idempotency headers, and automatic retry. Free plan: 1 webhook; Pro and above: unlimited.",
+        "es": "Entrega de webhooks para eventos de usuario con cargas firmadas con JWT, cabeceras de idempotencia y reintento automático. Plan Free: 1 webhook; Pro y superiores: ilimitados.",
+        "ja": "JWT 署名付きペイロード、冪等性ヘッダー、自動リトライを備えた、ユーザーイベントの Webhook 配信。Free プラン：Webhook 1 件。Pro 以上：無制限。"
       },
       "links": ["https://docs.kinde.com/integrate/webhooks/about-webhooks/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1008,7 +1153,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Full visual customization via the Kinde dashboard Page Designer and custom HTML/CSS/JS."
+        "en": "Full visual customization via the Kinde dashboard Page Designer and custom HTML/CSS/JS.",
+        "es": "Personalización visual completa mediante el Page Designer del panel de Kinde y HTML/CSS/JS personalizado.",
+        "ja": "Kinde ダッシュボードの Page Designer と、カスタム HTML/CSS/JS による完全なビジュアルカスタマイズ。"
       },
       "links": ["https://docs.kinde.com/design/brand/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1017,7 +1164,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Custom SMTP configuration supported, including a documented Resend integration."
+        "en": "Custom SMTP configuration supported, including a documented Resend integration.",
+        "es": "Configuración SMTP personalizada compatible, incluida una integración documentada con Resend.",
+        "ja": "ドキュメント化された Resend 連携を含む、カスタム SMTP 設定をサポートします。"
       },
       "links": ["https://docs.kinde.com/integrate/third-party-tools/kinde-resend-custom-smtp/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1032,7 +1181,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims added to access and ID tokens via the Token Generation workflow."
+        "en": "Custom claims added to access and ID tokens via the Token Generation workflow.",
+        "es": "Claims personalizados añadidos a los tokens de acceso y de ID mediante el workflow de generación de tokens.",
+        "ja": "Token Generation ワークフローを通じて、アクセストークンと ID トークンにカスタムクレームを追加します。"
       },
       "links": ["https://docs.kinde.com/workflows/getting-started/workflow-examples/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1056,7 +1207,9 @@
       "identifier": "billing_integration",
       "status": "supported",
       "description": {
-        "en": "Native billing and subscription management built into the Kinde platform. Supports plan creation, pricing tables, and revenue collection directly from the identity layer."
+        "en": "Native billing and subscription management built into the Kinde platform. Supports plan creation, pricing tables, and revenue collection directly from the identity layer.",
+        "es": "Facturación y gestión de suscripciones nativas integradas en la plataforma de Kinde. Admite la creación de planes, tablas de precios y el cobro de ingresos directamente desde la capa de identidad.",
+        "ja": "ネイティブの課金とサブスクリプション管理が Kinde プラットフォームに組み込まれています。ID レイヤーから直接、プランの作成、料金表、収益回収をサポートします。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1065,7 +1218,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "description": {
-        "en": "Kinde provides an MCP (Model Context Protocol) server for AI agent authentication integration."
+        "en": "Kinde provides an MCP (Model Context Protocol) server for AI agent authentication integration.",
+        "es": "Kinde proporciona un servidor MCP (Model Context Protocol) para la integración de la autenticación de agentes de IA.",
+        "ja": "Kinde は、AI エージェントの認証連携用に MCP（Model Context Protocol）サーバーを提供します。"
       },
       "links": ["https://docs.kinde.com/"],
       "plans": ["Free", "Pro", "Plus", "Scale", "Enterprise"]
@@ -1075,7 +1230,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No vendor statement on PQC TLS support found. Kinde's security docs state all services are set up in AWS, and its public API (api.kinde.com) responds via AWS ELB with a CloudFront 'via' header - AWS CloudFront-fronted, not Cloudflare. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a Kinde-specific claim."
+        "en": "No vendor statement on PQC TLS support found. Kinde's security docs state all services are set up in AWS, and its public API (api.kinde.com) responds via AWS ELB with a CloudFront 'via' header - AWS CloudFront-fronted, not Cloudflare. AWS CloudFront enabled hybrid PQC key exchange (ML-KEM) by default on all existing TLS security policies in September 2025, but this is infra-inherited, not a Kinde-specific claim.",
+        "es": "No se ha encontrado ninguna declaración del proveedor sobre la compatibilidad con TLS poscuántico. La documentación de seguridad de Kinde indica que todos los servicios están configurados en AWS, y su API pública (api.kinde.com) responde a través de AWS ELB con una cabecera 'via' de CloudFront: está detrás de AWS CloudFront, no de Cloudflare. AWS CloudFront habilitó por defecto el intercambio de claves híbrido poscuántico (ML-KEM) en todas las políticas de seguridad TLS existentes en septiembre de 2025, pero esto es heredado de la infraestructura, no una afirmación específica de Kinde.",
+        "ja": "PQC の TLS サポートに関するベンダーの声明は見つかっていません。Kinde のセキュリティドキュメントでは、すべてのサービスが AWS 上に構築されているとされており、公開 API（api.kinde.com）は CloudFront の「via」ヘッダー付きで AWS ELB 経由で応答します。つまり Cloudflare ではなく AWS CloudFront を前段に置いています。AWS CloudFront は 2025 年 9 月に、既存のすべての TLS セキュリティポリシーでハイブリッド PQC 鍵交換（ML-KEM）をデフォルトで有効にしましたが、これはインフラから継承されたものであり、Kinde 固有の主張ではありません。"
       },
       "links": [
         "https://docs.kinde.com/trust-center/security/security-at-kinde/",
@@ -1088,7 +1245,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence of ML-DSA, SLH-DSA, or FN-DSA support for JWT signing. Kinde's security docs describe conventional TLS 1.2+ and AES-256/AWS KMS for data at rest, with no mention of PQC signature algorithms."
+        "en": "No public evidence of ML-DSA, SLH-DSA, or FN-DSA support for JWT signing. Kinde's security docs describe conventional TLS 1.2+ and AES-256/AWS KMS for data at rest, with no mention of PQC signature algorithms.",
+        "es": "No hay pruebas públicas de compatibilidad con ML-DSA, SLH-DSA ni FN-DSA para la firma de JWT. La documentación de seguridad de Kinde describe TLS 1.2+ convencional y AES-256/AWS KMS para los datos en reposo, sin mención de algoritmos de firma PQC.",
+        "ja": "JWT 署名での ML-DSA、SLH-DSA、FN-DSA のサポートを示す公開された証拠はありません。Kinde のセキュリティドキュメントは、従来型の TLS 1.2 以上と、保存データ向けの AES-256/AWS KMS を説明しており、PQC 署名アルゴリズムへの言及はありません。"
       },
       "links": ["https://docs.kinde.com/trust-center/security/security-at-kinde/"],
       "plans": []
@@ -1098,7 +1257,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public PQC roadmap, blog post, or crypto-agility statement was found for Kinde."
+        "en": "No public PQC roadmap, blog post, or crypto-agility statement was found for Kinde.",
+        "es": "No se encontró ninguna hoja de ruta PQC pública, entrada de blog ni declaración de agilidad criptográfica para Kinde.",
+        "ja": "Kinde の公開 PQC ロードマップ、ブログ記事、暗号アジリティに関する声明は見つかっていません。"
       },
       "links": ["https://trust.kinde.com/"],
       "plans": []

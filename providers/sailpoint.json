@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "SailPoint Identity Security Cloud",
   "abstract": {
-    "en": "Enterprise identity governance and administration (IGA) platform from the USA. SailPoint Identity Security Cloud (ISC) delivers AI-driven identity lifecycle management, access certification, role and entitlement management, and SCIM/SAML/OIDC federation. Primarily a workforce IGA solution, not a CIAM product. FedRAMP Moderate authorized, SOC 2 Type II and ISO 27001:2022 certified. SaaS (ISC) on AWS with US, EU, and UK regions; on-premises via IdentityIQ."
+    "en": "Enterprise identity governance and administration (IGA) platform from the USA. SailPoint Identity Security Cloud (ISC) delivers AI-driven identity lifecycle management, access certification, role and entitlement management, and SCIM/SAML/OIDC federation. Primarily a workforce IGA solution, not a CIAM product. FedRAMP Moderate authorized, SOC 2 Type II and ISO 27001:2022 certified. SaaS (ISC) on AWS with US, EU, and UK regions; on-premises via IdentityIQ.",
+    "es": "Plataforma empresarial de gobierno y administración de identidades (IGA) de EE. UU. SailPoint Identity Security Cloud (ISC) ofrece gestión del ciclo de vida de identidades basada en IA, certificación de accesos, gestión de roles y derechos, y federación SCIM/SAML/OIDC. Es principalmente una solución IGA para la plantilla, no un producto CIAM. Autorizada FedRAMP Moderate, con certificaciones SOC 2 Tipo II e ISO 27001:2022. SaaS (ISC) en AWS con regiones de EE. UU., UE y Reino Unido; en local mediante IdentityIQ.",
+    "ja": "米国発のエンタープライズ向けアイデンティティガバナンス・管理（IGA）プラットフォーム。SailPoint Identity Security Cloud（ISC）は、AI 駆動のアイデンティティライフサイクル管理、アクセス認定、ロールおよびエンタイトルメント管理、SCIM/SAML/OIDC フェデレーションを提供します。主にワークフォース向けの IGA ソリューションであり、CIAM 製品ではありません。FedRAMP Moderate の認可を取得し、SOC 2 Type II および ISO 27001:2022 の認証を取得しています。AWS 上の SaaS（ISC）として米国、EU、英国のリージョンで提供され、オンプレミスでは IdentityIQ として提供されます。"
   },
   "identifier": "sailpoint",
   "aliases": ["IdentityNow"],
@@ -54,14 +56,18 @@
       {
         "name": "Identity Security Cloud",
         "price": {
-          "en": "Custom enterprise pricing (per user, annual contract)"
+          "en": "Custom enterprise pricing (per user, annual contract)",
+          "es": "Precios empresariales personalizados (por usuario, contrato anual)",
+          "ja": "カスタムのエンタープライズ価格（ユーザー単位、年間契約）"
         },
         "deployment": "saas"
       },
       {
         "name": "IdentityIQ",
         "price": {
-          "en": "Custom perpetual or subscription software license"
+          "en": "Custom perpetual or subscription software license",
+          "es": "Licencia de software perpetua o por suscripción personalizada",
+          "ja": "カスタムの永続ライセンスまたはサブスクリプション型ソフトウェアライセンス"
         },
         "deployment": "self_hosted"
       }
@@ -102,7 +108,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Native ISC user accounts authenticate with username and password managed through ISC identity profiles. Users can also authenticate via connected sources (AD, LDAP) with delegated authentication."
+        "en": "Native ISC user accounts authenticate with username and password managed through ISC identity profiles. Users can also authenticate via connected sources (AD, LDAP) with delegated authentication.",
+        "es": "Las cuentas de usuario nativas de ISC se autentican con nombre de usuario y contraseña gestionados mediante los perfiles de identidad de ISC. Los usuarios también pueden autenticarse mediante orígenes conectados (AD, LDAP) con autenticación delegada.",
+        "ja": "ISC ネイティブのユーザーアカウントは、ISC のアイデンティティプロファイルで管理されるユーザー名とパスワードで認証します。ユーザーは、委任認証により、接続されたソース（AD、LDAP）経由で認証することもできます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/strong_auth.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -111,7 +119,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "not_supported",
       "description": {
-        "en": "SailPoint ISC is a workforce IGA platform, not a CIAM product. Social identity provider login (Google, Facebook, etc.) into ISC is not a documented feature."
+        "en": "SailPoint ISC is a workforce IGA platform, not a CIAM product. Social identity provider login (Google, Facebook, etc.) into ISC is not a documented feature.",
+        "es": "SailPoint ISC es una plataforma IGA para la plantilla, no un producto CIAM. El inicio de sesión con proveedores de identidad sociales (Google, Facebook, etc.) en ISC no es una funcionalidad documentada.",
+        "ja": "SailPoint ISC はワークフォース向けの IGA プラットフォームであり、CIAM 製品ではありません。ISC へのソーシャルアイデンティティプロバイダー（Google、Facebook など）でのログインは、ドキュメント化された機能ではありません。"
       },
       "plans": []
     },
@@ -119,7 +129,9 @@
       "identifier": "passkey_authentication",
       "status": "unknown",
       "description": {
-        "en": "Passkey / FIDO2 WebAuthn as a native ISC authentication method is not documented. ISC does not position itself as a CIAM platform with consumer-grade passwordless flows."
+        "en": "Passkey / FIDO2 WebAuthn as a native ISC authentication method is not documented. ISC does not position itself as a CIAM platform with consumer-grade passwordless flows.",
+        "es": "Passkey / FIDO2 WebAuthn como método de autenticación nativo de ISC no está documentado. ISC no se posiciona como una plataforma CIAM con flujos sin contraseña de nivel consumidor.",
+        "ja": "ネイティブの ISC 認証方式としてのパスキー / FIDO2 WebAuthn はドキュメント化されていません。ISC は、コンシューマー向けのパスワードレスフローを備えた CIAM プラットフォームとして位置付けられていません。"
       },
       "plans": []
     },
@@ -127,7 +139,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Email magic link or OTP-based passwordless authentication into ISC is not a documented native feature."
+        "en": "Email magic link or OTP-based passwordless authentication into ISC is not a documented native feature.",
+        "es": "La autenticación sin contraseña mediante enlace mágico por correo electrónico u OTP en ISC no es una funcionalidad nativa documentada.",
+        "ja": "メールのマジックリンクまたは OTP ベースの ISC へのパスワードレス認証は、ドキュメント化されたネイティブ機能ではありません。"
       },
       "plans": []
     },
@@ -135,7 +149,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Phone / SMS OTP as a standalone passwordless authentication method for ISC login is not documented."
+        "en": "Phone / SMS OTP as a standalone passwordless authentication method for ISC login is not documented.",
+        "es": "El OTP por teléfono / SMS como método de autenticación sin contraseña independiente para iniciar sesión en ISC no está documentado.",
+        "ja": "ISC ログイン向けの独立したパスワードレス認証方式としての電話 / SMS OTP は、ドキュメント化されていません。"
       },
       "plans": []
     },
@@ -143,7 +159,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Magic link (email-click-to-login) authentication is not a documented ISC feature."
+        "en": "Magic link (email-click-to-login) authentication is not a documented ISC feature.",
+        "es": "La autenticación mediante enlace mágico (inicio de sesión con un clic en el correo) no es una funcionalidad documentada de ISC.",
+        "ja": "マジックリンク（メール内のリンクをクリックしてログイン）認証は、ドキュメント化された ISC の機能ではありません。"
       },
       "plans": []
     },
@@ -151,7 +169,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Anonymous or guest authentication is not supported. ISC requires authenticated user identity for all operations."
+        "en": "Anonymous or guest authentication is not supported. ISC requires authenticated user identity for all operations.",
+        "es": "No se admite la autenticación anónima ni de invitado. ISC requiere una identidad de usuario autenticada para todas las operaciones.",
+        "ja": "匿名認証またはゲスト認証はサポートされていません。ISC ではすべての操作に認証済みのユーザーアイデンティティが必要です。"
       },
       "plans": []
     },
@@ -159,7 +179,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Time-based OTP (TOTP) via an external mobile authenticator app is natively supported. Users register their mobile device and provide the TOTP code on subsequent sign-ins."
+        "en": "Time-based OTP (TOTP) via an external mobile authenticator app is natively supported. Users register their mobile device and provide the TOTP code on subsequent sign-ins.",
+        "es": "El OTP basado en tiempo (TOTP) mediante una aplicación de autenticación móvil externa es compatible de forma nativa. Los usuarios registran su dispositivo móvil e indican el código TOTP en los inicios de sesión posteriores.",
+        "ja": "外部のモバイル認証アプリによる時間ベース OTP（TOTP）をネイティブでサポートします。ユーザーはモバイルデバイスを登録し、以降のサインイン時に TOTP コードを入力します。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/strong_auth.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -168,7 +190,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "HOTP (counter-based OTP) is not documented as a native ISC MFA method."
+        "en": "HOTP (counter-based OTP) is not documented as a native ISC MFA method.",
+        "es": "HOTP (OTP basado en contador) no está documentado como método MFA nativo de ISC.",
+        "ja": "HOTP（カウンターベース OTP）は、ネイティブの ISC MFA 方式としてドキュメント化されていません。"
       },
       "plans": []
     },
@@ -176,7 +200,9 @@
       "identifier": "u2f_mfa",
       "status": "unknown",
       "description": {
-        "en": "FIDO U2F / hardware security key as a native ISC MFA factor is not explicitly documented."
+        "en": "FIDO U2F / hardware security key as a native ISC MFA factor is not explicitly documented.",
+        "es": "FIDO U2F / clave de seguridad de hardware como factor MFA nativo de ISC no está documentado explícitamente.",
+        "ja": "ネイティブの ISC MFA 要素としての FIDO U2F / ハードウェアセキュリティキーは、明示的にはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -184,7 +210,9 @@
       "identifier": "webauthn_mfa",
       "status": "unknown",
       "description": {
-        "en": "WebAuthn / FIDO2 as a native ISC MFA factor is not explicitly documented."
+        "en": "WebAuthn / FIDO2 as a native ISC MFA factor is not explicitly documented.",
+        "es": "WebAuthn / FIDO2 como factor MFA nativo de ISC no está documentado explícitamente.",
+        "ja": "ネイティブの ISC MFA 要素としての WebAuthn / FIDO2 は、明示的にはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -192,7 +220,9 @@
       "identifier": "email_code_mfa",
       "status": "unknown",
       "description": {
-        "en": "Email OTP as a native ISC MFA method is not explicitly documented. External MFA providers integrated via PingFederate or similar may offer this."
+        "en": "Email OTP as a native ISC MFA method is not explicitly documented. External MFA providers integrated via PingFederate or similar may offer this.",
+        "es": "El OTP por correo electrónico como método MFA nativo de ISC no está documentado explícitamente. Los proveedores MFA externos integrados mediante PingFederate o similar pueden ofrecerlo.",
+        "ja": "ネイティブの ISC MFA 方式としてのメール OTP は、明示的にはドキュメント化されていません。PingFederate などを介して統合された外部 MFA プロバイダーが提供している場合があります。"
       },
       "plans": []
     },
@@ -200,7 +230,9 @@
       "identifier": "phone_code_mfa",
       "status": "unknown",
       "description": {
-        "en": "SMS OTP as a native ISC MFA method is not explicitly documented. RSA SecurID and Symantec VIP integrations support OTP-based authentication including phone-delivered codes."
+        "en": "SMS OTP as a native ISC MFA method is not explicitly documented. RSA SecurID and Symantec VIP integrations support OTP-based authentication including phone-delivered codes.",
+        "es": "El OTP por SMS como método MFA nativo de ISC no está documentado explícitamente. Las integraciones con RSA SecurID y Symantec VIP admiten autenticación basada en OTP, incluidos códigos enviados al teléfono.",
+        "ja": "ネイティブの ISC MFA 方式としての SMS OTP は、明示的にはドキュメント化されていません。RSA SecurID および Symantec VIP との統合は、電話で配信されるコードを含む OTP ベースの認証をサポートします。"
       },
       "plans": []
     },
@@ -208,7 +240,9 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Dedicated backup/recovery codes for MFA are not a documented ISC feature. Administrators can reset MFA enrollment for users via the admin console."
+        "en": "Dedicated backup/recovery codes for MFA are not a documented ISC feature. Administrators can reset MFA enrollment for users via the admin console.",
+        "es": "Los códigos de respaldo/recuperación dedicados para MFA no son una funcionalidad documentada de ISC. Los administradores pueden restablecer el registro de MFA de los usuarios desde la consola de administración.",
+        "ja": "MFA 用の専用バックアップ / リカバリーコードは、ドキュメント化された ISC の機能ではありません。管理者は管理コンソールからユーザーの MFA 登録をリセットできます。"
       },
       "plans": []
     },
@@ -216,7 +250,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "description": {
-        "en": "Push notification MFA is supported via the native Cisco Duo integration for the administrator interface. External IdP integrations (PingFederate) may provide push for end-user logins."
+        "en": "Push notification MFA is supported via the native Cisco Duo integration for the administrator interface. External IdP integrations (PingFederate) may provide push for end-user logins.",
+        "es": "La MFA con notificaciones push es compatible mediante la integración nativa con Cisco Duo para la interfaz de administración. Las integraciones con IdP externos (PingFederate) pueden ofrecer push para los inicios de sesión de usuarios finales.",
+        "ja": "プッシュ通知 MFA は、管理者インターフェース向けのネイティブな Cisco Duo 連携でサポートされます。外部 IdP 連携（PingFederate）により、エンドユーザーのログインでプッシュが提供される場合があります。"
       },
       "plans": ["Identity Security Cloud", "IdentityIQ"]
     },
@@ -224,7 +260,9 @@
       "identifier": "adaptive_mfa",
       "status": "partial",
       "description": {
-        "en": "SailPoint ISC supports risk-based authentication policies through identity profile configuration and external MFA provider integration. A dedicated native adaptive MFA engine with ML risk signals is not documented as a core ISC feature."
+        "en": "SailPoint ISC supports risk-based authentication policies through identity profile configuration and external MFA provider integration. A dedicated native adaptive MFA engine with ML risk signals is not documented as a core ISC feature.",
+        "es": "SailPoint ISC admite políticas de autenticación basadas en riesgo mediante la configuración de perfiles de identidad y la integración con proveedores MFA externos. Un motor MFA adaptativo nativo dedicado con señales de riesgo basadas en ML no está documentado como funcionalidad principal de ISC.",
+        "ja": "SailPoint ISC は、アイデンティティプロファイルの設定と外部 MFA プロバイダー連携を通じて、リスクベース認証ポリシーをサポートします。ML のリスクシグナルを用いた専用のネイティブなアダプティブ MFA エンジンは、ISC のコア機能としてはドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/strong_auth.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -233,7 +271,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "supported",
       "description": {
-        "en": "Cisco Duo Security is documented as a supported MFA integration for the ISC administrator interface."
+        "en": "Cisco Duo Security is documented as a supported MFA integration for the ISC administrator interface.",
+        "es": "Cisco Duo Security está documentado como una integración MFA compatible para la interfaz de administración de ISC.",
+        "ja": "Cisco Duo Security は、ISC 管理者インターフェース向けにサポートされる MFA 連携としてドキュメント化されています。"
       },
       "plans": ["Identity Security Cloud", "IdentityIQ"]
     },
@@ -241,7 +281,9 @@
       "identifier": "step_up_authentication",
       "status": "unknown",
       "description": {
-        "en": "Step-up authentication (requiring additional factors for sensitive actions) is not explicitly documented as a distinct ISC capability."
+        "en": "Step-up authentication (requiring additional factors for sensitive actions) is not explicitly documented as a distinct ISC capability.",
+        "es": "La autenticación escalonada (step-up, que exige factores adicionales para acciones sensibles) no está documentada explícitamente como una capacidad diferenciada de ISC.",
+        "ja": "ステップアップ認証（重要な操作に追加の要素を要求すること）は、独立した ISC の機能として明示的にはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -249,7 +291,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "ISC exposes an OAuth 2.0 / OIDC authorization server with authorization, token, and userinfo endpoints. External applications can use ISC as an OIDC identity provider. Authorization code and client credentials grants are documented."
+        "en": "ISC exposes an OAuth 2.0 / OIDC authorization server with authorization, token, and userinfo endpoints. External applications can use ISC as an OIDC identity provider. Authorization code and client credentials grants are documented.",
+        "es": "ISC expone un servidor de autorización OAuth 2.0 / OIDC con endpoints de autorización, token y userinfo. Las aplicaciones externas pueden usar ISC como proveedor de identidad OIDC. Se documentan las concesiones de código de autorización y de credenciales de cliente.",
+        "ja": "ISC は、認可、トークン、userinfo の各エンドポイントを備えた OAuth 2.0 / OIDC 認可サーバーを公開しています。外部アプリケーションは ISC を OIDC アイデンティティプロバイダーとして利用できます。認可コードグラントとクライアントクレデンシャルグラントがドキュメント化されています。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -258,7 +302,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "ISC can act as a SAML 2.0 service provider, accepting authentication assertions from external identity providers via POST or Redirect bindings. JIT user provisioning on first SAML login is supported."
+        "en": "ISC can act as a SAML 2.0 service provider, accepting authentication assertions from external identity providers via POST or Redirect bindings. JIT user provisioning on first SAML login is supported.",
+        "es": "ISC puede actuar como proveedor de servicio SAML 2.0 y aceptar aserciones de autenticación de proveedores de identidad externos mediante los bindings POST o Redirect. Se admite el aprovisionamiento JIT de usuarios en el primer inicio de sesión SAML.",
+        "ja": "ISC は SAML 2.0 サービスプロバイダーとして機能し、POST または Redirect バインディングで外部アイデンティティプロバイダーからの認証アサーションを受け入れます。初回の SAML ログイン時の JIT ユーザープロビジョニングをサポートします。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/config_isc_service_provider.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -267,7 +313,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "WS-Federation is not documented in SailPoint ISC."
+        "en": "WS-Federation is not documented in SailPoint ISC.",
+        "es": "WS-Federation no está documentado en SailPoint ISC.",
+        "ja": "SailPoint ISC では WS-Federation はドキュメント化されていません。"
       },
       "plans": []
     },
@@ -275,7 +323,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 client credentials grant for service-to-service and machine-to-machine authentication is documented as a primary use case for ISC API access."
+        "en": "OAuth 2.0 client credentials grant for service-to-service and machine-to-machine authentication is documented as a primary use case for ISC API access.",
+        "es": "La concesión de credenciales de cliente de OAuth 2.0 para la autenticación entre servicios y de máquina a máquina está documentada como caso de uso principal para el acceso a la API de ISC.",
+        "ja": "サービス間およびマシン間認証のための OAuth 2.0 クライアントクレデンシャルグラントは、ISC API アクセスの主要なユースケースとしてドキュメント化されています。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -284,7 +334,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "ISC can federate with external OIDC-compliant identity providers. Users authenticate at the external IdP and are granted access to ISC based on the OIDC assertion."
+        "en": "ISC can federate with external OIDC-compliant identity providers. Users authenticate at the external IdP and are granted access to ISC based on the OIDC assertion.",
+        "es": "ISC puede federarse con proveedores de identidad externos compatibles con OIDC. Los usuarios se autentican en el IdP externo y se les concede acceso a ISC según la aserción OIDC.",
+        "ja": "ISC は外部の OIDC 準拠アイデンティティプロバイダーとフェデレーションできます。ユーザーは外部 IdP で認証し、OIDC アサーションに基づいて ISC へのアクセスを許可されます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/config_isc_service_provider.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -293,7 +345,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 federation with external enterprise identity providers (any SAML-compliant IdP) is a core ISC capability. Supports POST and Redirect bindings, custom attribute mapping, and authentication context classes."
+        "en": "SAML 2.0 federation with external enterprise identity providers (any SAML-compliant IdP) is a core ISC capability. Supports POST and Redirect bindings, custom attribute mapping, and authentication context classes.",
+        "es": "La federación SAML 2.0 con proveedores de identidad empresariales externos (cualquier IdP compatible con SAML) es una capacidad central de ISC. Admite los bindings POST y Redirect, la asignación personalizada de atributos y las clases de contexto de autenticación.",
+        "ja": "外部のエンタープライズアイデンティティプロバイダー（SAML 準拠のあらゆる IdP）との SAML 2.0 フェデレーションは、ISC のコア機能です。POST および Redirect バインディング、カスタム属性マッピング、認証コンテキストクラスをサポートします。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/config_isc_service_provider.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -302,7 +356,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "Native Active Directory and LDAP source connectors are available via Virtual Appliances (lightweight on-premises containers). Supports multi-domain AD aggregation, bidirectional provisioning, and delegated authentication."
+        "en": "Native Active Directory and LDAP source connectors are available via Virtual Appliances (lightweight on-premises containers). Supports multi-domain AD aggregation, bidirectional provisioning, and delegated authentication.",
+        "es": "Hay conectores de origen nativos de Active Directory y LDAP disponibles mediante Virtual Appliances (contenedores ligeros en local). Admite la agregación de AD multidominio, el aprovisionamiento bidireccional y la autenticación delegada.",
+        "ja": "ネイティブの Active Directory および LDAP ソースコネクターを、Virtual Appliance（軽量なオンプレミスコンテナ）経由で利用できます。マルチドメイン AD の集約、双方向プロビジョニング、委任認証をサポートします。"
       },
       "links": ["https://developer.sailpoint.com/docs/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -311,7 +367,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) is supported as both a source for user aggregation and as a federated identity provider. SCIM provisioning between ISC and Entra ID is documented."
+        "en": "Microsoft Entra ID (Azure AD) is supported as both a source for user aggregation and as a federated identity provider. SCIM provisioning between ISC and Entra ID is documented.",
+        "es": "Microsoft Entra ID (Azure AD) es compatible tanto como origen para la agregación de usuarios como proveedor de identidad federado. Se documenta el aprovisionamiento SCIM entre ISC y Entra ID.",
+        "ja": "Microsoft Entra ID（Azure AD）は、ユーザー集約のソースとして、またフェデレーション対象のアイデンティティプロバイダーとしてサポートされます。ISC と Entra ID 間の SCIM プロビジョニングがドキュメント化されています。"
       },
       "links": ["https://developer.sailpoint.com/docs/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -320,7 +378,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Users are imported in bulk via source aggregation (AD, LDAP, SCIM, file-based connectors). ISC aggregates identities from connected sources rather than CSV upload to a standalone directory."
+        "en": "Users are imported in bulk via source aggregation (AD, LDAP, SCIM, file-based connectors). ISC aggregates identities from connected sources rather than CSV upload to a standalone directory.",
+        "es": "Los usuarios se importan de forma masiva mediante la agregación de orígenes (AD, LDAP, SCIM, conectores basados en archivos). ISC agrega identidades desde los orígenes conectados en lugar de cargar un CSV en un directorio independiente.",
+        "ja": "ユーザーは、ソースの集約（AD、LDAP、SCIM、ファイルベースのコネクター）によって一括インポートされます。ISC は、スタンドアロンのディレクトリへの CSV アップロードではなく、接続されたソースからアイデンティティを集約します。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/getting_started/index.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -329,7 +389,9 @@
       "identifier": "password_hash_import",
       "status": "not_supported",
       "description": {
-        "en": "ISC is an identity governance platform and does not maintain a standalone credential store. Passwords are managed within authoritative source systems (AD, LDAP) rather than imported as hashes into ISC."
+        "en": "ISC is an identity governance platform and does not maintain a standalone credential store. Passwords are managed within authoritative source systems (AD, LDAP) rather than imported as hashes into ISC.",
+        "es": "ISC es una plataforma de gobierno de identidades y no mantiene un almacén de credenciales independiente. Las contraseñas se gestionan en los sistemas de origen autoritativos (AD, LDAP) en lugar de importarse como hashes en ISC.",
+        "ja": "ISC はアイデンティティガバナンスプラットフォームであり、スタンドアロンの資格情報ストアを保持しません。パスワードはハッシュとして ISC にインポートされるのではなく、信頼できるソースシステム（AD、LDAP）内で管理されます。"
       },
       "plans": []
     },
@@ -337,7 +399,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Identity and access data can be exported via the ISC Search API (/v2025/search) with full-text and filtered queries across all aggregated identities."
+        "en": "Identity and access data can be exported via the ISC Search API (/v2025/search) with full-text and filtered queries across all aggregated identities.",
+        "es": "Los datos de identidad y acceso se pueden exportar mediante la Search API de ISC (/v2025/search) con consultas de texto completo y filtradas sobre todas las identidades agregadas.",
+        "ja": "アイデンティティおよびアクセスのデータは、集約されたすべてのアイデンティティを対象とした全文検索およびフィルタークエリが可能な ISC Search API（/v2025/search）でエクスポートできます。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/v2024/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -346,7 +410,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk user lifecycle operations (provisioning, deprovisioning, attribute updates) are handled through ISC lifecycle management workflows and outbound provisioning to authoritative sources."
+        "en": "Bulk user lifecycle operations (provisioning, deprovisioning, attribute updates) are handled through ISC lifecycle management workflows and outbound provisioning to authoritative sources.",
+        "es": "Las operaciones masivas del ciclo de vida de usuarios (aprovisionamiento, desaprovisionamiento, actualizaciones de atributos) se gestionan mediante los flujos de trabajo de gestión del ciclo de vida de ISC y el aprovisionamiento saliente a los orígenes autoritativos.",
+        "ja": "ユーザーライフサイクルの一括操作（プロビジョニング、デプロビジョニング、属性更新）は、ISC のライフサイクル管理ワークフローと、信頼できるソースへのアウトバウンドプロビジョニングによって処理されます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/provisioning/create_profile.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -355,7 +421,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "Source aggregation in ISC creates new identity records and updates existing ones based on correlation rules — effectively upsert behavior on import."
+        "en": "Source aggregation in ISC creates new identity records and updates existing ones based on correlation rules — effectively upsert behavior on import.",
+        "es": "La agregación de orígenes en ISC crea nuevos registros de identidad y actualiza los existentes según reglas de correlación, es decir, un comportamiento de upsert en la importación.",
+        "ja": "ISC でのソース集約は、相関ルールに基づいて新しいアイデンティティレコードを作成し、既存のレコードを更新します。実質的に、インポート時のアップサート動作です。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/getting_started/index.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -364,7 +432,9 @@
       "identifier": "legacy_username_import",
       "status": "partial",
       "description": {
-        "en": "ISC can aggregate identities from legacy sources with custom username formats via source connectors. Identity correlation rules and transforms can normalize legacy username schemes during import."
+        "en": "ISC can aggregate identities from legacy sources with custom username formats via source connectors. Identity correlation rules and transforms can normalize legacy username schemes during import.",
+        "es": "ISC puede agregar identidades de orígenes heredados con formatos de nombre de usuario personalizados mediante conectores de origen. Las reglas de correlación de identidades y las transformaciones pueden normalizar los esquemas de nombre de usuario heredados durante la importación.",
+        "ja": "ISC は、ソースコネクターを介して、カスタムのユーザー名形式を持つレガシーソースからアイデンティティを集約できます。アイデンティティ相関ルールと変換により、インポート時にレガシーのユーザー名体系を正規化できます。"
       },
       "plans": ["Identity Security Cloud", "IdentityIQ"]
     },
@@ -372,7 +442,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "MFA enrollments (TOTP secrets, authenticator registrations) cannot be imported. Users must re-enroll in MFA after migration to ISC."
+        "en": "MFA enrollments (TOTP secrets, authenticator registrations) cannot be imported. Users must re-enroll in MFA after migration to ISC.",
+        "es": "Los registros de MFA (secretos TOTP, registros de autenticadores) no se pueden importar. Los usuarios deben volver a registrarse en MFA tras la migración a ISC.",
+        "ja": "MFA 登録（TOTP シークレット、認証アプリの登録）はインポートできません。ISC への移行後、ユーザーは MFA を再登録する必要があります。"
       },
       "plans": []
     },
@@ -380,7 +452,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "SailPoint ISC acts as a SCIM 2.0 server (ISC Connector via SCIM). External systems can provision users and groups into ISC-connected sources."
+        "en": "SailPoint ISC acts as a SCIM 2.0 server (ISC Connector via SCIM). External systems can provision users and groups into ISC-connected sources.",
+        "es": "SailPoint ISC actúa como servidor SCIM 2.0 (conector ISC mediante SCIM). Los sistemas externos pueden aprovisionar usuarios y grupos en los orígenes conectados a ISC.",
+        "ja": "SailPoint ISC は SCIM 2.0 サーバーとして機能します（SCIM 経由の ISC コネクター）。外部システムは、ISC に接続されたソースにユーザーとグループをプロビジョニングできます。"
       },
       "links": ["https://scim.dev/guide/applications/sailpoint.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -389,7 +463,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "ISC acts as a SCIM 2.0 client to push provisioning events (create, update, deprovision) to SCIM-enabled downstream applications. Includes 200+ pre-built connectors and a generic SCIM 2.0 connector."
+        "en": "ISC acts as a SCIM 2.0 client to push provisioning events (create, update, deprovision) to SCIM-enabled downstream applications. Includes 200+ pre-built connectors and a generic SCIM 2.0 connector.",
+        "es": "ISC actúa como cliente SCIM 2.0 para enviar eventos de aprovisionamiento (crear, actualizar, desaprovisionar) a aplicaciones downstream compatibles con SCIM. Incluye más de 200 conectores prediseñados y un conector SCIM 2.0 genérico.",
+        "ja": "ISC は SCIM 2.0 クライアントとして機能し、SCIM 対応のダウンストリームアプリケーションにプロビジョニングイベント（作成、更新、デプロビジョニング）をプッシュします。200 以上の構築済みコネクターと、汎用の SCIM 2.0 コネクターを含みます。"
       },
       "links": ["https://documentation.sailpoint.com/connectors/scim_2_0/help/integrating_scim2/introduction.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -398,7 +474,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "SCIM group objects are supported both inbound and outbound, enabling role and group synchronization across connected systems."
+        "en": "SCIM group objects are supported both inbound and outbound, enabling role and group synchronization across connected systems.",
+        "es": "Los objetos de grupo SCIM son compatibles tanto en entrada como en salida, lo que permite sincronizar roles y grupos entre los sistemas conectados.",
+        "ja": "SCIM グループオブジェクトはインバウンドとアウトバウンドの両方でサポートされ、接続されたシステム間でのロールとグループの同期を可能にします。"
       },
       "links": ["https://documentation.sailpoint.com/connectors/scim_2_0/help/integrating_scim2/introduction.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -407,7 +485,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-Time (JIT) account creation is supported for users authenticating into ISC via an external identity provider for the first time. Requires SAML assertion with at minimum email, firstName, and lastName attributes. Account is provisioned within ~15 seconds of first authentication."
+        "en": "Just-in-Time (JIT) account creation is supported for users authenticating into ISC via an external identity provider for the first time. Requires SAML assertion with at minimum email, firstName, and lastName attributes. Account is provisioned within ~15 seconds of first authentication.",
+        "es": "Se admite la creación de cuentas Just-in-Time (JIT) para los usuarios que se autentican en ISC por primera vez mediante un proveedor de identidad externo. Requiere una aserción SAML con al menos los atributos email, firstName y lastName. La cuenta se aprovisiona en unos 15 segundos tras la primera autenticación.",
+        "ja": "外部アイデンティティプロバイダー経由で初めて ISC に認証するユーザーに対して、Just-in-Time（JIT）アカウント作成がサポートされます。少なくとも email、firstName、lastName の属性を含む SAML アサーションが必要です。アカウントは初回認証から約 15 秒以内にプロビジョニングされます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/jit-accounts.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -416,7 +496,9 @@
       "identifier": "lazy_migration",
       "status": "not_supported",
       "description": {
-        "en": "ISC is a governance platform that aggregates identities from authoritative sources; it does not maintain a standalone credential store. Gradual credential migration (trickle/lazy migration) to ISC is not applicable in the same way as a CIAM platform."
+        "en": "ISC is a governance platform that aggregates identities from authoritative sources; it does not maintain a standalone credential store. Gradual credential migration (trickle/lazy migration) to ISC is not applicable in the same way as a CIAM platform.",
+        "es": "ISC es una plataforma de gobierno que agrega identidades desde orígenes autoritativos; no mantiene un almacén de credenciales independiente. La migración gradual de credenciales (trickle/lazy migration) a ISC no es aplicable del mismo modo que en una plataforma CIAM.",
+        "ja": "ISC は、信頼できるソースからアイデンティティを集約するガバナンスプラットフォームであり、スタンドアロンの資格情報ストアは保持しません。ISC への段階的な資格情報の移行（トリクル / 遅延移行）は、CIAM プラットフォームの場合と同じ形では適用されません。"
       },
       "plans": []
     },
@@ -424,7 +506,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Users access a self-service portal to manage their profile, request access, view certifications, and manage MFA device enrollment."
+        "en": "Users access a self-service portal to manage their profile, request access, view certifications, and manage MFA device enrollment.",
+        "es": "Los usuarios acceden a un portal de autoservicio para gestionar su perfil, solicitar acceso, ver certificaciones y gestionar el registro de dispositivos MFA.",
+        "ja": "ユーザーはセルフサービスポータルで、プロファイルの管理、アクセスの申請、認定の確認、MFA デバイス登録の管理を行えます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/getting_started/index.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -433,7 +517,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "ISC correlates identity records across multiple authoritative sources using configurable correlation rules (e.g., matching email, employee ID). Multiple accounts from different sources are linked to a single ISC identity."
+        "en": "ISC correlates identity records across multiple authoritative sources using configurable correlation rules (e.g., matching email, employee ID). Multiple accounts from different sources are linked to a single ISC identity.",
+        "es": "ISC correlaciona registros de identidad de varios orígenes autoritativos mediante reglas de correlación configurables (p. ej., coincidencia por correo electrónico o ID de empleado). Varias cuentas de distintos orígenes se vinculan a una única identidad de ISC.",
+        "ja": "ISC は、設定可能な相関ルール（例：メールアドレス、従業員 ID の一致）を使って、複数の信頼できるソースにまたがるアイデンティティレコードを相関させます。異なるソースの複数のアカウントが、1 つの ISC アイデンティティにリンクされます。"
       },
       "links": ["https://developer.sailpoint.com/docs/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -442,7 +528,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "User access can be revoked through ISC's lifecycle management workflows (leaver process) and access certification campaigns. Deprovisioning can be triggered automatically or manually."
+        "en": "User access can be revoked through ISC's lifecycle management workflows (leaver process) and access certification campaigns. Deprovisioning can be triggered automatically or manually.",
+        "es": "El acceso de los usuarios se puede revocar mediante los flujos de gestión del ciclo de vida de ISC (proceso de baja) y las campañas de certificación de accesos. El desaprovisionamiento se puede activar de forma automática o manual.",
+        "ja": "ユーザーのアクセスは、ISC のライフサイクル管理ワークフロー（退職プロセス）とアクセス認定キャンペーンによって取り消せます。デプロビジョニングは自動または手動でトリガーできます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/provisioning/create_profile.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -451,7 +539,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "ISC supports custom identity attributes aggregated from sources and via transforms. Custom schema attributes can be defined for the ISC identity data model and used in policies, rules, and provisioning."
+        "en": "ISC supports custom identity attributes aggregated from sources and via transforms. Custom schema attributes can be defined for the ISC identity data model and used in policies, rules, and provisioning.",
+        "es": "ISC admite atributos de identidad personalizados agregados desde los orígenes y mediante transformaciones. Se pueden definir atributos de esquema personalizados para el modelo de datos de identidad de ISC y usarlos en políticas, reglas y aprovisionamiento.",
+        "ja": "ISC は、ソースから集約された、または変換によって生成されたカスタムアイデンティティ属性をサポートします。ISC アイデンティティデータモデルにカスタムスキーマ属性を定義し、ポリシー、ルール、プロビジョニングで使用できます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/access/metadata.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -460,7 +550,9 @@
       "identifier": "app_metadata",
       "status": "partial",
       "description": {
-        "en": "Access Model Metadata allows adding contextual attributes to entitlements, access profiles, and roles. Per-user-per-application metadata storage (distinct from identity attributes) is not a primary documented feature."
+        "en": "Access Model Metadata allows adding contextual attributes to entitlements, access profiles, and roles. Per-user-per-application metadata storage (distinct from identity attributes) is not a primary documented feature.",
+        "es": "Access Model Metadata permite añadir atributos contextuales a derechos, perfiles de acceso y roles. El almacenamiento de metadatos por usuario y por aplicación (distinto de los atributos de identidad) no es una funcionalidad principal documentada.",
+        "ja": "アクセスモデルメタデータにより、エンタイトルメント、アクセスプロファイル、ロールにコンテキスト属性を追加できます。ユーザーとアプリケーションごとのメタデータ保存（アイデンティティ属性とは別）は、ドキュメント化された主要機能ではありません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/access/metadata.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -469,7 +561,9 @@
       "identifier": "metadata_size_limits",
       "status": "unknown",
       "description": {
-        "en": "Specific size limits for custom identity or access model metadata attributes are not publicly documented."
+        "en": "Specific size limits for custom identity or access model metadata attributes are not publicly documented.",
+        "es": "Los límites de tamaño específicos para los atributos de metadatos personalizados de identidad o del modelo de acceso no están documentados públicamente.",
+        "ja": "カスタムのアイデンティティまたはアクセスモデルのメタデータ属性に対する具体的なサイズ制限は、公開されていません。"
       },
       "plans": []
     },
@@ -477,7 +571,9 @@
       "identifier": "user_search",
       "status": "supported",
       "description": {
-        "en": "Full-text and filtered search across all aggregated identities is available via the ISC admin UI and the Search API (/v2025/search endpoint). Supports filtering by any identity attribute, entitlement, and access profile."
+        "en": "Full-text and filtered search across all aggregated identities is available via the ISC admin UI and the Search API (/v2025/search endpoint). Supports filtering by any identity attribute, entitlement, and access profile.",
+        "es": "La búsqueda de texto completo y filtrada en todas las identidades agregadas está disponible mediante la interfaz de administración de ISC y la Search API (endpoint /v2025/search). Admite filtrar por cualquier atributo de identidad, derecho y perfil de acceso.",
+        "ja": "集約されたすべてのアイデンティティに対する全文検索およびフィルター検索を、ISC 管理 UI と Search API（/v2025/search エンドポイント）で利用できます。あらゆるアイデンティティ属性、エンタイトルメント、アクセスプロファイルによるフィルタリングをサポートします。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/v2024/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -486,7 +582,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Role-based access control is a core IGA capability. ISC manages role definitions, role mining, role assignments, and role-based provisioning across all connected systems."
+        "en": "Role-based access control is a core IGA capability. ISC manages role definitions, role mining, role assignments, and role-based provisioning across all connected systems.",
+        "es": "El control de acceso basado en roles es una capacidad central de IGA. ISC gestiona definiciones de roles, minería de roles, asignaciones de roles y aprovisionamiento basado en roles en todos los sistemas conectados.",
+        "ja": "ロールベースアクセス制御は IGA のコア機能です。ISC は、接続されたすべてのシステムにわたって、ロール定義、ロールマイニング、ロール割り当て、ロールベースのプロビジョニングを管理します。"
       },
       "links": ["https://www.sailpoint.com/identity-library/what-is-role-based-access-control"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -495,7 +593,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Each ISC deployment is a single tenant. Multi-tenant B2B use cases require separate ISC tenants per organization. There is no first-class sub-organization isolation model within a single ISC tenant."
+        "en": "Each ISC deployment is a single tenant. Multi-tenant B2B use cases require separate ISC tenants per organization. There is no first-class sub-organization isolation model within a single ISC tenant.",
+        "es": "Cada implementación de ISC es un único tenant. Los casos de uso B2B multitenant requieren tenants de ISC independientes por organización. No existe un modelo de aislamiento de suborganizaciones de primer nivel dentro de un único tenant de ISC.",
+        "ja": "各 ISC デプロイメントは単一テナントです。マルチテナントの B2B ユースケースでは、組織ごとに別々の ISC テナントが必要です。単一の ISC テナント内に、ファーストクラスのサブ組織分離モデルはありません。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/tenant-context"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -504,7 +604,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Configurable password policies define requirements users must meet (minimum length, complexity, special characters, pattern restrictions, dictionary words). Policies apply to ISC-managed passwords and can sync policies to downstream sources."
+        "en": "Configurable password policies define requirements users must meet (minimum length, complexity, special characters, pattern restrictions, dictionary words). Policies apply to ISC-managed passwords and can sync policies to downstream sources.",
+        "es": "Las políticas de contraseñas configurables definen los requisitos que deben cumplir los usuarios (longitud mínima, complejidad, caracteres especiales, restricciones de patrones, palabras de diccionario). Las políticas se aplican a las contraseñas gestionadas por ISC y pueden sincronizarse con los orígenes downstream.",
+        "ja": "設定可能なパスワードポリシーで、ユーザーが満たすべき要件（最小長、複雑さ、特殊文字、パターン制限、辞書単語）を定義します。ポリシーは ISC が管理するパスワードに適用され、ダウンストリームのソースにポリシーを同期できます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/pwd/pwd_policies/index.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -513,7 +615,9 @@
       "identifier": "username_restrictions",
       "status": "partial",
       "description": {
-        "en": "Password policies include options to disallow users from using characters from their display name or account ID. Username format constraints are managed at the source level rather than as a standalone ISC configuration."
+        "en": "Password policies include options to disallow users from using characters from their display name or account ID. Username format constraints are managed at the source level rather than as a standalone ISC configuration.",
+        "es": "Las políticas de contraseñas incluyen opciones para impedir que los usuarios utilicen caracteres de su nombre para mostrar o de su ID de cuenta. Las restricciones de formato del nombre de usuario se gestionan a nivel de origen y no como una configuración independiente de ISC.",
+        "ja": "パスワードポリシーには、表示名やアカウント ID の文字をユーザーが使用することを禁止するオプションがあります。ユーザー名の形式制約は、独立した ISC 設定ではなく、ソースレベルで管理されます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/pwd/pwd_policies/pwd_reqs.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -522,7 +626,9 @@
       "identifier": "progressive_profiling",
       "status": "not_supported",
       "description": {
-        "en": "Progressive profiling (incrementally collecting user attributes across sessions) is a CIAM concept not applicable to SailPoint ISC's workforce IGA use case."
+        "en": "Progressive profiling (incrementally collecting user attributes across sessions) is a CIAM concept not applicable to SailPoint ISC's workforce IGA use case.",
+        "es": "El perfilado progresivo (recopilar atributos de usuario de forma incremental a lo largo de las sesiones) es un concepto CIAM que no es aplicable al caso de uso IGA para la plantilla de SailPoint ISC.",
+        "ja": "プログレッシブプロファイリング（セッションをまたいでユーザー属性を段階的に収集すること）は CIAM の概念であり、SailPoint ISC のワークフォース IGA のユースケースには当てはまりません。"
       },
       "plans": []
     },
@@ -530,7 +636,9 @@
       "identifier": "abac",
       "status": "supported",
       "description": {
-        "en": "Attribute-based access control is supported through ISC role and access profile criteria that evaluate identity attributes, entitlement attributes, and contextual signals in access decisions."
+        "en": "Attribute-based access control is supported through ISC role and access profile criteria that evaluate identity attributes, entitlement attributes, and contextual signals in access decisions.",
+        "es": "El control de acceso basado en atributos es compatible mediante los criterios de roles y perfiles de acceso de ISC, que evalúan atributos de identidad, atributos de derechos y señales contextuales en las decisiones de acceso.",
+        "ja": "属性ベースアクセス制御は、アクセス判断においてアイデンティティ属性、エンタイトルメント属性、コンテキストシグナルを評価する ISC のロールおよびアクセスプロファイルの条件によってサポートされます。"
       },
       "links": ["https://www.sailpoint.com/identity-library/what-is-attribute-based-access-control"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -539,7 +647,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Fine-grained entitlement management is a core ISC capability. Manages individual entitlements (permissions, roles, group memberships) across all connected systems with separation-of-duties policy enforcement."
+        "en": "Fine-grained entitlement management is a core ISC capability. Manages individual entitlements (permissions, roles, group memberships) across all connected systems with separation-of-duties policy enforcement.",
+        "es": "La gestión de derechos de granularidad fina es una capacidad central de ISC. Gestiona derechos individuales (permisos, roles, pertenencias a grupos) en todos los sistemas conectados con aplicación de políticas de separación de funciones.",
+        "ja": "きめ細かいエンタイトルメント管理は ISC のコア機能です。職務分掌ポリシーの適用とともに、接続されたすべてのシステムにわたる個々のエンタイトルメント（権限、ロール、グループメンバーシップ）を管理します。"
       },
       "links": ["https://www.sailpoint.com/products/identity-security-cloud"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -548,7 +658,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "ISC's OAuth 2.0 authorization server issues access tokens for ISC API access. Scopes (sp:scopes:all and others) control API access authorization."
+        "en": "ISC's OAuth 2.0 authorization server issues access tokens for ISC API access. Scopes (sp:scopes:all and others) control API access authorization.",
+        "es": "El servidor de autorización OAuth 2.0 de ISC emite access tokens para el acceso a la API de ISC. Los scopes (sp:scopes:all y otros) controlan la autorización de acceso a la API.",
+        "ja": "ISC の OAuth 2.0 認可サーバーは、ISC API アクセス用のアクセストークンを発行します。スコープ（sp:scopes:all など）が API アクセスの認可を制御します。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -557,7 +669,9 @@
       "identifier": "soc2_type2",
       "status": "supported",
       "description": {
-        "en": "SailPoint completes a SOC 1 Type 2 and SOC 2 Type 2 audit of the Identity Security Cloud service annually."
+        "en": "SailPoint completes a SOC 1 Type 2 and SOC 2 Type 2 audit of the Identity Security Cloud service annually.",
+        "es": "SailPoint completa anualmente una auditoría SOC 1 Tipo 2 y SOC 2 Tipo 2 del servicio Identity Security Cloud.",
+        "ja": "SailPoint は、Identity Security Cloud サービスに対する SOC 1 Type 2 および SOC 2 Type 2 の監査を毎年実施しています。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -566,7 +680,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "description": {
-        "en": "ISO 27001:2022 certified. Also holds ISO 27017 (cloud security), ISO 27018 (PII in the cloud), and ISO 27701 (privacy information management) certifications."
+        "en": "ISO 27001:2022 certified. Also holds ISO 27017 (cloud security), ISO 27018 (PII in the cloud), and ISO 27701 (privacy information management) certifications.",
+        "es": "Certificada ISO 27001:2022. También cuenta con las certificaciones ISO 27017 (seguridad en la nube), ISO 27018 (PII en la nube) e ISO 27701 (gestión de información de privacidad).",
+        "ja": "ISO 27001:2022 認証を取得しています。ISO 27017（クラウドセキュリティ）、ISO 27018（クラウド上の PII）、ISO 27701（プライバシー情報管理）の認証も取得しています。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -575,7 +691,9 @@
       "identifier": "hipaa_baa",
       "status": "unknown",
       "description": {
-        "en": "SailPoint is used by healthcare organizations to support HIPAA compliance (access governance, certification, PHI access control). Whether SailPoint offers a formal HIPAA Business Associate Agreement (BAA) for ISC is not confirmed in public documentation."
+        "en": "SailPoint is used by healthcare organizations to support HIPAA compliance (access governance, certification, PHI access control). Whether SailPoint offers a formal HIPAA Business Associate Agreement (BAA) for ISC is not confirmed in public documentation.",
+        "es": "Las organizaciones sanitarias utilizan SailPoint para respaldar el cumplimiento de HIPAA (gobierno de accesos, certificación, control de acceso a PHI). No se confirma en la documentación pública si SailPoint ofrece un Business Associate Agreement (BAA) formal de HIPAA para ISC.",
+        "ja": "SailPoint は医療機関で HIPAA 準拠を支援するために使用されています（アクセスガバナンス、認定、PHI アクセス制御）。SailPoint が ISC に対して正式な HIPAA ビジネスアソシエイト契約（BAA）を提供しているかどうかは、公開ドキュメントでは確認されていません。"
       },
       "plans": []
     },
@@ -583,7 +701,9 @@
       "identifier": "pci_dss",
       "status": "unknown",
       "description": {
-        "en": "SailPoint helps customers meet PCI-DSS access control and audit requirements but a product-level PCI DSS attestation from SailPoint is not confirmed in public documentation."
+        "en": "SailPoint helps customers meet PCI-DSS access control and audit requirements but a product-level PCI DSS attestation from SailPoint is not confirmed in public documentation.",
+        "es": "SailPoint ayuda a los clientes a cumplir los requisitos de control de acceso y auditoría de PCI-DSS, pero no se confirma en la documentación pública una atestación PCI DSS a nivel de producto por parte de SailPoint.",
+        "ja": "SailPoint は顧客が PCI-DSS のアクセス制御および監査要件を満たすことを支援しますが、SailPoint による製品レベルの PCI DSS 認証は公開ドキュメントでは確認されていません。"
       },
       "plans": []
     },
@@ -591,7 +711,9 @@
       "identifier": "csa_star",
       "status": "supported",
       "description": {
-        "en": "CSA STAR Level 1 (self-assessment) and Level 2 (third-party audit) certifications are held."
+        "en": "CSA STAR Level 1 (self-assessment) and Level 2 (third-party audit) certifications are held.",
+        "es": "Se cuenta con las certificaciones CSA STAR Nivel 1 (autoevaluación) y Nivel 2 (auditoría de terceros).",
+        "ja": "CSA STAR レベル 1（自己評価）およびレベル 2（第三者監査）の認証を取得しています。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -600,7 +722,9 @@
       "identifier": "fedramp",
       "status": "supported",
       "description": {
-        "en": "FedRAMP Moderate Authority to Operate (ATO) achieved for SailPoint Identity Security Cloud (hosted in AWS GovCloud). Additional ISC modules (Data Access Security, Non-Employee Risk Management) have also achieved FedRAMP Moderate authorization."
+        "en": "FedRAMP Moderate Authority to Operate (ATO) achieved for SailPoint Identity Security Cloud (hosted in AWS GovCloud). Additional ISC modules (Data Access Security, Non-Employee Risk Management) have also achieved FedRAMP Moderate authorization.",
+        "es": "Se ha obtenido la Authority to Operate (ATO) FedRAMP Moderate para SailPoint Identity Security Cloud (alojado en AWS GovCloud). Otros módulos de ISC (Data Access Security, Non-Employee Risk Management) también han obtenido la autorización FedRAMP Moderate.",
+        "ja": "SailPoint Identity Security Cloud（AWS GovCloud でホスト）は、FedRAMP Moderate の Authority to Operate（ATO）を取得しています。追加の ISC モジュール（Data Access Security、Non-Employee Risk Management）も FedRAMP Moderate の認可を取得しています。"
       },
       "links": ["https://www.sailpoint.com/solutions/fedramp-isc"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -609,7 +733,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "Identity and access data can be exported via ISC APIs. The governance platform provides audit trails for GDPR compliance reporting and supports data portability requests through its comprehensive Search API."
+        "en": "Identity and access data can be exported via ISC APIs. The governance platform provides audit trails for GDPR compliance reporting and supports data portability requests through its comprehensive Search API.",
+        "es": "Los datos de identidad y acceso se pueden exportar mediante las API de ISC. La plataforma de gobierno ofrece pistas de auditoría para los informes de cumplimiento del RGPD y admite solicitudes de portabilidad de datos mediante su completa Search API.",
+        "ja": "アイデンティティおよびアクセスのデータは ISC API でエクスポートできます。ガバナンスプラットフォームは GDPR コンプライアンスレポート用の監査証跡を提供し、包括的な Search API を通じてデータポータビリティ要求をサポートします。"
       },
       "links": ["https://www.sailpoint.com/solutions/maintain-compliance"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -618,7 +744,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Identity records can be deleted from ISC and deprovisioned from connected systems via lifecycle management workflows, supporting GDPR right to erasure requests."
+        "en": "Identity records can be deleted from ISC and deprovisioned from connected systems via lifecycle management workflows, supporting GDPR right to erasure requests.",
+        "es": "Los registros de identidad se pueden eliminar de ISC y desaprovisionar de los sistemas conectados mediante flujos de gestión del ciclo de vida, lo que respalda las solicitudes de derecho de supresión del RGPD.",
+        "ja": "アイデンティティレコードは、ライフサイクル管理ワークフローを通じて ISC から削除し、接続されたシステムからデプロビジョニングできます。これにより GDPR の消去権（忘れられる権利）の要求に対応できます。"
       },
       "links": ["https://www.sailpoint.com/solutions/maintain-compliance"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -627,7 +755,9 @@
       "identifier": "consent_management",
       "status": "partial",
       "description": {
-        "en": "OAuth 2.0 consent screens are presented during authorization code flows for external applications. A dedicated end-user consent management platform is not a primary ISC feature."
+        "en": "OAuth 2.0 consent screens are presented during authorization code flows for external applications. A dedicated end-user consent management platform is not a primary ISC feature.",
+        "es": "Las pantallas de consentimiento de OAuth 2.0 se muestran durante los flujos de código de autorización para aplicaciones externas. Una plataforma dedicada de gestión del consentimiento de usuarios finales no es una funcionalidad principal de ISC.",
+        "ja": "OAuth 2.0 の同意画面は、外部アプリケーション向けの認可コードフローの際に表示されます。専用のエンドユーザー向け同意管理プラットフォームは、ISC の主要機能ではありません。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -636,7 +766,9 @@
       "identifier": "bot_detection",
       "status": "unknown",
       "description": {
-        "en": "Native bot detection for ISC login pages is not documented. The platform focuses on identity governance rather than CIAM threat detection."
+        "en": "Native bot detection for ISC login pages is not documented. The platform focuses on identity governance rather than CIAM threat detection.",
+        "es": "La detección nativa de bots para las páginas de inicio de sesión de ISC no está documentada. La plataforma se centra en el gobierno de identidades y no en la detección de amenazas propia de CIAM.",
+        "ja": "ISC ログインページ向けのネイティブなボット検出はドキュメント化されていません。このプラットフォームは、CIAM の脅威検出ではなくアイデンティティガバナンスに重点を置いています。"
       },
       "plans": []
     },
@@ -644,7 +776,9 @@
       "identifier": "brute_force_protection",
       "status": "partial",
       "description": {
-        "en": "Password policies support account lockout after failed attempts. Specific brute force protection controls beyond lockout are not documented as a distinct ISC feature."
+        "en": "Password policies support account lockout after failed attempts. Specific brute force protection controls beyond lockout are not documented as a distinct ISC feature.",
+        "es": "Las políticas de contraseñas admiten el bloqueo de cuentas tras intentos fallidos. Los controles específicos de protección contra fuerza bruta más allá del bloqueo no están documentados como una funcionalidad diferenciada de ISC.",
+        "ja": "パスワードポリシーは、失敗した試行後のアカウントロックアウトをサポートします。ロックアウト以外の具体的なブルートフォース対策は、独立した ISC の機能としてはドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/pwd/pwd_policies/index.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -653,7 +787,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "unknown",
       "description": {
-        "en": "IP-level throttling or blocking for suspicious authentication attempts is not documented as a native ISC feature."
+        "en": "IP-level throttling or blocking for suspicious authentication attempts is not documented as a native ISC feature.",
+        "es": "La limitación o el bloqueo a nivel de IP de los intentos de autenticación sospechosos no está documentado como funcionalidad nativa de ISC.",
+        "ja": "不審な認証試行に対する IP レベルのスロットリングまたはブロックは、ネイティブな ISC の機能としてドキュメント化されていません。"
       },
       "plans": []
     },
@@ -661,7 +797,9 @@
       "identifier": "breached_password_detection",
       "status": "partial",
       "description": {
-        "en": "Password policies can prevent users from using words in a configurable password dictionary. Integration with breach databases (e.g., Have I Been Pwned) for real-time compromised password checking is not documented."
+        "en": "Password policies can prevent users from using words in a configurable password dictionary. Integration with breach databases (e.g., Have I Been Pwned) for real-time compromised password checking is not documented.",
+        "es": "Las políticas de contraseñas pueden impedir que los usuarios utilicen palabras de un diccionario de contraseñas configurable. No se documenta la integración con bases de datos de filtraciones (p. ej., Have I Been Pwned) para la comprobación en tiempo real de contraseñas comprometidas.",
+        "ja": "パスワードポリシーにより、設定可能なパスワード辞書内の単語をユーザーが使用することを防げます。漏えいデータベース（例：Have I Been Pwned）と連携したリアルタイムの侵害パスワードチェックはドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/pwd/pwd_policies/pwd_reqs.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -670,7 +808,9 @@
       "identifier": "credential_guard",
       "status": "unknown",
       "description": {
-        "en": "Credential Guard (dark web monitoring, credential theft detection) is not documented as a native ISC feature."
+        "en": "Credential Guard (dark web monitoring, credential theft detection) is not documented as a native ISC feature.",
+        "es": "Credential Guard (monitorización de la dark web, detección de robo de credenciales) no está documentado como funcionalidad nativa de ISC.",
+        "ja": "Credential Guard（ダークウェブ監視、認証情報窃取の検出）は、ネイティブな ISC の機能としてドキュメント化されていません。"
       },
       "plans": []
     },
@@ -678,7 +818,9 @@
       "identifier": "tenant_acl",
       "status": "unknown",
       "description": {
-        "en": "IP allowlisting or tenant-level network access control lists are not explicitly documented in ISC. Virtual Appliances and connectors can be scoped to specific network segments."
+        "en": "IP allowlisting or tenant-level network access control lists are not explicitly documented in ISC. Virtual Appliances and connectors can be scoped to specific network segments.",
+        "es": "La lista de IP permitidas o las listas de control de acceso de red a nivel de tenant no están documentadas explícitamente en ISC. Los Virtual Appliances y los conectores se pueden limitar a segmentos de red específicos.",
+        "ja": "IP 許可リストまたはテナントレベルのネットワークアクセス制御リストは、ISC では明示的にはドキュメント化されていません。Virtual Appliance とコネクターは、特定のネットワークセグメントにスコープを限定できます。"
       },
       "plans": []
     },
@@ -686,7 +828,9 @@
       "identifier": "device_fingerprinting",
       "status": "unknown",
       "description": {
-        "en": "Device fingerprinting as an authentication signal in ISC is not documented. ISC focuses on identity governance rather than device trust management."
+        "en": "Device fingerprinting as an authentication signal in ISC is not documented. ISC focuses on identity governance rather than device trust management.",
+        "es": "La huella digital de dispositivos como señal de autenticación en ISC no está documentada. ISC se centra en el gobierno de identidades y no en la gestión de la confianza en dispositivos.",
+        "ja": "認証シグナルとしてのデバイスフィンガープリントは、ISC ではドキュメント化されていません。ISC はデバイス信頼管理ではなくアイデンティティガバナンスに重点を置いています。"
       },
       "plans": []
     },
@@ -694,7 +838,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Multi-brand support allows separate login URLs with distinct product names, logos, and color schemes for different brands within an organization. Email templates automatically use the recipient's associated brand."
+        "en": "Multi-brand support allows separate login URLs with distinct product names, logos, and color schemes for different brands within an organization. Email templates automatically use the recipient's associated brand.",
+        "es": "La compatibilidad con varias marcas permite URL de inicio de sesión independientes con nombres de producto, logotipos y combinaciones de colores distintos para diferentes marcas dentro de una organización. Las plantillas de correo electrónico utilizan automáticamente la marca asociada al destinatario.",
+        "ja": "マルチブランドサポートにより、組織内の異なるブランドごとに、個別の製品名、ロゴ、配色を持つ別々のログイン URL を設定できます。メールテンプレートは、受信者に関連付けられたブランドを自動的に使用します。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -703,7 +849,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "partial",
       "description": {
-        "en": "Different MFA requirements can be applied to different user populations via identity profile configuration. Full per-organization MFA isolation (sub-tenant level) is not documented."
+        "en": "Different MFA requirements can be applied to different user populations via identity profile configuration. Full per-organization MFA isolation (sub-tenant level) is not documented.",
+        "es": "Se pueden aplicar distintos requisitos de MFA a diferentes poblaciones de usuarios mediante la configuración de perfiles de identidad. El aislamiento completo de MFA por organización (a nivel de subtenant) no está documentado.",
+        "ja": "アイデンティティプロファイルの設定を通じて、ユーザー集団ごとに異なる MFA 要件を適用できます。組織ごとの完全な MFA 分離（サブテナントレベル）はドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/strong_auth.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -712,7 +860,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "ISC hosts the login page at [tenant].login.sailpoint.com with customizable branding (logo, colors). Separate branded login URLs are generated per brand configuration."
+        "en": "ISC hosts the login page at [tenant].login.sailpoint.com with customizable branding (logo, colors). Separate branded login URLs are generated per brand configuration.",
+        "es": "ISC aloja la página de inicio de sesión en [tenant].login.sailpoint.com con una marca personalizable (logotipo, colores). Se generan URL de inicio de sesión de marca independientes según la configuración de cada marca.",
+        "ja": "ISC はカスタマイズ可能なブランディング（ロゴ、色）付きで、[tenant].login.sailpoint.com でログインページをホストします。ブランド設定ごとに、別々のブランド付きログイン URL が生成されます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -721,7 +871,9 @@
       "identifier": "embedded_login",
       "status": "not_supported",
       "description": {
-        "en": "An embeddable login widget or SDK for in-app authentication flows is not documented. ISC authentication uses redirect-based flows to the ISC-hosted login page."
+        "en": "An embeddable login widget or SDK for in-app authentication flows is not documented. ISC authentication uses redirect-based flows to the ISC-hosted login page.",
+        "es": "No se documenta un widget de inicio de sesión integrable ni un SDK para flujos de autenticación dentro de la aplicación. La autenticación de ISC utiliza flujos basados en redirección a la página de inicio de sesión alojada por ISC.",
+        "ja": "アプリ内認証フロー向けの埋め込み可能なログインウィジェットまたは SDK は、ドキュメント化されていません。ISC の認証は、ISC がホストするログインページへのリダイレクトベースのフローを使用します。"
       },
       "plans": []
     },
@@ -729,7 +881,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "SailPoint branding can be fully replaced with custom product name, logo, and colors throughout the ISC interface."
+        "en": "SailPoint branding can be fully replaced with custom product name, logo, and colors throughout the ISC interface.",
+        "es": "La marca de SailPoint se puede sustituir por completo por un nombre de producto, logotipo y colores personalizados en toda la interfaz de ISC.",
+        "ja": "SailPoint のブランディングは、ISC インターフェース全体でカスタムの製品名、ロゴ、色に完全に置き換えられます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -738,7 +892,9 @@
       "identifier": "localization",
       "status": "unknown",
       "description": {
-        "en": "Multi-language support for the ISC user interface is not documented in available public resources."
+        "en": "Multi-language support for the ISC user interface is not documented in available public resources.",
+        "es": "La compatibilidad con varios idiomas en la interfaz de usuario de ISC no está documentada en los recursos públicos disponibles.",
+        "ja": "ISC ユーザーインターフェースの多言語サポートは、入手可能な公開リソースにはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -746,7 +902,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "partial",
       "description": {
-        "en": "SailPoint provides a UI Development Kit for building custom connector UI components. Standard end-user authentication UI components are hosted by ISC rather than provided as embeddable libraries."
+        "en": "SailPoint provides a UI Development Kit for building custom connector UI components. Standard end-user authentication UI components are hosted by ISC rather than provided as embeddable libraries.",
+        "es": "SailPoint ofrece un UI Development Kit para crear componentes de interfaz de conectores personalizados. Los componentes estándar de interfaz de autenticación para usuarios finales están alojados por ISC en lugar de proporcionarse como bibliotecas integrables.",
+        "ja": "SailPoint は、カスタムコネクターの UI コンポーネントを構築するための UI Development Kit を提供しています。標準のエンドユーザー認証 UI コンポーネントは、埋め込み可能なライブラリとして提供されるのではなく、ISC によってホストされます。"
       },
       "links": ["https://developer.sailpoint.com/docs/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -755,7 +913,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "ISC provides audit reports and dashboards covering authentication events, provisioning activity, access certifications, and identity risk insights. Full audit trail available via the Search API."
+        "en": "ISC provides audit reports and dashboards covering authentication events, provisioning activity, access certifications, and identity risk insights. Full audit trail available via the Search API.",
+        "es": "ISC proporciona informes de auditoría y paneles que abarcan eventos de autenticación, actividad de aprovisionamiento, certificaciones de acceso e información sobre riesgos de identidad. La pista de auditoría completa está disponible mediante la Search API.",
+        "ja": "ISC は、認証イベント、プロビジョニング活動、アクセス認定、アイデンティティリスクインサイトを網羅する監査レポートとダッシュボードを提供します。完全な監査証跡は Search API で取得できます。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/audit-reports.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -764,7 +924,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Official SDKs available for Go, PowerShell, Python, and TypeScript. All SDKs wrap the ISC REST APIs."
+        "en": "Official SDKs available for Go, PowerShell, Python, and TypeScript. All SDKs wrap the ISC REST APIs.",
+        "es": "Hay SDK oficiales disponibles para Go, PowerShell, Python y TypeScript. Todos los SDK envuelven las API REST de ISC.",
+        "ja": "Go、PowerShell、Python、TypeScript 向けの公式 SDK が利用できます。すべての SDK は ISC REST API をラップしています。"
       },
       "links": ["https://developer.sailpoint.com/docs/tools/sdk/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -773,7 +935,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Comprehensive REST management API (v2024/v2025) covering identities, sources, roles, access profiles, entitlements, certifications, provisioning, and platform configuration."
+        "en": "Comprehensive REST management API (v2024/v2025) covering identities, sources, roles, access profiles, entitlements, certifications, provisioning, and platform configuration.",
+        "es": "API REST de gestión completa (v2024/v2025) que abarca identidades, orígenes, roles, perfiles de acceso, derechos, certificaciones, aprovisionamiento y configuración de la plataforma.",
+        "ja": "アイデンティティ、ソース、ロール、アクセスプロファイル、エンタイトルメント、認定、プロビジョニング、プラットフォーム設定を網羅する包括的な REST 管理 API（v2024/v2025）。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/identity-security-cloud-api"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -782,7 +946,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "ISC API rate limits are documented and enforced per endpoint. Rate limit headers are returned in API responses."
+        "en": "ISC API rate limits are documented and enforced per endpoint. Rate limit headers are returned in API responses.",
+        "es": "Los límites de tasa de la API de ISC están documentados y se aplican por endpoint. Las cabeceras de límite de tasa se devuelven en las respuestas de la API.",
+        "ja": "ISC API のレート制限はドキュメント化されており、エンドポイントごとに適用されます。レート制限ヘッダーは API レスポンスで返されます。"
       },
       "links": ["https://developer.sailpoint.com/docs/api/getting-started/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -791,7 +957,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "ISC provides event triggers (push-based webhooks), cloud-executed rules (BeanShell/Java), transforms (declarative JSON-based attribute transformations), and a no-code workflow builder for extensibility."
+        "en": "ISC provides event triggers (push-based webhooks), cloud-executed rules (BeanShell/Java), transforms (declarative JSON-based attribute transformations), and a no-code workflow builder for extensibility.",
+        "es": "ISC proporciona activadores de eventos (webhooks basados en push), reglas ejecutadas en la nube (BeanShell/Java), transformaciones (transformaciones declarativas de atributos basadas en JSON) y un generador de flujos de trabajo sin código para la extensibilidad.",
+        "ja": "ISC は拡張性のために、イベントトリガー（プッシュ型 Webhook）、クラウドで実行されるルール（BeanShell/Java）、変換（宣言型の JSON ベースの属性変換）、ノーコードのワークフロービルダーを提供します。"
       },
       "links": ["https://developer.sailpoint.com/docs/extensibility/event-triggers/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -800,7 +968,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "Cloud-executed rules use BeanShell (Java-like scripting). Transforms use declarative JSON configuration. A managed TypeScript runtime for custom logic is not available."
+        "en": "Cloud-executed rules use BeanShell (Java-like scripting). Transforms use declarative JSON configuration. A managed TypeScript runtime for custom logic is not available.",
+        "es": "Las reglas ejecutadas en la nube utilizan BeanShell (scripting similar a Java). Las transformaciones usan configuración JSON declarativa. No se dispone de un entorno de ejecución TypeScript gestionado para lógica personalizada.",
+        "ja": "クラウドで実行されるルールは BeanShell（Java 風のスクリプト）を使用します。変換は宣言型の JSON 設定を使用します。カスタムロジック用のマネージド TypeScript ランタイムは利用できません。"
       },
       "plans": []
     },
@@ -808,7 +978,9 @@
       "identifier": "custom_domain",
       "status": "unknown",
       "description": {
-        "en": "Custom domain for ISC login URLs is not explicitly documented. Branding generates sub-URLs under the ISC domain per brand configuration."
+        "en": "Custom domain for ISC login URLs is not explicitly documented. Branding generates sub-URLs under the ISC domain per brand configuration.",
+        "es": "El dominio personalizado para las URL de inicio de sesión de ISC no está documentado explícitamente. La personalización de marca genera subURL bajo el dominio de ISC según la configuración de cada marca.",
+        "ja": "ISC ログイン URL のカスタムドメインは、明示的にはドキュメント化されていません。ブランディングにより、ブランド設定ごとに ISC ドメインの下にサブ URL が生成されます。"
       },
       "plans": []
     },
@@ -816,7 +988,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "SailPoint CLI is a terminal-based tool for interacting with ISC tenants, running API commands, managing configurations, and automating tasks."
+        "en": "SailPoint CLI is a terminal-based tool for interacting with ISC tenants, running API commands, managing configurations, and automating tasks.",
+        "es": "SailPoint CLI es una herramienta de terminal para interactuar con tenants de ISC, ejecutar comandos de API, gestionar configuraciones y automatizar tareas.",
+        "ja": "SailPoint CLI は、ISC テナントとやり取りし、API コマンドを実行し、設定を管理し、タスクを自動化するための、ターミナルベースのツールです。"
       },
       "links": ["https://developer.sailpoint.com/docs/tools/cli/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -825,7 +999,9 @@
       "identifier": "terraform_provider",
       "status": "partial",
       "description": {
-        "en": "A community-maintained Terraform provider (AnasSahel/sailpoint-isc-community) is available in the Terraform Registry for managing ISC resources as IaC. No official SailPoint-published Terraform provider is available."
+        "en": "A community-maintained Terraform provider (AnasSahel/sailpoint-isc-community) is available in the Terraform Registry for managing ISC resources as IaC. No official SailPoint-published Terraform provider is available.",
+        "es": "Un proveedor de Terraform mantenido por la comunidad (AnasSahel/sailpoint-isc-community) está disponible en el Terraform Registry para gestionar recursos de ISC como IaC. No hay un proveedor de Terraform oficial publicado por SailPoint.",
+        "ja": "コミュニティが保守する Terraform プロバイダー（AnasSahel/sailpoint-isc-community）が Terraform Registry で入手でき、ISC リソースを IaC として管理できます。SailPoint が公開した公式の Terraform プロバイダーはありません。"
       },
       "links": ["https://registry.terraform.io/providers/AnasSahel/sailpoint-isc-community/latest/docs"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -834,7 +1010,9 @@
       "identifier": "custom_database_connections",
       "status": "not_supported",
       "description": {
-        "en": "ISC uses source connectors to integrate with external systems; it does not support custom database connections for authentication delegation in the CIAM sense. Connector extensibility uses the SaaS Connectivity framework."
+        "en": "ISC uses source connectors to integrate with external systems; it does not support custom database connections for authentication delegation in the CIAM sense. Connector extensibility uses the SaaS Connectivity framework.",
+        "es": "ISC usa conectores de origen para integrarse con sistemas externos; no admite conexiones de base de datos personalizadas para la delegación de la autenticación en el sentido de CIAM. La extensibilidad de los conectores utiliza el marco SaaS Connectivity.",
+        "ja": "ISC は、外部システムとの統合にソースコネクターを使用します。CIAM の意味での認証委任のためのカスタムデータベース接続はサポートしません。コネクターの拡張性には SaaS Connectivity フレームワークを使用します。"
       },
       "plans": []
     },
@@ -842,7 +1020,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Event triggers deliver real-time HTTP webhook notifications to subscriber endpoints for identity lifecycle events (account changes, access requests, certifications). Subscribable via UI or API. Compatible with Zapier, Power Automate, and custom services."
+        "en": "Event triggers deliver real-time HTTP webhook notifications to subscriber endpoints for identity lifecycle events (account changes, access requests, certifications). Subscribable via UI or API. Compatible with Zapier, Power Automate, and custom services.",
+        "es": "Los activadores de eventos envían notificaciones webhook HTTP en tiempo real a los endpoints suscritos para eventos del ciclo de vida de identidades (cambios de cuenta, solicitudes de acceso, certificaciones). Se pueden suscribir mediante la interfaz o la API. Compatible con Zapier, Power Automate y servicios personalizados.",
+        "ja": "イベントトリガーは、アイデンティティライフサイクルイベント（アカウント変更、アクセスリクエスト、認定）について、サブスクライバーのエンドポイントにリアルタイムの HTTP Webhook 通知を配信します。UI または API から購読できます。Zapier、Power Automate、カスタムサービスと互換性があります。"
       },
       "links": ["https://developer.sailpoint.com/docs/extensibility/event-triggers/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -851,7 +1031,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "The ISC login page supports customization of product name, logo, navigation bar color, action button color, and link color. Multi-brand support provides separate branded login pages."
+        "en": "The ISC login page supports customization of product name, logo, navigation bar color, action button color, and link color. Multi-brand support provides separate branded login pages.",
+        "es": "La página de inicio de sesión de ISC admite personalizar el nombre del producto, el logotipo, el color de la barra de navegación, el color del botón de acción y el color de los enlaces. La compatibilidad con varias marcas ofrece páginas de inicio de sesión de marca independientes.",
+        "ja": "ISC ログインページでは、製品名、ロゴ、ナビゲーションバーの色、アクションボタンの色、リンクの色をカスタマイズできます。マルチブランドサポートにより、ブランドごとに別々のログインページを提供します。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -860,7 +1042,9 @@
       "identifier": "custom_email_provider",
       "status": "partial",
       "description": {
-        "en": "Email templates (content, product name, logo) are customizable. Configuring a fully custom SMTP relay or external email sending provider is not documented."
+        "en": "Email templates (content, product name, logo) are customizable. Configuring a fully custom SMTP relay or external email sending provider is not documented.",
+        "es": "Las plantillas de correo electrónico (contenido, nombre del producto, logotipo) son personalizables. No se documenta la configuración de un relay SMTP totalmente personalizado ni de un proveedor externo de envío de correo.",
+        "ja": "メールテンプレート（内容、製品名、ロゴ）はカスタマイズ可能です。完全にカスタムの SMTP リレーや外部のメール送信プロバイダーの設定は、ドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -869,7 +1053,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Email templates for user invitations, notifications, and lifecycle events are customizable. Templates automatically use the product name configured for the recipient's brand."
+        "en": "Email templates for user invitations, notifications, and lifecycle events are customizable. Templates automatically use the product name configured for the recipient's brand.",
+        "es": "Las plantillas de correo electrónico para invitaciones de usuarios, notificaciones y eventos del ciclo de vida son personalizables. Las plantillas utilizan automáticamente el nombre de producto configurado para la marca del destinatario.",
+        "ja": "ユーザー招待、通知、ライフサイクルイベント用のメールテンプレートはカスタマイズ可能です。テンプレートは、受信者のブランドに設定された製品名を自動的に使用します。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/customization.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -878,7 +1064,9 @@
       "identifier": "custom_oidc_claims",
       "status": "unknown",
       "description": {
-        "en": "Custom claims in ISC-issued OIDC tokens are not explicitly documented. ISC transforms can enrich identity attributes but how these map to token claims is not publicly specified."
+        "en": "Custom claims in ISC-issued OIDC tokens are not explicitly documented. ISC transforms can enrich identity attributes but how these map to token claims is not publicly specified.",
+        "es": "Los claims personalizados en los tokens OIDC emitidos por ISC no están documentados explícitamente. Las transformaciones de ISC pueden enriquecer los atributos de identidad, pero no se especifica públicamente cómo se asignan a los claims del token.",
+        "ja": "ISC が発行する OIDC トークンのカスタムクレームは、明示的にはドキュメント化されていません。ISC の変換でアイデンティティ属性を補強できますが、それらがトークンクレームにどうマッピングされるかは公開されていません。"
       },
       "plans": []
     },
@@ -886,7 +1074,9 @@
       "identifier": "nocode_flow_builder",
       "status": "supported",
       "description": {
-        "en": "ISC includes a built-in no-code workflow automation builder for identity lifecycle orchestration (joiner/mover/leaver processes, access requests, certifications) without requiring custom code."
+        "en": "ISC includes a built-in no-code workflow automation builder for identity lifecycle orchestration (joiner/mover/leaver processes, access requests, certifications) without requiring custom code.",
+        "es": "ISC incluye un generador integrado de automatización de flujos de trabajo sin código para la orquestación del ciclo de vida de identidades (procesos de alta/movimiento/baja, solicitudes de acceso, certificaciones) sin necesidad de código personalizado.",
+        "ja": "ISC には、カスタムコードを必要とせずにアイデンティティライフサイクルをオーケストレーション（入社・異動・退職プロセス、アクセスリクエスト、認定）するための、組み込みのノーコードワークフロー自動化ビルダーが含まれています。"
       },
       "links": ["https://developer.sailpoint.com/docs/extensibility/"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -895,7 +1085,9 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "description": {
-        "en": "Identity proofing (document verification, biometric liveness checks) is not a documented native ISC feature. SailPoint focuses on enterprise workforce IGA rather than consumer identity verification."
+        "en": "Identity proofing (document verification, biometric liveness checks) is not a documented native ISC feature. SailPoint focuses on enterprise workforce IGA rather than consumer identity verification.",
+        "es": "La verificación de identidad (verificación de documentos, comprobaciones biométricas de vida) no es una funcionalidad nativa documentada de ISC. SailPoint se centra en el IGA empresarial para la plantilla y no en la verificación de identidad de consumidores.",
+        "ja": "アイデンティティプルーフィング（書類確認、生体のライブネスチェック）は、ドキュメント化されたネイティブな ISC の機能ではありません。SailPoint はコンシューマー向けの本人確認ではなく、エンタープライズのワークフォース IGA に重点を置いています。"
       },
       "plans": []
     },
@@ -903,7 +1095,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "Decentralized identity (DIDs, W3C Verifiable Credentials) is not a documented SailPoint ISC capability."
+        "en": "Decentralized identity (DIDs, W3C Verifiable Credentials) is not a documented SailPoint ISC capability.",
+        "es": "La identidad descentralizada (DID, W3C Verifiable Credentials) no es una capacidad documentada de SailPoint ISC.",
+        "ja": "分散型アイデンティティ（DID、W3C Verifiable Credentials）は、ドキュメント化された SailPoint ISC の機能ではありません。"
       },
       "plans": []
     },
@@ -916,7 +1110,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "description": {
-        "en": "SailPoint launched Agent Identity Security (AIS) in 2025 — purpose-built governance for AI agents down to the entitlement level. SailPoint Agentic Fabric provides visibility, governance, and real-time controls for non-human and agentic identities. Also includes an MCP Server for AI-native identity security integration."
+        "en": "SailPoint launched Agent Identity Security (AIS) in 2025 — purpose-built governance for AI agents down to the entitlement level. SailPoint Agentic Fabric provides visibility, governance, and real-time controls for non-human and agentic identities. Also includes an MCP Server for AI-native identity security integration.",
+        "es": "SailPoint lanzó Agent Identity Security (AIS) en 2025, un gobierno diseñado específicamente para agentes de IA hasta el nivel de derechos. SailPoint Agentic Fabric proporciona visibilidad, gobierno y controles en tiempo real para identidades no humanas y agénticas. También incluye un servidor MCP para la integración de seguridad de identidades nativa para IA.",
+        "ja": "SailPoint は 2025 年に Agent Identity Security（AIS）を発表しました。エンタイトルメントレベルまで AI エージェントを対象とする専用設計のガバナンスです。SailPoint Agentic Fabric は、非人間およびエージェント型のアイデンティティに対する可視性、ガバナンス、リアルタイム制御を提供します。AI ネイティブなアイデンティティセキュリティ連携のための MCP Server も含まれます。"
       },
       "links": [
         "https://www.sailpoint.com/products/agentic-fabric",
@@ -928,7 +1124,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "SailPoint ISC is hosted on AWS. Customers choose data residency from: US (Oregon or Virginia), EU (Frankfurt, Germany), or UK. FedRAMP-authorized instance runs in AWS GovCloud (US)."
+        "en": "SailPoint ISC is hosted on AWS. Customers choose data residency from: US (Oregon or Virginia), EU (Frankfurt, Germany), or UK. FedRAMP-authorized instance runs in AWS GovCloud (US).",
+        "es": "SailPoint ISC está alojado en AWS. Los clientes eligen la residencia de datos entre: EE. UU. (Oregón o Virginia), UE (Fráncfort, Alemania) o Reino Unido. La instancia autorizada por FedRAMP se ejecuta en AWS GovCloud (EE. UU.).",
+        "ja": "SailPoint ISC は AWS 上でホストされています。お客様は、米国（オレゴンまたはバージニア）、EU（ドイツ、フランクフルト）、英国からデータレジデンシーを選択します。FedRAMP 認可のインスタンスは AWS GovCloud（US）で稼働します。"
       },
       "links": ["https://www.sailpoint.com/solutions/fedramp-isc"],
       "values": ["US", "EU", "UK"],
@@ -938,7 +1136,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "SailPoint IdentityIQ is the on-premises / private cloud software edition. It delivers full lifecycle and compliance management and can be deployed in customer-managed data centers, private clouds, or VPC environments. ISC (SaaS) does not support self-hosted deployment."
+        "en": "SailPoint IdentityIQ is the on-premises / private cloud software edition. It delivers full lifecycle and compliance management and can be deployed in customer-managed data centers, private clouds, or VPC environments. ISC (SaaS) does not support self-hosted deployment.",
+        "es": "SailPoint IdentityIQ es la edición de software en local / nube privada. Ofrece gestión completa del ciclo de vida y del cumplimiento, y se puede implementar en centros de datos gestionados por el cliente, nubes privadas o entornos VPC. ISC (SaaS) no admite la implementación autoalojada.",
+        "ja": "SailPoint IdentityIQ は、オンプレミス / プライベートクラウド向けのソフトウェア版です。完全なライフサイクルおよびコンプライアンス管理を提供し、お客様が管理するデータセンター、プライベートクラウド、VPC 環境にデプロイできます。ISC（SaaS）はセルフホスト型デプロイをサポートしません。"
       },
       "links": ["https://www.sailpoint.com/products/identity-security-software/identity-iq"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -947,7 +1147,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Audit events are stored for one year plus the current month by default. Extended retention of up to five years is available on request via SailPoint support."
+        "en": "Audit events are stored for one year plus the current month by default. Extended retention of up to five years is available on request via SailPoint support.",
+        "es": "Los eventos de auditoría se almacenan durante un año más el mes en curso de forma predeterminada. Se puede solicitar una retención ampliada de hasta cinco años a través del soporte de SailPoint.",
+        "ja": "監査イベントは、デフォルトで 1 年と当月分が保存されます。最大 5 年までの延長保持は、SailPoint サポート経由でリクエストにより利用可能です。"
       },
       "links": ["https://developer.sailpoint.com/discuss/t/default-log-retention-application-and-audit-logs/114339"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -956,7 +1158,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Audit logs can be streamed to SIEM platforms via the ISC Search API. Documented integrations include Splunk (native ISC AuditEvent Add-on), Elastic (native integration), and generic syslog/API-based ingestion for QRadar and others."
+        "en": "Audit logs can be streamed to SIEM platforms via the ISC Search API. Documented integrations include Splunk (native ISC AuditEvent Add-on), Elastic (native integration), and generic syslog/API-based ingestion for QRadar and others.",
+        "es": "Los registros de auditoría se pueden enviar mediante streaming a plataformas SIEM a través de la Search API de ISC. Las integraciones documentadas incluyen Splunk (complemento nativo ISC AuditEvent), Elastic (integración nativa) y la ingesta genérica basada en syslog/API para QRadar y otros.",
+        "ja": "監査ログは ISC Search API を介して SIEM プラットフォームにストリーミングできます。ドキュメント化されている連携には、Splunk（ネイティブの ISC AuditEvent Add-on）、Elastic（ネイティブ連携）、QRadar などへの汎用 syslog / API ベースの取り込みがあります。"
       },
       "links": [
         "https://www.elastic.co/docs/reference/integrations/sailpoint_identity_sc",
@@ -968,7 +1172,9 @@
       "identifier": "security_center",
       "status": "partial",
       "description": {
-        "en": "ISC provides audit report dashboards and identity analytics for access risk visibility. A dedicated security center or threat monitoring console is not documented as a named product feature."
+        "en": "ISC provides audit report dashboards and identity analytics for access risk visibility. A dedicated security center or threat monitoring console is not documented as a named product feature.",
+        "es": "ISC proporciona paneles de informes de auditoría y analítica de identidades para la visibilidad de los riesgos de acceso. Un centro de seguridad dedicado o una consola de monitorización de amenazas no está documentado como funcionalidad con nombre del producto.",
+        "ja": "ISC は、アクセスリスクの可視化のために、監査レポートダッシュボードとアイデンティティ分析を提供します。専用のセキュリティセンターまたは脅威監視コンソールは、名前の付いた製品機能としてはドキュメント化されていません。"
       },
       "links": ["https://documentation.sailpoint.com/saas/help/common/audit-reports.html"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -977,7 +1183,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "SailPoint ISC implements Zero Knowledge Encryption — credentials are encrypted at the user's device and re-encrypted server-side before storage. IdentityIQ uses AES-256 encryption for sensitive data at rest."
+        "en": "SailPoint ISC implements Zero Knowledge Encryption — credentials are encrypted at the user's device and re-encrypted server-side before storage. IdentityIQ uses AES-256 encryption for sensitive data at rest.",
+        "es": "SailPoint ISC implementa Zero Knowledge Encryption: las credenciales se cifran en el dispositivo del usuario y se vuelven a cifrar en el servidor antes de almacenarse. IdentityIQ utiliza cifrado AES-256 para los datos sensibles en reposo.",
+        "ja": "SailPoint ISC は Zero Knowledge Encryption を実装しています。認証情報はユーザーのデバイス上で暗号化され、保存前にサーバー側で再暗号化されます。IdentityIQ は、保存データの機密情報に AES-256 暗号化を使用します。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -986,7 +1194,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "All data in transit is encrypted via TLS. SSH is used for managed system connections where applicable."
+        "en": "All data in transit is encrypted via TLS. SSH is used for managed system connections where applicable.",
+        "es": "Todos los datos en tránsito se cifran mediante TLS. SSH se utiliza para las conexiones a sistemas gestionados cuando procede.",
+        "ja": "転送中のすべてのデータは TLS で暗号化されます。該当する場合、管理対象システムへの接続には SSH が使用されます。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -995,7 +1205,9 @@
       "identifier": "customer_managed_keys",
       "status": "unknown",
       "description": {
-        "en": "Bring-your-own-key (BYOK) or customer-managed encryption keys for ISC SaaS data are not publicly documented. IdentityIQ on-premises deployments allow customers to manage their own encryption keys."
+        "en": "Bring-your-own-key (BYOK) or customer-managed encryption keys for ISC SaaS data are not publicly documented. IdentityIQ on-premises deployments allow customers to manage their own encryption keys.",
+        "es": "Las claves de cifrado propias (BYOK) o gestionadas por el cliente para los datos SaaS de ISC no están documentadas públicamente. Las implementaciones de IdentityIQ en local permiten a los clientes gestionar sus propias claves de cifrado.",
+        "ja": "ISC SaaS データに対する Bring-your-own-key（BYOK）またはお客様管理の暗号鍵は、公開されていません。IdentityIQ のオンプレミスデプロイでは、お客様が独自の暗号鍵を管理できます。"
       },
       "plans": []
     },
@@ -1004,7 +1216,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public statement found on PQC/hybrid ML-KEM TLS support for SailPoint's authentication or IdentityNow/Atlas login endpoints. SailPoint's Trust Portal and Trust Center cybersecurity page make no mention of post-quantum, quantum-safe, or quantum-resistant cryptography."
+        "en": "No public statement found on PQC/hybrid ML-KEM TLS support for SailPoint's authentication or IdentityNow/Atlas login endpoints. SailPoint's Trust Portal and Trust Center cybersecurity page make no mention of post-quantum, quantum-safe, or quantum-resistant cryptography.",
+        "es": "No se ha encontrado ninguna declaración pública sobre la compatibilidad con TLS PQC/híbrido ML-KEM en los endpoints de autenticación de SailPoint ni en los de inicio de sesión de IdentityNow/Atlas. El Trust Portal de SailPoint y la página de ciberseguridad del Trust Center no mencionan criptografía poscuántica, a prueba de ataques cuánticos ni resistente a la computación cuántica.",
+        "ja": "SailPoint の認証または IdentityNow/Atlas のログインエンドポイントにおける PQC / ハイブリッド ML-KEM TLS サポートに関する公式な声明は見つかっていません。SailPoint の Trust Portal と Trust Center のサイバーセキュリティページには、ポスト量子、量子安全、耐量子暗号についての言及がありません。"
       },
       "links": ["https://trust.sailpoint.com/", "https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": []
@@ -1014,7 +1228,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence found that SailPoint supports ML-DSA/SLH-DSA/Falcon for token or assertion signing. No SailPoint documentation, trust-center content, or press material mentioning PQC signature algorithms was found."
+        "en": "No public evidence found that SailPoint supports ML-DSA/SLH-DSA/Falcon for token or assertion signing. No SailPoint documentation, trust-center content, or press material mentioning PQC signature algorithms was found.",
+        "es": "No se ha encontrado ninguna evidencia pública de que SailPoint admita ML-DSA/SLH-DSA/Falcon para la firma de tokens o aserciones. No se halló documentación de SailPoint, contenido del Trust Center ni material de prensa que mencione algoritmos de firma PQC.",
+        "ja": "SailPoint がトークンまたはアサーションの署名に ML-DSA/SLH-DSA/Falcon をサポートしているという公的な証拠は見つかっていません。PQC 署名アルゴリズムに言及する SailPoint のドキュメント、トラストセンターのコンテンツ、プレス資料は見つかりませんでした。"
       },
       "plans": []
     },
@@ -1023,7 +1239,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No SailPoint-specific PQC migration roadmap, blog post, or trust-center statement found. Third-party analyst commentary discusses crypto-agility as a general industry requirement relevant to identity platforms, but this is not a SailPoint-authored statement."
+        "en": "No SailPoint-specific PQC migration roadmap, blog post, or trust-center statement found. Third-party analyst commentary discusses crypto-agility as a general industry requirement relevant to identity platforms, but this is not a SailPoint-authored statement.",
+        "es": "No se ha encontrado ninguna hoja de ruta de migración a PQC específica de SailPoint, ni entrada de blog ni declaración del Trust Center. Los comentarios de analistas externos tratan la criptoagilidad como un requisito general del sector relevante para las plataformas de identidad, pero no es una declaración de SailPoint.",
+        "ja": "SailPoint 固有の PQC 移行ロードマップ、ブログ記事、トラストセンターの声明は見つかっていません。サードパーティのアナリストによるコメントは、アイデンティティプラットフォームに関連する業界全般の要件として暗号アジリティを論じていますが、これは SailPoint 自身による声明ではありません。"
       },
       "links": ["https://www.sailpoint.com/why-us/trust/cybersecurity"],
       "plans": []
@@ -1077,7 +1295,9 @@
         "identifier": "implicit_grant",
         "status": "not_supported",
         "description": {
-          "en": "Implicit grant is not documented in SailPoint ISC OAuth 2.0 implementation."
+          "en": "Implicit grant is not documented in SailPoint ISC OAuth 2.0 implementation.",
+          "es": "El implicit grant no está documentado en la implementación de OAuth 2.0 de SailPoint ISC.",
+          "ja": "インプリシットグラントは、SailPoint ISC の OAuth 2.0 実装ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1085,7 +1305,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Clients exchange an authorization code for an access_token after user login on ISC. Authorization endpoint: https://[tenant].login.sailpoint.com/oauth/authorize. Token endpoint: https://[tenant].api.identitynow.com/oauth/token."
+          "en": "Clients exchange an authorization code for an access_token after user login on ISC. Authorization endpoint: https://[tenant].login.sailpoint.com/oauth/authorize. Token endpoint: https://[tenant].api.identitynow.com/oauth/token.",
+          "es": "Los clientes intercambian un código de autorización por un access_token tras el inicio de sesión del usuario en ISC. Endpoint de autorización: https://[tenant].login.sailpoint.com/oauth/authorize. Endpoint de token: https://[tenant].api.identitynow.com/oauth/token.",
+          "ja": "クライアントは、ISC でのユーザーログイン後に、認可コードを access_token と交換します。認可エンドポイント：https://[tenant].login.sailpoint.com/oauth/authorize。トークンエンドポイント：https://[tenant].api.identitynow.com/oauth/token。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1094,7 +1316,9 @@
         "identifier": "pkce_extension",
         "status": "not_supported",
         "description": {
-          "en": "SailPoint confirmed that ISC's authorization implementation does not currently support PKCE. It is being evaluated as part of potential OAuth 2.1 adoption, with no published timeline."
+          "en": "SailPoint confirmed that ISC's authorization implementation does not currently support PKCE. It is being evaluated as part of potential OAuth 2.1 adoption, with no published timeline.",
+          "es": "SailPoint confirmó que la implementación de autorización de ISC no admite actualmente PKCE. Se está evaluando como parte de una posible adopción de OAuth 2.1, sin fecha publicada.",
+          "ja": "SailPoint は、ISC の認可実装が現在 PKCE をサポートしていないことを確認しました。OAuth 2.1 の採用の可能性の一環として評価中であり、公表されたスケジュールはありません。"
         },
         "links": ["https://developer.sailpoint.com/discuss/t/oauth-code-flow-with-pkce/71635"],
         "plans": []
@@ -1103,7 +1327,9 @@
         "identifier": "par_extension",
         "status": "not_supported",
         "description": {
-          "en": "Pushed Authorization Requests (PAR) are not documented in SailPoint ISC."
+          "en": "Pushed Authorization Requests (PAR) are not documented in SailPoint ISC.",
+          "es": "Las Pushed Authorization Requests (PAR) no están documentadas en SailPoint ISC.",
+          "ja": "Pushed Authorization Requests（PAR）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1111,7 +1337,9 @@
         "identifier": "rar_extension",
         "status": "not_supported",
         "description": {
-          "en": "Rich Authorization Requests (RAR) are not documented in SailPoint ISC."
+          "en": "Rich Authorization Requests (RAR) are not documented in SailPoint ISC.",
+          "es": "Las Rich Authorization Requests (RAR) no están documentadas en SailPoint ISC.",
+          "ja": "Rich Authorization Requests（RAR）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1119,7 +1347,9 @@
         "identifier": "jar_extension",
         "status": "not_supported",
         "description": {
-          "en": "JWT Secured Authorization Requests (JAR) are not documented in SailPoint ISC."
+          "en": "JWT Secured Authorization Requests (JAR) are not documented in SailPoint ISC.",
+          "es": "Las JWT Secured Authorization Requests (JAR) no están documentadas en SailPoint ISC.",
+          "ja": "JWT Secured Authorization Requests（JAR）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1127,7 +1357,9 @@
         "identifier": "client_credentials_grant",
         "status": "supported",
         "description": {
-          "en": "Client credentials grant is supported for machine-to-machine / service-to-service authentication without user involvement (scripts, programs, system integrations)."
+          "en": "Client credentials grant is supported for machine-to-machine / service-to-service authentication without user involvement (scripts, programs, system integrations).",
+          "es": "La concesión de credenciales de cliente es compatible con la autenticación de máquina a máquina / entre servicios sin intervención del usuario (scripts, programas, integraciones de sistemas).",
+          "ja": "クライアントクレデンシャルグラントは、ユーザーが介在しないマシン間 / サービス間認証（スクリプト、プログラム、システム連携）でサポートされます。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1136,7 +1368,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "Resource owner password credentials grant is not documented for SailPoint ISC."
+          "en": "Resource owner password credentials grant is not documented for SailPoint ISC.",
+          "es": "La concesión de credenciales de contraseña del propietario del recurso no está documentada para SailPoint ISC.",
+          "ja": "リソースオーナーパスワードクレデンシャルグラントは、SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1144,7 +1378,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Clients use this grant type to exchange a refresh token for a new access_token when the existing one has expired."
+          "en": "Clients use this grant type to exchange a refresh token for a new access_token when the existing one has expired.",
+          "es": "Los clientes utilizan este tipo de concesión para intercambiar un refresh token por un nuevo access_token cuando el existente ha caducado.",
+          "ja": "クライアントは、既存の access_token の有効期限が切れたときに、このグラントタイプを使ってリフレッシュトークンを新しい access_token と交換します。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1153,7 +1389,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "not_supported",
         "description": {
-          "en": "OAuth 2.0 Token Exchange (RFC 8693) is not documented in SailPoint ISC."
+          "en": "OAuth 2.0 Token Exchange (RFC 8693) is not documented in SailPoint ISC.",
+          "es": "OAuth 2.0 Token Exchange (RFC 8693) no está documentado en SailPoint ISC.",
+          "ja": "OAuth 2.0 Token Exchange（RFC 8693）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1161,7 +1399,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "not_supported",
         "description": {
-          "en": "Device Authorization Grant (RFC 8628) is not documented in SailPoint ISC."
+          "en": "Device Authorization Grant (RFC 8628) is not documented in SailPoint ISC.",
+          "es": "La Device Authorization Grant (RFC 8628) no está documentada en SailPoint ISC.",
+          "ja": "Device Authorization Grant（RFC 8628）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1169,7 +1409,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
         "description": {
-          "en": "Client-Initiated Backchannel Authentication (CIBA) is not documented in SailPoint ISC."
+          "en": "Client-Initiated Backchannel Authentication (CIBA) is not documented in SailPoint ISC.",
+          "es": "La Client-Initiated Backchannel Authentication (CIBA) no está documentada en SailPoint ISC.",
+          "ja": "Client-Initiated Backchannel Authentication（CIBA）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1177,7 +1419,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "not_supported",
         "description": {
-          "en": "JWT Bearer grant type (RFC 7523) is not documented in SailPoint ISC."
+          "en": "JWT Bearer grant type (RFC 7523) is not documented in SailPoint ISC.",
+          "es": "El tipo de concesión JWT Bearer (RFC 7523) no está documentado en SailPoint ISC.",
+          "ja": "JWT Bearer グラントタイプ（RFC 7523）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1185,7 +1429,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "not_supported",
         "description": {
-          "en": "SAML 2.0 Bearer grant type (RFC 7522) is not documented in SailPoint ISC."
+          "en": "SAML 2.0 Bearer grant type (RFC 7522) is not documented in SailPoint ISC.",
+          "es": "El tipo de concesión SAML 2.0 Bearer (RFC 7522) no está documentado en SailPoint ISC.",
+          "ja": "SAML 2.0 Bearer グラントタイプ（RFC 7522）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1193,7 +1439,9 @@
         "identifier": "authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Authorization endpoint at https://[tenant].login.sailpoint.com/oauth/authorize."
+          "en": "Authorization endpoint at https://[tenant].login.sailpoint.com/oauth/authorize.",
+          "es": "Endpoint de autorización en https://[tenant].login.sailpoint.com/oauth/authorize.",
+          "ja": "認可エンドポイントは https://[tenant].login.sailpoint.com/oauth/authorize です。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1202,7 +1450,9 @@
         "identifier": "token_endpoint",
         "status": "supported",
         "description": {
-          "en": "Token endpoint at https://[tenant].api.identitynow.com/oauth/token."
+          "en": "Token endpoint at https://[tenant].api.identitynow.com/oauth/token.",
+          "es": "Endpoint de token en https://[tenant].api.identitynow.com/oauth/token.",
+          "ja": "トークンエンドポイントは https://[tenant].api.identitynow.com/oauth/token です。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1211,7 +1461,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "Userinfo endpoint at https://[tenant].api.identitynow.com/oauth/userinfo. Returns id, uid, email, phone, workPhone, firstname, lastname, capabilities, displayName, name."
+          "en": "Userinfo endpoint at https://[tenant].api.identitynow.com/oauth/userinfo. Returns id, uid, email, phone, workPhone, firstname, lastname, capabilities, displayName, name.",
+          "es": "Endpoint userinfo en https://[tenant].api.identitynow.com/oauth/userinfo. Devuelve id, uid, email, phone, workPhone, firstname, lastname, capabilities, displayName, name.",
+          "ja": "Userinfo エンドポイントは https://[tenant].api.identitynow.com/oauth/userinfo です。id、uid、email、phone、workPhone、firstname、lastname、capabilities、displayName、name を返します。"
         },
         "links": ["https://authjs.dev/getting-started/providers/sailpoint"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1220,7 +1472,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "unknown",
         "description": {
-          "en": "Token revocation endpoint (RFC 7009) is not explicitly documented in SailPoint ISC."
+          "en": "Token revocation endpoint (RFC 7009) is not explicitly documented in SailPoint ISC.",
+          "es": "El endpoint de revocación de tokens (RFC 7009) no está documentado explícitamente en SailPoint ISC.",
+          "ja": "トークン失効エンドポイント（RFC 7009）は、SailPoint ISC では明示的にはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1228,7 +1482,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "unknown",
         "description": {
-          "en": "A /oauth/info endpoint exists on the ISC API gateway but it is unclear whether it implements standard RFC 7662 token introspection or is a proprietary info endpoint."
+          "en": "A /oauth/info endpoint exists on the ISC API gateway but it is unclear whether it implements standard RFC 7662 token introspection or is a proprietary info endpoint.",
+          "es": "Existe un endpoint /oauth/info en la puerta de enlace de la API de ISC, pero no está claro si implementa la introspección de tokens estándar de RFC 7662 o si es un endpoint de información propietario.",
+          "ja": "ISC API ゲートウェイには /oauth/info エンドポイントが存在しますが、標準の RFC 7662 トークンイントロスペクションを実装しているのか、独自の info エンドポイントなのかは不明です。"
         },
         "plans": []
       },
@@ -1236,7 +1492,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Device authorization endpoint is not documented in SailPoint ISC."
+          "en": "Device authorization endpoint is not documented in SailPoint ISC.",
+          "es": "El endpoint de autorización de dispositivos no está documentado en SailPoint ISC.",
+          "ja": "デバイス認可エンドポイントは SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1244,7 +1502,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "unknown",
         "description": {
-          "en": "A /.well-known/openid-configuration discovery document is not referenced in SailPoint developer documentation. Third-party integrations (e.g., Auth.js) configure endpoints manually rather than via auto-discovery."
+          "en": "A /.well-known/openid-configuration discovery document is not referenced in SailPoint developer documentation. Third-party integrations (e.g., Auth.js) configure endpoints manually rather than via auto-discovery.",
+          "es": "Un documento de descubrimiento /.well-known/openid-configuration no se menciona en la documentación para desarrolladores de SailPoint. Las integraciones de terceros (p. ej., Auth.js) configuran los endpoints manualmente en lugar de mediante descubrimiento automático.",
+          "ja": "/.well-known/openid-configuration のディスカバリードキュメントは、SailPoint の開発者ドキュメントでは参照されていません。サードパーティ連携（例：Auth.js）は、自動検出ではなく手動でエンドポイントを設定します。"
         },
         "plans": []
       },
@@ -1252,7 +1512,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "unknown",
         "description": {
-          "en": "OAuth Authorization Server metadata endpoint (RFC 8414) is not documented in SailPoint ISC."
+          "en": "OAuth Authorization Server metadata endpoint (RFC 8414) is not documented in SailPoint ISC.",
+          "es": "El endpoint de metadatos del servidor de autorización OAuth (RFC 8414) no está documentado en SailPoint ISC.",
+          "ja": "OAuth Authorization Server メタデータエンドポイント（RFC 8414）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1260,7 +1522,9 @@
         "identifier": "none_prompt",
         "status": "unknown",
         "description": {
-          "en": "The prompt=none parameter is not documented in SailPoint ISC's authorization request."
+          "en": "The prompt=none parameter is not documented in SailPoint ISC's authorization request.",
+          "es": "El parámetro prompt=none no está documentado en la solicitud de autorización de SailPoint ISC.",
+          "ja": "prompt=none パラメーターは、SailPoint ISC の認可リクエストではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1268,7 +1532,9 @@
         "identifier": "login_prompt",
         "status": "unknown",
         "description": {
-          "en": "The prompt=login parameter is not documented in SailPoint ISC's authorization request."
+          "en": "The prompt=login parameter is not documented in SailPoint ISC's authorization request.",
+          "es": "El parámetro prompt=login no está documentado en la solicitud de autorización de SailPoint ISC.",
+          "ja": "prompt=login パラメーターは、SailPoint ISC の認可リクエストではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1276,7 +1542,9 @@
         "identifier": "consent_prompt",
         "status": "unknown",
         "description": {
-          "en": "The prompt=consent parameter is not documented in SailPoint ISC's authorization request."
+          "en": "The prompt=consent parameter is not documented in SailPoint ISC's authorization request.",
+          "es": "El parámetro prompt=consent no está documentado en la solicitud de autorización de SailPoint ISC.",
+          "ja": "prompt=consent パラメーターは、SailPoint ISC の認可リクエストではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1284,7 +1552,9 @@
         "identifier": "select_account_prompt",
         "status": "unknown",
         "description": {
-          "en": "The prompt=select_account parameter is not documented in SailPoint ISC's authorization request."
+          "en": "The prompt=select_account parameter is not documented in SailPoint ISC's authorization request.",
+          "es": "El parámetro prompt=select_account no está documentado en la solicitud de autorización de SailPoint ISC.",
+          "ja": "prompt=select_account パラメーターは、SailPoint ISC の認可リクエストではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1292,7 +1562,9 @@
         "identifier": "create_prompt",
         "status": "unknown",
         "description": {
-          "en": "The prompt=create parameter is not documented in SailPoint ISC's authorization request."
+          "en": "The prompt=create parameter is not documented in SailPoint ISC's authorization request.",
+          "es": "El parámetro prompt=create no está documentado en la solicitud de autorización de SailPoint ISC.",
+          "ja": "prompt=create パラメーターは、SailPoint ISC の認可リクエストではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1300,7 +1572,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "unknown",
         "description": {
-          "en": "Public client authentication (no client secret) is not documented in SailPoint ISC."
+          "en": "Public client authentication (no client secret) is not documented in SailPoint ISC.",
+          "es": "La autenticación de clientes públicos (sin client secret) no está documentada en SailPoint ISC.",
+          "ja": "パブリッククライアント認証（クライアントシークレットなし）は、SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1308,7 +1582,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "partial",
         "description": {
-          "en": "HTTP Basic authentication with client_id and client_secret may be supported as a standard OAuth 2.0 pattern, but is not explicitly documented. Documentation shows form-body (client_secret_post) as the primary method."
+          "en": "HTTP Basic authentication with client_id and client_secret may be supported as a standard OAuth 2.0 pattern, but is not explicitly documented. Documentation shows form-body (client_secret_post) as the primary method.",
+          "es": "La autenticación HTTP Basic con client_id y client_secret puede ser compatible como patrón estándar de OAuth 2.0, pero no está documentada explícitamente. La documentación muestra el cuerpo de formulario (client_secret_post) como método principal.",
+          "ja": "client_id と client_secret による HTTP Basic 認証は標準的な OAuth 2.0 パターンとしてサポートされている可能性がありますが、明示的にはドキュメント化されていません。ドキュメントでは、フォームボディ（client_secret_post）が主要な方式として示されています。"
         },
         "plans": ["Identity Security Cloud", "IdentityIQ"]
       },
@@ -1316,7 +1592,9 @@
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Client credentials submitted as form-encoded body parameters (client_id and client_secret in x-www-form-urlencoded body) are the documented authentication method for ISC token requests."
+          "en": "Client credentials submitted as form-encoded body parameters (client_id and client_secret in x-www-form-urlencoded body) are the documented authentication method for ISC token requests.",
+          "es": "Las credenciales de cliente enviadas como parámetros del cuerpo codificado como formulario (client_id y client_secret en el cuerpo x-www-form-urlencoded) son el método de autenticación documentado para las solicitudes de token de ISC.",
+          "ja": "フォームエンコードされたボディパラメーター（x-www-form-urlencoded ボディ内の client_id と client_secret）として送信されるクライアント認証情報が、ISC トークンリクエストでドキュメント化されている認証方式です。"
         },
         "links": ["https://developer.sailpoint.com/docs/api/authentication/"],
         "plans": ["Identity Security Cloud", "IdentityIQ"]
@@ -1325,7 +1603,9 @@
         "identifier": "client_secret_jwt_token_endpoint_auth",
         "status": "not_supported",
         "description": {
-          "en": "client_secret_jwt token endpoint authentication is not documented in SailPoint ISC."
+          "en": "client_secret_jwt token endpoint authentication is not documented in SailPoint ISC.",
+          "es": "La autenticación client_secret_jwt en el endpoint de token no está documentada en SailPoint ISC.",
+          "ja": "client_secret_jwt トークンエンドポイント認証は、SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1333,7 +1613,9 @@
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "not_supported",
         "description": {
-          "en": "private_key_jwt token endpoint authentication is not documented in SailPoint ISC."
+          "en": "private_key_jwt token endpoint authentication is not documented in SailPoint ISC.",
+          "es": "La autenticación private_key_jwt en el endpoint de token no está documentada en SailPoint ISC.",
+          "ja": "private_key_jwt トークンエンドポイント認証は、SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1341,7 +1623,9 @@
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "not_supported",
         "description": {
-          "en": "Mutual TLS client authentication (RFC 8705) is not documented in SailPoint ISC."
+          "en": "Mutual TLS client authentication (RFC 8705) is not documented in SailPoint ISC.",
+          "es": "La autenticación de cliente con TLS mutuo (RFC 8705) no está documentada en SailPoint ISC.",
+          "ja": "相互 TLS クライアント認証（RFC 8705）は、SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1349,7 +1633,9 @@
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
         "description": {
-          "en": "Dynamic Client Registration (RFC 7591) is not supported. OAuth clients must be registered manually through the SailPoint ISC admin console."
+          "en": "Dynamic Client Registration (RFC 7591) is not supported. OAuth clients must be registered manually through the SailPoint ISC admin console.",
+          "es": "El registro dinámico de clientes (RFC 7591) no es compatible. Los clientes OAuth deben registrarse manualmente a través de la consola de administración de SailPoint ISC.",
+          "ja": "動的クライアント登録（RFC 7591）はサポートされていません。OAuth クライアントは SailPoint ISC 管理コンソールから手動で登録する必要があります。"
         },
         "plans": []
       },
@@ -1357,7 +1643,9 @@
         "identifier": "dynamic_client_registration_management",
         "status": "not_supported",
         "description": {
-          "en": "Dynamic Client Registration Management (RFC 7592) is not supported in SailPoint ISC."
+          "en": "Dynamic Client Registration Management (RFC 7592) is not supported in SailPoint ISC.",
+          "es": "La gestión del registro dinámico de clientes (RFC 7592) no es compatible con SailPoint ISC.",
+          "ja": "動的クライアント登録管理（RFC 7592）は SailPoint ISC ではサポートされていません。"
         },
         "plans": []
       },
@@ -1365,7 +1653,9 @@
         "identifier": "refresh_token_rotation",
         "status": "unknown",
         "description": {
-          "en": "Refresh token rotation behavior is not documented in SailPoint ISC's OAuth implementation."
+          "en": "Refresh token rotation behavior is not documented in SailPoint ISC's OAuth implementation.",
+          "es": "El comportamiento de la rotación de refresh tokens no está documentado en la implementación de OAuth de SailPoint ISC.",
+          "ja": "リフレッシュトークンローテーションの動作は、SailPoint ISC の OAuth 実装ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1378,7 +1668,9 @@
         "identifier": "rp_initiated_logout",
         "status": "unknown",
         "description": {
-          "en": "RP-Initiated Logout (OpenID Connect RP-Initiated Logout 1.0) is not documented in SailPoint ISC. SAML logout URLs are documented for federated SSO scenarios, but OIDC end_session_endpoint is not mentioned."
+          "en": "RP-Initiated Logout (OpenID Connect RP-Initiated Logout 1.0) is not documented in SailPoint ISC. SAML logout URLs are documented for federated SSO scenarios, but OIDC end_session_endpoint is not mentioned.",
+          "es": "El cierre de sesión iniciado por el RP (OpenID Connect RP-Initiated Logout 1.0) no está documentado en SailPoint ISC. Se documentan URL de cierre de sesión SAML para escenarios de SSO federado, pero no se menciona el end_session_endpoint de OIDC.",
+          "ja": "RP-Initiated ログアウト（OpenID Connect RP-Initiated Logout 1.0）は SailPoint ISC ではドキュメント化されていません。フェデレーテッド SSO のシナリオ向けに SAML ログアウト URL はドキュメント化されていますが、OIDC の end_session_endpoint には言及がありません。"
         },
         "plans": []
       },
@@ -1386,7 +1678,9 @@
         "identifier": "dpop",
         "status": "not_supported",
         "description": {
-          "en": "Demonstrating Proof of Possession (DPoP / RFC 9449) is not documented in SailPoint ISC."
+          "en": "Demonstrating Proof of Possession (DPoP / RFC 9449) is not documented in SailPoint ISC.",
+          "es": "Demonstrating Proof of Possession (DPoP / RFC 9449) no está documentado en SailPoint ISC.",
+          "ja": "Demonstrating Proof of Possession（DPoP / RFC 9449）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1394,7 +1688,9 @@
         "identifier": "fapi_1_0_baseline",
         "status": "not_supported",
         "description": {
-          "en": "FAPI 1.0 Baseline profile is not documented in SailPoint ISC."
+          "en": "FAPI 1.0 Baseline profile is not documented in SailPoint ISC.",
+          "es": "El perfil FAPI 1.0 Baseline no está documentado en SailPoint ISC.",
+          "ja": "FAPI 1.0 Baseline プロファイルは SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1402,7 +1698,9 @@
         "identifier": "fapi_1_0_advanced",
         "status": "not_supported",
         "description": {
-          "en": "FAPI 1.0 Advanced profile is not documented in SailPoint ISC."
+          "en": "FAPI 1.0 Advanced profile is not documented in SailPoint ISC.",
+          "es": "El perfil FAPI 1.0 Advanced no está documentado en SailPoint ISC.",
+          "ja": "FAPI 1.0 Advanced プロファイルは SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1410,7 +1708,9 @@
         "identifier": "fapi_2_0_security_profile",
         "status": "not_supported",
         "description": {
-          "en": "FAPI 2.0 Security Profile is not documented in SailPoint ISC."
+          "en": "FAPI 2.0 Security Profile is not documented in SailPoint ISC.",
+          "es": "El FAPI 2.0 Security Profile no está documentado en SailPoint ISC.",
+          "ja": "FAPI 2.0 Security Profile は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1418,7 +1718,9 @@
         "identifier": "fapi_2_0_message_signing",
         "status": "not_supported",
         "description": {
-          "en": "FAPI 2.0 Message Signing is not documented in SailPoint ISC."
+          "en": "FAPI 2.0 Message Signing is not documented in SailPoint ISC.",
+          "es": "FAPI 2.0 Message Signing no está documentado en SailPoint ISC.",
+          "ja": "FAPI 2.0 Message Signing は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1426,7 +1728,9 @@
         "identifier": "jarm",
         "status": "not_supported",
         "description": {
-          "en": "JWT Secured Authorization Response Mode (JARM) is not documented in SailPoint ISC."
+          "en": "JWT Secured Authorization Response Mode (JARM) is not documented in SailPoint ISC.",
+          "es": "El JWT Secured Authorization Response Mode (JARM) no está documentado en SailPoint ISC.",
+          "ja": "JWT Secured Authorization Response Mode（JARM）は SailPoint ISC ではドキュメント化されていません。"
         },
         "plans": []
       }

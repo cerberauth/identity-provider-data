@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Sooauth",
   "abstract": {
-    "en": "Open-source, lightweight OpenID Provider in a single Go binary, aimed at indie developers and teams building with AI coding assistants. Apps sign users in through hosted pages using the authorization code flow with PKCE and verify JWTs against a JWKS endpoint, so no auth tables live in the app database. It supports passwords, passkeys, Google and GitHub sign-in, TOTP with backup codes, refresh token rotation, signed webhooks, per-project theming and custom email providers. Each project is an isolated tenant. Available as a cloud service at auth.sooauth.com (free during public beta) or self-hosted with Docker, PostgreSQL and Redis under AGPL-3.0. SAML, SCIM and audit exports are only offered on the Enterprise plan."
+    "en": "Open-source, lightweight OpenID Provider in a single Go binary, aimed at indie developers and teams building with AI coding assistants. Apps sign users in through hosted pages using the authorization code flow with PKCE and verify JWTs against a JWKS endpoint, so no auth tables live in the app database. It supports passwords, passkeys, Google and GitHub sign-in, TOTP with backup codes, refresh token rotation, signed webhooks, per-project theming and custom email providers. Each project is an isolated tenant. Available as a cloud service at auth.sooauth.com (free during public beta) or self-hosted with Docker, PostgreSQL and Redis under AGPL-3.0. SAML, SCIM and audit exports are only offered on the Enterprise plan.",
+    "es": "Proveedor OpenID ligero y de código abierto en un único binario de Go, dirigido a desarrolladores independientes y a equipos que crean con asistentes de programación con IA. Las aplicaciones inician sesión a los usuarios mediante páginas alojadas con el flujo de código de autorización con PKCE y verifican los JWT con un endpoint JWKS, por lo que no hay tablas de autenticación en la base de datos de la aplicación. Admite contraseñas, passkeys, inicio de sesión con Google y GitHub, TOTP con códigos de respaldo, rotación de refresh tokens, webhooks firmados, temas por proyecto y proveedores de correo personalizados. Cada proyecto es un tenant aislado. Disponible como servicio en la nube en auth.sooauth.com (gratuito durante la beta pública) o autoalojado con Docker, PostgreSQL y Redis bajo AGPL-3.0. SAML, SCIM y las exportaciones de auditoría solo se ofrecen en el plan Enterprise.",
+    "ja": "単一の Go バイナリで動作する、オープンソースの軽量な OpenID Provider で、個人開発者や AI コーディングアシスタントを使って開発するチームを対象としています。アプリは PKCE を使った認可コードフローでホスト型ページ経由でユーザーをサインインさせ、JWKS エンドポイントに対して JWT を検証するため、アプリのデータベースに認証関連のテーブルは不要です。パスワード、パスキー、Google と GitHub によるサインイン、バックアップコード付き TOTP、リフレッシュトークンローテーション、署名付き Webhook、プロジェクトごとのテーマ設定、カスタムメールプロバイダーをサポートします。各プロジェクトは分離されたテナントです。クラウドサービスとして auth.sooauth.com で利用でき（パブリックベータ期間中は無料）、Docker、PostgreSQL、Redis を使って AGPL-3.0 の下でセルフホストすることもできます。SAML、SCIM、監査エクスポートは Enterprise プランでのみ提供されます。"
   },
   "identifier": "sooauth",
   "status": "active",
@@ -58,7 +60,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Self-hosted Community edition is free with unlimited users. The cloud is free during the public beta."
+      "en": "Self-hosted Community edition is free with unlimited users. The cloud is free during the public beta.",
+      "es": "La edición Community autoalojada es gratuita con usuarios ilimitados. La nube es gratuita durante la beta pública.",
+      "ja": "セルフホスト版の Community エディションは、ユーザー数無制限で無料です。クラウドはパブリックベータ期間中は無料です。"
     },
     "pricingModel": "freemium",
     "pricingUrl": {
@@ -72,7 +76,9 @@
       {
         "name": "Community",
         "price": {
-          "en": "Free, self-hosted, unlimited users"
+          "en": "Free, self-hosted, unlimited users",
+          "es": "Gratis, autoalojado, usuarios ilimitados",
+          "ja": "Free、セルフホスト、ユーザー数無制限"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -80,7 +86,9 @@
       {
         "name": "Hosted Cloud",
         "price": {
-          "en": "Free during public beta"
+          "en": "Free during public beta",
+          "es": "Gratis durante la beta pública",
+          "ja": "パブリックベータ期間中は無料"
         },
         "amount": 0,
         "deployment": "saas"
@@ -88,7 +96,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom"
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム"
         },
         "deployment": "saas"
       }
@@ -116,7 +126,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Passwords hashed with Argon2id. Projects choose the allowed identifiers (email, username or phone) and whether password is the primary sign-in mode."
+        "en": "Passwords hashed with Argon2id. Projects choose the allowed identifiers (email, username or phone) and whether password is the primary sign-in mode.",
+        "es": "Contraseñas con hash Argon2id. Los proyectos eligen los identificadores permitidos (correo electrónico, nombre de usuario o teléfono) y si la contraseña es el modo de inicio de sesión principal.",
+        "ja": "パスワードは Argon2id でハッシュ化されます。プロジェクトごとに、許可する識別子（メール、ユーザー名、電話番号）と、パスワードを主要なサインインモードにするかどうかを選択します。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/crypto/password/password.go",
@@ -128,7 +140,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "partial",
       "description": {
-        "en": "Google and GitHub only. Facebook and X appear in the provider settings and pricing page, but the server only implements the Google and GitHub OAuth flows. No custom OAuth or OIDC providers."
+        "en": "Google and GitHub only. Facebook and X appear in the provider settings and pricing page, but the server only implements the Google and GitHub OAuth flows. No custom OAuth or OIDC providers.",
+        "es": "Solo Google y GitHub. Facebook y X aparecen en los ajustes de proveedores y en la página de precios, pero el servidor solo implementa los flujos OAuth de Google y GitHub. No hay proveedores OAuth u OIDC personalizados.",
+        "ja": "Google と GitHub のみ。プロバイダー設定と料金ページには Facebook と X が表示されますが、サーバーが実装しているのは Google と GitHub の OAuth フローのみです。カスタム OAuth や OIDC プロバイダーはありません。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/social/service.go",
@@ -140,7 +154,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "WebAuthn passkey registration and sign-in from the hosted pages, with passkeys listed and removed from the account page."
+        "en": "WebAuthn passkey registration and sign-in from the hosted pages, with passkeys listed and removed from the account page.",
+        "es": "Registro e inicio de sesión con passkeys WebAuthn desde las páginas alojadas, con las passkeys listadas y eliminadas desde la página de la cuenta.",
+        "ja": "ホスト型ページからの WebAuthn パスキーの登録とサインイン。パスキーはアカウントページで一覧表示と削除ができます。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/passkeys/service.go",
@@ -152,7 +168,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "partial",
       "description": {
-        "en": "An OTP endpoint stores a 6-digit code for 5 minutes and emits an otp.sent webhook, but the server does not deliver the code by email and the webhook payload does not carry it."
+        "en": "An OTP endpoint stores a 6-digit code for 5 minutes and emits an otp.sent webhook, but the server does not deliver the code by email and the webhook payload does not carry it.",
+        "es": "Un endpoint OTP almacena un código de 6 dígitos durante 5 minutos y emite un webhook otp.sent, pero el servidor no entrega el código por correo electrónico y la carga del webhook no lo incluye.",
+        "ja": "OTP エンドポイントは 6 桁のコードを 5 分間保存し、otp.sent Webhook を発行しますが、サーバーはコードをメールで配信せず、Webhook のペイロードにもコードは含まれません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/app_auth.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -161,7 +179,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Phone numbers can be used as a login identifier with a password, but there is no SMS delivery."
+        "en": "Phone numbers can be used as a login identifier with a password, but there is no SMS delivery.",
+        "es": "Los números de teléfono se pueden usar como identificador de inicio de sesión con contraseña, pero no hay envío de SMS.",
+        "ja": "電話番号をパスワード付きのログイン識別子として使用できますが、SMS 配信はありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/app_auth.go"],
       "plans": []
@@ -170,7 +190,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Emails carry verification and password reset links or codes only. There is no sign-in link."
+        "en": "Emails carry verification and password reset links or codes only. There is no sign-in link.",
+        "es": "Los correos solo incluyen enlaces o códigos de verificación y de restablecimiento de contraseña. No hay enlace de inicio de sesión.",
+        "ja": "メールに含まれるのは、確認用とパスワードリセット用のリンクまたはコードのみです。サインイン用リンクはありません。"
       },
       "plans": []
     },
@@ -183,7 +205,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "TOTP authenticator apps (6 digits, 30 second period) enrolled from the account page with a QR code."
+        "en": "TOTP authenticator apps (6 digits, 30 second period) enrolled from the account page with a QR code.",
+        "es": "Aplicaciones de autenticación TOTP (6 dígitos, periodo de 30 segundos) registradas desde la página de la cuenta con un código QR.",
+        "ja": "TOTP 認証アプリ（6 桁、30 秒周期）を、アカウントページから QR コードで登録します。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/mfa/service.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -202,7 +226,9 @@
       "identifier": "webauthn_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Passkeys are a primary sign-in method. TOTP is the only second factor."
+        "en": "Passkeys are a primary sign-in method. TOTP is the only second factor.",
+        "es": "Las passkeys son un método de inicio de sesión principal. TOTP es el único segundo factor.",
+        "ja": "パスキーは主要なサインイン方法です。セカンドファクターは TOTP のみです。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/mfa/service.go"],
       "plans": []
@@ -216,7 +242,9 @@
       "identifier": "phone_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No SMS delivery."
+        "en": "No SMS delivery.",
+        "es": "Sin envío de SMS.",
+        "ja": "SMS配信はありません。"
       },
       "plans": []
     },
@@ -224,7 +252,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Backup codes are generated when TOTP is enabled."
+        "en": "Backup codes are generated when TOTP is enabled.",
+        "es": "Los códigos de respaldo se generan al activar TOTP.",
+        "ja": "TOTP を有効にするとバックアップコードが生成されます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/mfa/service.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -253,7 +283,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Provider with discovery, authorization, token, userinfo and JWKS endpoints, RS256 ID tokens and the openid, email and profile scopes."
+        "en": "OpenID Provider with discovery, authorization, token, userinfo and JWKS endpoints, RS256 ID tokens and the openid, email and profile scopes.",
+        "es": "OpenID Provider con endpoints de descubrimiento, autorización, token, userinfo y JWKS, ID tokens RS256 y los scopes openid, email y profile.",
+        "ja": "ディスカバリー、認可、トークン、userinfo、JWKS の各エンドポイント、RS256 の ID トークン、openid、email、profile スコープを備えた OpenID Provider。"
       },
       "links": ["https://auth.sooauth.com/.well-known/openid-configuration", "https://sooauth.com/docs/integrate-oidc"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -262,7 +294,9 @@
       "identifier": "saml2_protocol",
       "status": "not_supported",
       "description": {
-        "en": "Not in the open-source server. The pricing page lists SAML 2.0 enterprise SSO as part of the Enterprise plan."
+        "en": "Not in the open-source server. The pricing page lists SAML 2.0 enterprise SSO as part of the Enterprise plan.",
+        "es": "No está en el servidor de código abierto. La página de precios incluye el SSO empresarial SAML 2.0 como parte del plan Enterprise.",
+        "ja": "オープンソースサーバーには含まれません。料金ページでは、SAML 2.0 エンタープライズ SSO は Enterprise プランの一部として記載されています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -276,7 +310,9 @@
       "identifier": "machine_to_machine",
       "status": "not_supported",
       "description": {
-        "en": "Only the authorization_code and refresh_token grants are available."
+        "en": "Only the authorization_code and refresh_token grants are available.",
+        "es": "Solo están disponibles los grants authorization_code y refresh_token.",
+        "ja": "authorization_code と refresh_token のグラントのみ利用できます。"
       },
       "links": ["https://auth.sooauth.com/.well-known/openid-configuration"],
       "plans": []
@@ -285,7 +321,9 @@
       "identifier": "oidc_federation",
       "status": "not_supported",
       "description": {
-        "en": "Only the built-in Google and GitHub providers. No generic OIDC identity providers."
+        "en": "Only the built-in Google and GitHub providers. No generic OIDC identity providers.",
+        "es": "Solo los proveedores integrados de Google y GitHub. No hay proveedores de identidad OIDC genéricos.",
+        "ja": "組み込みの Google と GitHub プロバイダーのみ。汎用の OIDC ID プロバイダーはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/social/service.go"],
       "plans": []
@@ -294,7 +332,9 @@
       "identifier": "saml_federation",
       "status": "not_supported",
       "description": {
-        "en": "Not in the open-source server. The pricing page lists SAML SSO with Okta and Azure AD as part of the Enterprise plan."
+        "en": "Not in the open-source server. The pricing page lists SAML SSO with Okta and Azure AD as part of the Enterprise plan.",
+        "es": "No está en el servidor de código abierto. La página de precios incluye el SSO SAML con Okta y Azure AD como parte del plan Enterprise.",
+        "ja": "オープンソースサーバーには含まれません。料金ページでは、Okta と Azure AD による SAML SSO は Enterprise プランの一部として記載されています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -308,7 +348,9 @@
       "identifier": "azure_ad_integration",
       "status": "not_supported",
       "description": {
-        "en": "No Microsoft sign-in. Azure AD SSO is only mentioned for the Enterprise plan."
+        "en": "No Microsoft sign-in. Azure AD SSO is only mentioned for the Enterprise plan.",
+        "es": "No hay inicio de sesión con Microsoft. El SSO de Azure AD solo se menciona para el plan Enterprise.",
+        "ja": "Microsoft サインインはありません。Azure AD SSO は Enterprise プランでのみ言及されています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -317,7 +359,9 @@
       "identifier": "bulk_user_import",
       "status": "not_supported",
       "description": {
-        "en": "No import API or command. The pricing page offers migration help from Auth0, Clerk or Firebase on the Enterprise plan."
+        "en": "No import API or command. The pricing page offers migration help from Auth0, Clerk or Firebase on the Enterprise plan.",
+        "es": "No hay API ni comando de importación. La página de precios ofrece ayuda de migración desde Auth0, Clerk o Firebase en el plan Enterprise.",
+        "ja": "インポート用の API やコマンドはありません。料金ページでは、Enterprise プランで Auth0、Clerk、Firebase からの移行支援が提供されるとされています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -331,7 +375,9 @@
       "identifier": "bulk_user_export",
       "status": "unknown",
       "description": {
-        "en": "The website says Cloud data can be exported to move to a self-hosted instance, but no export endpoint is documented."
+        "en": "The website says Cloud data can be exported to move to a self-hosted instance, but no export endpoint is documented.",
+        "es": "El sitio web indica que los datos de la nube se pueden exportar para pasar a una instancia autoalojada, pero no se documenta ningún endpoint de exportación.",
+        "ja": "ウェブサイトには、クラウドのデータをエクスポートしてセルフホストインスタンスに移行できると記載されていますが、エクスポートエンドポイントについては記載されていません。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -360,7 +406,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Not in the open-source server. The pricing page lists SCIM provisioning as part of the Enterprise plan."
+        "en": "Not in the open-source server. The pricing page lists SCIM provisioning as part of the Enterprise plan.",
+        "es": "No está en el servidor de código abierto. La página de precios incluye el aprovisionamiento SCIM como parte del plan Enterprise.",
+        "ja": "オープンソースサーバーには含まれません。料金ページでは、SCIM プロビジョニングは Enterprise プランの一部として記載されています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -379,7 +427,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "An account is created on the first Google or GitHub sign-in."
+        "en": "An account is created on the first Google or GitHub sign-in.",
+        "es": "Se crea una cuenta en el primer inicio de sesión con Google o GitHub.",
+        "ja": "初回の Google または GitHub サインイン時にアカウントが作成されます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/social/service.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -393,7 +443,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Hosted account page to change or set the password, enable TOTP, manage passkeys, link and unlink social identities, and revoke sessions."
+        "en": "Hosted account page to change or set the password, enable TOTP, manage passkeys, link and unlink social identities, and revoke sessions.",
+        "es": "Página de cuenta alojada para cambiar o establecer la contraseña, activar TOTP, gestionar passkeys, vincular y desvincular identidades sociales y revocar sesiones.",
+        "ja": "ホスト型アカウントページで、パスワードの変更または設定、TOTP の有効化、パスキーの管理、ソーシャル ID のリンクとリンク解除、セッションの失効を行えます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/account.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -402,7 +454,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Signed-in users link and unlink Google and GitHub identities from the account page."
+        "en": "Signed-in users link and unlink Google and GitHub identities from the account page.",
+        "es": "Los usuarios con sesión iniciada vinculan y desvinculan identidades de Google y GitHub desde la página de la cuenta.",
+        "ja": "サインイン中のユーザーは、アカウントページから Google と GitHub の ID をリンクおよびリンク解除できます。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/account.go",
@@ -414,7 +468,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Users can be disabled and re-enabled from the dashboard, which blocks sign-in."
+        "en": "Users can be disabled and re-enabled from the dashboard, which blocks sign-in.",
+        "es": "Los usuarios se pueden deshabilitar y volver a habilitar desde el panel, lo que bloquea el inicio de sesión.",
+        "ja": "ダッシュボードからユーザーを無効化および再有効化でき、無効化するとサインインがブロックされます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/admin.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -423,7 +479,9 @@
       "identifier": "user_metadata",
       "status": "partial",
       "description": {
-        "en": "Users carry a JSON metadata column filled from the configurable registration form fields."
+        "en": "Users carry a JSON metadata column filled from the configurable registration form fields.",
+        "es": "Los usuarios tienen una columna JSON de metadatos rellenada a partir de los campos configurables del formulario de registro.",
+        "ja": "ユーザーは、設定可能な登録フォームのフィールドから入力される JSON の metadata カラムを持ちます。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/migrations/00023_tenant_auth_config_and_registration_schema.sql"
@@ -449,7 +507,9 @@
       "identifier": "rbac",
       "status": "not_supported",
       "description": {
-        "en": "No roles or permissions. Projects only separate users per application."
+        "en": "No roles or permissions. Projects only separate users per application.",
+        "es": "No hay roles ni permisos. Los proyectos solo separan a los usuarios por aplicación.",
+        "ja": "ロールや権限はありません。プロジェクトはアプリケーションごとにユーザーを分けるだけです。"
       },
       "plans": []
     },
@@ -457,7 +517,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Each project is an isolated tenant with its own users, OAuth client, providers and theme. There are no organizations inside a project."
+        "en": "Each project is an isolated tenant with its own users, OAuth client, providers and theme. There are no organizations inside a project.",
+        "es": "Cada proyecto es un tenant aislado con sus propios usuarios, cliente OAuth, proveedores y tema. No hay organizaciones dentro de un proyecto.",
+        "ja": "各プロジェクトは、独自のユーザー、OAuth クライアント、プロバイダー、テーマを持つ分離されたテナントです。プロジェクト内に組織はありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/store/tenants.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -466,7 +528,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Per-project minimum length (8 to 128) and optional uppercase, number and special character requirements."
+        "en": "Per-project minimum length (8 to 128) and optional uppercase, number and special character requirements.",
+        "es": "Longitud mínima por proyecto (de 8 a 128) y requisitos opcionales de mayúsculas, números y caracteres especiales.",
+        "ja": "プロジェクトごとの最小文字数（8〜128）と、大文字、数字、特殊文字の要件（任意）。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/passwordpolicy/policy.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -480,7 +544,9 @@
       "identifier": "progressive_profiling",
       "status": "partial",
       "description": {
-        "en": "Custom registration fields are collected at sign-up, including fields with options loaded from an external API. Fields are not requested later."
+        "en": "Custom registration fields are collected at sign-up, including fields with options loaded from an external API. Fields are not requested later.",
+        "es": "Los campos de registro personalizados se recopilan en el alta, incluidos campos con opciones cargadas desde una API externa. Los campos no se solicitan más adelante.",
+        "ja": "カスタム登録フィールドはサインアップ時に収集され、外部 API から読み込まれた選択肢を持つフィールドも含まれます。フィールドは後から要求されることはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/fields/dynamic_options.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -499,7 +565,9 @@
       "identifier": "api_authorization",
       "status": "partial",
       "description": {
-        "en": "Backends verify the signed JWT access token against the JWKS endpoint. There are no API resources, audiences or custom scopes."
+        "en": "Backends verify the signed JWT access token against the JWKS endpoint. There are no API resources, audiences or custom scopes.",
+        "es": "Los backends verifican el access token JWT firmado con el endpoint JWKS. No hay recursos de API, audiencias ni scopes personalizados.",
+        "ja": "バックエンドは、署名付き JWT アクセストークンを JWKS エンドポイントに対して検証します。API リソース、オーディエンス、カスタムスコープはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth#readme"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -508,7 +576,9 @@
       "identifier": "soc2_type2",
       "status": "not_supported",
       "description": {
-        "en": "The pricing page offers SOC 2 support on the Enterprise plan, but no report is published."
+        "en": "The pricing page offers SOC 2 support on the Enterprise plan, but no report is published.",
+        "es": "La página de precios ofrece soporte para SOC 2 en el plan Enterprise, pero no se publica ningún informe.",
+        "ja": "料金ページでは Enterprise プランで SOC 2 サポートが提供されるとしていますが、レポートは公開されていません。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -547,7 +617,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "partial",
       "description": {
-        "en": "Users can be deleted from the dashboard. There is no self-service account deletion."
+        "en": "Users can be deleted from the dashboard. There is no self-service account deletion.",
+        "es": "Los usuarios se pueden eliminar desde el panel. No hay eliminación de cuenta de autoservicio.",
+        "ja": "ユーザーはダッシュボードから削除できます。セルフサービスでのアカウント削除はありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/admin.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -561,7 +633,9 @@
       "identifier": "region_deployment",
       "status": "partial",
       "description": {
-        "en": "The cloud runs as a single instance. Self-hosted instances run in any region, and the Enterprise plan offers a dedicated multi-region cluster."
+        "en": "The cloud runs as a single instance. Self-hosted instances run in any region, and the Enterprise plan offers a dedicated multi-region cluster.",
+        "es": "La nube se ejecuta como una única instancia. Las instancias autoalojadas se ejecutan en cualquier región, y el plan Enterprise ofrece un clúster multirregión dedicado.",
+        "ja": "クラウドは単一インスタンスで動作します。セルフホストインスタンスは任意のリージョンで実行でき、Enterprise プランでは専用のマルチリージョンクラスターが提供されます。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -570,7 +644,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Dedicated cluster on the Enterprise plan."
+        "en": "Dedicated cluster on the Enterprise plan.",
+        "es": "Clúster dedicado en el plan Enterprise.",
+        "ja": "Enterprise プランで専用クラスター。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": ["Enterprise"]
@@ -579,7 +655,9 @@
       "identifier": "audit_log_retention",
       "status": "partial",
       "description": {
-        "en": "Security events (sign-ins, refresh token reuse and others) are stored in PostgreSQL and listed in the dashboard. Retention is not configurable."
+        "en": "Security events (sign-ins, refresh token reuse and others) are stored in PostgreSQL and listed in the dashboard. Retention is not configurable.",
+        "es": "Los eventos de seguridad (inicios de sesión, reutilización de refresh tokens y otros) se almacenan en PostgreSQL y se listan en el panel. La retención no es configurable.",
+        "ja": "セキュリティイベント（サインイン、リフレッシュトークンの再利用など）は PostgreSQL に保存され、ダッシュボードに一覧表示されます。保持期間は設定できません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/store/audit.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -588,7 +666,9 @@
       "identifier": "audit_log_streaming",
       "status": "not_supported",
       "description": {
-        "en": "Audit exports are only mentioned for the Enterprise plan."
+        "en": "Audit exports are only mentioned for the Enterprise plan.",
+        "es": "Las exportaciones de auditoría solo se mencionan para el plan Enterprise.",
+        "ja": "監査エクスポートは Enterprise プランでのみ言及されています。"
       },
       "links": ["https://sooauth.com/#pricing"],
       "plans": []
@@ -602,7 +682,9 @@
       "identifier": "encryption_at_rest",
       "status": "partial",
       "description": {
-        "en": "Secrets such as email provider API keys are encrypted in the database."
+        "en": "Secrets such as email provider API keys are encrypted in the database.",
+        "es": "Los secretos, como las claves de API de proveedores de correo, se cifran en la base de datos.",
+        "ja": "メールプロバイダーの API キーなどのシークレットは、データベース内で暗号化されます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/crypto/encryption/encryption.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -626,7 +708,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Redis rate limits on sign-in (20 per minute per IP, 8 per identifier), sign-up and verification email resends."
+        "en": "Redis rate limits on sign-in (20 per minute per IP, 8 per identifier), sign-up and verification email resends.",
+        "es": "Límites de tasa en Redis para el inicio de sesión (20 por minuto por IP, 8 por identificador), el registro y los reenvíos de correos de verificación.",
+        "ja": "サインイン（IP あたり 1 分間に 20 回、識別子あたり 8 回）、サインアップ、確認メールの再送に対する Redis のレート制限。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/auth/service.go",
@@ -638,7 +722,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
       "description": {
-        "en": "Per-IP rate limits only. No IP reputation checks."
+        "en": "Per-IP rate limits only. No IP reputation checks.",
+        "es": "Solo límites de tasa por IP. Sin comprobaciones de reputación de IP.",
+        "ja": "IP ごとのレート制限のみ。IP レピュテーションのチェックはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/auth/service.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -667,7 +753,9 @@
       "identifier": "per_org_branding",
       "status": "partial",
       "description": {
-        "en": "Theme and branding are set per project, not per organization."
+        "en": "Theme and branding are set per project, not per organization.",
+        "es": "El tema y la marca se establecen por proyecto, no por organización.",
+        "ja": "テーマとブランディングはプロジェクトごとに設定され、組織ごとではありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/admin.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -681,7 +769,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted sign-in, sign-up, password reset, email verification and account pages."
+        "en": "Hosted sign-in, sign-up, password reset, email verification and account pages.",
+        "es": "Páginas alojadas de inicio de sesión, registro, restablecimiento de contraseña, verificación de correo electrónico y cuenta.",
+        "ja": "ホスト型のサインイン、サインアップ、パスワードリセット、メール確認、アカウントの各ページ。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/pages/templates/sign-in.html",
@@ -693,7 +783,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "An embeddable widget script and the JavaScript SDK password modal sign users in without a redirect."
+        "en": "An embeddable widget script and the JavaScript SDK password modal sign users in without a redirect.",
+        "es": "Un script de widget incrustable y el modal de contraseña del SDK de JavaScript permiten iniciar sesión a los usuarios sin redirección.",
+        "ja": "埋め込み可能なウィジェットスクリプトと JavaScript SDK のパスワードモーダルにより、リダイレクトなしでユーザーをサインインさせます。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/widget/widget.go",
@@ -705,7 +797,9 @@
       "identifier": "white_label",
       "status": "partial",
       "description": {
-        "en": "Custom theme colors and hiding the Sooauth branding are paid plan features on the cloud. Self-hosted instances can be fully rebranded."
+        "en": "Custom theme colors and hiding the Sooauth branding are paid plan features on the cloud. Self-hosted instances can be fully rebranded.",
+        "es": "Los colores de tema personalizados y ocultar la marca de Sooauth son funciones de planes de pago en la nube. Las instancias autoalojadas se pueden rebrandear por completo.",
+        "ja": "クラウドでは、カスタムテーマカラーと Sooauth ブランディングの非表示は有料プランの機能です。セルフホストインスタンスは完全にリブランディングできます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/billing/plans.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -714,7 +808,9 @@
       "identifier": "localization",
       "status": "partial",
       "description": {
-        "en": "Hosted pages are translated into English and Turkish, with a per-project default locale."
+        "en": "Hosted pages are translated into English and Turkish, with a per-project default locale.",
+        "es": "Las páginas alojadas están traducidas al inglés y al turco, con un idioma predeterminado por proyecto.",
+        "ja": "ホスト型ページは英語とトルコ語に翻訳されており、プロジェクトごとにデフォルトのロケールを設定できます。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/i18n/i18n.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -723,7 +819,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "partial",
       "description": {
-        "en": "An embeddable sign-in widget and a React password modal in the JavaScript SDK."
+        "en": "An embeddable sign-in widget and a React password modal in the JavaScript SDK.",
+        "es": "Un widget de inicio de sesión incrustable y un modal de contraseña de React en el SDK de JavaScript.",
+        "ja": "埋め込み可能なサインインウィジェットと、JavaScript SDK の React パスワードモーダル。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/widget/widget.go",
@@ -740,7 +838,9 @@
       "identifier": "sdk_coverage",
       "status": "partial",
       "description": {
-        "en": "Official JavaScript SDK (@sooauth/sdk-js) with React helpers and middleware. Other languages use standard OIDC and JWKS libraries."
+        "en": "Official JavaScript SDK (@sooauth/sdk-js) with React helpers and middleware. Other languages use standard OIDC and JWKS libraries.",
+        "es": "SDK oficial de JavaScript (@sooauth/sdk-js) con utilidades para React y middleware. Otros lenguajes usan bibliotecas estándar de OIDC y JWKS.",
+        "ja": "React ヘルパーとミドルウェアを備えた公式 JavaScript SDK（@sooauth/sdk-js）。その他の言語では、標準的な OIDC および JWKS ライブラリを使用します。"
       },
       "links": ["https://github.com/sooapps/sooauth/tree/main/sdks/js", "https://github.com/sooapps/sooauth#readme"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -749,7 +849,9 @@
       "identifier": "management_api",
       "status": "partial",
       "description": {
-        "en": "The dashboard JSON API manages users, sessions, providers, theme, email and webhooks, but it is authenticated by the dashboard session and is not documented as a public API. There are no API keys."
+        "en": "The dashboard JSON API manages users, sessions, providers, theme, email and webhooks, but it is authenticated by the dashboard session and is not documented as a public API. There are no API keys.",
+        "es": "La API JSON del panel gestiona usuarios, sesiones, proveedores, tema, correo electrónico y webhooks, pero se autentica con la sesión del panel y no está documentada como API pública. No hay claves de API.",
+        "ja": "ダッシュボードの JSON API でユーザー、セッション、プロバイダー、テーマ、メール、Webhook を管理できますが、ダッシュボードのセッションで認証され、公開 API としては記載されていません。API キーはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/server.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -758,7 +860,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "Fixed limits on sign-in, sign-up and verification resend endpoints."
+        "en": "Fixed limits on sign-in, sign-up and verification resend endpoints.",
+        "es": "Límites fijos en los endpoints de inicio de sesión, registro y reenvío de verificación.",
+        "ja": "サインイン、サインアップ、確認メール再送の各エンドポイントに対する固定の制限。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/auth/service.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -767,7 +871,9 @@
       "identifier": "actions_extensibility",
       "status": "partial",
       "description": {
-        "en": "Webhooks only, with no inline code hooks."
+        "en": "Webhooks only, with no inline code hooks.",
+        "es": "Solo webhooks, sin hooks de código en línea.",
+        "ja": "Webhook のみで、インラインのコードフックはありません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/webhooks/dispatcher.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -781,7 +887,9 @@
       "identifier": "custom_domain",
       "status": "partial",
       "description": {
-        "en": "Self-hosted instances run on any domain through BASE_URL. Custom domains are not offered on the cloud."
+        "en": "Self-hosted instances run on any domain through BASE_URL. Custom domains are not offered on the cloud.",
+        "es": "Las instancias autoalojadas se ejecutan en cualquier dominio mediante BASE_URL. En la nube no se ofrecen dominios personalizados.",
+        "ja": "セルフホストインスタンスは、BASE_URL を通じて任意のドメインで動作します。クラウドではカスタムドメインは提供されません。"
       },
       "links": ["https://sooauth.com/docs/self-host"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -805,7 +913,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Signed webhooks per project for events such as user.created, session.revoked and otp.sent, with test sends and a delivery log in the dashboard."
+        "en": "Signed webhooks per project for events such as user.created, session.revoked and otp.sent, with test sends and a delivery log in the dashboard.",
+        "es": "Webhooks firmados por proyecto para eventos como user.created, session.revoked y otp.sent, con envíos de prueba y un registro de entregas en el panel.",
+        "ja": "user.created、session.revoked、otp.sent などのイベント用の、プロジェクトごとの署名付き Webhook。ダッシュボードでテスト送信と配信ログを利用できます。"
       },
       "links": [
         "https://github.com/sooapps/sooauth/blob/main/server/internal/webhooks/dispatcher.go",
@@ -817,7 +927,9 @@
       "identifier": "universal_login_customization",
       "status": "partial",
       "description": {
-        "en": "Accent color and logo of the hosted pages are configurable from the dashboard. The page templates themselves are not editable."
+        "en": "Accent color and logo of the hosted pages are configurable from the dashboard. The page templates themselves are not editable.",
+        "es": "El color de acento y el logotipo de las páginas alojadas son configurables desde el panel. Las plantillas de página en sí no son editables.",
+        "ja": "ホスト型ページのアクセントカラーとロゴは、ダッシュボードから設定できます。ページテンプレート自体は編集できません。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/httpserver/admin.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -826,7 +938,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Per-project SMTP, Resend, Postmark or Amazon SES."
+        "en": "Per-project SMTP, Resend, Postmark or Amazon SES.",
+        "es": "SMTP, Resend, Postmark o Amazon SES por proyecto.",
+        "ja": "プロジェクトごとの SMTP、Resend、Postmark、または Amazon SES。"
       },
       "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/mail/providers.go"],
       "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -865,7 +979,9 @@
       "identifier": "agentic_identity",
       "status": "not_supported",
       "description": {
-        "en": "Ships AI coding assistant rules and llms.txt files to help integration, but has no identity features for AI agents."
+        "en": "Ships AI coding assistant rules and llms.txt files to help integration, but has no identity features for AI agents.",
+        "es": "Incluye reglas para asistentes de programación con IA y archivos llms.txt para facilitar la integración, pero no tiene funciones de identidad para agentes de IA.",
+        "ja": "統合を支援する AI コーディングアシスタント用のルールと llms.txt ファイルを提供していますが、AI エージェント向けの ID 機能はありません。"
       },
       "links": ["https://sooauth.com/llms-full.txt"],
       "plans": []
@@ -932,7 +1048,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Authorization code flow with PKCE required."
+          "en": "Authorization code flow with PKCE required.",
+          "es": "Flujo de código de autorización con PKCE obligatorio.",
+          "ja": "PKCE 必須の認可コードフロー。"
         },
         "links": [
           "https://auth.sooauth.com/.well-known/openid-configuration",
@@ -944,7 +1062,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh tokens last 30 days, or 24 hours without remember me."
+          "en": "Refresh tokens last 30 days, or 24 hours without remember me.",
+          "es": "Los refresh tokens duran 30 días, o 24 horas sin recordarme.",
+          "ja": "リフレッシュトークンの有効期間は 30 日間、ログイン状態を保持しない場合は 24 時間です。"
         },
         "links": [
           "https://auth.sooauth.com/.well-known/openid-configuration",
@@ -962,7 +1082,9 @@
         "identifier": "implicit_grant",
         "status": "not_supported",
         "description": {
-          "en": "Only the code response type is supported."
+          "en": "Only the code response type is supported.",
+          "es": "Solo se admite el tipo de respuesta code.",
+          "ja": "サポートされるレスポンスタイプは code のみです。"
         },
         "links": ["https://auth.sooauth.com/.well-known/openid-configuration"],
         "plans": []
@@ -1001,7 +1123,9 @@
         "identifier": "rp_initiated_logout",
         "status": "not_supported",
         "description": {
-          "en": "Sign-out is a Sooauth-specific POST /auth/sign-out endpoint. There is no end_session_endpoint."
+          "en": "Sign-out is a Sooauth-specific POST /auth/sign-out endpoint. There is no end_session_endpoint.",
+          "es": "El cierre de sesión es un endpoint POST /auth/sign-out específico de Sooauth. No hay end_session_endpoint.",
+          "ja": "サインアウトは Sooauth 独自の POST /auth/sign-out エンドポイントで行います。end_session_endpoint はありません。"
         },
         "links": ["https://sooauth.com/llms-full.txt"],
         "plans": []
@@ -1010,7 +1134,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "Required on every authorization request, S256 only."
+          "en": "Required on every authorization request, S256 only.",
+          "es": "Obligatorio en cada solicitud de autorización, solo S256.",
+          "ja": "すべての認可リクエストで必須で、S256 のみです。"
         },
         "links": [
           "https://auth.sooauth.com/.well-known/openid-configuration",
@@ -1049,7 +1175,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "Returns sub, email and email_verified."
+          "en": "Returns sub, email and email_verified.",
+          "es": "Devuelve sub, email y email_verified.",
+          "ja": "sub、email、email_verified を返します。"
         },
         "links": ["https://auth.sooauth.com/.well-known/openid-configuration", "https://sooauth.com/llms-full.txt"],
         "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -1058,7 +1186,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Sessions are revoked from the account page or dashboard, with no RFC 7009 endpoint."
+          "en": "Sessions are revoked from the account page or dashboard, with no RFC 7009 endpoint.",
+          "es": "Las sesiones se revocan desde la página de la cuenta o el panel, sin endpoint de RFC 7009.",
+          "ja": "セッションはアカウントページまたはダッシュボードから失効させます。RFC 7009 のエンドポイントはありません。"
         },
         "links": ["https://auth.sooauth.com/.well-known/openid-configuration"],
         "plans": []
@@ -1100,7 +1230,9 @@
         "identifier": "consent_prompt",
         "status": "not_supported",
         "description": {
-          "en": "There is no consent screen."
+          "en": "There is no consent screen.",
+          "es": "No hay pantalla de consentimiento.",
+          "ja": "同意画面はありません。"
         },
         "plans": []
       },
@@ -1118,7 +1250,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Public clients with PKCE."
+          "en": "Public clients with PKCE.",
+          "es": "Clientes públicos con PKCE.",
+          "ja": "PKCE を使用するパブリッククライアント。"
         },
         "links": ["https://auth.sooauth.com/.well-known/openid-configuration"],
         "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -1157,7 +1291,9 @@
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
         "description": {
-          "en": "The OAuth client of each project is created in the dashboard."
+          "en": "The OAuth client of each project is created in the dashboard.",
+          "es": "El cliente OAuth de cada proyecto se crea en el panel.",
+          "ja": "各プロジェクトの OAuth クライアントは、ダッシュボードで作成します。"
         },
         "plans": []
       },
@@ -1170,7 +1306,9 @@
         "identifier": "refresh_token_rotation",
         "status": "supported",
         "description": {
-          "en": "Refresh tokens rotate on use. Reusing an old token revokes the whole token family and is written to the audit log."
+          "en": "Refresh tokens rotate on use. Reusing an old token revokes the whole token family and is written to the audit log.",
+          "es": "Los refresh tokens rotan al usarse. Reutilizar un token antiguo revoca toda la familia de tokens y se registra en el registro de auditoría.",
+          "ja": "リフレッシュトークンは使用時にローテーションされます。古いトークンを再利用するとトークンファミリー全体が失効し、監査ログに記録されます。"
         },
         "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/auth/service.go"],
         "plans": ["Community", "Hosted Cloud", "Enterprise"]
@@ -1179,7 +1317,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "not_supported",
         "description": {
-          "en": "Any reuse of a rotated token revokes the family."
+          "en": "Any reuse of a rotated token revokes the family.",
+          "es": "Cualquier reutilización de un token rotado revoca la familia.",
+          "ja": "ローテーション済みトークンが再利用された場合は、必ずファミリーが失効します。"
         },
         "links": ["https://github.com/sooapps/sooauth/blob/main/server/internal/auth/service.go"],
         "plans": []

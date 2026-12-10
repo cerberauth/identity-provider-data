@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "WorkOS",
   "abstract": {
-    "en": "Developer-first B2B identity platform from the USA designed for SaaS companies adding enterprise features. Flagship products include Enterprise SSO (SAML/OIDC with 20+ IdP integrations), Directory Sync (SCIM from Okta, Entra ID, Workday, Google Workspace), AuthKit (hosted login UI with passkeys and social login), Fine-Grained Authorization (hierarchical RBAC/ReBAC), Radar (bot and fraud protection), and Vault (BYOK encryption). Free up to 1 million MAUs. SaaS-only deployment."
+    "en": "Developer-first B2B identity platform from the USA designed for SaaS companies adding enterprise features. Flagship products include Enterprise SSO (SAML/OIDC with 20+ IdP integrations), Directory Sync (SCIM from Okta, Entra ID, Workday, Google Workspace), AuthKit (hosted login UI with passkeys and social login), Fine-Grained Authorization (hierarchical RBAC/ReBAC), Radar (bot and fraud protection), and Vault (BYOK encryption). Free up to 1 million MAUs. SaaS-only deployment.",
+    "es": "Plataforma de identidad B2B estadounidense centrada en desarrolladores, diseñada para empresas SaaS que añaden funciones empresariales. Sus productos principales incluyen Enterprise SSO (SAML/OIDC con más de 20 integraciones de IdP), Directory Sync (SCIM desde Okta, Entra ID, Workday, Google Workspace), AuthKit (interfaz de inicio de sesión alojada con passkeys e inicio de sesión social), Fine-Grained Authorization (RBAC/ReBAC jerárquico), Radar (protección contra bots y fraude) y Vault (cifrado BYOK). Gratis hasta 1 millón de MAU. Despliegue solo SaaS.",
+    "ja": "SaaS 企業がエンタープライズ機能を追加するために設計された、米国発の開発者ファーストの B2B ID プラットフォームです。主力製品は、Enterprise SSO（20 以上の IdP 統合を備えた SAML/OIDC）、Directory Sync（Okta、Entra ID、Workday、Google Workspace からの SCIM）、AuthKit（パスキーとソーシャルログインを備えたホスト型ログイン UI）、Fine-Grained Authorization（階層型の RBAC/ReBAC）、Radar（ボットおよび不正対策）、Vault（BYOK 暗号化）です。100 万 MAU まで無料です。デプロイは SaaS のみです。"
   },
   "identifier": "workos",
   "status": "active",
@@ -45,7 +47,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "First 1,000,000 AuthKit MAU free"
+      "en": "First 1,000,000 AuthKit MAU free",
+      "es": "Primeros 1.000.000 de MAU de AuthKit gratis",
+      "ja": "最初の 1,000,000 AuthKit MAU は無料"
     },
     "freeTierMau": 1000000,
     "pricingModel": "usage",
@@ -59,7 +63,9 @@
       {
         "name": "Pay as You Go",
         "price": {
-          "en": "Free up to 1M AuthKit MAU, then $2,500/month per additional million; SSO, Directory Sync, Audit Logs, Radar and custom domain billed as add-ons; Scale support optional at $1,000/month"
+          "en": "Free up to 1M AuthKit MAU, then $2,500/month per additional million; SSO, Directory Sync, Audit Logs, Radar and custom domain billed as add-ons; Scale support optional at $1,000/month",
+          "es": "Gratis hasta 1M de MAU de AuthKit, después $2,500/mes por cada millón adicional; SSO, Directory Sync, Audit Logs, Radar y dominio personalizado se facturan como complementos; soporte Scale opcional a $1,000/mes",
+          "ja": "100 万 AuthKit MAU まで無料、その後は追加の 100 万ごとに $2,500/月。SSO、Directory Sync、監査ログ、Radar、カスタムドメインはアドオンとして課金。Scale サポートはオプションで $1,000/月"
         },
         "amount": 0,
         "deployment": "saas",
@@ -77,7 +83,9 @@
       {
         "name": "Annual Credits",
         "price": {
-          "en": "Custom (pre-paid credits with discounts, 99.99% SLA, guided migration, support SLA)"
+          "en": "Custom (pre-paid credits with discounts, 99.99% SLA, guided migration, support SLA)",
+          "es": "Personalizado (créditos prepagados con descuentos, SLA del 99.99%, migración guiada, SLA de soporte)",
+          "ja": "カスタム（割引付きの前払いクレジット、99.99% SLA、ガイド付き移行、サポート SLA）"
         },
         "deployment": "saas"
       }
@@ -93,7 +101,9 @@
       "en": "https://workos.com/pricing"
     },
     "scope": {
-      "en": "Annual Credits plan"
+      "en": "Annual Credits plan",
+      "es": "Plan de créditos anuales",
+      "ja": "Annual Credits プラン"
     }
   },
   "migrationTools": [
@@ -182,7 +192,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Google, Microsoft, GitHub, Apple, GitLab, LinkedIn, Slack, and Xero. Configured per-application in the WorkOS Dashboard."
+        "en": "Google, Microsoft, GitHub, Apple, GitLab, LinkedIn, Slack, and Xero. Configured per-application in the WorkOS Dashboard.",
+        "es": "Google, Microsoft, GitHub, Apple, GitLab, LinkedIn, Slack y Xero. Se configura por aplicación en el WorkOS Dashboard.",
+        "ja": "Google、Microsoft、GitHub、Apple、GitLab、LinkedIn、Slack、Xero。WorkOS Dashboard でアプリケーションごとに設定します。"
       },
       "links": ["https://workos.com/docs/user-management/social-login"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -191,7 +203,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn passkeys supported as both first and second factor via AuthKit. Passkeys satisfy MFA requirements since they require biometric or device PIN verification. Progressive enrollment prompts password users to register a passkey on next sign-in. Passkeys are bound to the custom domain; only available through AuthKit hosted UI."
+        "en": "FIDO2/WebAuthn passkeys supported as both first and second factor via AuthKit. Passkeys satisfy MFA requirements since they require biometric or device PIN verification. Progressive enrollment prompts password users to register a passkey on next sign-in. Passkeys are bound to the custom domain; only available through AuthKit hosted UI.",
+        "es": "Passkeys FIDO2/WebAuthn admitidas como primer y segundo factor mediante AuthKit. Las passkeys cumplen los requisitos de MFA, ya que exigen verificación biométrica o PIN del dispositivo. La inscripción progresiva solicita a los usuarios con contraseña que registren una passkey en su siguiente inicio de sesión. Las passkeys están vinculadas al dominio personalizado; solo disponibles mediante la interfaz alojada de AuthKit.",
+        "ja": "FIDO2/WebAuthn パスキーは、AuthKit を通じて第 1 要素と第 2 要素の両方としてサポートされます。パスキーは生体認証またはデバイス PIN による検証を必要とするため、MFA の要件を満たします。段階的な登録により、パスワードを使うユーザーに、次回のサインイン時にパスキーの登録を促します。パスキーはカスタムドメインに紐付けられ、AuthKit のホスト型 UI でのみ利用できます。"
       },
       "links": ["https://workos.com/docs/authkit/passkeys"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -200,7 +214,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Magic Auth sends a six-digit one-time code to the user's email inbox. Codes expire after 10 minutes. Configurable via WorkOS Dashboard and customizable email templates."
+        "en": "Magic Auth sends a six-digit one-time code to the user's email inbox. Codes expire after 10 minutes. Configurable via WorkOS Dashboard and customizable email templates.",
+        "es": "Magic Auth envía un código de un solo uso de seis dígitos a la bandeja de entrada del usuario. Los códigos caducan a los 10 minutos. Configurable desde el WorkOS Dashboard y con plantillas de correo personalizables.",
+        "ja": "Magic Auth は、6 桁のワンタイムコードをユーザーのメール受信箱に送信します。コードは 10 分で期限切れになります。WorkOS Dashboard で設定でき、メールテンプレートをカスタマイズできます。"
       },
       "links": ["https://workos.com/docs/authkit/magic-auth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -209,7 +225,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not support SMS-based passwordless authentication. By design, SMS is excluded because it is a phishable authentication method."
+        "en": "WorkOS does not support SMS-based passwordless authentication. By design, SMS is excluded because it is a phishable authentication method.",
+        "es": "WorkOS no admite la autenticación sin contraseña por SMS. Por diseño, el SMS se excluye porque es un método de autenticación susceptible de phishing.",
+        "ja": "WorkOS は SMS ベースのパスワードレス認証をサポートしていません。SMS はフィッシングされやすい認証方法であるため、設計上除外されています。"
       },
       "plans": []
     },
@@ -217,7 +235,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS Magic Auth uses a six-digit OTP code sent by email, not a clickable magic link. Clickable link-based authentication is not available."
+        "en": "WorkOS Magic Auth uses a six-digit OTP code sent by email, not a clickable magic link. Clickable link-based authentication is not available.",
+        "es": "WorkOS Magic Auth usa un código OTP de seis dígitos enviado por correo, no un enlace mágico en el que se haga clic. La autenticación basada en enlaces no está disponible.",
+        "ja": "WorkOS Magic Auth は、クリック可能なマジックリンクではなく、メールで送信される 6 桁の OTP コードを使用します。クリック可能なリンクベースの認証は利用できません。"
       },
       "plans": []
     },
@@ -225,7 +245,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS requires authenticated user identity. Anonymous or guest session flows are not a built-in feature."
+        "en": "WorkOS requires authenticated user identity. Anonymous or guest session flows are not a built-in feature.",
+        "es": "WorkOS requiere una identidad de usuario autenticada. Los flujos de sesión anónima o de invitado no son una función integrada.",
+        "ja": "WorkOS では、認証済みのユーザー ID が必要です。匿名またはゲストのセッションフローは、組み込み機能ではありません。"
       },
       "plans": []
     },
@@ -233,7 +255,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Time-based OTP via any TOTP-compatible authenticator app (Google Authenticator, Authy, etc.). Configurable and resettable via the User Security Widget."
+        "en": "Time-based OTP via any TOTP-compatible authenticator app (Google Authenticator, Authy, etc.). Configurable and resettable via the User Security Widget.",
+        "es": "OTP basado en tiempo mediante cualquier aplicación de autenticación compatible con TOTP (Google Authenticator, Authy, etc.). Configurable y restablecible mediante el User Security Widget.",
+        "ja": "TOTP 対応のあらゆる認証アプリ（Google Authenticator、Authy など）による時間ベースの OTP です。User Security Widget で設定とリセットができます。"
       },
       "links": ["https://workos.com/docs/user-management/mfa"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -242,7 +266,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS only supports TOTP (time-based OTP). Counter-based HOTP is not available."
+        "en": "WorkOS only supports TOTP (time-based OTP). Counter-based HOTP is not available.",
+        "es": "WorkOS solo admite TOTP (OTP basado en tiempo). HOTP basado en contador no está disponible.",
+        "ja": "WorkOS がサポートするのは TOTP（時間ベースの OTP）のみです。カウンターベースの HOTP は利用できません。"
       },
       "plans": []
     },
@@ -250,7 +276,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "Roaming FIDO2 security keys (YubiKey, etc.) supported as a second factor through the WebAuthn/Passkeys implementation."
+        "en": "Roaming FIDO2 security keys (YubiKey, etc.) supported as a second factor through the WebAuthn/Passkeys implementation.",
+        "es": "Llaves de seguridad FIDO2 itinerantes (YubiKey, etc.) admitidas como segundo factor mediante la implementación de WebAuthn/Passkeys.",
+        "ja": "ローミング FIDO2 セキュリティキー（YubiKey など）は、WebAuthn/パスキーの実装を通じて第 2 要素としてサポートされます。"
       },
       "links": ["https://workos.com/docs/authkit/passkeys"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -259,7 +287,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn/Passkeys satisfy both first and second factor requirements. Platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys are supported."
+        "en": "WebAuthn/Passkeys satisfy both first and second factor requirements. Platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys are supported.",
+        "es": "WebAuthn/Passkeys cumplen los requisitos tanto de primer como de segundo factor. Se admiten autenticadores de plataforma (Face ID, Touch ID, Windows Hello) y llaves de seguridad itinerantes.",
+        "ja": "WebAuthn/パスキーは、第 1 要素と第 2 要素の両方の要件を満たします。プラットフォーム認証器（Face ID、Touch ID、Windows Hello）とローミングセキュリティキーをサポートします。"
       },
       "links": ["https://workos.com/docs/authkit/passkeys"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -268,7 +298,9 @@
       "identifier": "email_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Email OTP is available as a first-factor passwordless method (Magic Auth), but not as a standalone MFA second factor."
+        "en": "Email OTP is available as a first-factor passwordless method (Magic Auth), but not as a standalone MFA second factor.",
+        "es": "El OTP por correo está disponible como método sin contraseña de primer factor (Magic Auth), pero no como segundo factor MFA independiente.",
+        "ja": "メール OTP は、第 1 要素のパスワードレス方式（Magic Auth）として利用できますが、単独の MFA の第 2 要素としては利用できません。"
       },
       "plans": []
     },
@@ -276,7 +308,9 @@
       "identifier": "phone_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS explicitly does not offer SMS MFA by design, citing SMS as a phishable authentication method that weakens the authentication chain."
+        "en": "WorkOS explicitly does not offer SMS MFA by design, citing SMS as a phishable authentication method that weakens the authentication chain.",
+        "es": "WorkOS no ofrece MFA por SMS de forma explícita y por diseño, al considerar el SMS un método de autenticación susceptible de phishing que debilita la cadena de autenticación.",
+        "ja": "WorkOS は、SMS はフィッシングされやすい認証方法であり、認証の連鎖を弱めるとして、設計上 SMS MFA を明示的に提供していません。"
       },
       "links": ["https://workos.com/blog/passkeys-stop-ai-phishing-mfa-fallbacks"],
       "plans": []
@@ -285,7 +319,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Backup codes generated at MFA enrollment for account recovery when the primary MFA device is unavailable."
+        "en": "Backup codes generated at MFA enrollment for account recovery when the primary MFA device is unavailable.",
+        "es": "Códigos de respaldo generados en la inscripción en MFA para la recuperación de la cuenta cuando el dispositivo MFA principal no está disponible.",
+        "ja": "プライマリの MFA デバイスが利用できない場合のアカウント復旧用に、MFA 登録時にバックアップコードが生成されます。"
       },
       "links": ["https://workos.com/docs/user-management/mfa"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -294,7 +330,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not have a proprietary push notification MFA app. Passkeys provide a comparable user experience for tap-to-approve flows."
+        "en": "WorkOS does not have a proprietary push notification MFA app. Passkeys provide a comparable user experience for tap-to-approve flows.",
+        "es": "WorkOS no tiene una aplicación MFA propia con notificaciones push. Las passkeys ofrecen una experiencia de usuario comparable para los flujos de aprobación con un toque.",
+        "ja": "WorkOS には、独自のプッシュ通知 MFA アプリはありません。パスキーは、タップして承認するフローに匹敵するユーザー体験を提供します。"
       },
       "plans": []
     },
@@ -302,7 +340,9 @@
       "identifier": "adaptive_mfa",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not offer risk-based or adaptive MFA. Authentication policies are configured statically per application."
+        "en": "WorkOS does not offer risk-based or adaptive MFA. Authentication policies are configured statically per application.",
+        "es": "WorkOS no ofrece MFA basado en riesgo o adaptativo. Las políticas de autenticación se configuran de forma estática por aplicación.",
+        "ja": "WorkOS は、リスクベースまたはアダプティブ MFA を提供していません。認証ポリシーは、アプリケーションごとに静的に設定されます。"
       },
       "plans": []
     },
@@ -310,7 +350,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No native Cisco Duo MFA integration. WorkOS supports Duo as an Enterprise SSO identity provider (SAML/OIDC), but not as a Duo-specific second-factor provider."
+        "en": "No native Cisco Duo MFA integration. WorkOS supports Duo as an Enterprise SSO identity provider (SAML/OIDC), but not as a Duo-specific second-factor provider.",
+        "es": "Sin integración nativa de MFA con Cisco Duo. WorkOS admite Duo como proveedor de identidad de Enterprise SSO (SAML/OIDC), pero no como proveedor de segundo factor específico de Duo.",
+        "ja": "Cisco Duo MFA のネイティブな統合はありません。WorkOS は Duo を Enterprise SSO の ID プロバイダー（SAML/OIDC）としてサポートしますが、Duo 固有の第 2 要素プロバイダーとしてはサポートしません。"
       },
       "plans": []
     },
@@ -318,7 +360,9 @@
       "identifier": "step_up_authentication",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not have a built-in step-up authentication mechanism. Re-authentication flows would need to be implemented at the application layer."
+        "en": "WorkOS does not have a built-in step-up authentication mechanism. Re-authentication flows would need to be implemented at the application layer.",
+        "es": "WorkOS no tiene un mecanismo integrado de autenticación step-up. Los flujos de reautenticación tendrían que implementarse en la capa de aplicación.",
+        "ja": "WorkOS には、組み込みのステップアップ認証の仕組みがありません。再認証フローは、アプリケーション層で実装する必要があります。"
       },
       "plans": []
     },
@@ -326,7 +370,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "WorkOS acts as an OIDC provider via WorkOS Connect. Supports authorization code flow with PKCE, token introspection, and standard discovery."
+        "en": "WorkOS acts as an OIDC provider via WorkOS Connect. Supports authorization code flow with PKCE, token introspection, and standard discovery.",
+        "es": "WorkOS actúa como proveedor OIDC mediante WorkOS Connect. Admite el flujo authorization code con PKCE, introspección de tokens y descubrimiento estándar.",
+        "ja": "WorkOS は、WorkOS Connect を通じて OIDC プロバイダーとして動作します。PKCE を使った認可コードフロー、トークンイントロスペクション、標準のディスカバリーをサポートします。"
       },
       "links": ["https://workos.com/docs/authkit/connect/oauth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -335,14 +381,18 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "WorkOS can act as a SAML 2.0 Identity Provider through WorkOS Connect, in addition to supporting SAML as a Service Provider (Enterprise SSO). Supports both SP-initiated and IdP-initiated flows."
+        "en": "WorkOS can act as a SAML 2.0 Identity Provider through WorkOS Connect, in addition to supporting SAML as a Service Provider (Enterprise SSO). Supports both SP-initiated and IdP-initiated flows.",
+        "es": "WorkOS puede actuar como proveedor de identidad SAML 2.0 mediante WorkOS Connect, además de admitir SAML como proveedor de servicios (Enterprise SSO). Admite flujos iniciados por el SP y por el IdP.",
+        "ja": "WorkOS は、SAML を Service Provider としてサポートする（Enterprise SSO）ことに加えて、WorkOS Connect を通じて SAML 2.0 Identity Provider としても動作できます。SP 起点と IdP 起点の両方のフローをサポートします。"
       },
       "links": ["https://workos.com/docs/sso"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Single Sign-On",
         "price": {
-          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)"
+          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)",
+          "es": "$125/conexión/mes para las conexiones 1-15 ($100 para 16-30, $80 para 31-50, $65 para 51-100, precio personalizado por encima de 100)",
+          "ja": "$125/接続/月（接続 1～15）（16～30 は $100、31～50 は $80、51～100 は $65、100 超はカスタム料金）"
         },
         "amount": 125,
         "period": "month",
@@ -372,7 +422,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not support WS-Federation. Microsoft Entra ID and ADFS are supported via SAML 2.0 and OIDC connections."
+        "en": "WorkOS does not support WS-Federation. Microsoft Entra ID and ADFS are supported via SAML 2.0 and OIDC connections.",
+        "es": "WorkOS no admite WS-Federation. Microsoft Entra ID y ADFS se admiten mediante conexiones SAML 2.0 y OIDC.",
+        "ja": "WorkOS は WS-Federation をサポートしていません。Microsoft Entra ID と ADFS は、SAML 2.0 および OIDC 接続でサポートされます。"
       },
       "plans": []
     },
@@ -380,7 +432,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 Client Credentials grant for service-to-service authentication. M2M tokens support API authorization for backend services and agentic workflows."
+        "en": "OAuth 2.0 Client Credentials grant for service-to-service authentication. M2M tokens support API authorization for backend services and agentic workflows.",
+        "es": "Concesión OAuth 2.0 Client Credentials para la autenticación entre servicios. Los tokens M2M permiten la autorización de API para servicios de backend y flujos de trabajo agénticos.",
+        "ja": "サービス間認証のための OAuth 2.0 クライアントクレデンシャルグラントです。M2M トークンは、バックエンドサービスやエージェント型ワークフローの API 認可をサポートします。"
       },
       "links": ["https://workos.com/docs/reference/user-management/authentication"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -389,14 +443,18 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Per-organization OIDC SSO connections for enterprise customers. Supports Okta, Google, PingIdentity, Generic OIDC, and many others. IT admins can self-configure connections via the Admin Portal."
+        "en": "Per-organization OIDC SSO connections for enterprise customers. Supports Okta, Google, PingIdentity, Generic OIDC, and many others. IT admins can self-configure connections via the Admin Portal.",
+        "es": "Conexiones SSO OIDC por organización para clientes empresariales. Admite Okta, Google, PingIdentity, OIDC genérico y muchos otros. Los administradores de TI pueden autoconfigurar las conexiones mediante el Admin Portal.",
+        "ja": "エンタープライズ顧客向けの、組織ごとの OIDC SSO 接続です。Okta、Google、PingIdentity、汎用 OIDC など、多数をサポートします。IT 管理者は Admin Portal で接続を自分で設定できます。"
       },
       "links": ["https://workos.com/docs/sso"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Single Sign-On",
         "price": {
-          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)"
+          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)",
+          "es": "$125/conexión/mes para las conexiones 1-15 ($100 para 16-30, $80 para 31-50, $65 para 51-100, precio personalizado por encima de 100)",
+          "ja": "$125/接続/月（接続 1～15）（16～30 は $100、31～50 は $80、51～100 は $65、100 超はカスタム料金）"
         },
         "amount": 125,
         "period": "month",
@@ -426,14 +484,18 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "Per-organization SAML 2.0 SSO connections. Supports Okta, Azure AD, ADFS, Google Workspace, JumpCloud, OneLogin, PingFederate, and 20+ enterprise IdPs. SP-initiated and IdP-initiated flows supported. Admin Portal enables self-service setup."
+        "en": "Per-organization SAML 2.0 SSO connections. Supports Okta, Azure AD, ADFS, Google Workspace, JumpCloud, OneLogin, PingFederate, and 20+ enterprise IdPs. SP-initiated and IdP-initiated flows supported. Admin Portal enables self-service setup.",
+        "es": "Conexiones SSO SAML 2.0 por organización. Admite Okta, Azure AD, ADFS, Google Workspace, JumpCloud, OneLogin, PingFederate y más de 20 IdP empresariales. Se admiten flujos iniciados por el SP y por el IdP. El Admin Portal permite la configuración de autoservicio.",
+        "ja": "組織ごとの SAML 2.0 SSO 接続です。Okta、Azure AD、ADFS、Google Workspace、JumpCloud、OneLogin、PingFederate、および 20 以上のエンタープライズ IdP をサポートします。SP 起点と IdP 起点の両方のフローをサポートします。Admin Portal によりセルフサービスでセットアップできます。"
       },
       "links": ["https://workos.com/docs/sso"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Single Sign-On",
         "price": {
-          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)"
+          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)",
+          "es": "$125/conexión/mes para las conexiones 1-15 ($100 para 16-30, $80 para 31-50, $65 para 51-100, precio personalizado por encima de 100)",
+          "ja": "$125/接続/月（接続 1～15）（16～30 は $100、31～50 は $80、51～100 は $65、100 超はカスタム料金）"
         },
         "amount": 125,
         "period": "month",
@@ -463,7 +525,9 @@
       "identifier": "active_directory_ldap",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not support native LDAP or Active Directory protocol. On-premises AD is integrated via SCIM provisioning or SAML/OIDC federation, not direct LDAP."
+        "en": "WorkOS does not support native LDAP or Active Directory protocol. On-premises AD is integrated via SCIM provisioning or SAML/OIDC federation, not direct LDAP.",
+        "es": "WorkOS no admite el protocolo LDAP ni Active Directory de forma nativa. AD local se integra mediante aprovisionamiento SCIM o federación SAML/OIDC, no mediante LDAP directo.",
+        "ja": "WorkOS は、ネイティブの LDAP または Active Directory プロトコルをサポートしていません。オンプレミスの AD は、直接の LDAP ではなく、SCIM プロビジョニングまたは SAML/OIDC フェデレーションで統合します。"
       },
       "plans": []
     },
@@ -471,7 +535,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) supported as both an SSO provider (SAML/OIDC federation) and a Directory Sync source via SCIM."
+        "en": "Microsoft Entra ID (Azure AD) supported as both an SSO provider (SAML/OIDC federation) and a Directory Sync source via SCIM.",
+        "es": "Microsoft Entra ID (Azure AD) se admite tanto como proveedor SSO (federación SAML/OIDC) como fuente de Directory Sync mediante SCIM.",
+        "ja": "Microsoft Entra ID（Azure AD）は、SSO プロバイダー（SAML/OIDC フェデレーション）と、SCIM による Directory Sync のソースの両方としてサポートされます。"
       },
       "links": ["https://workos.com/docs/directory-sync"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -480,7 +546,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Bulk user creation and import via the User Management API. Migration tooling supports importing users at scale from external systems."
+        "en": "Bulk user creation and import via the User Management API. Migration tooling supports importing users at scale from external systems.",
+        "es": "Creación e importación masiva de usuarios mediante la User Management API. Las herramientas de migración permiten importar usuarios a gran escala desde sistemas externos.",
+        "ja": "User Management API によるバルクのユーザー作成とインポートです。移行ツールにより、外部システムから大規模にユーザーをインポートできます。"
       },
       "links": ["https://workos.com/docs/user-management/migrate-users"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -489,7 +557,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import users with existing password hashes during migration. Supported algorithms include bcrypt, scrypt, argon2i, argon2id, MD5, SHA-1, and PBKDF2."
+        "en": "Import users with existing password hashes during migration. Supported algorithms include bcrypt, scrypt, argon2i, argon2id, MD5, SHA-1, and PBKDF2.",
+        "es": "Importa usuarios con hashes de contraseña existentes durante la migración. Los algoritmos compatibles incluyen bcrypt, scrypt, argon2i, argon2id, MD5, SHA-1 y PBKDF2.",
+        "ja": "移行時に、既存のパスワードハッシュを持つユーザーをインポートできます。サポートされるアルゴリズムは、bcrypt、scrypt、argon2i、argon2id、MD5、SHA-1、PBKDF2 です。"
       },
       "links": ["https://workos.com/docs/user-management/migrate-users"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -498,7 +568,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via the User Management API with pagination and filtering support."
+        "en": "Export users via the User Management API with pagination and filtering support.",
+        "es": "Exporta usuarios mediante la User Management API con soporte de paginación y filtrado.",
+        "ja": "User Management API で、ページネーションとフィルタリングに対応したユーザーのエクスポートができます。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -507,7 +579,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "partial",
       "description": {
-        "en": "Individual user update and delete operations are supported via the API. No dedicated bulk batch endpoint; bulk operations require iterating through the API."
+        "en": "Individual user update and delete operations are supported via the API. No dedicated bulk batch endpoint; bulk operations require iterating through the API.",
+        "es": "Las operaciones individuales de actualización y eliminación de usuarios se admiten mediante la API. No hay un endpoint de lote masivo dedicado; las operaciones masivas requieren iterar a través de la API.",
+        "ja": "個別のユーザーの更新と削除は、API でサポートされます。専用のバルクバッチエンドポイントはなく、バルク操作には API を繰り返し呼び出す必要があります。"
       },
       "plans": ["Pay as You Go", "Annual Credits"]
     },
@@ -515,7 +589,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "User import API supports upsert semantics for migration scenarios."
+        "en": "User import API supports upsert semantics for migration scenarios.",
+        "es": "La API de importación de usuarios admite semántica de upsert para escenarios de migración.",
+        "ja": "ユーザーインポート API は、移行シナリオ向けの upsert のセマンティクスをサポートします。"
       },
       "links": ["https://workos.com/docs/user-management/migrate-users"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -529,7 +605,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "MFA enrollments (TOTP secrets, WebAuthn credentials) cannot be imported. Users must re-enroll MFA after migrating to WorkOS."
+        "en": "MFA enrollments (TOTP secrets, WebAuthn credentials) cannot be imported. Users must re-enroll MFA after migrating to WorkOS.",
+        "es": "Las inscripciones en MFA (secretos TOTP, credenciales WebAuthn) no se pueden importar. Los usuarios deben volver a inscribirse en MFA tras migrar a WorkOS.",
+        "ja": "MFA 登録（TOTP シークレット、WebAuthn 認証情報）はインポートできません。ユーザーは WorkOS への移行後に MFA を再登録する必要があります。"
       },
       "plans": []
     },
@@ -537,14 +615,18 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "Directory Sync: enterprise identity providers (Okta, Microsoft Entra ID, Google Workspace, Workday, JumpCloud, and any SCIM 2.0-compliant directory) push user and group changes to WorkOS via SCIM 2.0."
+        "en": "Directory Sync: enterprise identity providers (Okta, Microsoft Entra ID, Google Workspace, Workday, JumpCloud, and any SCIM 2.0-compliant directory) push user and group changes to WorkOS via SCIM 2.0.",
+        "es": "Directory Sync: los proveedores de identidad empresariales (Okta, Microsoft Entra ID, Google Workspace, Workday, JumpCloud y cualquier directorio compatible con SCIM 2.0) envían los cambios de usuarios y grupos a WorkOS mediante SCIM 2.0.",
+        "ja": "Directory Sync：エンタープライズ ID プロバイダー（Okta、Microsoft Entra ID、Google Workspace、Workday、JumpCloud、および SCIM 2.0 準拠のあらゆるディレクトリ）が、SCIM 2.0 を介してユーザーとグループの変更を WorkOS にプッシュします。"
       },
       "links": ["https://workos.com/docs/directory-sync"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Directory Sync",
         "price": {
-          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)"
+          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)",
+          "es": "$125/conexión/mes para las conexiones 1-15 ($100 para 16-30, $80 para 31-50, $65 para 51-100, precio personalizado por encima de 100)",
+          "ja": "$125/接続/月（接続 1～15）（16～30 は $100、31～50 は $80、51～100 は $65、100 超はカスタム料金）"
         },
         "amount": 125,
         "period": "month",
@@ -573,7 +655,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not push user changes to downstream third-party applications as a SCIM client. WorkOS delivers directory sync events to your application via webhooks and the Events API."
+        "en": "WorkOS does not push user changes to downstream third-party applications as a SCIM client. WorkOS delivers directory sync events to your application via webhooks and the Events API.",
+        "es": "WorkOS no envía los cambios de usuarios a aplicaciones de terceros posteriores como cliente SCIM. WorkOS entrega los eventos de sincronización de directorios a tu aplicación mediante webhooks y la Events API.",
+        "ja": "WorkOS は、SCIM クライアントとして、下流のサードパーティアプリケーションにユーザーの変更をプッシュしません。WorkOS は、ディレクトリ同期イベントを、Webhook と Events API を通じてアプリケーションに配信します。"
       },
       "plans": []
     },
@@ -581,14 +665,18 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "Directory Group sync is supported. Group membership changes from enterprise IdPs are delivered via Directory Sync events and available via the Groups API."
+        "en": "Directory Group sync is supported. Group membership changes from enterprise IdPs are delivered via Directory Sync events and available via the Groups API.",
+        "es": "Se admite la sincronización de Directory Groups. Los cambios de pertenencia a grupos de IdP empresariales se entregan mediante eventos de Directory Sync y están disponibles mediante la Groups API.",
+        "ja": "ディレクトリグループの同期をサポートします。エンタープライズ IdP からのグループメンバーシップの変更は、Directory Sync イベントを通じて配信され、Groups API で取得できます。"
       },
       "links": ["https://workos.com/docs/directory-sync"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Directory Sync",
         "price": {
-          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)"
+          "en": "$125/connection/month for connections 1-15 ($100 for 16-30, $80 for 31-50, $65 for 51-100, custom pricing above 100)",
+          "es": "$125/conexión/mes para las conexiones 1-15 ($100 para 16-30, $80 para 31-50, $65 para 51-100, precio personalizado por encima de 100)",
+          "ja": "$125/接続/月（接続 1～15）（16～30 は $100、31～50 は $80、51～100 は $65、100 超はカスタム料金）"
         },
         "amount": 125,
         "period": "month",
@@ -617,7 +705,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-time user provisioning creates WorkOS user records on first SSO login without pre-provisioning via Directory Sync."
+        "en": "Just-in-time user provisioning creates WorkOS user records on first SSO login without pre-provisioning via Directory Sync.",
+        "es": "El aprovisionamiento de usuarios just-in-time crea registros de usuario de WorkOS en el primer inicio de sesión SSO, sin aprovisionamiento previo mediante Directory Sync.",
+        "ja": "ジャストインタイムのユーザープロビジョニングでは、Directory Sync による事前プロビジョニングなしで、最初の SSO ログイン時に WorkOS のユーザーレコードが作成されます。"
       },
       "links": ["https://workos.com/docs/sso"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -626,7 +716,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "WorkOS provides migration tooling for gradual user migration from legacy systems, including password hash import and API-driven user creation that avoids forced password resets."
+        "en": "WorkOS provides migration tooling for gradual user migration from legacy systems, including password hash import and API-driven user creation that avoids forced password resets.",
+        "es": "WorkOS proporciona herramientas de migración para la migración gradual de usuarios desde sistemas heredados, incluida la importación de hashes de contraseña y la creación de usuarios mediante API que evita los restablecimientos forzados de contraseña.",
+        "ja": "WorkOS は、レガシーシステムからユーザーを段階的に移行するための移行ツールを提供しています。これには、パスワードハッシュのインポートや、パスワードの強制リセットを避ける API 駆動のユーザー作成が含まれます。"
       },
       "links": ["https://workos.com/docs/user-management/migrate-users"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -635,7 +727,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "AuthKit provides a built-in User Security Widget for end-user MFA management and account security settings. Profile management available via AuthKit hosted UI."
+        "en": "AuthKit provides a built-in User Security Widget for end-user MFA management and account security settings. Profile management available via AuthKit hosted UI.",
+        "es": "AuthKit proporciona un User Security Widget integrado para la gestión de MFA por parte del usuario final y los ajustes de seguridad de la cuenta. La gestión de perfil está disponible mediante la interfaz alojada de AuthKit.",
+        "ja": "AuthKit は、エンドユーザーの MFA 管理とアカウントセキュリティ設定のために、組み込みの User Security Widget を提供します。プロフィール管理は、AuthKit のホスト型 UI で利用できます。"
       },
       "links": ["https://workos.com/docs/authkit/overview"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -644,7 +738,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Multiple authentication methods (social, enterprise SSO, passkeys) can be linked to a single user account."
+        "en": "Multiple authentication methods (social, enterprise SSO, passkeys) can be linked to a single user account.",
+        "es": "Varios métodos de autenticación (social, SSO empresarial, passkeys) pueden vincularse a una única cuenta de usuario.",
+        "ja": "複数の認証方法（ソーシャル、エンタープライズ SSO、パスキー）を、1 つのユーザーアカウントに連携できます。"
       },
       "links": ["https://workos.com/docs/user-management"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -653,7 +749,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Users can be deactivated via the User Management API to prevent all sign-in."
+        "en": "Users can be deactivated via the User Management API to prevent all sign-in.",
+        "es": "Los usuarios pueden desactivarse mediante la API de User Management para impedir cualquier inicio de sesión.",
+        "ja": "User Management APIを使用してユーザーを無効化し、すべてのサインインを防止できます。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -662,7 +760,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom user-editable metadata stored per user via the User Management API."
+        "en": "Custom user-editable metadata stored per user via the User Management API.",
+        "es": "Metadatos personalizados editables por el usuario, almacenados por usuario mediante la API de User Management.",
+        "ja": "User Management APIを通じて、ユーザーごとに保存されるユーザー編集可能なカスタムメタデータです。"
       },
       "links": ["https://workos.com/docs/user-management"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -671,7 +771,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Application-managed, non-user-editable metadata on user objects via the API."
+        "en": "Application-managed, non-user-editable metadata on user objects via the API.",
+        "es": "Metadatos gestionados por la aplicación, no editables por el usuario, en los objetos de usuario mediante la API.",
+        "ja": "APIを通じてユーザーオブジェクトに保存される、アプリケーション管理のユーザー編集不可のメタデータです。"
       },
       "links": ["https://workos.com/docs/user-management"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -680,7 +782,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "Metadata limits are documented in the WorkOS developer reference."
+        "en": "Metadata limits are documented in the WorkOS developer reference.",
+        "es": "Los límites de metadatos están documentados en la referencia para desarrolladores de WorkOS.",
+        "ja": "メタデータの上限はWorkOSの開発者リファレンスに記載されています。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -689,7 +793,9 @@
       "identifier": "user_search",
       "status": "supported",
       "description": {
-        "en": "Search and filter users by email, organization, and other attributes via the User Management API."
+        "en": "Search and filter users by email, organization, and other attributes via the User Management API.",
+        "es": "Búsqueda y filtrado de usuarios por correo electrónico, organización y otros atributos mediante la API de User Management.",
+        "ja": "User Management APIを使用して、メールアドレス、組織、その他の属性でユーザーを検索およびフィルタリングできます。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -698,7 +804,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Role-based access control via the Roles API. Roles can be assigned to users within organizations, and WorkOS FGA extends this with hierarchical resource-scoped permissions."
+        "en": "Role-based access control via the Roles API. Roles can be assigned to users within organizations, and WorkOS FGA extends this with hierarchical resource-scoped permissions.",
+        "es": "Control de acceso basado en roles mediante la API de Roles. Los roles pueden asignarse a usuarios dentro de organizaciones, y WorkOS FGA lo amplía con permisos jerárquicos con alcance por recurso.",
+        "ja": "Roles APIによるロールベースのアクセス制御です。ロールは組織内のユーザーに割り当てることができ、WorkOS FGAは階層的なリソーススコープの権限でこれを拡張します。"
       },
       "links": ["https://workos.com/docs/user-management/roles"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -707,7 +815,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Organizations are a first-class B2B multi-tenancy primitive in WorkOS. Each organization can have dedicated SSO connections, Directory Sync, domain verification, member management, and Admin Portal access."
+        "en": "Organizations are a first-class B2B multi-tenancy primitive in WorkOS. Each organization can have dedicated SSO connections, Directory Sync, domain verification, member management, and Admin Portal access.",
+        "es": "Las organizaciones son una primitiva de multitenencia B2B de primer nivel en WorkOS. Cada organización puede tener conexiones SSO dedicadas, Directory Sync, verificación de dominios, gestión de miembros y acceso al Admin Portal.",
+        "ja": "組織は、WorkOSにおけるB2Bマルチテナンシーの第一級プリミティブです。各組織には、専用のSSO接続、Directory Sync、ドメイン検証、メンバー管理、Admin Portalアクセスを設定できます。"
       },
       "links": ["https://workos.com/docs/user-management/organizations"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -716,7 +826,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Password strength and complexity requirements configurable per application via the WorkOS Dashboard."
+        "en": "Password strength and complexity requirements configurable per application via the WorkOS Dashboard.",
+        "es": "Requisitos de robustez y complejidad de contraseñas configurables por aplicación desde el WorkOS Dashboard.",
+        "ja": "パスワードの強度と複雑さの要件を、WorkOS Dashboardからアプリケーションごとに設定できます。"
       },
       "links": ["https://workos.com/docs/authkit/email-password"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -725,7 +837,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Username and email format restrictions configurable per application."
+        "en": "Username and email format restrictions configurable per application.",
+        "es": "Restricciones de formato de nombre de usuario y correo electrónico configurables por aplicación.",
+        "ja": "ユーザー名とメールアドレスの形式制限をアプリケーションごとに設定できます。"
       },
       "links": ["https://workos.com/docs/user-management"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -734,7 +848,9 @@
       "identifier": "progressive_profiling",
       "status": "partial",
       "description": {
-        "en": "PassKey progressive enrollment prompts users to adopt stronger authentication on subsequent sign-ins. Full progressive profiling forms for collecting arbitrary user attributes are not a built-in feature."
+        "en": "PassKey progressive enrollment prompts users to adopt stronger authentication on subsequent sign-ins. Full progressive profiling forms for collecting arbitrary user attributes are not a built-in feature.",
+        "es": "La inscripción progresiva de PassKey invita a los usuarios a adoptar una autenticación más robusta en inicios de sesión posteriores. Los formularios completos de progressive profiling para recopilar atributos de usuario arbitrarios no son una función integrada.",
+        "ja": "PassKeyの段階的登録により、以降のサインイン時にユーザーへより強力な認証の導入を促します。任意のユーザー属性を収集する完全なプログレッシブプロファイリングフォームは、組み込み機能として提供されていません。"
       },
       "plans": ["Pay as You Go", "Annual Credits"]
     },
@@ -742,7 +858,9 @@
       "identifier": "abac",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not have a built-in ABAC policy engine. Attribute-based rules can be implemented at the application level using user metadata from WorkOS."
+        "en": "WorkOS does not have a built-in ABAC policy engine. Attribute-based rules can be implemented at the application level using user metadata from WorkOS.",
+        "es": "WorkOS no dispone de un motor de políticas ABAC integrado. Las reglas basadas en atributos pueden implementarse a nivel de aplicación usando los metadatos de usuario de WorkOS.",
+        "ja": "WorkOSには組み込みのABACポリシーエンジンがありません。属性ベースのルールは、WorkOSのユーザーメタデータを使用してアプリケーションレベルで実装できます。"
       },
       "plans": []
     },
@@ -750,7 +868,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "WorkOS FGA extends RBAC with hierarchical, resource-scoped access control. Subjects (users/groups), resources (workspace, project, document), and privileges (roles/permissions) support inheritance down the resource hierarchy, sharing conceptual similarities with Zanzibar-style ReBAC."
+        "en": "WorkOS FGA extends RBAC with hierarchical, resource-scoped access control. Subjects (users/groups), resources (workspace, project, document), and privileges (roles/permissions) support inheritance down the resource hierarchy, sharing conceptual similarities with Zanzibar-style ReBAC.",
+        "es": "WorkOS FGA amplía RBAC con un control de acceso jerárquico y con alcance por recurso. Los sujetos (usuarios/grupos), los recursos (workspace, proyecto, documento) y los privilegios (roles/permisos) admiten herencia a lo largo de la jerarquía de recursos, con similitudes conceptuales con el ReBAC de estilo Zanzibar.",
+        "ja": "WorkOS FGAは、階層的でリソーススコープのアクセス制御によりRBACを拡張します。サブジェクト（ユーザー/グループ）、リソース（ワークスペース、プロジェクト、ドキュメント）、権限（ロール/パーミッション）は、リソース階層を下って継承をサポートし、ZanzibarスタイルのReBACと概念的な類似性があります。"
       },
       "links": ["https://workos.com/docs/fga"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -759,7 +879,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 scopes and permissions for API access control via WorkOS Connect. M2M Client Credentials flow for backend service authorization."
+        "en": "OAuth 2.0 scopes and permissions for API access control via WorkOS Connect. M2M Client Credentials flow for backend service authorization.",
+        "es": "Scopes y permisos de OAuth 2.0 para el control de acceso a APIs mediante WorkOS Connect. Flujo M2M Client Credentials para la autorización de servicios backend.",
+        "ja": "WorkOS Connectを通じたAPIアクセス制御のためのOAuth 2.0スコープとパーミッションです。バックエンドサービス認可のためのM2M Client Credentialsフローを提供します。"
       },
       "links": ["https://workos.com/docs/authkit/connect/oauth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -780,7 +902,9 @@
       "identifier": "hipaa_baa",
       "status": "supported",
       "description": {
-        "en": "WorkOS can sign Business Associate Agreements (BAAs) for customers under enterprise plans."
+        "en": "WorkOS can sign Business Associate Agreements (BAAs) for customers under enterprise plans.",
+        "es": "WorkOS puede firmar Business Associate Agreements (BAA) para los clientes con planes enterprise.",
+        "ja": "WorkOSは、エンタープライズプランのお客様と事業提携契約（BAA）を締結できます。"
       },
       "links": ["https://workos.com/security"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -806,7 +930,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "User data exportable via the User Management API for GDPR portability requests."
+        "en": "User data exportable via the User Management API for GDPR portability requests.",
+        "es": "Los datos de usuario pueden exportarse mediante la API de User Management para solicitudes de portabilidad del RGPD.",
+        "ja": "GDPRのデータポータビリティ要求に対応するため、User Management APIを通じてユーザーデータをエクスポートできます。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -815,7 +941,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Users can be permanently deleted via the User Management API to satisfy GDPR right to erasure."
+        "en": "Users can be permanently deleted via the User Management API to satisfy GDPR right to erasure.",
+        "es": "Los usuarios pueden eliminarse de forma permanente mediante la API de User Management para cumplir el derecho de supresión del RGPD.",
+        "ja": "GDPRの消去権に対応するため、User Management APIを通じてユーザーを完全に削除できます。"
       },
       "links": ["https://workos.com/docs/reference/user-management/user"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -824,7 +952,9 @@
       "identifier": "consent_management",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not have a built-in consent management or privacy consent feature. OAuth 2.0 scopes provide basic consent screens for WorkOS Connect applications."
+        "en": "WorkOS does not have a built-in consent management or privacy consent feature. OAuth 2.0 scopes provide basic consent screens for WorkOS Connect applications.",
+        "es": "WorkOS no dispone de una función integrada de gestión del consentimiento ni de consentimiento de privacidad. Los scopes de OAuth 2.0 proporcionan pantallas de consentimiento básicas para las aplicaciones de WorkOS Connect.",
+        "ja": "WorkOSには組み込みの同意管理またはプライバシー同意機能がありません。OAuth 2.0スコープにより、WorkOS Connectアプリケーション向けの基本的な同意画面を提供します。"
       },
       "plans": []
     },
@@ -832,7 +962,9 @@
       "identifier": "region_deployment",
       "status": "partial",
       "description": {
-        "en": "WorkOS infrastructure is primarily US-based. Personal data transferred outside the EEA is stored in the US. BYOK Vault allows encryption keys to remain in specific cloud regions (AWS KMS, Azure Key Vault, Google Cloud KMS)."
+        "en": "WorkOS infrastructure is primarily US-based. Personal data transferred outside the EEA is stored in the US. BYOK Vault allows encryption keys to remain in specific cloud regions (AWS KMS, Azure Key Vault, Google Cloud KMS).",
+        "es": "La infraestructura de WorkOS está principalmente en EE. UU. Los datos personales transferidos fuera del EEE se almacenan en EE. UU. BYOK Vault permite que las claves de cifrado permanezcan en regiones de nube específicas (AWS KMS, Azure Key Vault, Google Cloud KMS).",
+        "ja": "WorkOSのインフラストラクチャは主に米国にあります。EEA外に転送される個人データは米国に保存されます。BYOK Vaultにより、暗号化キーを特定のクラウドリージョン（AWS KMS、Azure Key Vault、Google Cloud KMS）内に保持できます。"
       },
       "links": ["https://workos.com/legal/data-processing-addendum"],
       "values": ["US"],
@@ -842,7 +974,9 @@
       "identifier": "private_cloud_deployment",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS is a SaaS-only platform with no self-hosted or on-premises deployment option."
+        "en": "WorkOS is a SaaS-only platform with no self-hosted or on-premises deployment option.",
+        "es": "WorkOS es una plataforma exclusivamente SaaS, sin opción de despliegue autoalojado ni on-premises.",
+        "ja": "WorkOSはSaaS専用のプラットフォームであり、セルフホストやオンプレミスのデプロイオプションはありません。"
       },
       "plans": []
     },
@@ -850,14 +984,18 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Audit Logs product captures authentication and administrative events with configurable retention. Available as a separate paid add-on ($99/month per million events)."
+        "en": "Audit Logs product captures authentication and administrative events with configurable retention. Available as a separate paid add-on ($99/month per million events).",
+        "es": "El producto Audit Logs registra eventos de autenticación y administrativos con retención configurable. Disponible como complemento de pago independiente ($99/mes por millón de eventos).",
+        "ja": "Audit Logs製品は、設定可能な保持期間で認証イベントと管理イベントを記録します。別途有料のアドオンとして提供されます（100万イベントあたり月額$99）。"
       },
       "links": ["https://workos.com/docs/audit-logs"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Audit Logs",
         "price": {
-          "en": "$99/month per million retained events"
+          "en": "$99/month per million retained events",
+          "es": "$99/mes por millón de eventos retenidos",
+          "ja": "保持イベント100万件あたり月額$99"
         },
         "amount": 99,
         "period": "month",
@@ -869,14 +1007,18 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Audit Logs can be streamed to external SIEM systems. $125/month per SIEM connection."
+        "en": "Audit Logs can be streamed to external SIEM systems. $125/month per SIEM connection.",
+        "es": "Los Audit Logs pueden enviarse en streaming a sistemas SIEM externos. $125/mes por conexión SIEM.",
+        "ja": "Audit Logsを外部のSIEMシステムにストリーミングできます。SIEM接続あたり月額$125。"
       },
       "links": ["https://workos.com/docs/audit-logs"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Audit Logs SIEM streaming",
         "price": {
-          "en": "$125/month per SIEM connection"
+          "en": "$125/month per SIEM connection",
+          "es": "$125/mes por conexión SIEM",
+          "ja": "SIEM接続あたり月額$125"
         },
         "amount": 125,
         "period": "month",
@@ -887,7 +1029,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not provide a dedicated threat monitoring dashboard. Security analytics are available via Radar reports and the Audit Logs product."
+        "en": "WorkOS does not provide a dedicated threat monitoring dashboard. Security analytics are available via Radar reports and the Audit Logs product.",
+        "es": "WorkOS no ofrece un panel dedicado de monitorización de amenazas. Los análisis de seguridad están disponibles mediante los informes de Radar y el producto Audit Logs.",
+        "ja": "WorkOSには専用の脅威モニタリングダッシュボードはありません。セキュリティ分析は、RadarレポートとAudit Logs製品で利用できます。"
       },
       "plans": []
     },
@@ -895,7 +1039,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "All data encrypted at rest. WorkOS Vault uses envelope encryption with Data Encryption Keys (DEK) and Key Encryption Keys (KEK)."
+        "en": "All data encrypted at rest. WorkOS Vault uses envelope encryption with Data Encryption Keys (DEK) and Key Encryption Keys (KEK).",
+        "es": "Todos los datos se cifran en reposo. WorkOS Vault utiliza cifrado de sobre con Data Encryption Keys (DEK) y Key Encryption Keys (KEK).",
+        "ja": "すべてのデータは保存時に暗号化されます。WorkOS Vaultは、データ暗号化キー（DEK）とキー暗号化キー（KEK）によるエンベロープ暗号化を使用します。"
       },
       "links": ["https://workos.com/security"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -904,7 +1050,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "All endpoints enforced over TLS. SPF, DKIM, and DMARC configured automatically for email authentication."
+        "en": "All endpoints enforced over TLS. SPF, DKIM, and DMARC configured automatically for email authentication.",
+        "es": "Todos los endpoints se sirven obligatoriamente mediante TLS. SPF, DKIM y DMARC se configuran automáticamente para la autenticación del correo electrónico.",
+        "ja": "すべてのエンドポイントでTLSが強制されます。メール認証のため、SPF、DKIM、DMARCが自動的に設定されます。"
       },
       "links": ["https://workos.com/security"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -913,7 +1061,9 @@
       "identifier": "customer_managed_keys",
       "status": "supported",
       "description": {
-        "en": "WorkOS Vault supports Bring Your Own Key (BYOK). Customers provide encryption keys managed in AWS KMS, Azure Key Vault, or Google Cloud KMS. WorkOS access is scoped and auditable."
+        "en": "WorkOS Vault supports Bring Your Own Key (BYOK). Customers provide encryption keys managed in AWS KMS, Azure Key Vault, or Google Cloud KMS. WorkOS access is scoped and auditable.",
+        "es": "WorkOS Vault admite Bring Your Own Key (BYOK). Los clientes aportan claves de cifrado gestionadas en AWS KMS, Azure Key Vault o Google Cloud KMS. El acceso de WorkOS está acotado y es auditable.",
+        "ja": "WorkOS Vaultは、Bring Your Own Key（BYOK）をサポートします。お客様は、AWS KMS、Azure Key Vault、またはGoogle Cloud KMSで管理される暗号化キーを提供します。WorkOSのアクセスは範囲が限定され、監査可能です。"
       },
       "links": ["https://workos.com/docs/vault/byok"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -922,14 +1072,18 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "WorkOS Radar provides bot, fraud, and abuse detection for authentication flows. First 1,000 checks included free; $100/month per 50,000 additional checks."
+        "en": "WorkOS Radar provides bot, fraud, and abuse detection for authentication flows. First 1,000 checks included free; $100/month per 50,000 additional checks.",
+        "es": "WorkOS Radar ofrece detección de bots, fraude y abuso en los flujos de autenticación. Las primeras 1.000 comprobaciones se incluyen gratis; $100/mes por cada 50.000 comprobaciones adicionales.",
+        "ja": "WorkOS Radarは、認証フローに対するボット、不正、悪用の検知を提供します。最初の1,000回のチェックは無料で、追加の50,000回のチェックごとに月額$100です。"
       },
       "links": ["https://workos.com/docs/radar"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Radar",
         "price": {
-          "en": "1,000 checks free, then $100/month per 50,000 checks"
+          "en": "1,000 checks free, then $100/month per 50,000 checks",
+          "es": "1.000 comprobaciones gratis, después $100/mes por cada 50.000 comprobaciones",
+          "ja": "1,000回のチェックは無料、以降は50,000回のチェックごとに月額$100"
         },
         "amount": 100,
         "period": "month",
@@ -942,7 +1096,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Automatic account lockout and rate limiting on authentication endpoints to prevent brute force attacks."
+        "en": "Automatic account lockout and rate limiting on authentication endpoints to prevent brute force attacks.",
+        "es": "Bloqueo automático de cuentas y limitación de tasa en los endpoints de autenticación para evitar ataques de fuerza bruta.",
+        "ja": "ブルートフォース攻撃を防ぐため、認証エンドポイントで自動アカウントロックアウトとレート制限を行います。"
       },
       "links": ["https://workos.com/docs/authkit"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -951,7 +1107,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "WorkOS Radar detects and throttles suspicious sign-in attempts from anomalous IP addresses as part of fraud protection."
+        "en": "WorkOS Radar detects and throttles suspicious sign-in attempts from anomalous IP addresses as part of fraud protection.",
+        "es": "WorkOS Radar detecta y limita los intentos de inicio de sesión sospechosos desde direcciones IP anómalas como parte de la protección contra el fraude.",
+        "ja": "WorkOS Radarは、不正対策の一環として、異常なIPアドレスからの不審なサインイン試行を検知し、スロットリングします。"
       },
       "links": ["https://workos.com/docs/radar"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -975,7 +1133,9 @@
       "identifier": "device_fingerprinting",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not expose device fingerprinting as a standalone feature. Radar handles bot and fraud detection at the network/request level."
+        "en": "WorkOS does not expose device fingerprinting as a standalone feature. Radar handles bot and fraud detection at the network/request level.",
+        "es": "WorkOS no expone la huella digital de dispositivos como una función independiente. Radar gestiona la detección de bots y fraude a nivel de red/solicitud.",
+        "ja": "WorkOSはデバイスフィンガープリンティングを単独の機能として提供していません。Radarは、ネットワーク/リクエストレベルでボットと不正の検知を処理します。"
       },
       "plans": []
     },
@@ -983,7 +1143,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Admin Portal supports per-organization branding. AuthKit supports application-level branding customization (logo, colors, domain)."
+        "en": "Admin Portal supports per-organization branding. AuthKit supports application-level branding customization (logo, colors, domain).",
+        "es": "El Admin Portal admite personalización de marca por organización. AuthKit admite la personalización de marca a nivel de aplicación (logotipo, colores, dominio).",
+        "ja": "Admin Portalは組織ごとのブランディングをサポートします。AuthKitは、アプリケーションレベルのブランディングのカスタマイズ（ロゴ、色、ドメイン）をサポートします。"
       },
       "links": ["https://workos.com/docs/admin-portal/custom-branding"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -992,7 +1154,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "MFA enforcement can be configured per organization, requiring enterprise users to complete MFA based on their organization's policy."
+        "en": "MFA enforcement can be configured per organization, requiring enterprise users to complete MFA based on their organization's policy.",
+        "es": "La obligatoriedad de MFA puede configurarse por organización, de modo que los usuarios enterprise deban completar MFA según la política de su organización.",
+        "ja": "MFAの強制は組織ごとに設定でき、エンタープライズユーザーに組織のポリシーに基づいたMFAの完了を求めます。"
       },
       "links": ["https://workos.com/docs/user-management/organizations"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1001,7 +1165,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "AuthKit provides a fully hosted and customizable login UI (logo, colors, background image, custom domain). Handles all authentication flows including social login, passkeys, and Enterprise SSO."
+        "en": "AuthKit provides a fully hosted and customizable login UI (logo, colors, background image, custom domain). Handles all authentication flows including social login, passkeys, and Enterprise SSO.",
+        "es": "AuthKit ofrece una interfaz de inicio de sesión totalmente alojada y personalizable (logotipo, colores, imagen de fondo, dominio personalizado). Gestiona todos los flujos de autenticación, incluidos el inicio de sesión social, las passkeys y el SSO Enterprise.",
+        "ja": "AuthKitは、完全にホスト型でカスタマイズ可能なログインUI（ロゴ、色、背景画像、カスタムドメイン）を提供します。ソーシャルログイン、パスキー、Enterprise SSOを含むすべての認証フローを処理します。"
       },
       "links": ["https://workos.com/docs/authkit/hosted-ui"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1010,7 +1176,9 @@
       "identifier": "embedded_login",
       "status": "partial",
       "description": {
-        "en": "AuthKit is primarily a hosted-redirect login experience. Embedding components directly in app UIs requires custom implementation using the WorkOS User Management API."
+        "en": "AuthKit is primarily a hosted-redirect login experience. Embedding components directly in app UIs requires custom implementation using the WorkOS User Management API.",
+        "es": "AuthKit es principalmente una experiencia de inicio de sesión alojada con redirección. Incrustar componentes directamente en la interfaz de las aplicaciones requiere una implementación personalizada con la API de User Management de WorkOS.",
+        "ja": "AuthKitは主にホスト型リダイレクト方式のログイン体験です。アプリのUIにコンポーネントを直接埋め込むには、WorkOS User Management APIを使用したカスタム実装が必要です。"
       },
       "links": ["https://workos.com/docs/authkit"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1019,14 +1187,18 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Custom domain ($99/month) and full branding customization (logo, colors, background) removes WorkOS branding from the AuthKit login experience."
+        "en": "Custom domain ($99/month) and full branding customization (logo, colors, background) removes WorkOS branding from the AuthKit login experience.",
+        "es": "El dominio personalizado ($99/mes) y la personalización completa de marca (logotipo, colores, fondo) eliminan la marca de WorkOS de la experiencia de inicio de sesión de AuthKit.",
+        "ja": "カスタムドメイン（月額$99）と完全なブランディングのカスタマイズ（ロゴ、色、背景）により、AuthKitのログイン体験からWorkOSのブランディングを削除できます。"
       },
       "links": ["https://workos.com/docs/user-management/branding"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Custom domain",
         "price": {
-          "en": "$99/month"
+          "en": "$99/month",
+          "es": "$99/mes",
+          "ja": "月額$99"
         },
         "amount": 99,
         "period": "month"
@@ -1036,7 +1208,9 @@
       "identifier": "localization",
       "status": "partial",
       "description": {
-        "en": "AuthKit UI supports some localization capabilities. Full multi-language i18n support is not prominently documented."
+        "en": "AuthKit UI supports some localization capabilities. Full multi-language i18n support is not prominently documented.",
+        "es": "La interfaz de AuthKit admite algunas capacidades de localización. La compatibilidad completa con i18n multilingüe no está documentada de forma destacada.",
+        "ja": "AuthKit UIは一部のローカライズ機能をサポートしています。完全な多言語i18nサポートについては、目立った記載がありません。"
       },
       "links": ["https://workos.com/docs/authkit"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1045,7 +1219,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "AuthKit provides a hosted login UI with ready-to-use components for all authentication flows. Framework-specific integration guides available for Next.js, Remix, Astro, and others."
+        "en": "AuthKit provides a hosted login UI with ready-to-use components for all authentication flows. Framework-specific integration guides available for Next.js, Remix, Astro, and others.",
+        "es": "AuthKit ofrece una interfaz de inicio de sesión alojada con componentes listos para usar para todos los flujos de autenticación. Hay guías de integración específicas para Next.js, Remix, Astro y otros frameworks.",
+        "ja": "AuthKitは、すべての認証フロー向けにすぐに使えるコンポーネントを備えたホスト型ログインUIを提供します。Next.js、Remix、Astroなど向けに、フレームワーク別の統合ガイドが用意されています。"
       },
       "links": ["https://workos.com/docs/authkit"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1054,7 +1230,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "WorkOS Dashboard provides analytics for authentication events, active users, and SSO/Directory Sync connection activity."
+        "en": "WorkOS Dashboard provides analytics for authentication events, active users, and SSO/Directory Sync connection activity.",
+        "es": "El WorkOS Dashboard ofrece analíticas de eventos de autenticación, usuarios activos y actividad de las conexiones SSO/Directory Sync.",
+        "ja": "WorkOS Dashboardは、認証イベント、アクティブユーザー、SSO/Directory Sync接続のアクティビティの分析を提供します。"
       },
       "links": ["https://workos.com/docs"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1063,7 +1241,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Official SDKs for Node.js/TypeScript, Python, Ruby, Go, PHP, Java, and .NET. Framework-specific quickstarts for Next.js, Remix, Astro, Express, Laravel, Django, Rails, and more."
+        "en": "Official SDKs for Node.js/TypeScript, Python, Ruby, Go, PHP, Java, and .NET. Framework-specific quickstarts for Next.js, Remix, Astro, Express, Laravel, Django, Rails, and more.",
+        "es": "SDK oficiales para Node.js/TypeScript, Python, Ruby, Go, PHP, Java y .NET. Guías de inicio rápido específicas para Next.js, Remix, Astro, Express, Laravel, Django, Rails y más.",
+        "ja": "Node.js/TypeScript、Python、Ruby、Go、PHP、Java、.NET向けの公式SDKがあります。Next.js、Remix、Astro、Express、Laravel、Django、Railsなど向けに、フレームワーク別のクイックスタートが用意されています。"
       },
       "links": ["https://workos.com/docs"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1072,7 +1252,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Comprehensive REST API for managing users, organizations, SSO connections, directory sync, roles, and all WorkOS resources."
+        "en": "Comprehensive REST API for managing users, organizations, SSO connections, directory sync, roles, and all WorkOS resources.",
+        "es": "API REST completa para gestionar usuarios, organizaciones, conexiones SSO, directory sync, roles y todos los recursos de WorkOS.",
+        "ja": "ユーザー、組織、SSO接続、ディレクトリ同期、ロール、およびすべてのWorkOSリソースを管理するための包括的なREST APIです。"
       },
       "links": ["https://workos.com/docs/reference"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1081,7 +1263,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "WorkOS enforces rate limits on authentication API endpoints with documented limits per endpoint."
+        "en": "WorkOS enforces rate limits on authentication API endpoints with documented limits per endpoint.",
+        "es": "WorkOS aplica límites de tasa en los endpoints de la API de autenticación, con límites documentados por endpoint.",
+        "ja": "WorkOSは認証APIエンドポイントにレート制限を適用しており、エンドポイントごとの制限が文書化されています。"
       },
       "links": ["https://workos.com/docs/reference"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1090,7 +1274,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Webhooks deliver real-time events for authentication, user lifecycle, directory sync, and SSO changes to external endpoints. Events API provides pull-based event retrieval."
+        "en": "Webhooks deliver real-time events for authentication, user lifecycle, directory sync, and SSO changes to external endpoints. Events API provides pull-based event retrieval.",
+        "es": "Los webhooks entregan a endpoints externos eventos en tiempo real de autenticación, ciclo de vida de usuarios, directory sync y cambios de SSO. La Events API permite recuperar eventos mediante pull.",
+        "ja": "Webhookは、認証、ユーザーライフサイクル、ディレクトリ同期、SSOの変更に関するリアルタイムイベントを外部エンドポイントに配信します。Events APIはプル型のイベント取得を提供します。"
       },
       "links": ["https://workos.com/docs/events"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1099,7 +1285,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not provide a managed serverless runtime for hooks. Webhooks are dispatched to customer-hosted endpoints, which can be implemented in any language."
+        "en": "WorkOS does not provide a managed serverless runtime for hooks. Webhooks are dispatched to customer-hosted endpoints, which can be implemented in any language.",
+        "es": "WorkOS no ofrece un entorno de ejecución serverless gestionado para hooks. Los webhooks se envían a endpoints alojados por el cliente, que pueden implementarse en cualquier lenguaje.",
+        "ja": "WorkOSはフック用のマネージドサーバーレスランタイムを提供していません。Webhookはお客様がホストするエンドポイントにディスパッチされ、任意の言語で実装できます。"
       },
       "plans": []
     },
@@ -1107,14 +1295,18 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain for AuthKit login pages and authentication endpoints. Required for passkeys in production. Available as a paid add-on at $99/month."
+        "en": "Custom domain for AuthKit login pages and authentication endpoints. Required for passkeys in production. Available as a paid add-on at $99/month.",
+        "es": "Dominio personalizado para las páginas de inicio de sesión y los endpoints de autenticación de AuthKit. Obligatorio para passkeys en producción. Disponible como complemento de pago a $99/mes.",
+        "ja": "AuthKitのログインページと認証エンドポイント用のカスタムドメインです。本番環境のパスキーに必須です。月額$99の有料アドオンとして利用できます。"
       },
       "links": ["https://workos.com/docs/user-management/branding"],
       "plans": ["Pay as You Go", "Annual Credits"],
       "addOn": {
         "name": "Custom domain",
         "price": {
-          "en": "$99/month"
+          "en": "$99/month",
+          "es": "$99/mes",
+          "ja": "月額$99"
         },
         "amount": 99,
         "period": "month"
@@ -1129,7 +1321,9 @@
       "identifier": "terraform_provider",
       "status": "partial",
       "description": {
-        "en": "A community-maintained Terraform provider exists (osodevops/workos) supporting organization, user, SSO, and webhook management. No official WorkOS-published provider."
+        "en": "A community-maintained Terraform provider exists (osodevops/workos) supporting organization, user, SSO, and webhook management. No official WorkOS-published provider.",
+        "es": "Existe un proveedor de Terraform mantenido por la comunidad (osodevops/workos) que permite gestionar organizaciones, usuarios, SSO y webhooks. No hay un proveedor oficial publicado por WorkOS.",
+        "ja": "コミュニティが管理するTerraformプロバイダー（osodevops/workos）があり、組織、ユーザー、SSO、Webhookの管理をサポートしています。WorkOSが公式に公開しているプロバイダーはありません。"
       },
       "links": ["https://registry.terraform.io/providers/osodevops/workos/latest"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1138,7 +1332,9 @@
       "identifier": "custom_database_connections",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not support custom database connections or scripts for delegating authentication to a legacy credential store."
+        "en": "WorkOS does not support custom database connections or scripts for delegating authentication to a legacy credential store.",
+        "es": "WorkOS no admite conexiones a bases de datos personalizadas ni scripts para delegar la autenticación en un almacén de credenciales heredado.",
+        "ja": "WorkOSは、レガシーの認証情報ストアへ認証を委譲するためのカスタムデータベース接続やスクリプトをサポートしていません。"
       },
       "plans": []
     },
@@ -1146,7 +1342,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "WorkOS pushes real-time events (authentication, directory sync, SSO lifecycle) to configured webhook endpoints with signature verification."
+        "en": "WorkOS pushes real-time events (authentication, directory sync, SSO lifecycle) to configured webhook endpoints with signature verification.",
+        "es": "WorkOS envía eventos en tiempo real (autenticación, directory sync, ciclo de vida de SSO) a los endpoints de webhook configurados, con verificación de firma.",
+        "ja": "WorkOSは、リアルタイムイベント（認証、ディレクトリ同期、SSOライフサイクル）を、署名検証付きで設定済みのWebhookエンドポイントにプッシュします。"
       },
       "links": ["https://workos.com/docs/events"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1155,7 +1353,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "AuthKit hosted login page supports full visual customization: logo, background image, brand colors, and custom CSS via the WorkOS Dashboard."
+        "en": "AuthKit hosted login page supports full visual customization: logo, background image, brand colors, and custom CSS via the WorkOS Dashboard.",
+        "es": "La página de inicio de sesión alojada de AuthKit admite una personalización visual completa: logotipo, imagen de fondo, colores de marca y CSS personalizado mediante el WorkOS Dashboard.",
+        "ja": "AuthKitのホスト型ログインページは、WorkOS Dashboardからロゴ、背景画像、ブランドカラー、カスタムCSSまで、完全なビジュアルカスタマイズをサポートします。"
       },
       "links": ["https://workos.com/docs/user-management/branding"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1164,7 +1364,9 @@
       "identifier": "custom_email_provider",
       "status": "partial",
       "description": {
-        "en": "WorkOS sends Magic Auth OTP emails automatically. Custom email templates are supported, but routing through a custom SMTP relay is not natively configurable."
+        "en": "WorkOS sends Magic Auth OTP emails automatically. Custom email templates are supported, but routing through a custom SMTP relay is not natively configurable.",
+        "es": "WorkOS envía automáticamente los correos con OTP de Magic Auth. Se admiten plantillas de correo personalizadas, pero no es posible configurar de forma nativa el enrutamiento mediante un relay SMTP personalizado.",
+        "ja": "WorkOSはMagic AuthのOTPメールを自動的に送信します。カスタムメールテンプレートはサポートされていますが、カスタムSMTPリレー経由の送信はネイティブには設定できません。"
       },
       "links": ["https://workos.com/docs/authkit/magic-auth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1173,7 +1375,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Customizable email templates for Magic Auth OTP, MFA enrollment, and other transactional emails via the WorkOS Dashboard."
+        "en": "Customizable email templates for Magic Auth OTP, MFA enrollment, and other transactional emails via the WorkOS Dashboard.",
+        "es": "Plantillas de correo personalizables para el OTP de Magic Auth, la inscripción en MFA y otros correos transaccionales mediante el WorkOS Dashboard.",
+        "ja": "Magic AuthのOTP、MFA登録、その他のトランザクションメール向けに、WorkOS Dashboardからカスタマイズ可能なメールテンプレートを利用できます。"
       },
       "links": ["https://workos.com/docs/authkit/magic-auth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1182,7 +1386,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims can be added to WorkOS Connect access tokens and ID tokens via token configuration."
+        "en": "Custom claims can be added to WorkOS Connect access tokens and ID tokens via token configuration.",
+        "es": "Pueden añadirse claims personalizados a los access tokens y ID tokens de WorkOS Connect mediante la configuración de tokens.",
+        "ja": "トークン設定により、WorkOS ConnectのアクセストークンおよびIDトークンにカスタムクレームを追加できます。"
       },
       "links": ["https://workos.com/docs/authkit/connect/oauth"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1191,7 +1397,9 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not provide a visual no-code authentication flow builder. Flows are configured via the Dashboard and API."
+        "en": "WorkOS does not provide a visual no-code authentication flow builder. Flows are configured via the Dashboard and API.",
+        "es": "WorkOS no ofrece un constructor visual no-code de flujos de autenticación. Los flujos se configuran mediante el Dashboard y la API.",
+        "ja": "WorkOSはビジュアルなノーコードの認証フロービルダーを提供していません。フローはDashboardとAPIで設定します。"
       },
       "plans": []
     },
@@ -1209,7 +1417,9 @@
       "identifier": "billing_integration",
       "status": "not_supported",
       "description": {
-        "en": "WorkOS does not include built-in billing or subscription management integration."
+        "en": "WorkOS does not include built-in billing or subscription management integration.",
+        "es": "WorkOS no incluye una integración integrada de facturación o gestión de suscripciones.",
+        "ja": "WorkOSには、組み込みの課金やサブスクリプション管理の連携機能は含まれていません。"
       },
       "plans": []
     },
@@ -1217,7 +1427,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "WorkOS Pipes provides app and agent integrations for AI workflows. M2M Client Credentials tokens support service-to-service and agent authentication. Dedicated MCP server authentication features are in early development."
+        "en": "WorkOS Pipes provides app and agent integrations for AI workflows. M2M Client Credentials tokens support service-to-service and agent authentication. Dedicated MCP server authentication features are in early development.",
+        "es": "WorkOS Pipes ofrece integraciones de aplicaciones y agentes para flujos de trabajo de IA. Los tokens M2M de Client Credentials admiten la autenticación entre servicios y de agentes. Las funciones dedicadas de autenticación de servidores MCP están en fase temprana de desarrollo.",
+        "ja": "WorkOS Pipesは、AIワークフロー向けのアプリおよびエージェント連携を提供します。M2M Client Credentialsトークンは、サービス間およびエージェントの認証をサポートします。専用のMCPサーバー認証機能は開発初期段階です。"
       },
       "links": ["https://workos.com/docs"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1227,7 +1439,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No direct vendor claim of PQC TLS support, but WorkOS's published subprocessor list names Cloudflare, Inc. alongside AWS, and WorkOS's public API (api.workos.com) responds with 'server: cloudflare' and a cf-ray header, confirming Cloudflare fronts WorkOS's API traffic. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024 - infra-inherited, not a WorkOS-specific commitment."
+        "en": "No direct vendor claim of PQC TLS support, but WorkOS's published subprocessor list names Cloudflare, Inc. alongside AWS, and WorkOS's public API (api.workos.com) responds with 'server: cloudflare' and a cf-ray header, confirming Cloudflare fronts WorkOS's API traffic. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024 - infra-inherited, not a WorkOS-specific commitment.",
+        "es": "No hay una declaración directa del proveedor sobre la compatibilidad con TLS PQC, pero la lista publicada de subencargados de WorkOS nombra a Cloudflare, Inc. junto con AWS, y la API pública de WorkOS (api.workos.com) responde con 'server: cloudflare' y una cabecera cf-ray, lo que confirma que Cloudflare está delante del tráfico de la API de WorkOS. Cloudflare activó por defecto el intercambio de claves híbrido PQC para TLS 1.3 en 2023-2024; es una capacidad heredada de la infraestructura, no un compromiso específico de WorkOS.",
+        "ja": "ベンダーによるPQC TLSサポートの直接的な表明はありませんが、WorkOSが公開しているサブプロセッサー一覧にはAWSと並んでCloudflare, Inc.が記載されており、WorkOSの公開API（api.workos.com）は 'server: cloudflare' とcf-rayヘッダーを返すため、CloudflareがWorkOSのAPIトラフィックのフロントを担っていることが確認できます。Cloudflareは2023年から2024年にかけて、TLS 1.3でハイブリッドPQC鍵交換をデフォルトで有効にしました。これはインフラから継承されたものであり、WorkOS固有のコミットメントではありません。"
       },
       "links": ["https://trust.workos.com/subprocessors"],
       "plans": ["Pay as You Go", "Annual Credits"]
@@ -1237,7 +1451,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence WorkOS supports ML-DSA, SLH-DSA, or FN-DSA for JWT/SSO token signing."
+        "en": "No public evidence WorkOS supports ML-DSA, SLH-DSA, or FN-DSA for JWT/SSO token signing.",
+        "es": "No hay evidencia pública de que WorkOS admita ML-DSA, SLH-DSA o FN-DSA para la firma de tokens JWT/SSO.",
+        "ja": "WorkOSがJWT/SSOトークンの署名にML-DSA、SLH-DSA、FN-DSAをサポートしているという公的な証拠はありません。"
       },
       "plans": []
     },
@@ -1246,7 +1462,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No dedicated PQC roadmap found. A WorkOS blog post about NIST standards mentions quantum computing once, in passing, as an example of a future threat NIST is addressing generally - no WorkOS-specific commitment, timeline, or crypto-agility claim."
+        "en": "No dedicated PQC roadmap found. A WorkOS blog post about NIST standards mentions quantum computing once, in passing, as an example of a future threat NIST is addressing generally - no WorkOS-specific commitment, timeline, or crypto-agility claim.",
+        "es": "No se ha encontrado una hoja de ruta PQC específica. Una entrada del blog de WorkOS sobre los estándares del NIST menciona la computación cuántica una sola vez, de pasada, como ejemplo de una amenaza futura que el NIST aborda de forma general; no hay ningún compromiso, plazo ni afirmación de criptoagilidad específicos de WorkOS.",
+        "ja": "専用のPQCロードマップは見つかっていません。NIST標準に関するWorkOSのブログ記事では、NISTが全般的に対処している将来の脅威の例として量子コンピューティングに一度だけ触れていますが、WorkOS固有のコミットメント、タイムライン、暗号アジリティに関する主張はありません。"
       },
       "links": ["https://workos.com/blog/what-is-nist"],
       "plans": []
@@ -1497,7 +1715,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "unknown",
         "description": {
-          "en": "WorkOS documents that refresh tokens are rotated after use, but does not document a grace/overlap window for the previous token."
+          "en": "WorkOS documents that refresh tokens are rotated after use, but does not document a grace/overlap window for the previous token.",
+          "es": "WorkOS documenta que los refresh tokens se rotan tras su uso, pero no documenta una ventana de gracia/solapamiento para el token anterior.",
+          "ja": "WorkOSのドキュメントによると、リフレッシュトークンは使用後にローテーションされますが、以前のトークンに対する猶予/重複期間については記載されていません。"
         },
         "plans": []
       },

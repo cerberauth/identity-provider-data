@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Stack Auth",
   "abstract": {
-    "en": "Open-source user infrastructure platform, rebranded as Hexclave. Starts from authentication (password, one-time code, magic link, passkey, OAuth and CLI auth) and adds teams with roles and permissions, API keys, signed webhooks, emails, payments and analytics on one user model. Ships SDKs for Next.js, React, TanStack Start and plain JavaScript plus a REST API, with pre-built UI components and project JWTs verifiable through a JWKS endpoint. Client code is MIT licensed and server components AGPL-3.0, with enterprise licenses available. Hosted cloud with a Free plan up to 10,000 auth users, or self-hosted."
+    "en": "Open-source user infrastructure platform, rebranded as Hexclave. Starts from authentication (password, one-time code, magic link, passkey, OAuth and CLI auth) and adds teams with roles and permissions, API keys, signed webhooks, emails, payments and analytics on one user model. Ships SDKs for Next.js, React, TanStack Start and plain JavaScript plus a REST API, with pre-built UI components and project JWTs verifiable through a JWKS endpoint. Client code is MIT licensed and server components AGPL-3.0, with enterprise licenses available. Hosted cloud with a Free plan up to 10,000 auth users, or self-hosted.",
+    "es": "Plataforma de infraestructura de usuarios de código abierto, renombrada como Hexclave. Parte de la autenticación (contraseña, código de un solo uso, magic link, passkey, OAuth y autenticación CLI) y añade equipos con roles y permisos, claves de API, webhooks firmados, correos, pagos y analítica sobre un único modelo de usuario. Incluye SDK para Next.js, React, TanStack Start y JavaScript puro, además de una API REST, con componentes de interfaz prediseñados y JWT de proyecto verificables mediante un endpoint JWKS. El código de cliente tiene licencia MIT y los componentes de servidor AGPL-3.0, con licencias empresariales disponibles. Nube alojada con un plan Free de hasta 10,000 usuarios de autenticación, o autoalojado.",
+    "ja": "Hexclave にリブランドされたオープンソースのユーザーインフラストラクチャプラットフォームです。認証 (パスワード、ワンタイムコード、マジックリンク、パスキー、OAuth、CLI 認証) から始まり、ロールと権限を持つチーム、API キー、署名付き Webhook、メール、決済、アナリティクスを 1 つのユーザーモデルに追加できます。Next.js、React、TanStack Start、素の JavaScript 向けの SDK と REST API を提供し、構築済みの UI コンポーネントと、JWKS エンドポイントで検証可能なプロジェクト JWT を備えています。クライアントコードは MIT ライセンス、サーバーコンポーネントは AGPL-3.0 で、エンタープライズライセンスも用意されています。認証ユーザー 10,000 人までの Free プランがあるホスト型クラウド、またはセルフホストで利用できます。"
   },
   "identifier": "stack-auth",
   "aliases": ["Hexclave"],
@@ -42,7 +44,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (self-hosted) / Free cloud plan"
+      "en": "Unlimited (self-hosted) / Free cloud plan",
+      "es": "Ilimitado (autoalojado) / plan cloud Free",
+      "ja": "無制限 (セルフホスト) / Free クラウドプラン"
     },
     "pricingModel": "subscription",
     "pricingUrl": {
@@ -56,7 +60,9 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted)"
+          "en": "Free (self-hosted)",
+          "es": "Gratis (autoalojado)",
+          "ja": "無料(セルフホスト)"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -64,7 +70,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free"
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料"
         },
         "amount": 0,
         "deployment": "saas"
@@ -72,7 +80,9 @@
       {
         "name": "Team",
         "price": {
-          "en": "$49/month, up to 50,000 auth users, 4 dashboard admins included then $29/month each"
+          "en": "$49/month, up to 50,000 auth users, 4 dashboard admins included then $29/month each",
+          "es": "$49/mes, hasta 50,000 usuarios de autenticación, 4 administradores del panel incluidos y después $29/mes cada uno",
+          "ja": "$49/月、認証ユーザー 50,000 人まで、ダッシュボード管理者 4 人まで含み、以降は 1 人あたり $29/月"
         },
         "amount": 49,
         "period": "month",
@@ -86,7 +96,9 @@
       {
         "name": "Growth",
         "price": {
-          "en": "$299/month, unlimited auth users, 4 dashboard admins included then $29/month each"
+          "en": "$299/month, unlimited auth users, 4 dashboard admins included then $29/month each",
+          "es": "$299/mes, usuarios de autenticación ilimitados, 4 administradores del panel incluidos y después $29/mes cada uno",
+          "ja": "$299/月、認証ユーザー数は無制限、ダッシュボード管理者 4 人まで含み、以降は 1 人あたり $29/月"
         },
         "amount": 299,
         "period": "month",
@@ -126,7 +138,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "OAuth providers such as Google and GitHub, with shared credentials for some providers in development."
+        "en": "OAuth providers such as Google and GitHub, with shared credentials for some providers in development.",
+        "es": "Proveedores OAuth como Google y GitHub, con credenciales compartidas para algunos proveedores en desarrollo.",
+        "ja": "Google や GitHub などの OAuth プロバイダーに対応し、一部のプロバイダーでは開発用に共有クレデンシャルを利用できます。"
       },
       "links": ["https://docs.hexclave.com"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -353,7 +367,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Permissions scoped to the project or a team, composable through contained permissions, with defaults for team creators, members and sign-ups."
+        "en": "Permissions scoped to the project or a team, composable through contained permissions, with defaults for team creators, members and sign-ups.",
+        "es": "Permisos con ámbito de proyecto o de equipo, componibles mediante permisos contenidos, con valores predeterminados para creadores de equipos, miembros y registros nuevos.",
+        "ja": "プロジェクトまたはチームにスコープされた権限で、包含権限によって組み合わせられ、チーム作成者、メンバー、サインアップユーザー向けのデフォルトがあります。"
       },
       "links": ["https://docs.hexclave.com"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -362,7 +378,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Teams with invitations, personal teams on sign-up and a workspace switcher."
+        "en": "Teams with invitations, personal teams on sign-up and a workspace switcher.",
+        "es": "Equipos con invitaciones, equipos personales al registrarse y un selector de espacios de trabajo.",
+        "ja": "招待機能付きのチーム、サインアップ時の個人チーム、ワークスペーススイッチャーを備えています。"
       },
       "links": ["https://docs.hexclave.com", "https://github.com/stack-auth/stack-auth"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -451,7 +469,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted with Docker, and on-prem deployment under an enterprise contract."
+        "en": "Self-hosted with Docker, and on-prem deployment under an enterprise contract.",
+        "es": "Autoalojado con Docker e implementación on-premises mediante contrato empresarial.",
+        "ja": "Docker によるセルフホストと、エンタープライズ契約によるオンプレミスデプロイに対応します。"
       },
       "links": ["https://github.com/stack-auth/stack-auth", "https://hexclave.com/pricing"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -490,7 +510,9 @@
       "identifier": "bot_detection",
       "status": "partial",
       "description": {
-        "en": "Ordered sign-up rules can allow, reject, restrict or log sign-ups based on conditions such as email domain."
+        "en": "Ordered sign-up rules can allow, reject, restrict or log sign-ups based on conditions such as email domain.",
+        "es": "Reglas ordenadas de registro pueden permitir, rechazar, restringir o registrar altas según condiciones como el dominio del correo.",
+        "ja": "順序付きのサインアップルールにより、メールドメインなどの条件に基づいてサインアップを許可、拒否、制限、またはログ記録できます。"
       },
       "links": ["https://docs.hexclave.com"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -559,7 +581,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Drop-in authentication component."
+        "en": "Drop-in authentication component.",
+        "es": "Componente de autenticación listo para insertar.",
+        "ja": "組み込み可能な認証コンポーネントです。"
       },
       "links": ["https://github.com/stack-auth/stack-auth"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -573,7 +597,9 @@
       "identifier": "sdk_coverage",
       "status": "partial",
       "description": {
-        "en": "@hexclave/js, /next, /react and /tanstack-start, a CLI, and a REST API with near-full parity for other backends such as Python."
+        "en": "@hexclave/js, /next, /react and /tanstack-start, a CLI, and a REST API with near-full parity for other backends such as Python.",
+        "es": "@hexclave/js, /next, /react y /tanstack-start, una CLI y una API REST con paridad casi total para otros backends como Python.",
+        "ja": "@hexclave/js、/next、/react、/tanstack-start、CLI、および Python などの他のバックエンド向けにほぼ完全な互換性を持つ REST API を提供します。"
       },
       "links": ["https://docs.hexclave.com"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -582,7 +608,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "REST API with near-full feature parity with the SDK."
+        "en": "REST API with near-full feature parity with the SDK.",
+        "es": "API REST con paridad de funciones casi total con el SDK.",
+        "ja": "SDK とほぼ同等の機能を持つ REST API です。"
       },
       "links": ["https://docs.hexclave.com"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -626,7 +654,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Signed webhooks with retries and backoff."
+        "en": "Signed webhooks with retries and backoff.",
+        "es": "Webhooks firmados con reintentos y espera progresiva (backoff).",
+        "ja": "リトライとバックオフを備えた署名付き Webhook です。"
       },
       "links": ["https://github.com/stack-auth/stack-auth"],
       "plans": ["Open Source", "Free", "Team", "Growth"]
@@ -670,7 +700,9 @@
       "identifier": "billing_integration",
       "status": "supported",
       "description": {
-        "en": "Payments app for subscriptions, one-time charges and usage metering."
+        "en": "Payments app for subscriptions, one-time charges and usage metering.",
+        "es": "Aplicación de pagos para suscripciones, cargos únicos y medición de uso.",
+        "ja": "サブスクリプション、単発課金、使用量計測に対応する決済アプリです。"
       },
       "links": ["https://github.com/stack-auth/stack-auth"],
       "plans": ["Open Source", "Free", "Team", "Growth"]

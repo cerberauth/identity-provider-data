@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "FusionAuth",
   "abstract": {
-    "en": "Self-hosted CIAM with a free Community edition supporting unlimited users. Enterprise-grade compliance certifications (SOC 2, HIPAA, PCI-DSS). Includes gaming platform SSO, extensive Lambda extensibility, and Connectors for custom database migration."
+    "en": "Self-hosted CIAM with a free Community edition supporting unlimited users. Enterprise-grade compliance certifications (SOC 2, HIPAA, PCI-DSS). Includes gaming platform SSO, extensive Lambda extensibility, and Connectors for custom database migration.",
+    "es": "CIAM autoalojado con una edición Community gratuita que admite usuarios ilimitados. Certificaciones de cumplimiento de nivel empresarial (SOC 2, HIPAA, PCI-DSS). Incluye SSO para plataformas de juegos, amplia extensibilidad mediante Lambdas y Connectors para la migración de bases de datos personalizadas.",
+    "ja": "無制限のユーザーをサポートする無料の Community エディションを備えた、セルフホスト型 CIAM。エンタープライズグレードのコンプライアンス認証（SOC 2、HIPAA、PCI-DSS）を取得。ゲーミングプラットフォームの SSO、豊富な Lambda による拡張性、カスタムデータベース移行のための Connectors を備えています。"
   },
   "identifier": "fusionauth",
   "status": "active",
@@ -57,7 +59,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (Community edition, self-hosted)"
+      "en": "Unlimited (Community edition, self-hosted)",
+      "es": "Ilimitado (edición Community, autoalojada)",
+      "ja": "無制限（Community エディション、セルフホスト）"
     },
     "pricingModel": "mau",
     "pricingUrl": {
@@ -70,7 +74,9 @@
       {
         "name": "Community",
         "price": {
-          "en": "Free (self-hosted, unlimited users, community support)"
+          "en": "Free (self-hosted, unlimited users, community support)",
+          "es": "Gratis (autoalojado, usuarios ilimitados, soporte de la comunidad)",
+          "ja": "無料（セルフホスト、ユーザー数無制限、コミュニティサポート）"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -78,7 +84,9 @@
       {
         "name": "Starter",
         "price": {
-          "en": "From $162/month billed annually (basic hosting; also licensable for self-hosting)"
+          "en": "From $162/month billed annually (basic hosting; also licensable for self-hosting)",
+          "es": "Desde $162/mes facturado anualmente (alojamiento básico; también con licencia para autoalojamiento)",
+          "ja": "年払いで月額 $162 から（基本ホスティング。セルフホスト向けのライセンスも可能）"
         },
         "amount": 162,
         "period": "month",
@@ -91,7 +99,9 @@
       {
         "name": "Essentials",
         "price": {
-          "en": "From $2,970/month billed annually (business hosting, email support, 5 connectors)"
+          "en": "From $2,970/month billed annually (business hosting, email support, 5 connectors)",
+          "es": "Desde $2,970/mes facturado anualmente (alojamiento empresarial, soporte por correo electrónico, 5 conectores)",
+          "ja": "年払いで月額 $2,970 から（ビジネスホスティング、メールサポート、5つのコネクター）"
         },
         "amount": 2970,
         "period": "month",
@@ -104,7 +114,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (high-availability hosting, 24/7 support, optional 99.99% SLA)"
+          "en": "Custom (high-availability hosting, 24/7 support, optional 99.99% SLA)",
+          "es": "Personalizado (alojamiento de alta disponibilidad, soporte 24/7, SLA opcional del 99.99%)",
+          "ja": "カスタム（高可用性ホスティング、24時間365日のサポート、オプションの 99.99% SLA）"
         },
         "deployment": "saas"
       }
@@ -204,7 +216,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Includes gaming SSO: Epic, Nintendo, PlayStation, Steam, Xbox. 30+ built-in providers."
+        "en": "Includes gaming SSO: Epic, Nintendo, PlayStation, Steam, Xbox. 30+ built-in providers.",
+        "es": "Incluye SSO para juegos: Epic, Nintendo, PlayStation, Steam, Xbox. Más de 30 proveedores integrados.",
+        "ja": "ゲーミング SSO を含みます: Epic、Nintendo、PlayStation、Steam、Xbox。30 以上の組み込みプロバイダー。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/identity-providers/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -237,7 +251,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "No native anonymous/guest user concept. Workarounds exist via stub accounts or vended JWTs."
+        "en": "No native anonymous/guest user concept. Workarounds exist via stub accounts or vended JWTs.",
+        "es": "No hay un concepto nativo de usuario anónimo/invitado. Existen soluciones alternativas mediante cuentas stub o JWT emitidos.",
+        "ja": "ネイティブの匿名/ゲストユーザーの概念はありません。スタブアカウントや発行した JWT による回避策があります。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/register-users/anonymous-user"],
       "plans": []
@@ -252,7 +268,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "FusionAuth supports TOTP (time-based) only. HOTP (counter-based) is not supported."
+        "en": "FusionAuth supports TOTP (time-based) only. HOTP (counter-based) is not supported.",
+        "es": "FusionAuth solo admite TOTP (basado en tiempo). HOTP (basado en contador) no es compatible.",
+        "ja": "FusionAuth がサポートするのは TOTP（時間ベース）のみです。HOTP（カウンターベース）はサポートされていません。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/multi-factor-authentication"],
       "plans": []
@@ -261,7 +279,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn/U2F hardware security keys supported."
+        "en": "WebAuthn/U2F hardware security keys supported.",
+        "es": "Llaves de seguridad de hardware WebAuthn/U2F compatibles.",
+        "ja": "WebAuthn/U2F ハードウェアセキュリティキーをサポートしています。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/multi-factor-authentication"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -276,7 +296,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Email-based MFA codes. Available on paid plans only (not Community edition)."
+        "en": "Email-based MFA codes. Available on paid plans only (not Community edition).",
+        "es": "Códigos MFA por correo electrónico. Disponible solo en planes de pago (no en la edición Community).",
+        "ja": "メールベースの MFA コード。有料プランのみ（Community エディションでは利用不可）。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/manage-users/account-management/two-factor-email"],
       "plans": ["Starter", "Essentials", "Enterprise"]
@@ -285,7 +307,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS-based MFA codes via configured Messenger. Available on paid plans only."
+        "en": "SMS-based MFA codes via configured Messenger. Available on paid plans only.",
+        "es": "Códigos MFA por SMS mediante el Messenger configurado. Disponible solo en planes de pago.",
+        "ja": "設定済みの Messenger を介した SMS ベースの MFA コード。有料プランのみ。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/manage-users/account-management/two-factor-sms"],
       "plans": ["Starter", "Essentials", "Enterprise"]
@@ -294,7 +318,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "10 one-time-use recovery codes generated when MFA is enabled."
+        "en": "10 one-time-use recovery codes generated when MFA is enabled.",
+        "es": "10 códigos de recuperación de un solo uso generados al habilitar MFA.",
+        "ja": "MFA を有効にすると、使い捨てのリカバリーコードが 10 個生成されます。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/multi-factor-authentication"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -308,7 +334,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Adaptive MFA via threat detection and step-up rules."
+        "en": "Adaptive MFA via threat detection and step-up rules.",
+        "es": "MFA adaptativa mediante detección de amenazas y reglas de autenticación escalonada.",
+        "ja": "脅威検出とステップアップルールによる Adaptive MFA。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure-and-monitor/advanced-threat-detection"],
       "plans": ["Enterprise"]
@@ -317,7 +345,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No native Cisco Duo integration. Custom integration possible via Generic Messenger or Lambda extensibility."
+        "en": "No native Cisco Duo integration. Custom integration possible via Generic Messenger or Lambda extensibility.",
+        "es": "No hay integración nativa con Cisco Duo. Es posible una integración personalizada mediante Generic Messenger o la extensibilidad con Lambdas.",
+        "ja": "ネイティブの Cisco Duo 連携はありません。Generic Messenger または Lambda による拡張でカスタム連携が可能です。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/multi-factor-authentication"],
       "plans": []
@@ -344,7 +374,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "FusionAuth supports OIDC and SAML only. WS-Federation is not supported."
+        "en": "FusionAuth supports OIDC and SAML only. WS-Federation is not supported.",
+        "es": "FusionAuth solo admite OIDC y SAML. WS-Federation no es compatible.",
+        "ja": "FusionAuth がサポートするのは OIDC と SAML のみです。WS-Federation はサポートされていません。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/integration-points"],
       "plans": []
@@ -353,7 +385,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "Entity system provides M2M authentication."
+        "en": "Entity system provides M2M authentication.",
+        "es": "El sistema de Entities proporciona autenticación M2M.",
+        "ja": "Entity システムが M2M 認証を提供します。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/entity-management"],
       "plans": ["Starter", "Essentials", "Enterprise"]
@@ -374,7 +408,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP connector: 1 on Starter, 5 on Essentials, unlimited on Enterprise."
+        "en": "LDAP connector: 1 on Starter, 5 on Essentials, unlimited on Enterprise.",
+        "es": "Conector LDAP: 1 en Starter, 5 en Essentials, ilimitados en Enterprise.",
+        "ja": "LDAP コネクター: Starter では 1 個、Essentials では 5 個、Enterprise では無制限。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/migrate-users/connectors/ldap-connector"],
       "plans": ["Starter", "Essentials", "Enterprise"]
@@ -383,7 +419,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft/Azure AD via OIDC or SAML identity provider."
+        "en": "Microsoft/Azure AD via OIDC or SAML identity provider.",
+        "es": "Microsoft/Azure AD mediante un proveedor de identidad OIDC o SAML.",
+        "ja": "OIDC または SAML の ID プロバイダー経由の Microsoft/Azure AD。"
       },
       "links": [
         "https://fusionauth.io/docs/lifecycle/authenticate-users/identity-providers/enterprise/azure-ad-oidc",
@@ -401,7 +439,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import bcrypt, salted SHA, MD5, and other hash formats."
+        "en": "Import bcrypt, salted SHA, MD5, and other hash formats.",
+        "es": "Importe bcrypt, SHA con sal, MD5 y otros formatos de hash.",
+        "ja": "bcrypt、ソルト付き SHA、MD5、その他のハッシュ形式をインポートできます。"
       },
       "links": ["https://fusionauth.io/docs/apis/users#import-users"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -416,7 +456,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk delete via REST API endpoint DELETE /api/user/bulk. Update via individual User API."
+        "en": "Bulk delete via REST API endpoint DELETE /api/user/bulk. Update via individual User API.",
+        "es": "Eliminación masiva mediante el endpoint de la API REST DELETE /api/user/bulk. Actualización mediante la User API individual.",
+        "ja": "REST API エンドポイント DELETE /api/user/bulk による一括削除。更新は個別の User API で行います。"
       },
       "links": ["https://fusionauth.io/docs/apis/users"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -425,7 +467,9 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "description": {
-        "en": "Import API is designed for initial data loading only. Duplicate detection via validateDbConstraints param returns 400/500; no upsert semantics."
+        "en": "Import API is designed for initial data loading only. Duplicate detection via validateDbConstraints param returns 400/500; no upsert semantics.",
+        "es": "La Import API está diseñada solo para la carga inicial de datos. La detección de duplicados mediante el parámetro validateDbConstraints devuelve 400/500; no hay semántica de upsert.",
+        "ja": "Import API は初期データの読み込み専用に設計されています。validateDbConstraints パラメーターによる重複検出は 400/500 を返し、アップサートのセマンティクスはありません。"
       },
       "links": ["https://fusionauth.io/docs/apis/users#import-users"],
       "plans": []
@@ -434,7 +478,9 @@
       "identifier": "legacy_username_import",
       "status": "supported",
       "description": {
-        "en": "Usernames are stored and matched exactly as provided, including special characters and whitespace."
+        "en": "Usernames are stored and matched exactly as provided, including special characters and whitespace.",
+        "es": "Los nombres de usuario se almacenan y comparan exactamente como se proporcionan, incluidos los caracteres especiales y los espacios en blanco.",
+        "ja": "ユーザー名は、特殊文字や空白を含め、指定されたとおりに保存され、完全一致で照合されます。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/migrate-users/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -443,7 +489,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "supported",
       "description": {
-        "en": "TOTP and SMS/email MFA enrollments can be imported via twoFactor fields in the import JSON or user update API."
+        "en": "TOTP and SMS/email MFA enrollments can be imported via twoFactor fields in the import JSON or user update API.",
+        "es": "Las inscripciones MFA de TOTP y SMS/correo electrónico pueden importarse mediante los campos twoFactor del JSON de importación o la API de actualización de usuarios.",
+        "ja": "TOTP と SMS/メールの MFA 登録は、インポート JSON 内の twoFactor フィールド、またはユーザー更新 API でインポートできます。"
       },
       "links": ["https://fusionauth.io/docs/apis/users#import-users"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -458,7 +506,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "FusionAuth acts as a SCIM server (inbound) only, not a SCIM client. Webhooks can be used as an alternative for pushing changes."
+        "en": "FusionAuth acts as a SCIM server (inbound) only, not a SCIM client. Webhooks can be used as an alternative for pushing changes.",
+        "es": "FusionAuth actúa solo como servidor SCIM (entrante), no como cliente SCIM. Los webhooks pueden usarse como alternativa para enviar cambios.",
+        "ja": "FusionAuth は SCIM サーバー（インバウンド）としてのみ動作し、SCIM クライアントとしては動作しません。変更をプッシュする代替手段として Webhook を使用できます。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/migrate-users/scim/"],
       "plans": []
@@ -467,7 +517,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "SCIM group provisioning supported. Lambdas map incoming SCIM Group JSON to FusionAuth Group objects."
+        "en": "SCIM group provisioning supported. Lambdas map incoming SCIM Group JSON to FusionAuth Group objects.",
+        "es": "Aprovisionamiento de grupos SCIM compatible. Las Lambdas asignan el JSON de grupo SCIM entrante a objetos Group de FusionAuth.",
+        "ja": "SCIM グループのプロビジョニングをサポートしています。Lambda が、受信した SCIM Group JSON を FusionAuth の Group オブジェクトにマッピングします。"
       },
       "links": ["https://fusionauth.io/docs/apis/scim/scim-group"],
       "plans": ["Enterprise"]
@@ -482,7 +534,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Migrate users on login via FusionAuth Connectors."
+        "en": "Migrate users on login via FusionAuth Connectors.",
+        "es": "Migre usuarios al iniciar sesión mediante FusionAuth Connectors.",
+        "ja": "FusionAuth Connectors により、ログイン時にユーザーを移行します。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/migrate-users/connectors/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -491,7 +545,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Self-service account management via FusionAuth's hosted account portal."
+        "en": "Self-service account management via FusionAuth's hosted account portal.",
+        "es": "Gestión de cuenta self-service mediante el portal de cuentas alojado de FusionAuth.",
+        "ja": "FusionAuth のホスト型アカウントポータルによるセルフサービスのアカウント管理。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/manage-users/account-management/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -506,7 +562,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Manual and automatic account locking/deactivation. Supports rule-based lockout after failed attempts."
+        "en": "Manual and automatic account locking/deactivation. Supports rule-based lockout after failed attempts.",
+        "es": "Bloqueo/desactivación de cuentas manual y automático. Admite el bloqueo basado en reglas tras intentos fallidos.",
+        "ja": "手動および自動でのアカウントのロック/無効化。失敗回数に応じたルールベースのロックアウトをサポートします。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/setting-up-user-account-lockout"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -515,7 +573,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "User data stored in userData and registration data fields."
+        "en": "User data stored in userData and registration data fields.",
+        "es": "Los datos de usuario se almacenan en userData y en los campos de datos de registro.",
+        "ja": "ユーザーデータは userData および登録データのフィールドに保存されます。"
       },
       "links": ["https://fusionauth.io/docs/apis/users"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -524,7 +584,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Per-application metadata stored in registration.data field, separate from user.data."
+        "en": "Per-application metadata stored in registration.data field, separate from user.data.",
+        "es": "Metadatos por aplicación almacenados en el campo registration.data, independiente de user.data.",
+        "ja": "アプリケーションごとのメタデータは registration.data フィールドに保存され、user.data とは別になります。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/registrations"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -533,7 +595,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "PostgreSQL: effectively unlimited data field size. MySQL: 16 MB limit. Elasticsearch indexing also imposes practical limits."
+        "en": "PostgreSQL: effectively unlimited data field size. MySQL: 16 MB limit. Elasticsearch indexing also imposes practical limits.",
+        "es": "PostgreSQL: tamaño del campo de datos prácticamente ilimitado. MySQL: límite de 16 MB. La indexación de Elasticsearch también impone límites prácticos.",
+        "ja": "PostgreSQL: data フィールドのサイズは事実上無制限。MySQL: 16 MB の上限。Elasticsearch のインデックス作成にも実用上の制限があります。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/limitations"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -554,7 +618,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Multi-tenancy via FusionAuth Tenants and Applications model."
+        "en": "Multi-tenancy via FusionAuth Tenants and Applications model.",
+        "es": "Multi-tenancy mediante el modelo de Tenants y Applications de FusionAuth.",
+        "ja": "FusionAuth の Tenants と Applications のモデルによるマルチテナンシー。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/tenants"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -569,7 +635,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Usernames are case-insensitive for uniqueness but stored case-sensitively. No special character restrictions documented; values accepted as-is."
+        "en": "Usernames are case-insensitive for uniqueness but stored case-sensitively. No special character restrictions documented; values accepted as-is.",
+        "es": "Los nombres de usuario no distinguen mayúsculas y minúsculas para la unicidad, pero se almacenan distinguiéndolas. No se documentan restricciones de caracteres especiales; los valores se aceptan tal cual.",
+        "ja": "ユーザー名は一意性の判定では大文字小文字を区別しませんが、保存時は大文字小文字を区別します。特殊文字の制限はドキュメント化されておらず、値はそのまま受け付けられます。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/limitations"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -584,7 +652,9 @@
       "identifier": "abac",
       "status": "not_supported",
       "description": {
-        "en": "Native ABAC not available. FusionAuth FGA by Permify (separate product) supports ABAC/ReBAC models."
+        "en": "Native ABAC not available. FusionAuth FGA by Permify (separate product) supports ABAC/ReBAC models.",
+        "es": "ABAC nativo no disponible. FusionAuth FGA de Permify (producto independiente) admite modelos ABAC/ReBAC.",
+        "ja": "ネイティブの ABAC は利用できません。Permify による FusionAuth FGA（別製品）が ABAC/ReBAC モデルをサポートします。"
       },
       "links": ["https://fusionauth.io/docs/extend/fine-grained-authorization"],
       "plans": []
@@ -593,7 +663,9 @@
       "identifier": "fine_grained_authorization",
       "status": "partial",
       "description": {
-        "en": "FusionAuth Entity System provides a relationship-based access control model. FusionAuth FGA by Permify (acquired 2025) adds full RBAC/ABAC/ReBAC."
+        "en": "FusionAuth Entity System provides a relationship-based access control model. FusionAuth FGA by Permify (acquired 2025) adds full RBAC/ABAC/ReBAC.",
+        "es": "El sistema de Entities de FusionAuth proporciona un modelo de control de acceso basado en relaciones. FusionAuth FGA de Permify (adquirido en 2025) añade RBAC/ABAC/ReBAC completos.",
+        "ja": "FusionAuth Entity System は、リレーションシップベースのアクセス制御モデルを提供します。Permify による FusionAuth FGA（2025年に買収）が、完全な RBAC/ABAC/ReBAC を追加します。"
       },
       "links": [
         "https://fusionauth.io/docs/get-started/core-concepts/entity-management",
@@ -617,7 +689,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "description": {
-        "en": "ISO 27001:2022 certification achieved in 2025, awarded by AssurancePoint."
+        "en": "ISO 27001:2022 certification achieved in 2025, awarded by AssurancePoint.",
+        "es": "Certificación ISO 27001:2022 obtenida en 2025, otorgada por AssurancePoint.",
+        "ja": "ISO 27001:2022 認証を2025年に取得。認証機関は AssurancePoint。"
       },
       "links": ["https://fusionauth.io/blog/fusionauth-iso27001-2025"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -638,7 +712,9 @@
       "identifier": "csa_star",
       "status": "not_supported",
       "description": {
-        "en": "No CSA STAR certification listed. FusionAuth holds SOC 2 Type II and ISO 27001:2022."
+        "en": "No CSA STAR certification listed. FusionAuth holds SOC 2 Type II and ISO 27001:2022.",
+        "es": "No figura ninguna certificación CSA STAR. FusionAuth cuenta con SOC 2 Type II e ISO 27001:2022.",
+        "ja": "CSA STAR 認証は記載されていません。FusionAuth は SOC 2 Type II と ISO 27001:2022 を取得しています。"
       },
       "links": ["https://trust.fusionauth.io/"],
       "plans": []
@@ -647,7 +723,9 @@
       "identifier": "fedramp",
       "status": "not_supported",
       "description": {
-        "en": "FusionAuth is not FedRAMP authorized. Self-hosted deployments can be run in FedRAMP environments (e.g. AWS GovCloud)."
+        "en": "FusionAuth is not FedRAMP authorized. Self-hosted deployments can be run in FedRAMP environments (e.g. AWS GovCloud).",
+        "es": "FusionAuth no cuenta con autorización FedRAMP. Los despliegues autoalojados pueden ejecutarse en entornos FedRAMP (p. ej., AWS GovCloud).",
+        "ja": "FusionAuth は FedRAMP 認可を受けていません。セルフホスト環境は FedRAMP 環境（例: AWS GovCloud）で運用できます。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure/compliance"],
       "plans": []
@@ -674,7 +752,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted in any region; FusionAuth Cloud available in multiple AWS regions."
+        "en": "Self-hosted in any region; FusionAuth Cloud available in multiple AWS regions.",
+        "es": "Autoalojado en cualquier región; FusionAuth Cloud disponible en varias regiones de AWS.",
+        "ja": "任意のリージョンでセルフホスト可能。FusionAuth Cloud は複数の AWS リージョンで利用できます。"
       },
       "links": ["https://fusionauth.io/docs/operate/deploy/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -683,7 +763,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Deploy self-hosted on AWS, Azure, GCP, or use FusionAuth's dedicated Cloud offering on AWS."
+        "en": "Deploy self-hosted on AWS, Azure, GCP, or use FusionAuth's dedicated Cloud offering on AWS.",
+        "es": "Despliegue autoalojado en AWS, Azure, GCP, o use la oferta Cloud dedicada de FusionAuth en AWS.",
+        "ja": "AWS、Azure、GCP 上にセルフホストでデプロイするか、AWS 上の FusionAuth 専用 Cloud を利用します。"
       },
       "links": ["https://fusionauth.io/pricing"],
       "values": ["AWS", "Azure", "GCP"],
@@ -699,7 +781,9 @@
       "identifier": "audit_log_streaming",
       "status": "partial",
       "description": {
-        "en": "Log streaming via syslog and webhook-based event streaming."
+        "en": "Log streaming via syslog and webhook-based event streaming.",
+        "es": "Streaming de registros mediante syslog y streaming de eventos basado en webhooks.",
+        "ja": "syslog による Log ストリーミングと、Webhook ベースのイベントストリーミング。"
       },
       "links": ["https://fusionauth.io/docs/apis/audit-logs"],
       "plans": ["Essentials", "Enterprise"]
@@ -708,7 +792,9 @@
       "identifier": "security_center",
       "status": "supported",
       "description": {
-        "en": "Advanced Threat Detection dashboard available on Essentials and Enterprise plans."
+        "en": "Advanced Threat Detection dashboard available on Essentials and Enterprise plans.",
+        "es": "Panel de Advanced Threat Detection disponible en los planes Essentials y Enterprise.",
+        "ja": "Advanced Threat Detection ダッシュボードは、Essentials および Enterprise プランで利用できます。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure-and-monitor/advanced-threat-detection"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -717,7 +803,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "FusionAuth Cloud encrypts all data at rest transparently. Self-hosted deployments rely on the underlying infrastructure."
+        "en": "FusionAuth Cloud encrypts all data at rest transparently. Self-hosted deployments rely on the underlying infrastructure.",
+        "es": "FusionAuth Cloud cifra todos los datos en reposo de forma transparente. Los despliegues autoalojados dependen de la infraestructura subyacente.",
+        "ja": "FusionAuth Cloud はすべてのデータを保存時に透過的に暗号化します。セルフホスト環境は基盤となるインフラストラクチャに依存します。"
       },
       "links": ["https://fusionauth.io/docs/get-started/run-in-the-cloud/cloud"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -726,7 +814,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "TLS enforced for all connections. Database connections support TLS configuration for both PostgreSQL and MySQL."
+        "en": "TLS enforced for all connections. Database connections support TLS configuration for both PostgreSQL and MySQL.",
+        "es": "TLS aplicado en todas las conexiones. Las conexiones de base de datos admiten configuración TLS tanto para PostgreSQL como para MySQL.",
+        "ja": "すべての接続で TLS が強制されます。データベース接続は、PostgreSQL と MySQL の両方で TLS 設定をサポートします。"
       },
       "links": ["https://fusionauth.io/docs/reference/configuration"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -735,7 +825,9 @@
       "identifier": "customer_managed_keys",
       "status": "not_supported",
       "description": {
-        "en": "No BYOK/CMK offering. Key Master manages signing keys internally; external keys can be imported for JWT signing but not for data encryption."
+        "en": "No BYOK/CMK offering. Key Master manages signing keys internally; external keys can be imported for JWT signing but not for data encryption.",
+        "es": "No hay oferta de BYOK/CMK. Key Master gestiona internamente las claves de firma; pueden importarse claves externas para la firma de JWT, pero no para el cifrado de datos.",
+        "ja": "BYOK/CMK の提供はありません。署名鍵は Key Master が内部で管理します。JWT 署名用に外部の鍵をインポートできますが、データ暗号化には使用できません。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure/key-master"],
       "plans": []
@@ -744,7 +836,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "CAPTCHA integrations (Google reCAPTCHA, hCaptcha) for login flows."
+        "en": "CAPTCHA integrations (Google reCAPTCHA, hCaptcha) for login flows.",
+        "es": "Integraciones de CAPTCHA (Google reCAPTCHA, hCaptcha) para los flujos de inicio de sesión.",
+        "ja": "ログインフロー向けの CAPTCHA 連携（Google reCAPTCHA、hCaptcha）。"
       },
       "plans": ["Enterprise"]
     },
@@ -770,7 +864,9 @@
       "identifier": "credential_guard",
       "status": "supported",
       "description": {
-        "en": "Breached Password Detection (Reactor feature) checks passwords against hundreds of millions of compromised credentials from dark web databases, updated continuously."
+        "en": "Breached Password Detection (Reactor feature) checks passwords against hundreds of millions of compromised credentials from dark web databases, updated continuously.",
+        "es": "Breached Password Detection (función de Reactor) comprueba las contraseñas contra cientos de millones de credenciales comprometidas de bases de datos de la dark web, actualizadas continuamente.",
+        "ja": "Breached Password Detection（Reactor 機能）は、ダークウェブのデータベースから継続的に更新される数億件の侵害された認証情報とパスワードを照合します。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure/breached-password-detection"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -779,7 +875,9 @@
       "identifier": "tenant_acl",
       "status": "supported",
       "description": {
-        "en": "IP Access Control Lists can be assigned per-tenant and per-application to allow or block IP ranges. Requires Enterprise plan."
+        "en": "IP Access Control Lists can be assigned per-tenant and per-application to allow or block IP ranges. Requires Enterprise plan.",
+        "es": "Las listas de control de acceso por IP pueden asignarse por tenant y por aplicación para permitir o bloquear rangos de IP. Requiere el plan Enterprise.",
+        "ja": "IP アクセス制御リストはテナントごとおよびアプリケーションごとに割り当てて、IP 範囲を許可またはブロックできます。Enterprise プランが必要です。"
       },
       "links": ["https://fusionauth.io/docs/apis/ip-acl"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -793,7 +891,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Per-application FreeMarker themes for custom branding."
+        "en": "Per-application FreeMarker themes for custom branding.",
+        "es": "Temas FreeMarker por aplicación para una marca personalizada.",
+        "ja": "カスタムブランディング用の、アプリケーションごとの FreeMarker テーマ。"
       },
       "links": ["https://fusionauth.io/docs/customize/look-and-feel/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -814,7 +914,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "FusionAuth SDK components for React, Angular, Vue, iOS, and Android."
+        "en": "FusionAuth SDK components for React, Angular, Vue, iOS, and Android.",
+        "es": "Componentes del SDK de FusionAuth para React, Angular, Vue, iOS y Android.",
+        "ja": "React、Angular、Vue、iOS、Android 向けの FusionAuth SDK コンポーネント。"
       },
       "links": ["https://fusionauth.io/docs/sdks/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -823,7 +925,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-labeling with FreeMarker theming."
+        "en": "Full white-labeling with FreeMarker theming.",
+        "es": "White-labeling completo con temas FreeMarker.",
+        "ja": "FreeMarker テーマによる完全なホワイトラベル。"
       },
       "links": ["https://fusionauth.io/docs/customize/look-and-feel/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -832,7 +936,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "16+ built-in language packs with custom translation support."
+        "en": "16+ built-in language packs with custom translation support.",
+        "es": "Más de 16 paquetes de idioma integrados con compatibilidad para traducciones personalizadas.",
+        "ja": "16 以上の組み込み言語パックに加え、カスタム翻訳をサポートします。"
       },
       "links": ["https://fusionauth.io/docs/customize/look-and-feel/localization"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -841,7 +947,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "FusionAuth SDKs with hosted login page integration."
+        "en": "FusionAuth SDKs with hosted login page integration.",
+        "es": "SDK de FusionAuth con integración de la página de inicio de sesión alojada.",
+        "ja": "ホスト型ログインページ統合を備えた FusionAuth SDK。"
       },
       "links": ["https://fusionauth.io/docs/sdks/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -856,7 +964,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "SDKs for React, Vue, Angular, iOS (Swift), Android (Kotlin), Go, .NET, Python, PHP, Ruby, and more."
+        "en": "SDKs for React, Vue, Angular, iOS (Swift), Android (Kotlin), Go, .NET, Python, PHP, Ruby, and more.",
+        "es": "SDK para React, Vue, Angular, iOS (Swift), Android (Kotlin), Go, .NET, Python, PHP, Ruby y más.",
+        "ja": "React、Vue、Angular、iOS（Swift）、Android（Kotlin）、Go、.NET、Python、PHP、Ruby などの SDK。"
       },
       "links": ["https://fusionauth.io/docs/sdks/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -871,7 +981,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "partial",
       "description": {
-        "en": "FusionAuth Cloud applies WAF-based rate limiting (HTTP 429). Self-hosted instances have login attempt throttling via Advanced Threat Detection but no documented global API rate limits."
+        "en": "FusionAuth Cloud applies WAF-based rate limiting (HTTP 429). Self-hosted instances have login attempt throttling via Advanced Threat Detection but no documented global API rate limits.",
+        "es": "FusionAuth Cloud aplica limitación de tasa basada en WAF (HTTP 429). Las instancias autoalojadas tienen limitación de intentos de inicio de sesión mediante Advanced Threat Detection, pero no hay límites de tasa globales de API documentados.",
+        "ja": "FusionAuth Cloud は WAF ベースのレート制限（HTTP 429）を適用します。セルフホストのインスタンスでは Advanced Threat Detection によるログイン試行のスロットリングがありますが、グローバルな API レート制限はドキュメント化されていません。"
       },
       "links": ["https://fusionauth.io/docs/operate/secure/advanced-threat-detection"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -880,7 +992,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Lambdas (JavaScript/Groovy) for customizing tokens and auth flows. Connectors for custom auth sources."
+        "en": "Lambdas (JavaScript/Groovy) for customizing tokens and auth flows. Connectors for custom auth sources.",
+        "es": "Lambdas (JavaScript/Groovy) para personalizar tokens y flujos de autenticación. Connectors para orígenes de autenticación personalizados.",
+        "ja": "トークンと認証フローをカスタマイズするための Lambda（JavaScript/Groovy）。カスタム認証ソース向けの Connectors。"
       },
       "links": ["https://fusionauth.io/docs/extend/code/lambdas/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -889,7 +1003,9 @@
       "identifier": "typescript_in_actions",
       "status": "partial",
       "description": {
-        "en": "Lambdas run JavaScript on GraalJS (ECMAScript 2021). TypeScript must be transpiled to JavaScript before deployment."
+        "en": "Lambdas run JavaScript on GraalJS (ECMAScript 2021). TypeScript must be transpiled to JavaScript before deployment.",
+        "es": "Las Lambdas ejecutan JavaScript sobre GraalJS (ECMAScript 2021). TypeScript debe transpilarse a JavaScript antes del despliegue.",
+        "ja": "Lambda は GraalJS（ECMAScript 2021）上で JavaScript を実行します。TypeScript はデプロイ前に JavaScript にトランスパイルする必要があります。"
       },
       "links": ["https://fusionauth.io/docs/extend/code/lambdas/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -903,7 +1019,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "FusionAuth CLI (npx fusionauth) with Kickstart for declarative IaC configuration. Kickstart works on fresh installs for CI/CD environments."
+        "en": "FusionAuth CLI (npx fusionauth) with Kickstart for declarative IaC configuration. Kickstart works on fresh installs for CI/CD environments.",
+        "es": "FusionAuth CLI (npx fusionauth) con Kickstart para configuración declarativa de IaC. Kickstart funciona en instalaciones nuevas para entornos de CI/CD.",
+        "ja": "宣言的な IaC 構成のための Kickstart を備えた FusionAuth CLI（npx fusionauth）。Kickstart は CI/CD 環境向けに、新規インストールで動作します。"
       },
       "links": ["https://fusionauth.io/docs/get-started/download-and-install/development/kickstart"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -918,7 +1036,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "FusionAuth Connectors for authenticating against custom databases."
+        "en": "FusionAuth Connectors for authenticating against custom databases.",
+        "es": "FusionAuth Connectors para autenticarse contra bases de datos personalizadas.",
+        "ja": "カスタムデータベースに対して認証するための FusionAuth Connectors。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/migrate-users/connectors/"],
       "plans": ["Starter", "Essentials", "Enterprise"]
@@ -933,7 +1053,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Full FreeMarker theming with templates for every page."
+        "en": "Full FreeMarker theming with templates for every page.",
+        "es": "Temas FreeMarker completos con plantillas para cada página.",
+        "ja": "すべてのページのテンプレートを備えた、FreeMarker による完全なテーマ設定。"
       },
       "links": ["https://fusionauth.io/docs/customize/look-and-feel/"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -942,7 +1064,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Configure custom SMTP server for transactional emails."
+        "en": "Configure custom SMTP server for transactional emails.",
+        "es": "Configure un servidor SMTP personalizado para los correos transaccionales.",
+        "ja": "トランザクションメール用にカスタム SMTP サーバーを設定できます。"
       },
       "links": ["https://fusionauth.io/docs/customize/email-and-messages/configure-email"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -957,7 +1081,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims via Lambda functions in token generation."
+        "en": "Custom claims via Lambda functions in token generation.",
+        "es": "Custom claims mediante funciones Lambda en la generación de tokens.",
+        "ja": "トークン生成時の Lambda 関数によるカスタムクレーム。"
       },
       "links": ["https://fusionauth.io/docs/extend/code/lambdas/jwt-populate"],
       "plans": ["Community", "Starter", "Essentials", "Enterprise"]
@@ -971,7 +1097,9 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "description": {
-        "en": "No built-in document scanning or biometric identity proofing. Identity pre-verification via email/phone available but not formal identity proofing."
+        "en": "No built-in document scanning or biometric identity proofing. Identity pre-verification via email/phone available but not formal identity proofing.",
+        "es": "No hay escaneo de documentos ni verificación biométrica de identidad integrados. Está disponible la verificación previa de identidad por correo electrónico/teléfono, pero no una verificación formal de identidad.",
+        "ja": "組み込みの書類スキャンや生体による本人確認はありません。メール/電話による ID の事前検証は利用できますが、正式な本人確認ではありません。"
       },
       "links": ["https://fusionauth.io/docs/lifecycle/manage-users/verification/identity-pre-verification-via-api"],
       "plans": []
@@ -980,7 +1108,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "No support for DIDs or verifiable credentials. FusionAuth focuses on traditional OAuth2/OIDC/SAML protocols."
+        "en": "No support for DIDs or verifiable credentials. FusionAuth focuses on traditional OAuth2/OIDC/SAML protocols.",
+        "es": "No hay compatibilidad con DID ni credenciales verificables. FusionAuth se centra en los protocolos tradicionales OAuth2/OIDC/SAML.",
+        "ja": "DID や検証可能な資格情報はサポートされていません。FusionAuth は従来の OAuth2/OIDC/SAML プロトコルに注力しています。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/integration-points"],
       "plans": []
@@ -989,7 +1119,9 @@
       "identifier": "billing_integration",
       "status": "not_supported",
       "description": {
-        "en": "No native billing/payment integration. FusionAuth manages its own subscription billing but does not provide billing APIs for tenant applications."
+        "en": "No native billing/payment integration. FusionAuth manages its own subscription billing but does not provide billing APIs for tenant applications.",
+        "es": "No hay integración nativa de facturación/pagos. FusionAuth gestiona su propia facturación de suscripciones, pero no ofrece API de facturación para las aplicaciones de los tenants.",
+        "ja": "ネイティブの課金/決済連携はありません。FusionAuth は自社のサブスクリプション課金を管理しますが、テナントのアプリケーション向けの課金 API は提供していません。"
       },
       "links": ["https://fusionauth.io/docs/get-started/core-concepts/integration-points"],
       "plans": []
@@ -998,7 +1130,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "AI agents modeled as Entities using M2M OAuth 2.1 client credentials. FusionAuth MCP Server available. No native agent-specific identity delegation standard."
+        "en": "AI agents modeled as Entities using M2M OAuth 2.1 client credentials. FusionAuth MCP Server available. No native agent-specific identity delegation standard.",
+        "es": "Los agentes de IA se modelan como Entities mediante credenciales de cliente M2M de OAuth 2.1. Servidor MCP de FusionAuth disponible. No hay un estándar nativo de delegación de identidad específico para agentes.",
+        "ja": "AI エージェントは、M2M の OAuth 2.1 クライアントクレデンシャルを使用する Entities としてモデル化されます。FusionAuth MCP Server が利用可能です。エージェント固有の ID 委任に関するネイティブ標準はありません。"
       },
       "links": [
         "https://fusionauth.io/blog/ai-agent-identity-overview",
@@ -1011,7 +1145,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "FusionAuth is primarily self-hosted (customer-deployed on their own infrastructure, Hetzner, AWS, etc.), so there is no single vendor-controlled public login endpoint to evaluate. For FusionAuth Cloud (the managed offering), FusionAuth's trust center lists AWS as its only subprocessor, but there is no confirmation it sits behind CloudFront versus a bare ALB. No PQC-specific statement was found."
+        "en": "FusionAuth is primarily self-hosted (customer-deployed on their own infrastructure, Hetzner, AWS, etc.), so there is no single vendor-controlled public login endpoint to evaluate. For FusionAuth Cloud (the managed offering), FusionAuth's trust center lists AWS as its only subprocessor, but there is no confirmation it sits behind CloudFront versus a bare ALB. No PQC-specific statement was found.",
+        "es": "FusionAuth es principalmente autoalojado (desplegado por el cliente en su propia infraestructura, Hetzner, AWS, etc.), por lo que no existe un único endpoint público de inicio de sesión controlado por el proveedor que evaluar. Para FusionAuth Cloud (la oferta gestionada), el trust center de FusionAuth indica que AWS es su único subencargado del tratamiento, pero no hay confirmación de si está detrás de CloudFront o de un ALB directo. No se encontró ninguna declaración específica sobre PQC.",
+        "ja": "FusionAuth は主にセルフホスト（顧客が自社のインフラストラクチャ、Hetzner、AWS などにデプロイ）されるため、評価対象となる、ベンダーが管理する単一の公開ログインエンドポイントはありません。マネージド版の FusionAuth Cloud については、FusionAuth の Trust Center が AWS を唯一のサブプロセッサーとして挙げていますが、CloudFront の背後にあるのか、単なる ALB なのかは確認されていません。PQC に関する声明は見つかりませんでした。"
       },
       "links": ["https://trust.fusionauth.io/resources-details", "https://fusionauth.io/platform/self-hosting"],
       "plans": []
@@ -1021,7 +1157,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No evidence FusionAuth supports ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA for JWT signing; documented algorithms are RSA/ECDSA-based (RS256, ES256, etc.)."
+        "en": "No evidence FusionAuth supports ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA for JWT signing; documented algorithms are RSA/ECDSA-based (RS256, ES256, etc.).",
+        "es": "No hay evidencia de que FusionAuth admita ML-DSA/Dilithium, SLH-DSA/SPHINCS+ o FN-DSA para la firma de JWT; los algoritmos documentados se basan en RSA/ECDSA (RS256, ES256, etc.).",
+        "ja": "FusionAuth が JWT 署名に ML-DSA/Dilithium、SLH-DSA/SPHINCS+、FN-DSA をサポートしている証拠はありません。ドキュメント化されているアルゴリズムは RSA/ECDSA ベース（RS256、ES256 など）です。"
       },
       "plans": []
     },
@@ -1030,7 +1168,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "FusionAuth published an April Fools' Day blog post describing a fictional 'FusionAuth Quantum Vault' - explicitly satire, not a genuine PQC migration roadmap. No serious roadmap or crypto-agility statement was found elsewhere on FusionAuth's blog, docs, or trust center. Without genuine evidence, status is unknown."
+        "en": "FusionAuth published an April Fools' Day blog post describing a fictional 'FusionAuth Quantum Vault' - explicitly satire, not a genuine PQC migration roadmap. No serious roadmap or crypto-agility statement was found elsewhere on FusionAuth's blog, docs, or trust center. Without genuine evidence, status is unknown.",
+        "es": "FusionAuth publicó una entrada de blog del Día de los Inocentes de abril que describía un ficticio 'FusionAuth Quantum Vault'; es explícitamente una sátira y no una hoja de ruta real de migración a PQC. No se encontró ninguna hoja de ruta seria ni declaración de criptoagilidad en el blog, la documentación o el centro de confianza de FusionAuth. Sin evidencia genuina, el estado es desconocido.",
+        "ja": "FusionAuthはエイプリルフールのブログ記事で、架空の「FusionAuth Quantum Vault」を紹介しましたが、これは明確に風刺であり、実際のPQC移行ロードマップではありません。FusionAuthのブログ、ドキュメント、トラストセンターのいずれにも、本格的なロードマップやクリプトアジリティに関する記述は見つかりませんでした。確かな根拠がないため、ステータスは不明です。"
       },
       "links": ["https://fusionauth.io/blog/quantum-computing"],
       "plans": []
@@ -1064,7 +1204,9 @@
       "status": "not_supported",
       "category": "token_formats",
       "description": {
-        "en": "FusionAuth does not support PASETO tokens. An open feature request exists (Issue #773), but token issuance remains strictly based on standard JWTs and opaque tokens."
+        "en": "FusionAuth does not support PASETO tokens. An open feature request exists (Issue #773), but token issuance remains strictly based on standard JWTs and opaque tokens.",
+        "es": "FusionAuth no admite tokens PASETO. Existe una solicitud de funcionalidad abierta (Issue #773), pero la emisión de tokens se basa estrictamente en JWT estándar y tokens opacos.",
+        "ja": "FusionAuthはPASETOトークンをサポートしていません。未解決の機能リクエスト（Issue #773）はありますが、トークンの発行は引き続き標準のJWTとオペークトークンのみに基づいています。"
       },
       "links": ["https://github.com/FusionAuth/fusionauth-issues/issues/773"],
       "plans": []
@@ -1290,7 +1432,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
         "description": {
-          "en": "When Refresh Token Usage Policy is set to one-time use, a configurable grace period (in seconds, up to 24 hours) lets a rotated-out token still be reused, e.g. for clustered/asynchronous clients."
+          "en": "When Refresh Token Usage Policy is set to one-time use, a configurable grace period (in seconds, up to 24 hours) lets a rotated-out token still be reused, e.g. for clustered/asynchronous clients.",
+          "es": "Cuando la política de uso del token de actualización está configurada como de un solo uso, un periodo de gracia configurable (en segundos, hasta 24 horas) permite reutilizar un token ya rotado, por ejemplo para clientes en clúster o asíncronos.",
+          "ja": "リフレッシュトークン使用ポリシーをワンタイム使用に設定している場合、設定可能な猶予期間（秒単位、最大24時間）により、ローテーションで置き換えられたトークンを、たとえばクラスター構成や非同期のクライアントのために再利用できます。"
         },
         "links": ["https://fusionauth.io/docs/lifecycle/authenticate-users/login-api/json-web-tokens"],
         "plans": ["Community", "Starter", "Essentials", "Enterprise"]

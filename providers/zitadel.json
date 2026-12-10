@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Zitadel",
   "abstract": {
-    "en": "Open-source (AGPL-3.0) cloud-native CIAM and IAM platform from Switzerland. Designed for multi-tenant B2B SaaS with built-in Organizations for tenant isolation, branding, and per-org login policies. Supports OIDC, SAML 2.0, passkeys, TOTP, and JavaScript-based Actions for extensibility. Available as Zitadel Cloud (SaaS with free tier) or fully self-hosted on any infrastructure. SOC 2 Type II and ISO 27001 certified."
+    "en": "Open-source (AGPL-3.0) cloud-native CIAM and IAM platform from Switzerland. Designed for multi-tenant B2B SaaS with built-in Organizations for tenant isolation, branding, and per-org login policies. Supports OIDC, SAML 2.0, passkeys, TOTP, and JavaScript-based Actions for extensibility. Available as Zitadel Cloud (SaaS with free tier) or fully self-hosted on any infrastructure. SOC 2 Type II and ISO 27001 certified.",
+    "es": "Plataforma CIAM e IAM cloud-native de código abierto (AGPL-3.0) de Suiza. Diseñada para SaaS B2B multitenant, con Organizations integradas para el aislamiento de tenants, la personalización de marca y las políticas de inicio de sesión por organización. Admite OIDC, SAML 2.0, passkeys, TOTP y Actions basadas en JavaScript para la extensibilidad. Disponible como Zitadel Cloud (SaaS con plan gratuito) o totalmente autoalojado en cualquier infraestructura. Certificada SOC 2 Type II e ISO 27001.",
+    "ja": "スイス発の、オープンソース（AGPL-3.0）のクラウドネイティブCIAMおよびIAMプラットフォームです。テナントの分離、ブランディング、組織ごとのログインポリシーのための組み込みのOrganizationsを備え、マルチテナントのB2B SaaS向けに設計されています。OIDC、SAML 2.0、パスキー、TOTP、拡張性のためのJavaScriptベースのActionsをサポートします。Zitadel Cloud（無料枠付きのSaaS）として、または任意のインフラストラクチャ上で完全にセルフホストして利用できます。SOC 2 Type IIおよびISO 27001認証を取得しています。"
   },
   "identifier": "zitadel",
   "status": "active",
@@ -69,7 +71,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Cloud: 100 Daily Active Users; Self-hosted: unlimited (open source)"
+      "en": "Cloud: 100 Daily Active Users; Self-hosted: unlimited (open source)",
+      "es": "Cloud: 100 usuarios activos diarios; autoalojado: ilimitado (código abierto)",
+      "ja": "Cloud：100デイリーアクティブユーザー、セルフホスト：無制限（オープンソース）"
     },
     "pricingModel": "freemium",
     "pricingUrl": {
@@ -82,7 +86,9 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted, AGPL-3.0)"
+          "en": "Free (self-hosted, AGPL-3.0)",
+          "es": "Gratis (autoalojado, AGPL-3.0)",
+          "ja": "無料（セルフホスト、AGPL-3.0）"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -90,7 +96,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "US$0/month (100 daily active users, cloud)"
+          "en": "US$0/month (100 daily active users, cloud)",
+          "es": "US$0/mes (100 usuarios activos diarios, cloud)",
+          "ja": "月額US$0（100デイリーアクティブユーザー、クラウド）"
         },
         "amount": 0,
         "deployment": "saas",
@@ -103,7 +111,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "US$100/month (25,000 daily active users, cloud, custom domain); overage rates not published"
+          "en": "US$100/month (25,000 daily active users, cloud, custom domain); overage rates not published",
+          "es": "US$100/mes (25.000 usuarios activos diarios, cloud, dominio personalizado); tarifas por exceso no publicadas",
+          "ja": "月額US$100（25,000デイリーアクティブユーザー、クラウド、カスタムドメイン）、超過料金は非公開"
         },
         "amount": 100,
         "period": "month",
@@ -116,14 +126,18 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (cloud, unlimited DAU, 99.99% uptime, TAM)"
+          "en": "Custom (cloud, unlimited DAU, 99.99% uptime, TAM)",
+          "es": "Personalizado (cloud, DAU ilimitados, 99,99 % de disponibilidad, TAM)",
+          "ja": "カスタム（クラウド、DAU無制限、99.99%の稼働率、TAM）"
         },
         "deployment": "saas"
       },
       {
         "name": "Enterprise Self-Hosted",
         "price": {
-          "en": "Custom (commercial license, own infrastructure)"
+          "en": "Custom (commercial license, own infrastructure)",
+          "es": "Personalizado (licencia comercial, infraestructura propia)",
+          "ja": "カスタム（商用ライセンス、自社インフラストラクチャ）"
         },
         "deployment": "self_hosted"
       }
@@ -144,7 +158,9 @@
       "en": "https://zitadel.com/docs/legal/service-description/service-level-description"
     },
     "scope": {
-      "en": "ZITADEL Cloud paid plans (99.95% with the extended SLA)"
+      "en": "ZITADEL Cloud paid plans (99.95% with the extended SLA)",
+      "es": "Planes de pago de ZITADEL Cloud (99,95 % con el SLA ampliado)",
+      "ja": "ZITADEL Cloudの有料プラン（拡張SLAでは99.95%）"
     }
   },
   "supportChannels": ["email", "community"],
@@ -198,7 +214,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Built-in templates for Google, GitHub, GitLab, Apple, Entra ID, Okta, and any generic OIDC or SAML 2.0 identity provider."
+        "en": "Built-in templates for Google, GitHub, GitLab, Apple, Entra ID, Okta, and any generic OIDC or SAML 2.0 identity provider.",
+        "es": "Plantillas integradas para Google, GitHub, GitLab, Apple, Entra ID, Okta y cualquier proveedor de identidad OIDC o SAML 2.0 genérico.",
+        "ja": "Google、GitHub、GitLab、Apple、Entra ID、Okta、および任意の汎用OIDCまたはSAML 2.0 Identity Provider向けの組み込みテンプレートです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -207,7 +225,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn passkeys as a first-factor passwordless method. Supports platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys."
+        "en": "FIDO2/WebAuthn passkeys as a first-factor passwordless method. Supports platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys.",
+        "es": "Passkeys FIDO2/WebAuthn como método sin contraseña de primer factor. Admite autenticadores de plataforma (Face ID, Touch ID, Windows Hello) y llaves de seguridad itinerantes.",
+        "ja": "第1要素のパスワードレス方式としてのFIDO2/WebAuthnパスキーです。プラットフォームオーセンティケーター（Face ID、Touch ID、Windows Hello）とローミング型セキュリティキーをサポートします。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/passkeys"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -216,7 +236,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "One-time passcode sent to email for passwordless login."
+        "en": "One-time passcode sent to email for passwordless login.",
+        "es": "Código de un solo uso enviado por correo electrónico para el inicio de sesión sin contraseña.",
+        "ja": "パスワードレスログイン向けに、メールで送信されるワンタイムパスコードです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -225,7 +247,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "SMS OTP for passwordless phone-based authentication."
+        "en": "SMS OTP for passwordless phone-based authentication.",
+        "es": "OTP por SMS para la autenticación sin contraseña basada en el teléfono.",
+        "ja": "パスワードレスの電話ベース認証向けのSMS OTPです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -234,7 +258,9 @@
       "identifier": "magic_link_authentication",
       "status": "partial",
       "description": {
-        "en": "Email OTP can be used as a one-time login link. No dedicated magic-link authenticator out of the box."
+        "en": "Email OTP can be used as a one-time login link. No dedicated magic-link authenticator out of the box.",
+        "es": "El OTP por correo electrónico puede usarse como enlace de inicio de sesión de un solo uso. No hay un autenticador de magic link dedicado de serie.",
+        "ja": "メールOTPをワンタイムログインリンクとして使用できます。専用のマジックリンク認証機能は標準では提供されていません。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -243,7 +269,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Zitadel requires authenticated user identity. Anonymous or guest sessions are not a built-in feature."
+        "en": "Zitadel requires authenticated user identity. Anonymous or guest sessions are not a built-in feature.",
+        "es": "Zitadel requiere una identidad de usuario autenticada. Las sesiones anónimas o de invitado no son una función integrada.",
+        "ja": "Zitadelでは、認証済みのユーザーIDが必要です。匿名セッションやゲストセッションは、組み込み機能ではありません。"
       },
       "plans": []
     },
@@ -251,7 +279,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Time-based OTP via any TOTP-compatible authenticator app (Google Authenticator, Authy, etc.)."
+        "en": "Time-based OTP via any TOTP-compatible authenticator app (Google Authenticator, Authy, etc.).",
+        "es": "OTP basado en tiempo mediante cualquier aplicación de autenticación compatible con TOTP (Google Authenticator, Authy, etc.).",
+        "ja": "TOTP対応の任意の認証アプリ（Google Authenticator、Authyなど）による時間ベースのOTPです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -260,7 +290,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Only TOTP (time-based) is supported. HOTP (counter-based OTP) is not available."
+        "en": "Only TOTP (time-based) is supported. HOTP (counter-based OTP) is not available.",
+        "es": "Solo se admite TOTP (basado en tiempo). HOTP (OTP basado en contador) no está disponible.",
+        "ja": "TOTP（時間ベース）のみサポートされます。HOTP（カウンターベースのOTP）は利用できません。"
       },
       "plans": []
     },
@@ -268,7 +300,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn security keys (YubiKey, etc.) as a second factor."
+        "en": "FIDO2/WebAuthn security keys (YubiKey, etc.) as a second factor.",
+        "es": "Llaves de seguridad FIDO2/WebAuthn (YubiKey, etc.) como segundo factor.",
+        "ja": "第 2 要素としての FIDO2/WebAuthn セキュリティキー(YubiKey など)。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -277,7 +311,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn as second factor, supporting both platform authenticators and roaming security keys."
+        "en": "WebAuthn as second factor, supporting both platform authenticators and roaming security keys.",
+        "es": "WebAuthn como segundo factor, compatible con autenticadores de plataforma y llaves de seguridad itinerantes.",
+        "ja": "第 2 要素としての WebAuthn。プラットフォーム認証器とローミングセキュリティキーの両方をサポートします。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -298,7 +334,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Single-use recovery codes generated at MFA enrollment for account recovery."
+        "en": "Single-use recovery codes generated at MFA enrollment for account recovery.",
+        "es": "Códigos de recuperación de un solo uso generados en la inscripción en MFA para la recuperación de la cuenta.",
+        "ja": "アカウント復旧のために、MFA登録時に生成される1回限り使用可能なリカバリーコードです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/mfa"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -307,7 +345,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No built-in push notification MFA. Not available as a native feature."
+        "en": "No built-in push notification MFA. Not available as a native feature.",
+        "es": "No hay MFA integrada con notificaciones push. No está disponible como función nativa.",
+        "ja": "組み込みのプッシュ通知MFAはありません。ネイティブ機能としては利用できません。"
       },
       "plans": []
     },
@@ -315,7 +355,9 @@
       "identifier": "adaptive_mfa",
       "status": "partial",
       "description": {
-        "en": "Login Policies allow enforcing MFA at the instance or per-organization level. No risk-based or fully adaptive MFA engine built in."
+        "en": "Login Policies allow enforcing MFA at the instance or per-organization level. No risk-based or fully adaptive MFA engine built in.",
+        "es": "Las Login Policies permiten exigir MFA a nivel de instancia o de organización. No hay un motor de MFA basado en riesgo ni totalmente adaptativo integrado.",
+        "ja": "Login Policiesにより、インスタンスレベルまたは組織ごとにMFAを強制できます。リスクベースの、または完全なアダプティブMFAエンジンは組み込まれていません。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -329,7 +371,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Step-up authentication via ACR values and Login Policies that enforce re-authentication or additional factors for sensitive operations."
+        "en": "Step-up authentication via ACR values and Login Policies that enforce re-authentication or additional factors for sensitive operations.",
+        "es": "Step-up authentication mediante valores ACR y Login Policies que exigen reautenticación o factores adicionales para operaciones sensibles.",
+        "ja": "ACR値と、機密性の高い操作に対して再認証または追加要素を強制するLogin Policiesによる、ステップアップ認証です。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -344,7 +388,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 Identity Provider support for enterprise SSO."
+        "en": "SAML 2.0 Identity Provider support for enterprise SSO.",
+        "es": "Compatibilidad con Identity Provider SAML 2.0 para SSO enterprise.",
+        "ja": "エンタープライズSSO向けのSAML 2.0 Identity Providerサポートです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login/saml"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -358,7 +404,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "Service users with OAuth 2.0 client credentials grant for M2M and backend-to-backend authentication."
+        "en": "Service users with OAuth 2.0 client credentials grant for M2M and backend-to-backend authentication.",
+        "es": "Usuarios de servicio con el grant OAuth 2.0 Client Credentials para la autenticación M2M y de backend a backend.",
+        "ja": "M2Mおよびバックエンド間認証のための、OAuth 2.0 Client Credentialsグラントを使用するサービスユーザーです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/service-accounts/authenticate-service-accounts"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -367,7 +415,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Generic OIDC identity provider template for federating with any OpenID Connect provider. Pre-built templates for Google, GitHub, GitLab, Apple, Entra ID, Okta."
+        "en": "Generic OIDC identity provider template for federating with any OpenID Connect provider. Pre-built templates for Google, GitHub, GitLab, Apple, Entra ID, Okta.",
+        "es": "Plantilla genérica de proveedor de identidad OIDC para federar con cualquier proveedor OpenID Connect. Plantillas predefinidas para Google, GitHub, GitLab, Apple, Entra ID y Okta.",
+        "ja": "任意のOpenID Connectプロバイダーとフェデレーションするための、汎用OIDC Identity Providerテンプレートです。Google、GitHub、GitLab、Apple、Entra ID、Okta向けの構築済みテンプレートがあります。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -376,7 +426,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 identity provider federation for enterprise SSO. Pre-built templates for Entra ID and Okta SAML."
+        "en": "SAML 2.0 identity provider federation for enterprise SSO. Pre-built templates for Entra ID and Okta SAML.",
+        "es": "Federación de proveedores de identidad SAML 2.0 para SSO enterprise. Plantillas predefinidas para Entra ID y Okta SAML.",
+        "ja": "エンタープライズSSO向けのSAML 2.0 Identity Providerフェデレーションです。Entra IDおよびOkta SAML向けの構築済みテンプレートがあります。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -385,7 +437,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP identity provider for federating with Active Directory and LDAP-compatible directories."
+        "en": "LDAP identity provider for federating with Active Directory and LDAP-compatible directories.",
+        "es": "Proveedor de identidad LDAP para federar con Active Directory y directorios compatibles con LDAP.",
+        "ja": "Active DirectoryおよびLDAP互換ディレクトリとフェデレーションするための、LDAP Identity Providerです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -394,7 +448,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Built-in Entra ID (Azure AD) identity provider templates for both OIDC and SAML 2.0 federation."
+        "en": "Built-in Entra ID (Azure AD) identity provider templates for both OIDC and SAML 2.0 federation.",
+        "es": "Plantillas integradas de proveedor de identidad Entra ID (Azure AD) para la federación tanto OIDC como SAML 2.0.",
+        "ja": "OIDCとSAML 2.0の両方のフェデレーションに対応した、組み込みのEntra ID（Azure AD）Identity Providerテンプレートです。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/azure-ad-oidc"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -403,7 +459,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Bulk import via the admin import API endpoint supporting multiple users, organizations, and associated data simultaneously."
+        "en": "Bulk import via the admin import API endpoint supporting multiple users, organizations, and associated data simultaneously.",
+        "es": "Importación masiva mediante el endpoint de la API de importación de administración, que admite varios usuarios, organizaciones y datos asociados a la vez.",
+        "ja": "複数のユーザー、組織、関連データを同時にサポートする、管理者向けインポートAPIエンドポイントによる一括インポートです。"
       },
       "links": ["https://zitadel.com/docs/guides/migrate/users"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -412,7 +470,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import users with existing password hashes. Supported formats: bcrypt, argon2, PBKDF2, and MD5 via legacy verifiers. Hashes are transparently re-hashed on first login."
+        "en": "Import users with existing password hashes. Supported formats: bcrypt, argon2, PBKDF2, and MD5 via legacy verifiers. Hashes are transparently re-hashed on first login.",
+        "es": "Importación de usuarios con hashes de contraseña existentes. Formatos admitidos: bcrypt, argon2, PBKDF2 y MD5 mediante verificadores heredados. Los hashes se vuelven a calcular de forma transparente en el primer inicio de sesión.",
+        "ja": "既存のパスワードハッシュを持つユーザーをインポートできます。サポートされる形式は、bcrypt、argon2、PBKDF2、およびレガシーベリファイア経由のMD5です。ハッシュは初回ログイン時に透過的に再ハッシュされます。"
       },
       "links": ["https://zitadel.com/docs/guides/migrate/users"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -421,7 +481,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via the management API."
+        "en": "Export users via the management API.",
+        "es": "Exportación de usuarios mediante la API de gestión.",
+        "ja": "管理APIを使用してユーザーをエクスポートできます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -430,7 +492,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk user update and delete operations via the management and admin APIs."
+        "en": "Bulk user update and delete operations via the management and admin APIs.",
+        "es": "Operaciones masivas de actualización y eliminación de usuarios mediante las APIs de gestión y administración.",
+        "ja": "管理APIおよびadmin APIによる、ユーザーの一括更新と一括削除の操作です。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -439,7 +503,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "ImportHumanUser endpoint supports creating or updating existing users during import."
+        "en": "ImportHumanUser endpoint supports creating or updating existing users during import.",
+        "es": "El endpoint ImportHumanUser permite crear o actualizar usuarios existentes durante la importación.",
+        "ja": "ImportHumanUserエンドポイントは、インポート中に既存ユーザーの作成または更新をサポートします。"
       },
       "links": ["https://zitadel.com/docs/guides/migrate/users"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -448,7 +514,9 @@
       "identifier": "legacy_username_import",
       "status": "partial",
       "description": {
-        "en": "Username constraints depend on instance configuration. No built-in universal legacy username normalization for special characters."
+        "en": "Username constraints depend on instance configuration. No built-in universal legacy username normalization for special characters.",
+        "es": "Las restricciones de nombre de usuario dependen de la configuración de la instancia. No hay una normalización universal integrada de nombres de usuario heredados con caracteres especiales.",
+        "ja": "ユーザー名の制約はインスタンスの設定に依存します。特殊文字に対する、組み込みの汎用的なレガシーユーザー名の正規化はありません。"
       },
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
     },
@@ -456,7 +524,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "partial",
       "description": {
-        "en": "OTP (TOTP) secrets can be imported alongside user accounts during migration. Passkey migration is not supported via direct import."
+        "en": "OTP (TOTP) secrets can be imported alongside user accounts during migration. Passkey migration is not supported via direct import.",
+        "es": "Los secretos OTP (TOTP) pueden importarse junto con las cuentas de usuario durante la migración. La migración de passkeys no se admite mediante importación directa.",
+        "ja": "移行中に、ユーザーアカウントと併せてOTP（TOTP）シークレットをインポートできます。パスキーの移行は、直接インポートではサポートされていません。"
       },
       "links": ["https://zitadel.com/docs/guides/migrate/users"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -465,7 +535,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "SCIM 2.0 server for inbound user provisioning. Enables automated user creation, updates, deactivation, and deprovisioning from external IdPs (e.g., Okta). Currently in preview."
+        "en": "SCIM 2.0 server for inbound user provisioning. Enables automated user creation, updates, deactivation, and deprovisioning from external IdPs (e.g., Okta). Currently in preview.",
+        "es": "Servidor SCIM 2.0 para el aprovisionamiento entrante de usuarios. Permite la creación, actualización, desactivación y desaprovisionamiento automatizados de usuarios desde IdP externos (p. ej., Okta). Actualmente en vista previa.",
+        "ja": "インバウンドのユーザープロビジョニング向けSCIM 2.0サーバーです。外部IdP（例：Okta）からの、ユーザーの作成、更新、無効化、プロビジョニング解除を自動化できます。現在プレビュー段階です。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/user/scim2"],
       "betaStatus": "preview",
@@ -475,7 +547,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Outbound SCIM provisioning (acting as a SCIM client) is on the roadmap but not yet released."
+        "en": "Outbound SCIM provisioning (acting as a SCIM client) is on the roadmap but not yet released.",
+        "es": "El aprovisionamiento SCIM saliente (actuando como cliente SCIM) está en la hoja de ruta, pero aún no se ha publicado.",
+        "ja": "アウトバウンドSCIMプロビジョニング（SCIMクライアントとして動作）はロードマップに含まれていますが、まだリリースされていません。"
       },
       "plans": []
     },
@@ -483,7 +557,9 @@
       "identifier": "scim_groups",
       "status": "partial",
       "description": {
-        "en": "SCIM 2.0 implementation is primarily user-focused. Group synchronization support is limited in the current preview."
+        "en": "SCIM 2.0 implementation is primarily user-focused. Group synchronization support is limited in the current preview.",
+        "es": "La implementación de SCIM 2.0 está orientada principalmente a usuarios. La compatibilidad con la sincronización de grupos es limitada en la vista previa actual.",
+        "ja": "SCIM 2.0の実装は主にユーザー中心です。現在のプレビューでは、グループ同期のサポートは限定的です。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/user/scim2"],
       "betaStatus": "preview",
@@ -493,7 +569,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Users are automatically created on first login via a federated identity provider without pre-provisioning."
+        "en": "Users are automatically created on first login via a federated identity provider without pre-provisioning.",
+        "es": "Los usuarios se crean automáticamente en el primer inicio de sesión mediante un proveedor de identidad federado, sin necesidad de aprovisionamiento previo.",
+        "ja": "フェデレーションされたIdentity Provider経由での初回ログイン時に、事前プロビジョニングなしでユーザーが自動的に作成されます。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -502,7 +580,9 @@
       "identifier": "lazy_migration",
       "status": "partial",
       "description": {
-        "en": "Lazy migration from a legacy user store can be implemented via Zitadel Actions (JavaScript hooks). No built-in lazy migration UI or credential proxy feature."
+        "en": "Lazy migration from a legacy user store can be implemented via Zitadel Actions (JavaScript hooks). No built-in lazy migration UI or credential proxy feature.",
+        "es": "La migración diferida (lazy migration) desde un almacén de usuarios heredado puede implementarse mediante Zitadel Actions (hooks de JavaScript). No hay una interfaz de lazy migration ni un proxy de credenciales integrados.",
+        "ja": "レガシーのユーザーストアからの遅延移行は、Zitadel Actions（JavaScriptフック）で実装できます。組み込みの遅延移行UIや認証情報プロキシ機能はありません。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -511,7 +591,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Built-in self-service account management for end users including profile, MFA device enrollment, and passkey management."
+        "en": "Built-in self-service account management for end users including profile, MFA device enrollment, and passkey management.",
+        "es": "Gestión de cuenta de autoservicio integrada para los usuarios finales, que incluye perfil, inscripción de dispositivos MFA y gestión de passkeys.",
+        "ja": "プロファイル、MFAデバイスの登録、パスキー管理を含む、エンドユーザー向けの組み込みセルフサービスアカウント管理です。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/overview"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -520,7 +602,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Link external identity providers (social, enterprise, LDAP) to an existing Zitadel user account."
+        "en": "Link external identity providers (social, enterprise, LDAP) to an existing Zitadel user account.",
+        "es": "Vinculación de proveedores de identidad externos (sociales, enterprise, LDAP) a una cuenta de usuario de Zitadel existente.",
+        "ja": "外部のIdentity Provider（ソーシャル、エンタープライズ、LDAP）を既存のZitadelユーザーアカウントにリンクします。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/identity-providers/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -529,7 +613,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "User accounts can be deactivated via the management API or admin console, preventing authentication."
+        "en": "User accounts can be deactivated via the management API or admin console, preventing authentication.",
+        "es": "Las cuentas de usuario pueden desactivarse mediante la API de gestión o la consola de administración, lo que impide la autenticación.",
+        "ja": "ユーザーアカウントは、管理APIまたは管理コンソールから無効化でき、認証を防止します。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/users"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -538,7 +624,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom key-value metadata can be stored on user accounts via the management API."
+        "en": "Custom key-value metadata can be stored on user accounts via the management API.",
+        "es": "Pueden almacenarse metadatos personalizados de clave-valor en las cuentas de usuario mediante la API de gestión.",
+        "ja": "カスタムのキーバリューメタデータを、管理APIを通じてユーザーアカウントに保存できます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -547,7 +635,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom metadata can be stored at the project and application level."
+        "en": "Custom metadata can be stored at the project and application level.",
+        "es": "Pueden almacenarse metadatos personalizados a nivel de proyecto y de aplicación.",
+        "ja": "カスタムメタデータは、プロジェクトおよびアプリケーションレベルで保存できます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -556,7 +646,9 @@
       "identifier": "metadata_size_limits",
       "status": "partial",
       "description": {
-        "en": "Metadata key and value size limits exist but are not prominently documented for all tiers."
+        "en": "Metadata key and value size limits exist but are not prominently documented for all tiers.",
+        "es": "Existen límites de tamaño para las claves y valores de metadatos, pero no están documentados de forma destacada para todos los niveles.",
+        "ja": "メタデータのキーと値のサイズ制限は存在しますが、すべてのティアについて目立つ形では文書化されていません。"
       },
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
     },
@@ -564,7 +656,9 @@
       "identifier": "user_search",
       "status": "supported",
       "description": {
-        "en": "Search and filter users by profile attributes via the management API and admin console."
+        "en": "Search and filter users by profile attributes via the management API and admin console.",
+        "es": "Búsqueda y filtrado de usuarios por atributos de perfil mediante la API de gestión y la consola de administración.",
+        "ja": "管理APIと管理コンソールを使用して、プロファイル属性でユーザーを検索およびフィルタリングできます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -573,7 +667,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Role-based access control via project roles assigned to users and organizations. Roles are surfaced in tokens as claims."
+        "en": "Role-based access control via project roles assigned to users and organizations. Roles are surfaced in tokens as claims.",
+        "es": "Control de acceso basado en roles mediante roles de proyecto asignados a usuarios y organizaciones. Los roles se exponen en los tokens como claims.",
+        "ja": "ユーザーと組織に割り当てられるプロジェクトロールによる、ロールベースのアクセス制御です。ロールはトークン内のクレームとして提供されます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/projects"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -582,7 +678,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "First-class multi-tenancy via Organizations. Each org can have isolated users, identity providers, branding, and login policies. Supports B2B SaaS with self-service enterprise federation."
+        "en": "First-class multi-tenancy via Organizations. Each org can have isolated users, identity providers, branding, and login policies. Supports B2B SaaS with self-service enterprise federation.",
+        "es": "Multitenencia de primer nivel mediante Organizations. Cada organización puede tener usuarios, proveedores de identidad, personalización de marca y políticas de inicio de sesión aislados. Admite SaaS B2B con federación enterprise de autoservicio.",
+        "ja": "Organizationsによる第一級のマルチテナンシーです。各組織は、分離されたユーザー、Identity Provider、ブランディング、ログインポリシーを持てます。セルフサービスのエンタープライズフェデレーションを備えたB2B SaaSをサポートします。"
       },
       "links": ["https://zitadel.com/docs/concepts/structure/organizations"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -591,7 +689,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Configurable password complexity policies (minimum length, character requirements) at instance and organization level."
+        "en": "Configurable password complexity policies (minimum length, character requirements) at instance and organization level.",
+        "es": "Políticas de complejidad de contraseñas configurables (longitud mínima, requisitos de caracteres) a nivel de instancia y de organización.",
+        "ja": "パスワードの複雑さに関するポリシー（最小文字数、文字種の要件）を、インスタンスおよび組織レベルで設定できます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -600,7 +700,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Username format and character restrictions configurable via login policies."
+        "en": "Username format and character restrictions configurable via login policies.",
+        "es": "Restricciones de formato y de caracteres del nombre de usuario configurables mediante las login policies.",
+        "ja": "ユーザー名の形式と文字の制限を、Login Policiesで設定できます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -609,7 +711,9 @@
       "identifier": "progressive_profiling",
       "status": "not_supported",
       "description": {
-        "en": "No built-in progressive profiling flow. Custom Actions can trigger additional data collection during login, but there is no native visual form builder."
+        "en": "No built-in progressive profiling flow. Custom Actions can trigger additional data collection during login, but there is no native visual form builder.",
+        "es": "No hay un flujo de progressive profiling integrado. Las Actions personalizadas pueden activar la recopilación de datos adicionales durante el inicio de sesión, pero no hay un constructor visual de formularios nativo.",
+        "ja": "組み込みのプログレッシブプロファイリングフローはありません。カスタムActionsでログイン中に追加のデータ収集を行えますが、ネイティブのビジュアルフォームビルダーはありません。"
       },
       "plans": []
     },
@@ -617,7 +721,9 @@
       "identifier": "abac",
       "status": "partial",
       "description": {
-        "en": "Attribute-based access control can be built using user metadata and custom claims injected via Actions, but there is no native ABAC policy engine."
+        "en": "Attribute-based access control can be built using user metadata and custom claims injected via Actions, but there is no native ABAC policy engine.",
+        "es": "El control de acceso basado en atributos puede construirse con metadatos de usuario y claims personalizados inyectados mediante Actions, pero no hay un motor de políticas ABAC nativo.",
+        "ja": "ユーザーメタデータとActionsで注入するカスタムクレームを使用して、属性ベースのアクセス制御を構築できますが、ネイティブのABACポリシーエンジンはありません。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -626,7 +732,9 @@
       "identifier": "fine_grained_authorization",
       "status": "not_supported",
       "description": {
-        "en": "No built-in ReBAC or fine-grained authorization engine (e.g., Google Zanzibar-style). Authorization is scope and role-based."
+        "en": "No built-in ReBAC or fine-grained authorization engine (e.g., Google Zanzibar-style). Authorization is scope and role-based.",
+        "es": "No hay un motor integrado de ReBAC ni de autorización de grano fino (p. ej., de estilo Google Zanzibar). La autorización se basa en scopes y roles.",
+        "ja": "組み込みのReBACやきめ細かな認可エンジン（例：Google Zanzibarスタイル）はありません。認可はスコープとロールに基づきます。"
       },
       "plans": []
     },
@@ -634,7 +742,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 scopes and project roles for API authorization. Supports token introspection for API resource servers."
+        "en": "OAuth 2.0 scopes and project roles for API authorization. Supports token introspection for API resource servers.",
+        "es": "Scopes de OAuth 2.0 y roles de proyecto para la autorización de APIs. Admite token introspection para los servidores de recursos de API.",
+        "ja": "API認可のためのOAuth 2.0スコープとプロジェクトロールです。APIリソースサーバー向けのトークンイントロスペクションをサポートします。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/token-introspection/"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -675,7 +785,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "User data exportable via management API. Immutable event store enables full audit history export."
+        "en": "User data exportable via management API. Immutable event store enables full audit history export.",
+        "es": "Los datos de usuario pueden exportarse mediante la API de gestión. El almacén de eventos inmutable permite exportar el historial de auditoría completo.",
+        "ja": "ユーザーデータは管理APIでエクスポートできます。イミュータブルなイベントストアにより、完全な監査履歴をエクスポートできます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -684,7 +796,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Users can be fully deleted via the management API to satisfy GDPR right to erasure."
+        "en": "Users can be fully deleted via the management API to satisfy GDPR right to erasure.",
+        "es": "Los usuarios pueden eliminarse por completo mediante la API de gestión para cumplir el derecho de supresión del RGPD.",
+        "ja": "GDPRの消去権に対応するため、管理APIを通じてユーザーを完全に削除できます。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -693,7 +807,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 consent screen presented to users during authorization. Consent can be configured per project."
+        "en": "OAuth 2.0 consent screen presented to users during authorization. Consent can be configured per project.",
+        "es": "Pantalla de consentimiento OAuth 2.0 presentada a los usuarios durante la autorización. El consentimiento puede configurarse por proyecto.",
+        "ja": "認可中にユーザーに表示されるOAuth 2.0同意画面です。同意はプロジェクトごとに設定できます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/projects"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -702,7 +818,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Zitadel Cloud available in EU, US, Switzerland, and Australia regions for data residency requirements."
+        "en": "Zitadel Cloud available in EU, US, Switzerland, and Australia regions for data residency requirements.",
+        "es": "Zitadel Cloud está disponible en las regiones de UE, EE. UU., Suiza y Australia para cumplir requisitos de residencia de datos.",
+        "ja": "データレジデンシー要件に対応するため、Zitadel CloudはEU、米国、スイス、オーストラリアのリージョンで利用できます。"
       },
       "links": ["https://zitadel.com/pricing"],
       "values": ["EU", "US", "Switzerland", "Australia"],
@@ -712,7 +830,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted deployment on any cloud provider (AWS, GCP, Azure) or on-premises via Docker or Kubernetes (Helm chart). Full data sovereignty."
+        "en": "Self-hosted deployment on any cloud provider (AWS, GCP, Azure) or on-premises via Docker or Kubernetes (Helm chart). Full data sovereignty.",
+        "es": "Despliegue autoalojado en cualquier proveedor de nube (AWS, GCP, Azure) o on-premises mediante Docker o Kubernetes (Helm chart). Soberanía de datos total.",
+        "ja": "任意のクラウドプロバイダー（AWS、GCP、Azure）上、またはDockerやKubernetes（Helmチャート）によるオンプレミスでのセルフホストデプロイです。完全なデータ主権を確保できます。"
       },
       "links": ["https://zitadel.com/docs/self-hosting/deploy/overview"],
       "values": ["AWS", "GCP", "Azure", "On-premises"],
@@ -722,7 +842,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Immutable append-only event store retains all changes and authentication events for an unlimited period."
+        "en": "Immutable append-only event store retains all changes and authentication events for an unlimited period.",
+        "es": "El almacén de eventos inmutable de solo anexado conserva todos los cambios y eventos de autenticación durante un periodo ilimitado.",
+        "ja": "イミュータブルな追記専用イベントストアが、すべての変更と認証イベントを無期限に保持します。"
       },
       "links": ["https://zitadel.com/features"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -731,7 +853,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Event streaming via webhooks and the event API. Supports integration with external SIEM and observability platforms."
+        "en": "Event streaming via webhooks and the event API. Supports integration with external SIEM and observability platforms.",
+        "es": "Streaming de eventos mediante webhooks y la API de eventos. Admite la integración con plataformas SIEM y de observabilidad externas.",
+        "ja": "WebhookとEvent APIによるイベントストリーミングです。外部のSIEMやオブザーバビリティプラットフォームとの統合をサポートします。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Enterprise", "Enterprise Self-Hosted"]
@@ -740,7 +864,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated security center or threat monitoring dashboard. Authentication events are accessible via the event store and admin console."
+        "en": "No dedicated security center or threat monitoring dashboard. Authentication events are accessible via the event store and admin console.",
+        "es": "No hay un centro de seguridad ni un panel de monitorización de amenazas dedicado. Los eventos de autenticación son accesibles mediante el almacén de eventos y la consola de administración.",
+        "ja": "専用のセキュリティセンターや脅威モニタリングダッシュボードはありません。認証イベントは、イベントストアと管理コンソールからアクセスできます。"
       },
       "plans": []
     },
@@ -748,7 +874,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "Data encrypted at rest. Keys managed by the cloud provider for Zitadel Cloud; fully operator-controlled for self-hosted."
+        "en": "Data encrypted at rest. Keys managed by the cloud provider for Zitadel Cloud; fully operator-controlled for self-hosted.",
+        "es": "Datos cifrados en reposo. Las claves las gestiona el proveedor de nube en Zitadel Cloud; en el autoalojado las controla íntegramente el operador.",
+        "ja": "データは保存時に暗号化されます。キーはZitadel Cloudではクラウドプロバイダーが管理し、セルフホストでは完全にオペレーターが管理します。"
       },
       "links": ["https://trust.zitadel.com/"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -757,7 +885,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "All endpoints enforced over TLS 1.2+."
+        "en": "All endpoints enforced over TLS 1.2+.",
+        "es": "Todos los endpoints se imponen sobre TLS 1.2+.",
+        "ja": "すべてのエンドポイントで TLS 1.2 以上が強制されます。"
       },
       "links": ["https://trust.zitadel.com/"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -766,7 +896,9 @@
       "identifier": "customer_managed_keys",
       "status": "partial",
       "description": {
-        "en": "Full customer-managed key control available in self-hosted deployments. Zitadel Cloud does not offer BYOK/customer-managed keys."
+        "en": "Full customer-managed key control available in self-hosted deployments. Zitadel Cloud does not offer BYOK/customer-managed keys.",
+        "es": "El control total de claves gestionadas por el cliente está disponible en los despliegues autoalojados. Zitadel Cloud no ofrece BYOK/claves gestionadas por el cliente.",
+        "ja": "セルフホストのデプロイでは、完全なカスタマー管理キーの制御が可能です。Zitadel Cloudは、BYOK/カスタマー管理キーを提供していません。"
       },
       "plans": ["Open Source", "Enterprise Self-Hosted"]
     },
@@ -774,7 +906,9 @@
       "identifier": "bot_detection",
       "status": "not_supported",
       "description": {
-        "en": "No built-in CAPTCHA or ML-based bot detection. DDoS mitigation is provided at the infrastructure level for Zitadel Cloud."
+        "en": "No built-in CAPTCHA or ML-based bot detection. DDoS mitigation is provided at the infrastructure level for Zitadel Cloud.",
+        "es": "No hay CAPTCHA integrado ni detección de bots basada en ML. En Zitadel Cloud, la mitigación de DDoS se proporciona a nivel de infraestructura.",
+        "ja": "組み込みのCAPTCHAやMLベースのボット検知はありません。Zitadel Cloudでは、DDoS対策はインフラストラクチャレベルで提供されます。"
       },
       "plans": []
     },
@@ -782,7 +916,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Configurable lockout policy: lock user accounts after a defined number of failed login attempts."
+        "en": "Configurable lockout policy: lock user accounts after a defined number of failed login attempts.",
+        "es": "Política de bloqueo configurable: bloquea las cuentas de usuario tras un número definido de intentos de inicio de sesión fallidos.",
+        "ja": "設定可能なロックアウトポリシーにより、ログイン失敗が一定回数に達するとユーザーアカウントをロックします。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -791,7 +927,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
       "description": {
-        "en": "Rate limiting at infrastructure level for Zitadel Cloud. No per-IP suspicious activity detection built into the application layer."
+        "en": "Rate limiting at infrastructure level for Zitadel Cloud. No per-IP suspicious activity detection built into the application layer.",
+        "es": "Limitación de tasa a nivel de infraestructura en Zitadel Cloud. No hay detección de actividad sospechosa por IP integrada en la capa de aplicación.",
+        "ja": "Zitadel Cloudでは、インフラストラクチャレベルでレート制限を行います。アプリケーション層に、IPごとの不審なアクティビティ検知は組み込まれていません。"
       },
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
     },
@@ -799,7 +937,9 @@
       "identifier": "breached_password_detection",
       "status": "not_supported",
       "description": {
-        "en": "No built-in integration with breach databases (e.g., Have I Been Pwned)."
+        "en": "No built-in integration with breach databases (e.g., Have I Been Pwned).",
+        "es": "No hay integración integrada con bases de datos de filtraciones (p. ej., Have I Been Pwned).",
+        "ja": "漏えいデータベース（例：Have I Been Pwned）との組み込み統合はありません。"
       },
       "plans": []
     },
@@ -812,7 +952,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "description": {
-        "en": "Allowed origins and CORS configuration available at instance level. No IP-based access control lists built into the application layer."
+        "en": "Allowed origins and CORS configuration available at instance level. No IP-based access control lists built into the application layer.",
+        "es": "Orígenes permitidos y configuración de CORS disponibles a nivel de instancia. No hay listas de control de acceso basadas en IP integradas en la capa de aplicación.",
+        "ja": "許可されたオリジンとCORSの設定は、インスタンスレベルで利用できます。アプリケーション層に、IPベースのアクセス制御リストは組み込まれていません。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -826,7 +968,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Full branding customization (logo, colors, fonts) independently configured per organization via the admin console."
+        "en": "Full branding customization (logo, colors, fonts) independently configured per organization via the admin console.",
+        "es": "Personalización de marca completa (logotipo, colores, fuentes) configurada de forma independiente por organización mediante la consola de administración.",
+        "ja": "管理コンソールから、組織ごとに独立して、ブランディング（ロゴ、色、フォント）を完全にカスタマイズできます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/customize/branding"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -835,7 +979,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Login Policies configurable per organization, allowing different MFA requirements per tenant."
+        "en": "Login Policies configurable per organization, allowing different MFA requirements per tenant.",
+        "es": "Login Policies configurables por organización, lo que permite requisitos de MFA distintos por tenant.",
+        "ja": "Login Policiesを組織ごとに設定できるため、テナントごとに異なるMFA要件を指定できます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -844,7 +990,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Centrally hosted login UI managed by Zitadel, fully customizable with branding settings."
+        "en": "Centrally hosted login UI managed by Zitadel, fully customizable with branding settings.",
+        "es": "Interfaz de inicio de sesión alojada de forma centralizada y gestionada por Zitadel, totalmente personalizable con los ajustes de marca.",
+        "ja": "Zitadelが管理する一元的にホストされたログインUIで、ブランディング設定により完全にカスタマイズできます。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login/hosted-login"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -853,7 +1001,9 @@
       "identifier": "embedded_login",
       "status": "not_supported",
       "description": {
-        "en": "No pre-built embedded login component library. Developers can build custom login UI using the Zitadel Session API."
+        "en": "No pre-built embedded login component library. Developers can build custom login UI using the Zitadel Session API.",
+        "es": "No hay una biblioteca de componentes de inicio de sesión incrustados prediseñados. Los desarrolladores pueden crear una interfaz de inicio de sesión personalizada con la Session API de Zitadel.",
+        "ja": "構築済みの埋め込み型ログインコンポーネントライブラリはありません。開発者は、Zitadel Session APIを使用してカスタムログインUIを構築できます。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/login-ui/"],
       "plans": []
@@ -862,7 +1012,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-labeling: custom logos, colors, fonts, and domain. Zitadel watermark can be hidden."
+        "en": "Full white-labeling: custom logos, colors, fonts, and domain. Zitadel watermark can be hidden.",
+        "es": "Marca blanca completa: logotipos, colores, fuentes y dominio personalizados. La marca de agua de Zitadel puede ocultarse.",
+        "ja": "完全なホワイトラベル化に対応しています（カスタムのロゴ、色、フォント、ドメイン）。Zitadelの透かしを非表示にできます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/customize/branding"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -871,7 +1023,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Multi-language support for the hosted login UI and email communications."
+        "en": "Multi-language support for the hosted login UI and email communications.",
+        "es": "Compatibilidad multilingüe para la interfaz de inicio de sesión alojada y las comunicaciones por correo electrónico.",
+        "ja": "ホスト型ログインUIとメール通信の多言語サポートです。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/customize/texts"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -880,7 +1034,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "partial",
       "description": {
-        "en": "SDK quickstarts available for multiple frameworks. No comprehensive pre-built UI component library; custom login UI built using the Session and OIDC APIs."
+        "en": "SDK quickstarts available for multiple frameworks. No comprehensive pre-built UI component library; custom login UI built using the Session and OIDC APIs.",
+        "es": "Hay guías de inicio rápido de SDK para varios frameworks. No hay una biblioteca completa de componentes de interfaz prediseñados; la interfaz de inicio de sesión personalizada se construye con las APIs de Session y OIDC.",
+        "ja": "複数のフレームワーク向けにSDKクイックスタートが用意されています。包括的な構築済みUIコンポーネントライブラリはなく、カスタムログインUIはSession APIとOIDC APIを使用して構築します。"
       },
       "links": ["https://zitadel.com/docs/sdk-examples/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -889,7 +1045,9 @@
       "identifier": "login_analytics",
       "status": "partial",
       "description": {
-        "en": "Admin console shows basic authentication event data. No dedicated analytics dashboard; full event history accessible via the event store API."
+        "en": "Admin console shows basic authentication event data. No dedicated analytics dashboard; full event history accessible via the event store API.",
+        "es": "La consola de administración muestra datos básicos de eventos de autenticación. No hay un panel de analíticas dedicado; el historial completo de eventos es accesible mediante la API del almacén de eventos.",
+        "ja": "管理コンソールには、基本的な認証イベントデータが表示されます。専用の分析ダッシュボードはなく、完全なイベント履歴はイベントストアAPIからアクセスできます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/overview"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -898,7 +1056,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Official SDKs and quickstarts for Go, TypeScript/Node.js, Python, Java, .NET, Angular, React, and more."
+        "en": "Official SDKs and quickstarts for Go, TypeScript/Node.js, Python, Java, .NET, Angular, React, and more.",
+        "es": "SDK oficiales y guías de inicio rápido para Go, TypeScript/Node.js, Python, Java, .NET, Angular, React y más.",
+        "ja": "Go、TypeScript/Node.js、Python、Java、.NET、Angular、Reactなど向けの公式SDKとクイックスタートがあります。"
       },
       "links": ["https://zitadel.com/docs/sdk-examples/introduction"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -907,7 +1067,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Full gRPC and REST management APIs for users, organizations, projects, and IAM configuration."
+        "en": "Full gRPC and REST management APIs for users, organizations, projects, and IAM configuration.",
+        "es": "APIs de gestión gRPC y REST completas para usuarios, organizaciones, proyectos y configuración de IAM.",
+        "ja": "ユーザー、組織、プロジェクト、IAM設定を管理するための、完全なgRPCおよびREST管理APIです。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -916,7 +1078,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "Rate limits enforced on authentication endpoints. Configurable per instance."
+        "en": "Rate limits enforced on authentication endpoints. Configurable per instance.",
+        "es": "Se aplican límites de tasa en los endpoints de autenticación. Configurables por instancia.",
+        "ja": "認証エンドポイントにレート制限が適用されます。インスタンスごとに設定できます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/console/default-settings"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -925,7 +1089,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Actions: JavaScript code snippets that execute at defined hook points in authentication flows (pre/post authentication, pre token creation, custom claims, etc.)."
+        "en": "Actions: JavaScript code snippets that execute at defined hook points in authentication flows (pre/post authentication, pre token creation, custom claims, etc.).",
+        "es": "Actions: fragmentos de código JavaScript que se ejecutan en puntos de enganche definidos de los flujos de autenticación (antes/después de la autenticación, antes de la creación del token, claims personalizados, etc.).",
+        "ja": "Actions：認証フロー内の定義済みフックポイント（認証前/認証後、トークン作成前、カスタムクレームなど）で実行されるJavaScriptコードスニペットです。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -934,7 +1100,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "Actions use JavaScript only. TypeScript is not supported in the runtime."
+        "en": "Actions use JavaScript only. TypeScript is not supported in the runtime.",
+        "es": "Las Actions usan solo JavaScript. TypeScript no se admite en el entorno de ejecución.",
+        "ja": "ActionsはJavaScriptのみを使用します。ランタイムではTypeScriptはサポートされていません。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": []
@@ -943,7 +1111,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain supported on Pro and Enterprise plans for Zitadel Cloud; fully supported in self-hosted."
+        "en": "Custom domain supported on Pro and Enterprise plans for Zitadel Cloud; fully supported in self-hosted.",
+        "es": "Dominio personalizado compatible en los planes Pro y Enterprise de Zitadel Cloud; totalmente compatible en el autoalojado.",
+        "ja": "カスタムドメインは、Zitadel CloudのProおよびEnterpriseプランでサポートされ、セルフホストでは完全にサポートされます。"
       },
       "links": ["https://zitadel.com/docs/concepts/structure/instance"],
       "plans": ["Open Source", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -952,7 +1122,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "ZITADEL CLI for managing instances and configuration. Supports GitOps workflows alongside the Terraform provider."
+        "en": "ZITADEL CLI for managing instances and configuration. Supports GitOps workflows alongside the Terraform provider.",
+        "es": "CLI de ZITADEL para gestionar instancias y configuración. Admite flujos de trabajo GitOps junto con el proveedor de Terraform.",
+        "ja": "インスタンスと設定を管理するためのZITADEL CLIです。Terraformプロバイダーと併せて、GitOpsワークフローをサポートします。"
       },
       "links": ["https://zitadel.com/docs/apis/resources/mgmt"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -961,7 +1133,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "description": {
-        "en": "Official Terraform provider (registry.terraform.io/providers/zitadel/zitadel) for managing all Zitadel resources as code."
+        "en": "Official Terraform provider (registry.terraform.io/providers/zitadel/zitadel) for managing all Zitadel resources as code.",
+        "es": "Proveedor oficial de Terraform (registry.terraform.io/providers/zitadel/zitadel) para gestionar como código todos los recursos de Zitadel.",
+        "ja": "すべてのZitadelリソースをコードとして管理するための、公式Terraformプロバイダー（registry.terraform.io/providers/zitadel/zitadel）です。"
       },
       "links": ["https://registry.terraform.io/providers/zitadel/zitadel/latest/docs"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -970,7 +1144,9 @@
       "identifier": "custom_database_connections",
       "status": "not_supported",
       "description": {
-        "en": "Zitadel uses its own internal user store. Custom or legacy database connections for credential validation are not supported natively."
+        "en": "Zitadel uses its own internal user store. Custom or legacy database connections for credential validation are not supported natively.",
+        "es": "Zitadel usa su propio almacén de usuarios interno. Las conexiones a bases de datos personalizadas o heredadas para la validación de credenciales no se admiten de forma nativa.",
+        "ja": "Zitadelは独自の内部ユーザーストアを使用します。認証情報検証のためのカスタムまたはレガシーのデータベース接続は、ネイティブではサポートされていません。"
       },
       "plans": []
     },
@@ -978,7 +1154,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Native webhook support via event-based Actions that can push data to external HTTP endpoints on authentication events."
+        "en": "Native webhook support via event-based Actions that can push data to external HTTP endpoints on authentication events.",
+        "es": "Compatibilidad nativa con webhooks mediante Actions basadas en eventos que pueden enviar datos a endpoints HTTP externos en eventos de autenticación.",
+        "ja": "認証イベント時に外部のHTTPエンドポイントへデータをプッシュできる、イベントベースのActionsによるネイティブWebhookサポートです。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -987,7 +1165,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Hosted login page fully customizable with logos, color themes, fonts, and custom text via the branding settings."
+        "en": "Hosted login page fully customizable with logos, color themes, fonts, and custom text via the branding settings.",
+        "es": "Página de inicio de sesión alojada totalmente personalizable con logotipos, temas de color, fuentes y textos personalizados mediante los ajustes de marca.",
+        "ja": "ホスト型ログインページは、ブランディング設定により、ロゴ、カラーテーマ、フォント、カスタムテキストを完全にカスタマイズできます。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/customize/branding"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -996,7 +1176,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Custom SMTP server configuration for sending transactional emails from your own domain."
+        "en": "Custom SMTP server configuration for sending transactional emails from your own domain.",
+        "es": "Configuración de servidor SMTP personalizado para enviar correos transaccionales desde su propio dominio.",
+        "ja": "自社ドメインからトランザクションメールを送信するための、カスタムSMTPサーバーの設定です。"
       },
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
     },
@@ -1004,7 +1186,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Fully customizable email templates for OTP, invitation, and notification flows."
+        "en": "Fully customizable email templates for OTP, invitation, and notification flows.",
+        "es": "Plantillas de correo totalmente personalizables para los flujos de OTP, invitación y notificación.",
+        "ja": "OTP、招待、通知フロー向けの、完全にカスタマイズ可能なメールテンプレートです。"
       },
       "links": ["https://zitadel.com/docs/guides/manage/customize/texts"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -1013,7 +1197,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims added to access tokens and ID tokens via Actions pre-token-creation hooks."
+        "en": "Custom claims added to access tokens and ID tokens via Actions pre-token-creation hooks.",
+        "es": "Claims personalizados añadidos a los access tokens e ID tokens mediante los hooks de Actions previos a la creación del token.",
+        "ja": "Actionsのトークン作成前フックにより、アクセストークンとIDトークンにカスタムクレームを追加できます。"
       },
       "links": ["https://zitadel.com/docs/concepts/features/actions"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -1022,7 +1208,9 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "description": {
-        "en": "No visual drag-and-drop flow builder. Authentication flow customization requires JavaScript Actions code."
+        "en": "No visual drag-and-drop flow builder. Authentication flow customization requires JavaScript Actions code.",
+        "es": "No hay un constructor visual de flujos de arrastrar y soltar. La personalización del flujo de autenticación requiere código de Actions en JavaScript.",
+        "ja": "ビジュアルなドラッグアンドドロップ式のフロービルダーはありません。認証フローのカスタマイズには、JavaScript Actionsのコードが必要です。"
       },
       "plans": []
     },
@@ -1030,7 +1218,9 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "description": {
-        "en": "No built-in identity verification or document proofing. Can be integrated via custom Actions calling external verification services."
+        "en": "No built-in identity verification or document proofing. Can be integrated via custom Actions calling external verification services.",
+        "es": "No hay verificación de identidad ni comprobación de documentos integradas. Puede integrarse mediante Actions personalizadas que llamen a servicios de verificación externos.",
+        "ja": "組み込みの本人確認や書類確認はありません。外部の検証サービスを呼び出すカスタムActionsにより統合できます。"
       },
       "plans": []
     },
@@ -1038,7 +1228,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "No built-in support for W3C Verifiable Credentials or decentralized identity (DID) standards."
+        "en": "No built-in support for W3C Verifiable Credentials or decentralized identity (DID) standards.",
+        "es": "Sin compatibilidad integrada con W3C Verifiable Credentials ni con los estándares de identidad descentralizada (DID).",
+        "ja": "W3C Verifiable Credentials や分散型 ID(DID)標準の組み込みサポートはありません。"
       },
       "plans": []
     },
@@ -1051,7 +1243,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "Service users with OAuth 2.0 client credentials grant and JWT profile support machine and AI agent authentication. No dedicated MCP server auth or agentic identity features."
+        "en": "Service users with OAuth 2.0 client credentials grant and JWT profile support machine and AI agent authentication. No dedicated MCP server auth or agentic identity features.",
+        "es": "Los usuarios de servicio con el grant OAuth 2.0 Client Credentials y la compatibilidad con JWT profile permiten la autenticación de máquinas y agentes de IA. No hay autenticación dedicada de servidores MCP ni funciones de identidad agéntica.",
+        "ja": "OAuth 2.0 Client Credentialsグラントを使用するサービスユーザーとJWTプロファイルが、マシンおよびAIエージェントの認証をサポートします。専用のMCPサーバー認証やエージェンティックIDの機能はありません。"
       },
       "links": ["https://zitadel.com/docs/guides/integrate/service-accounts/authenticate-service-accounts"],
       "plans": ["Open Source", "Free", "Pro", "Enterprise", "Enterprise Self-Hosted"]
@@ -1061,7 +1255,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Zitadel is written in Go and supports a native 'TLS enabled' mode where its Go HTTP/2 server serves HTTPS directly. While Go 1.24 (Feb 2025) enables X25519MLKEM768 hybrid key exchange by default in crypto/tls, no Zitadel-specific statement or documentation confirms PQC TLS support, and most self-hosted deployments use an external reverse proxy. Without vendor evidence, status is unknown."
+        "en": "Zitadel is written in Go and supports a native 'TLS enabled' mode where its Go HTTP/2 server serves HTTPS directly. While Go 1.24 (Feb 2025) enables X25519MLKEM768 hybrid key exchange by default in crypto/tls, no Zitadel-specific statement or documentation confirms PQC TLS support, and most self-hosted deployments use an external reverse proxy. Without vendor evidence, status is unknown.",
+        "es": "Zitadel está escrito en Go y admite un modo nativo 'TLS enabled' en el que su servidor HTTP/2 de Go sirve HTTPS directamente. Aunque Go 1.24 (feb. 2025) habilita por defecto el intercambio de claves híbrido X25519MLKEM768 en crypto/tls, ninguna declaración ni documentación específica de Zitadel confirma la compatibilidad con TLS PQC, y la mayoría de los despliegues autoalojados usan un proxy inverso externo. Sin evidencia del proveedor, el estado es desconocido.",
+        "ja": "ZitadelはGoで書かれており、GoのHTTP/2サーバーが直接HTTPSを提供するネイティブの「TLS有効」モードをサポートしています。Go 1.24（2025年2月）ではcrypto/tlsでX25519MLKEM768ハイブリッド鍵交換がデフォルトで有効になりますが、PQC TLSのサポートを確認できるZitadel固有の声明やドキュメントはなく、セルフホストのデプロイの多くは外部のリバースプロキシを使用しています。ベンダーによる証拠がないため、ステータスは不明です。"
       },
       "links": ["https://github.com/golang/go/issues/69985", "https://zitadel.com/docs/self-hosting/manage/tls_modes"],
       "plans": []
@@ -1071,7 +1267,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence found of ML-DSA/SLH-DSA/Falcon support for OIDC ID token or JWT signing in Zitadel. No GitHub issues or discussions proposing PQC signature algorithms were found in the zitadel/zitadel repository."
+        "en": "No public evidence found of ML-DSA/SLH-DSA/Falcon support for OIDC ID token or JWT signing in Zitadel. No GitHub issues or discussions proposing PQC signature algorithms were found in the zitadel/zitadel repository.",
+        "es": "No se ha encontrado evidencia pública de compatibilidad con ML-DSA/SLH-DSA/Falcon para la firma de ID tokens OIDC o JWT en Zitadel. No se han encontrado issues ni discusiones de GitHub en el repositorio zitadel/zitadel que propongan algoritmos de firma PQC.",
+        "ja": "ZitadelにおけるOIDC IDトークンやJWTの署名向けに、ML-DSA/SLH-DSA/Falconをサポートしているという公的な証拠は見つかっていません。zitadel/zitadelリポジトリで、PQC署名アルゴリズムを提案するGitHubのIssueやディスカッションも見つかりませんでした。"
       },
       "plans": []
     },
@@ -1080,7 +1278,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public roadmap, blog post, or GitHub discussion found describing PQC migration plans for Zitadel. Zitadel's Trust Center does not surface any mention of post-quantum or quantum-safe cryptography in accessible content."
+        "en": "No public roadmap, blog post, or GitHub discussion found describing PQC migration plans for Zitadel. Zitadel's Trust Center does not surface any mention of post-quantum or quantum-safe cryptography in accessible content.",
+        "es": "No se ha encontrado ninguna hoja de ruta pública, entrada de blog ni discusión de GitHub que describa planes de migración a PQC para Zitadel. El Trust Center de Zitadel no muestra ninguna mención a la criptografía poscuántica o resistente a la computación cuántica en el contenido accesible.",
+        "ja": "ZitadelのPQC移行計画を説明する公開ロードマップ、ブログ記事、GitHubディスカッションは見つかっていません。ZitadelのTrust Centerでは、アクセス可能なコンテンツにポスト量子暗号や量子耐性暗号に関する記載は見られません。"
       },
       "links": ["https://trust.zitadel.com/"],
       "plans": []

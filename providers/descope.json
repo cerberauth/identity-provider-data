@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Descope",
   "abstract": {
-    "en": "No-code visual flow builder for authentication journeys. FedRAMP High authorized. Drag-and-drop orchestration with a connector marketplace rivaling enterprise orchestration platforms at a fraction of the cost."
+    "en": "No-code visual flow builder for authentication journeys. FedRAMP High authorized. Drag-and-drop orchestration with a connector marketplace rivaling enterprise orchestration platforms at a fraction of the cost.",
+    "es": "Constructor visual de flujos sin código para recorridos de autenticación. Autorizado FedRAMP High. Orquestación de arrastrar y soltar con un marketplace de conectores que rivaliza con las plataformas de orquestación empresariales a una fracción del coste.",
+    "ja": "認証ジャーニー向けのノーコードのビジュアルフロービルダー。FedRAMP High 認可。エンタープライズ向けオーケストレーションプラットフォームに匹敵するコネクターマーケットプレイスを備えたドラッグアンドドロップのオーケストレーションを、わずかなコストで提供します。"
   },
   "identifier": "descope",
   "status": "active",
@@ -45,7 +47,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "7,500 MAU, 10 tenants, 3 SSO connections"
+      "en": "7,500 MAU, 10 tenants, 3 SSO connections",
+      "es": "7500 MAU, 10 tenants, 3 conexiones SSO",
+      "ja": "7,500 MAU、10 テナント、3 SSO 接続"
     },
     "freeTierMau": 7500,
     "pricingModel": "mau",
@@ -59,7 +63,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free Forever (7,500 MAU, 10 tenants, 3 SSO connections)"
+          "en": "Free Forever (7,500 MAU, 10 tenants, 3 SSO connections)",
+          "es": "Gratis para siempre (7500 MAU, 10 tenants, 3 conexiones SSO)",
+          "ja": "永久無料 (7,500 MAU、10 テナント、3 SSO 接続)"
         },
         "amount": 0,
         "deployment": "saas",
@@ -72,7 +78,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "From $249/month billed annually (10,000 MAU, 35 tenants, 5 SSO connections); overage rates not published"
+          "en": "From $249/month billed annually (10,000 MAU, 35 tenants, 5 SSO connections); overage rates not published",
+          "es": "Desde $249/mes facturados anualmente (10 000 MAU, 35 tenants, 5 conexiones SSO); tarifas por exceso no publicadas",
+          "ja": "年払いで月額 $249 から (10,000 MAU、35 テナント、5 SSO 接続)。超過料金は非公開"
         },
         "amount": 249,
         "period": "month",
@@ -85,7 +93,9 @@
       {
         "name": "Growth",
         "price": {
-          "en": "From $799/month billed annually (25,000 MAU, 100 tenants, 10 SSO connections); overage rates not published"
+          "en": "From $799/month billed annually (25,000 MAU, 100 tenants, 10 SSO connections); overage rates not published",
+          "es": "Desde $799/mes facturados anualmente (25 000 MAU, 100 tenants, 10 conexiones SSO); tarifas por exceso no publicadas",
+          "ja": "年払いで月額 $799 から (25,000 MAU、100 テナント、10 SSO 接続)。超過料金は非公開"
         },
         "amount": 799,
         "period": "month",
@@ -98,7 +108,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (custom tiers, volume discounts, dedicated support)"
+          "en": "Custom (custom tiers, volume discounts, dedicated support)",
+          "es": "Personalizado (niveles personalizados, descuentos por volumen, soporte dedicado)",
+          "ja": "カスタム (カスタム階層、ボリュームディスカウント、専任サポート)"
         },
         "deployment": "saas"
       }
@@ -114,7 +126,9 @@
       "en": "https://www.descope.com/sla"
     },
     "scope": {
-      "en": "Paid plans"
+      "en": "Paid plans",
+      "es": "Planes de pago",
+      "ja": "有料プラン"
     }
   },
   "supportChannels": ["email", "slack", "community"],
@@ -241,7 +255,9 @@
       "identifier": "anonymous_authentication",
       "status": "supported",
       "description": {
-        "en": "Anonymous users issued a dedicated session JWT with a danu claim; seamlessly converted to full accounts on sign-up."
+        "en": "Anonymous users issued a dedicated session JWT with a danu claim; seamlessly converted to full accounts on sign-up.",
+        "es": "A los usuarios anónimos se les emite un JWT de sesión dedicado con un claim danu; se convierten sin interrupciones en cuentas completas al registrarse.",
+        "ja": "匿名ユーザーには danu クレームを持つ専用のセッション JWT が発行され、サインアップ時にシームレスにフルアカウントへ変換されます。"
       },
       "links": ["https://docs.descope.com/management/user-management/anonymous-users"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -256,7 +272,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not supported. Descope supports TOTP (time-based) and WebAuthn/passkeys but not counter-based HOTP."
+        "en": "Not supported. Descope supports TOTP (time-based) and WebAuthn/passkeys but not counter-based HOTP.",
+        "es": "No compatible. Descope admite TOTP (basado en tiempo) y WebAuthn/passkeys, pero no HOTP basado en contador.",
+        "ja": "サポートされていません。Descope は TOTP (時間ベース) と WebAuthn/パスキーをサポートしますが、カウンターベースの HOTP はサポートしません。"
       },
       "links": ["https://docs.descope.com/auth-methods"],
       "plans": []
@@ -265,7 +283,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "Supported via WebAuthn/FIDO2 implementation (hardware security keys)."
+        "en": "Supported via WebAuthn/FIDO2 implementation (hardware security keys).",
+        "es": "Compatible mediante la implementación de WebAuthn/FIDO2 (llaves de seguridad de hardware).",
+        "ja": "WebAuthn/FIDO2 の実装 (ハードウェアセキュリティキー) を通じてサポートされます。"
       },
       "links": ["https://docs.descope.com/auth-methods/passkeys"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -298,7 +318,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not supported. Descope provides OTP, TOTP, passkeys, and magic links as MFA channels but does not offer push notification MFA."
+        "en": "Not supported. Descope provides OTP, TOTP, passkeys, and magic links as MFA channels but does not offer push notification MFA.",
+        "es": "No compatible. Descope ofrece OTP, TOTP, passkeys y magic links como canales de MFA, pero no ofrece MFA por notificación push.",
+        "ja": "サポートされていません。Descope は MFA チャネルとして OTP、TOTP、パスキー、マジックリンクを提供しますが、プッシュ通知 MFA は提供していません。"
       },
       "links": ["https://docs.descope.com/auth-methods"],
       "plans": []
@@ -307,7 +329,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Risk-based MFA via conditional logic in Descope Flows. Available on Pro plan."
+        "en": "Risk-based MFA via conditional logic in Descope Flows. Available on Pro plan.",
+        "es": "MFA basada en riesgo mediante lógica condicional en Descope Flows. Disponible en el plan Pro.",
+        "ja": "Descope Flows の条件付きロジックによるリスクベース MFA。Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -316,7 +340,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Descope provides native MFA orchestration. Cisco Duo is not listed as a supported connector or MFA integration."
+        "en": "Descope provides native MFA orchestration. Cisco Duo is not listed as a supported connector or MFA integration.",
+        "es": "Descope proporciona orquestación de MFA nativa. Cisco Duo no figura como conector compatible ni como integración de MFA.",
+        "ja": "Descope はネイティブの MFA オーケストレーションを提供します。Cisco Duo は、サポート対象のコネクターや MFA 連携としては記載されていません。"
       },
       "links": ["https://docs.descope.com/connectors"],
       "plans": []
@@ -325,7 +351,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Step-up auth supported natively in Descope Flows."
+        "en": "Step-up auth supported natively in Descope Flows.",
+        "es": "Autenticación escalonada compatible de forma nativa en Descope Flows.",
+        "ja": "ステップアップ認証は Descope Flows でネイティブにサポートされます。"
       },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -346,7 +374,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "Not supported. Descope supports OIDC and SAML 2.0 as federation protocols but not WS-Federation."
+        "en": "Not supported. Descope supports OIDC and SAML 2.0 as federation protocols but not WS-Federation.",
+        "es": "No compatible. Descope admite OIDC y SAML 2.0 como protocolos de federación, pero no WS-Federation.",
+        "ja": "サポートされていません。Descope はフェデレーションプロトコルとして OIDC と SAML 2.0 をサポートしますが、WS-Federation はサポートしません。"
       },
       "links": ["https://docs.descope.com/auth-methods/sso"],
       "plans": []
@@ -355,7 +385,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "M2M authentication available on Pro plan."
+        "en": "M2M authentication available on Pro plan.",
+        "es": "Autenticación M2M disponible en el plan Pro.",
+        "ja": "M2M 認証は Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/m2m-access-keys"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -376,7 +408,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP connector authenticates users against an LDAP directory server (including Active Directory) using username/password or mutual TLS (mTLS). Requires the LDAP server to be internet-accessible."
+        "en": "LDAP connector authenticates users against an LDAP directory server (including Active Directory) using username/password or mutual TLS (mTLS). Requires the LDAP server to be internet-accessible.",
+        "es": "El conector LDAP autentica a los usuarios frente a un servidor de directorio LDAP (incluido Active Directory) mediante nombre de usuario/contraseña o TLS mutuo (mTLS). Requiere que el servidor LDAP sea accesible desde internet.",
+        "ja": "LDAP コネクターは、ユーザー名/パスワードまたは相互 TLS (mTLS) を使って、LDAP ディレクトリサーバー (Active Directory を含む) に対してユーザーを認証します。LDAP サーバーがインターネットからアクセス可能である必要があります。"
       },
       "links": ["https://docs.descope.com/connectors/connector-configuration-guides/other/ldap"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -385,7 +419,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) SSO via SAML/OIDC, with SCIM provisioning support."
+        "en": "Microsoft Entra ID (Azure AD) SSO via SAML/OIDC, with SCIM provisioning support.",
+        "es": "SSO con Microsoft Entra ID (Azure AD) mediante SAML/OIDC, con compatibilidad con aprovisionamiento SCIM.",
+        "ja": "SAML/OIDC による Microsoft Entra ID (Azure AD) の SSO と、SCIM プロビジョニングのサポート。"
       },
       "links": [
         "https://docs.descope.com/auth-methods/sso/saml",
@@ -403,7 +439,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Password hash import supported on Pro plan."
+        "en": "Password hash import supported on Pro plan.",
+        "es": "Importación de hashes de contraseña compatible en el plan Pro.",
+        "ja": "パスワードハッシュのインポートは Pro プランでサポートされます。"
       },
       "links": ["https://docs.descope.com/management/user-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -418,7 +456,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Available via Management API."
+        "en": "Available via Management API.",
+        "es": "Disponible mediante la Management API.",
+        "ja": "Management API で利用できます。"
       },
       "links": ["https://docs.descope.com/api"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -439,7 +479,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "Importing pre-existing MFA enrollments (e.g. TOTP secrets) is not supported. Users must re-enroll in MFA after migration."
+        "en": "Importing pre-existing MFA enrollments (e.g. TOTP secrets) is not supported. Users must re-enroll in MFA after migration.",
+        "es": "No se admite la importación de registros de MFA preexistentes (p. ej., secretos TOTP). Los usuarios deben volver a registrarse en la MFA tras la migración.",
+        "ja": "既存の MFA 登録 (TOTP シークレットなど) のインポートはサポートされていません。移行後、ユーザーは MFA を再登録する必要があります。"
       },
       "links": ["https://docs.descope.com/migrate"],
       "plans": []
@@ -448,7 +490,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "SCIM 2.0 provisioning available on Growth plan."
+        "en": "SCIM 2.0 provisioning available on Growth plan.",
+        "es": "Aprovisionamiento SCIM 2.0 disponible en el plan Growth.",
+        "ja": "SCIM 2.0 プロビジョニングは Growth プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": ["Growth", "Enterprise"]
@@ -457,7 +501,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Descope only supports inbound SCIM (receiving provisioning from IdPs such as Okta and Azure). Outbound SCIM (pushing users from Descope to external directories) is not supported."
+        "en": "Descope only supports inbound SCIM (receiving provisioning from IdPs such as Okta and Azure). Outbound SCIM (pushing users from Descope to external directories) is not supported.",
+        "es": "Descope solo admite SCIM entrante (recibir aprovisionamiento de IdP como Okta y Azure). SCIM saliente (enviar usuarios de Descope a directorios externos) no es compatible.",
+        "ja": "Descope がサポートするのはインバウンド SCIM (Okta や Azure などの IdP からプロビジョニングを受信) のみです。アウトバウンド SCIM (Descope から外部ディレクトリへユーザーをプッシュ) はサポートされていません。"
       },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": []
@@ -466,7 +512,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "SCIM group provisioning on Growth plan."
+        "en": "SCIM group provisioning on Growth plan.",
+        "es": "Aprovisionamiento de grupos SCIM en el plan Growth.",
+        "ja": "SCIM グループのプロビジョニングは Growth プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/tenant-management/scim"],
       "plans": ["Growth", "Enterprise"]
@@ -481,7 +529,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Zero-downtime user migration available on Pro plan."
+        "en": "Zero-downtime user migration available on Pro plan.",
+        "es": "Migración de usuarios sin tiempo de inactividad disponible en el plan Pro.",
+        "ja": "ダウンタイムなしのユーザー移行は Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/migrate"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -520,7 +570,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "20KB per object."
+        "en": "20KB per object.",
+        "es": "20 KB por objeto.",
+        "ja": "オブジェクトあたり 20KB。"
       },
       "links": ["https://docs.descope.com/management/user-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -535,7 +587,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Roles and permissions available on Pro plan."
+        "en": "Roles and permissions available on Pro plan.",
+        "es": "Roles y permisos disponibles en el plan Pro.",
+        "ja": "ロールと権限は Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -544,7 +598,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Native multi-tenant model with tenants and organization management."
+        "en": "Native multi-tenant model with tenants and organization management.",
+        "es": "Modelo multitenant nativo con tenants y gestión de organizaciones.",
+        "ja": "テナントと組織管理を備えた、ネイティブのマルチテナントモデル。"
       },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -565,7 +621,9 @@
       "identifier": "progressive_profiling",
       "status": "supported",
       "description": {
-        "en": "Progressive profiling via Flows builder — collect additional data at any step."
+        "en": "Progressive profiling via Flows builder — collect additional data at any step.",
+        "es": "Perfilado progresivo mediante el constructor de Flows: recopile datos adicionales en cualquier paso.",
+        "ja": "Flows ビルダーによるプログレッシブプロファイリング。任意のステップで追加データを収集できます。"
       },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -574,7 +632,9 @@
       "identifier": "abac",
       "status": "supported",
       "description": {
-        "en": "Attribute-based authorization available on Growth plan."
+        "en": "Attribute-based authorization available on Growth plan.",
+        "es": "Autorización basada en atributos disponible en el plan Growth.",
+        "ja": "属性ベースの認可は Growth プランで利用できます。"
       },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -583,7 +643,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Fine-grained authorization via relationship-based access control on Growth plan."
+        "en": "Fine-grained authorization via relationship-based access control on Growth plan.",
+        "es": "Autorización de grano fino mediante control de acceso basado en relaciones en el plan Growth.",
+        "ja": "Growth プランで、リレーションシップベースのアクセス制御によるきめ細かな認可を利用できます。"
       },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Growth", "Enterprise"]
@@ -592,7 +654,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "API authorization with scopes and permissions on Pro plan."
+        "en": "API authorization with scopes and permissions on Pro plan.",
+        "es": "Autorización de API con scopes y permisos en el plan Pro.",
+        "ja": "スコープと権限による API 認可は Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/authorization"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -625,7 +689,9 @@
       "identifier": "csa_star",
       "status": "supported",
       "description": {
-        "en": "CSA STAR Level 2 certified."
+        "en": "CSA STAR Level 2 certified.",
+        "es": "Certificado CSA STAR Nivel 2.",
+        "ja": "CSA STAR レベル 2 認証を取得しています。"
       },
       "links": ["https://www.descope.com/security-compliance"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -634,7 +700,9 @@
       "identifier": "fedramp",
       "status": "supported",
       "description": {
-        "en": "FedRAMP High authorized, making Descope suitable for US federal government use cases."
+        "en": "FedRAMP High authorized, making Descope suitable for US federal government use cases.",
+        "es": "Autorizado FedRAMP High, lo que hace a Descope adecuado para casos de uso del gobierno federal de EE. UU.",
+        "ja": "FedRAMP High 認可を取得しており、Descope は米国連邦政府のユースケースに適しています。"
       },
       "links": ["https://www.descope.com/press-release/fedramp", "https://www.descope.com/security-compliance"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -655,7 +723,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "Consent management available on Growth plan."
+        "en": "Consent management available on Growth plan.",
+        "es": "Gestión del consentimiento disponible en el plan Growth.",
+        "ja": "同意管理は Growth プランで利用できます。"
       },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -664,7 +734,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Data residency in US and EU regions available on Growth plan."
+        "en": "Data residency in US and EU regions available on Growth plan.",
+        "es": "Residencia de datos en las regiones de EE. UU. y la UE disponible en el plan Growth.",
+        "ja": "米国と EU リージョンでのデータレジデンシーは Growth プランで利用できます。"
       },
       "links": ["https://www.descope.com/security-compliance"],
       "values": ["US", "EU"],
@@ -680,7 +752,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Audit logs available on Pro plan."
+        "en": "Audit logs available on Pro plan.",
+        "es": "Registros de auditoría disponibles en el plan Pro.",
+        "ja": "監査ログは Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/audit-trails-and-integrations"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -689,7 +763,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Log streaming to external systems on Growth plan."
+        "en": "Log streaming to external systems on Growth plan.",
+        "es": "Streaming de registros a sistemas externos en el plan Growth.",
+        "ja": "外部システムへのログストリーミングは Growth プランで利用できます。"
       },
       "links": ["https://docs.descope.com/audit-trails-and-integrations"],
       "plans": ["Growth", "Enterprise"]
@@ -746,7 +822,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "No Auth0-style credential guard feature. Descope offers breached password detection via the Have I Been Pwned connector."
+        "en": "No Auth0-style credential guard feature. Descope offers breached password detection via the Have I Been Pwned connector.",
+        "es": "Sin una funcionalidad de credential guard al estilo de Auth0. Descope ofrece detección de contraseñas filtradas mediante el conector Have I Been Pwned.",
+        "ja": "Auth0 のような Credential Guard 機能はありません。Descope は Have I Been Pwned コネクター経由で漏洩パスワードの検出を提供します。"
       },
       "links": ["https://docs.descope.com/connectors/connector-configuration-guides/fraud/pwned"],
       "plans": []
@@ -755,7 +833,9 @@
       "identifier": "tenant_acl",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated tenant ACL (access control list) feature for restricting traffic to tenants. Access control is managed via RBAC and tenant-level roles."
+        "en": "No dedicated tenant ACL (access control list) feature for restricting traffic to tenants. Access control is managed via RBAC and tenant-level roles.",
+        "es": "Sin una funcionalidad dedicada de ACL (lista de control de acceso) de tenant para restringir el tráfico a los tenants. El control de acceso se gestiona mediante RBAC y roles a nivel de tenant.",
+        "ja": "テナントへのトラフィックを制限する専用のテナント ACL (アクセス制御リスト) 機能はありません。アクセス制御は RBAC とテナントレベルのロールで管理されます。"
       },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": []
@@ -764,7 +844,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "description": {
-        "en": "Device fingerprinting for risk-based decisions. Available on Pro plan."
+        "en": "Device fingerprinting for risk-based decisions. Available on Pro plan.",
+        "es": "Huella digital de dispositivos para decisiones basadas en riesgo. Disponible en el plan Pro.",
+        "ja": "リスクベースの判断のためのデバイスフィンガープリンティング。Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/security-best-practices/session-token-storage"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -773,7 +855,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Per-tenant branding on Pro plan."
+        "en": "Per-tenant branding on Pro plan.",
+        "es": "Marca por tenant en el plan Pro.",
+        "ja": "テナントごとのブランディングは Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -782,7 +866,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Per-tenant MFA policies on Pro plan."
+        "en": "Per-tenant MFA policies on Pro plan.",
+        "es": "Políticas de MFA por tenant en el plan Pro.",
+        "ja": "テナントごとの MFA ポリシーは Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/tenant-management"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -797,7 +883,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Embeddable Descope web components and React/Vue/Angular SDKs."
+        "en": "Embeddable Descope web components and React/Vue/Angular SDKs.",
+        "es": "Componentes web de Descope embebibles y SDK de React/Vue/Angular.",
+        "ja": "埋め込み可能な Descope Web コンポーネントと React/Vue/Angular SDK。"
       },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -806,7 +894,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-labeling on Pro plan."
+        "en": "Full white-labeling on Pro plan.",
+        "es": "Marca blanca completa en el plan Pro.",
+        "ja": "完全なホワイトラベルは Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/management/styles"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -821,7 +911,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Descope Flow components for React, Vue, Angular, and Web Components."
+        "en": "Descope Flow components for React, Vue, Angular, and Web Components.",
+        "es": "Componentes de Descope Flow para React, Vue, Angular y Web Components.",
+        "ja": "React、Vue、Angular、Web Components 向けの Descope Flow コンポーネント。"
       },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -830,7 +922,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "Authentication analytics dashboard available on all paid plans."
+        "en": "Authentication analytics dashboard available on all paid plans.",
+        "es": "Panel de análisis de autenticación disponible en todos los planes de pago.",
+        "ja": "認証分析ダッシュボードは、すべての有料プランで利用できます。"
       },
       "links": ["https://app.descope.com"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -839,7 +933,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "SDKs for React, Vue, Angular, React Native, iOS, Android, Node.js, Python, Go, and more."
+        "en": "SDKs for React, Vue, Angular, React Native, iOS, Android, Node.js, Python, Go, and more.",
+        "es": "SDK para React, Vue, Angular, React Native, iOS, Android, Node.js, Python, Go y más.",
+        "ja": "React、Vue、Angular、React Native、iOS、Android、Node.js、Python、Go などの SDK。"
       },
       "links": ["https://docs.descope.com/getting-started"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -860,7 +956,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Connector marketplace within Flows for triggering external actions at any step."
+        "en": "Connector marketplace within Flows for triggering external actions at any step.",
+        "es": "Marketplace de conectores dentro de Flows para activar acciones externas en cualquier paso.",
+        "ja": "Flows 内のコネクターマーケットプレイスにより、任意のステップで外部アクションを起動できます。"
       },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -869,7 +967,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "description": {
-        "en": "TypeScript connectors and function hooks supported."
+        "en": "TypeScript connectors and function hooks supported.",
+        "es": "Conectores y function hooks en TypeScript compatibles.",
+        "ja": "TypeScript コネクターと関数フックをサポートします。"
       },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -878,7 +978,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain on Pro plan."
+        "en": "Custom domain on Pro plan.",
+        "es": "Dominio personalizado en el plan Pro.",
+        "ja": "カスタムドメインは Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/auth-hosting"],
       "plans": ["Pro", "Growth", "Enterprise"]
@@ -887,7 +989,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "Descope CLI (descopecli) supports project snapshot export/import/validate, flows management, user/tenant operations, and CI/CD integration."
+        "en": "Descope CLI (descopecli) supports project snapshot export/import/validate, flows management, user/tenant operations, and CI/CD integration.",
+        "es": "Descope CLI (descopecli) admite exportación/importación/validación de snapshots de proyecto, gestión de flujos, operaciones de usuarios/tenants e integración con CI/CD.",
+        "ja": "Descope CLI (descopecli) は、プロジェクトスナップショットのエクスポート/インポート/検証、フロー管理、ユーザー/テナント操作、CI/CD 連携をサポートします。"
       },
       "links": ["https://docs.descope.com/cli/descope"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -902,7 +1006,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "Custom database connectors via the Flows connector marketplace. Pro plan."
+        "en": "Custom database connectors via the Flows connector marketplace. Pro plan.",
+        "es": "Conectores de base de datos personalizados mediante el marketplace de conectores de Flows. Plan Pro.",
+        "ja": "Flows コネクターマーケットプレイス経由のカスタムデータベースコネクター。Pro プラン。"
       },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -923,7 +1029,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Custom SMTP and email provider via connectors."
+        "en": "Custom SMTP and email provider via connectors.",
+        "es": "SMTP personalizado y proveedor de correo mediante conectores.",
+        "ja": "コネクター経由のカスタム SMTP およびメールプロバイダー。"
       },
       "links": ["https://docs.descope.com/connectors"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -938,7 +1046,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims added to JWTs via the Custom Claims action in Flows or JWT templates. Supports the descope.custom_claims scope in OIDC applications."
+        "en": "Custom claims added to JWTs via the Custom Claims action in Flows or JWT templates. Supports the descope.custom_claims scope in OIDC applications.",
+        "es": "Claims personalizados añadidos a los JWT mediante la acción Custom Claims en Flows o plantillas JWT. Admite el scope descope.custom_claims en aplicaciones OIDC.",
+        "ja": "Flows のカスタムクレームアクションまたは JWT テンプレートで、JWT にカスタムクレームを追加します。OIDC アプリケーションでは descope.custom_claims スコープをサポートします。"
       },
       "links": [
         "https://docs.descope.com/customize/auth/oidc/",
@@ -950,7 +1060,9 @@
       "identifier": "nocode_flow_builder",
       "status": "supported",
       "description": {
-        "en": "Descope Flows — visual drag-and-drop authentication journey builder. Available on Free plan."
+        "en": "Descope Flows — visual drag-and-drop authentication journey builder. Available on Free plan.",
+        "es": "Descope Flows: constructor visual de recorridos de autenticación de arrastrar y soltar. Disponible en el plan Free.",
+        "ja": "Descope Flows は、ビジュアルなドラッグアンドドロップ式の認証ジャーニービルダーです。Free プランで利用できます。"
       },
       "links": ["https://docs.descope.com/flows"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -974,7 +1086,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "description": {
-        "en": "MCP server authentication for AI agents on Pro plan."
+        "en": "MCP server authentication for AI agents on Pro plan.",
+        "es": "Autenticación de servidores MCP para agentes de IA en el plan Pro.",
+        "ja": "AI エージェント向けの MCP サーバー認証は Pro プランで利用できます。"
       },
       "links": ["https://docs.descope.com/agentic-identity-hub/mcp-servers"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -984,7 +1098,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public vendor statement on PQC TLS support found. Descope's public API (api.descope.com) responds with 'server: cloudflare', a cf-ray header, and a __cf_bm (Cloudflare Bot Management) cookie, indicating Descope's API is fronted by Cloudflare. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024, but this is infra-inherited, not a documented Descope-specific commitment."
+        "en": "No public vendor statement on PQC TLS support found. Descope's public API (api.descope.com) responds with 'server: cloudflare', a cf-ray header, and a __cf_bm (Cloudflare Bot Management) cookie, indicating Descope's API is fronted by Cloudflare. Cloudflare enabled hybrid PQC key exchange by default for TLS 1.3 in 2023-2024, but this is infra-inherited, not a documented Descope-specific commitment.",
+        "es": "No se ha encontrado ninguna declaración pública del proveedor sobre la compatibilidad con TLS PQC. La API pública de Descope (api.descope.com) responde con 'server: cloudflare', una cabecera cf-ray y una cookie __cf_bm (Cloudflare Bot Management), lo que indica que la API de Descope está detrás de Cloudflare. Cloudflare habilitó por defecto el intercambio de claves híbrido PQC para TLS 1.3 en 2023-2024, pero esto se hereda de la infraestructura y no es un compromiso documentado específico de Descope.",
+        "ja": "PQC TLS サポートに関する公式のベンダー声明は見つかりませんでした。Descope の公開 API (api.descope.com) は 'server: cloudflare'、cf-ray ヘッダー、__cf_bm (Cloudflare Bot Management) Cookie を返しており、Descope の API が Cloudflare の背後に置かれていることを示しています。Cloudflare は 2023～2024 年に TLS 1.3 でハイブリッド PQC 鍵交換を既定で有効化しましたが、これはインフラから継承されたものであり、Descope 固有の文書化された取り組みではありません。"
       },
       "links": ["https://trust.descope.com/"],
       "plans": ["Free", "Pro", "Growth", "Enterprise"]
@@ -994,7 +1110,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence found that Descope supports ML-DSA, SLH-DSA, or FN-DSA for JWT, SAML, or OIDC signing. Descope's documented signing algorithms are conventional (RS256/ES256 family)."
+        "en": "No public evidence found that Descope supports ML-DSA, SLH-DSA, or FN-DSA for JWT, SAML, or OIDC signing. Descope's documented signing algorithms are conventional (RS256/ES256 family).",
+        "es": "No se ha encontrado evidencia pública de que Descope admita ML-DSA, SLH-DSA ni FN-DSA para la firma de JWT, SAML u OIDC. Los algoritmos de firma documentados de Descope son convencionales (familia RS256/ES256).",
+        "ja": "Descope が JWT、SAML、OIDC の署名に ML-DSA、SLH-DSA、FN-DSA をサポートしているという公開された証拠は見つかりませんでした。Descope が文書化している署名アルゴリズムは従来型 (RS256/ES256 系) です。"
       },
       "plans": []
     },
@@ -1003,7 +1121,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public roadmap, blog post, or trust-center statement describing a PQC/FIPS 203-205 migration plan or crypto-agility framework was found for Descope."
+        "en": "No public roadmap, blog post, or trust-center statement describing a PQC/FIPS 203-205 migration plan or crypto-agility framework was found for Descope.",
+        "es": "No se ha encontrado ninguna hoja de ruta pública, entrada de blog ni declaración del trust center que describa un plan de migración a PQC/FIPS 203-205 ni un framework de criptoagilidad para Descope.",
+        "ja": "Descope について、PQC/FIPS 203-205 への移行計画や暗号アジリティのフレームワークを説明する公開ロードマップ、ブログ記事、トラストセンターの声明は見つかりませんでした。"
       },
       "links": ["https://www.descope.com/security-compliance"],
       "plans": []
@@ -1067,7 +1187,9 @@
         "identifier": "client_credentials_grant",
         "status": "supported",
         "description": {
-          "en": "Inbound Apps and OIDC federated apps."
+          "en": "Inbound Apps and OIDC federated apps.",
+          "es": "Inbound Apps y aplicaciones federadas OIDC.",
+          "ja": "Inbound Apps と OIDC フェデレーションアプリ。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1080,7 +1202,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "supported",
         "description": {
-          "en": "RFC 8693, gated by policies on Inbound Apps."
+          "en": "RFC 8693, gated by policies on Inbound Apps.",
+          "es": "RFC 8693, controlado por políticas en Inbound Apps.",
+          "ja": "RFC 8693。Inbound Apps のポリシーで制御されます。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1088,7 +1212,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "supported",
         "description": {
-          "en": "Inbound Apps, confidential clients only. Off by default."
+          "en": "Inbound Apps, confidential clients only. Off by default.",
+          "es": "Inbound Apps, solo clientes confidenciales. Desactivado por defecto.",
+          "ja": "Inbound Apps。機密クライアントのみ。既定ではオフです。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1096,7 +1222,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "Documented for OIDC federated apps."
+          "en": "Documented for OIDC federated apps.",
+          "es": "Documentado para aplicaciones federadas OIDC.",
+          "ja": "OIDC フェデレーションアプリ向けに文書化されています。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1104,7 +1232,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "supported",
         "description": {
-          "en": "Inbound Apps, confidential clients only. Off by default."
+          "en": "Inbound Apps, confidential clients only. Off by default.",
+          "es": "Inbound Apps, solo clientes confidenciales. Desactivado por defecto.",
+          "ja": "Inbound Apps。機密クライアントのみ。既定ではオフです。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1122,7 +1252,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "The /oauth2/v1/logout endpoint of OIDC federated apps."
+          "en": "The /oauth2/v1/logout endpoint of OIDC federated apps.",
+          "es": "El endpoint /oauth2/v1/logout de las aplicaciones federadas OIDC.",
+          "ja": "OIDC フェデレーションアプリの /oauth2/v1/logout エンドポイント。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1170,7 +1302,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "supported",
         "description": {
-          "en": "Documented for OIDC federated apps."
+          "en": "Documented for OIDC federated apps.",
+          "es": "Documentado para aplicaciones federadas OIDC.",
+          "ja": "OIDC フェデレーションアプリ向けに文書化されています。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1193,7 +1327,9 @@
         "identifier": "none_prompt",
         "status": "supported",
         "description": {
-          "en": "Silent authentication while the user has an active Descope session."
+          "en": "Silent authentication while the user has an active Descope session.",
+          "es": "Autenticación silenciosa mientras el usuario tenga una sesión activa de Descope.",
+          "ja": "ユーザーに有効な Descope セッションがある間のサイレント認証。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1221,7 +1357,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Public clients using PKCE."
+          "en": "Public clients using PKCE.",
+          "es": "Clientes públicos que usan PKCE.",
+          "ja": "PKCE を使用するパブリッククライアント。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },
@@ -1254,7 +1392,9 @@
         "identifier": "dynamic_client_registration",
         "status": "supported",
         "description": {
-          "en": "Through MCP Server configuration. Inbound Apps no longer configure it directly."
+          "en": "Through MCP Server configuration. Inbound Apps no longer configure it directly.",
+          "es": "Mediante la configuración del servidor MCP. Inbound Apps ya no lo configuran directamente.",
+          "ja": "MCP Server の設定を通じて行います。Inbound Apps では直接設定できなくなりました。"
         },
         "plans": ["Free", "Pro", "Growth", "Enterprise"]
       },

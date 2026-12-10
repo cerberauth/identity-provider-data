@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Casdoor",
   "abstract": {
-    "en": "Open-source identity and access management and SSO platform with a web console, written in Go and React. One user directory is exposed over OAuth 2.0, OpenID Connect, SAML 2.0, CAS, LDAP and SCIM 2.0, with passwordless, WebAuthn, Face ID and over 100 social and enterprise sign-in providers, multi-factor authentication, organizations, roles and permissions, webhooks and a REST API. Also covers SaaS building blocks (plans, products, subscriptions, payments) and AI use cases through a built-in MCP server and OAuth 2.1 dynamic client registration. Self-host it under the Apache-2.0 license, or use Casdoor Cloud, a dedicated managed instance run by Casbin Inc."
+    "en": "Open-source identity and access management and SSO platform with a web console, written in Go and React. One user directory is exposed over OAuth 2.0, OpenID Connect, SAML 2.0, CAS, LDAP and SCIM 2.0, with passwordless, WebAuthn, Face ID and over 100 social and enterprise sign-in providers, multi-factor authentication, organizations, roles and permissions, webhooks and a REST API. Also covers SaaS building blocks (plans, products, subscriptions, payments) and AI use cases through a built-in MCP server and OAuth 2.1 dynamic client registration. Self-host it under the Apache-2.0 license, or use Casdoor Cloud, a dedicated managed instance run by Casbin Inc.",
+    "es": "Plataforma de código abierto de gestión de identidades y accesos y SSO con consola web, escrita en Go y React. Un único directorio de usuarios se expone mediante OAuth 2.0, OpenID Connect, SAML 2.0, CAS, LDAP y SCIM 2.0, con inicio de sesión sin contraseña, WebAuthn, Face ID y más de 100 proveedores de inicio de sesión sociales y empresariales, autenticación multifactor, organizaciones, roles y permisos, webhooks y una API REST. También cubre componentes básicos de SaaS (planes, productos, suscripciones, pagos) y casos de uso de IA mediante un servidor MCP integrado y registro dinámico de clientes con OAuth 2.1. Puede autoalojarse bajo la licencia Apache-2.0, o utilizar Casdoor Cloud, una instancia gestionada dedicada operada por Casbin Inc.",
+    "ja": "Go と React で書かれた、Web コンソール付きのオープンソースの ID・アクセス管理および SSO プラットフォームです。単一のユーザーディレクトリを OAuth 2.0、OpenID Connect、SAML 2.0、CAS、LDAP、SCIM 2.0 で公開し、パスワードレス、WebAuthn、Face ID、100 以上のソーシャルおよびエンタープライズ向けサインインプロバイダー、多要素認証、組織、ロールと権限、Webhook、REST API に対応します。また、SaaS の構成要素(プラン、製品、サブスクリプション、決済)や、組み込み MCP サーバーと OAuth 2.1 動的クライアント登録による AI ユースケースもカバーします。Apache-2.0 ライセンスでセルフホストするか、Casbin Inc. が運用する専用マネージドインスタンスの Casdoor Cloud を利用できます。"
   },
   "identifier": "casdoor",
   "status": "active",
@@ -90,7 +92,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Open source edition: unlimited users (self-hosted)"
+      "en": "Open source edition: unlimited users (self-hosted)",
+      "es": "Edición de código abierto: usuarios ilimitados (autoalojada)",
+      "ja": "オープンソース版: ユーザー数無制限(セルフホスト)"
     },
     "pricingModel": "subscription",
     "pricingUrl": {
@@ -104,7 +108,9 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted)"
+          "en": "Free (self-hosted)",
+          "es": "Gratis (autoalojado)",
+          "ja": "無料(セルフホスト)"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -112,7 +118,9 @@
       {
         "name": "Starter",
         "price": {
-          "en": "$25/month, dedicated managed instance on a casdoor.com subdomain, Singapore or Japan, ticket support"
+          "en": "$25/month, dedicated managed instance on a casdoor.com subdomain, Singapore or Japan, ticket support",
+          "es": "$25/mes, instancia gestionada dedicada en un subdominio de casdoor.com, Singapur o Japón, soporte por tickets",
+          "ja": "月額 $25、casdoor.com サブドメイン上の専用マネージドインスタンス、シンガポールまたは日本、チケットサポート"
         },
         "amount": 25,
         "period": "month",
@@ -121,7 +129,9 @@
       {
         "name": "Professional",
         "price": {
-          "en": "$59/month, custom domain, 23 regions, 8x5 support"
+          "en": "$59/month, custom domain, 23 regions, 8x5 support",
+          "es": "$59/mes, dominio personalizado, 23 regiones, soporte 8x5",
+          "ja": "月額 $59、カスタムドメイン、23 リージョン、8x5 サポート"
         },
         "amount": 59,
         "period": "month",
@@ -130,7 +140,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "$149/month, priority 8x5 support, onboarding and migration help"
+          "en": "$149/month, priority 8x5 support, onboarding and migration help",
+          "es": "$149/mes, soporte 8x5 prioritario, ayuda con la incorporación y la migración",
+          "ja": "月額 $149、優先 8x5 サポート、オンボーディングと移行支援"
         },
         "amount": 149,
         "period": "month",
@@ -260,7 +272,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Username, email or phone number with a password. Each organization picks its password hashing algorithm."
+        "en": "Username, email or phone number with a password. Each organization picks its password hashing algorithm.",
+        "es": "Nombre de usuario, correo electrónico o número de teléfono con contraseña. Cada organización elige su algoritmo de hash de contraseñas.",
+        "ja": "ユーザー名、メールアドレス、または電話番号とパスワード。パスワードのハッシュアルゴリズムは組織ごとに選択します。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/cred", "https://casdoor.ai/docs/basic/public-api"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -269,7 +283,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Over 100 identity providers, including Google, GitHub, Facebook, WeChat and DingTalk, plus generic OAuth, OIDC and custom providers."
+        "en": "Over 100 identity providers, including Google, GitHub, Facebook, WeChat and DingTalk, plus generic OAuth, OIDC and custom providers.",
+        "es": "Más de 100 proveedores de identidad, incluidos Google, GitHub, Facebook, WeChat y DingTalk, además de proveedores genéricos OAuth, OIDC y personalizados.",
+        "ja": "Google、GitHub、Facebook、WeChat、DingTalk など 100 以上の ID プロバイダーに加え、汎用の OAuth、OIDC、カスタムプロバイダーに対応します。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/idp", "https://casdoor.ai/docs/provider/overview"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -278,7 +294,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "WebAuthn sign-in and registration."
+        "en": "WebAuthn sign-in and registration.",
+        "es": "Inicio de sesión y registro con WebAuthn.",
+        "ja": "WebAuthn によるサインインと登録。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -287,7 +305,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Sign-in with a verification code sent by email."
+        "en": "Sign-in with a verification code sent by email.",
+        "es": "Inicio de sesión con un código de verificación enviado por correo electrónico.",
+        "ja": "メールで送信された確認コードによるサインイン。"
       },
       "links": ["https://github.com/casdoor/casdoor#-features"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -296,7 +316,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Sign-in with a verification code sent by SMS."
+        "en": "Sign-in with a verification code sent by SMS.",
+        "es": "Inicio de sesión con un código de verificación enviado por SMS.",
+        "ja": "SMS で送信された確認コードによるサインイン。"
       },
       "links": ["https://github.com/casdoor/casdoor#-features"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -315,7 +337,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Authenticator app one-time passwords, with an open-source companion authenticator app."
+        "en": "Authenticator app one-time passwords, with an open-source companion authenticator app.",
+        "es": "Contraseñas de un solo uso de aplicación de autenticación, con una aplicación autenticadora complementaria de código abierto.",
+        "ja": "認証アプリのワンタイムパスワード。オープンソースの専用認証アプリも提供されます。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/object/mfa_totp.go",
@@ -354,7 +378,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Recovery codes are generated when TOTP is enrolled."
+        "en": "Recovery codes are generated when TOTP is enrolled.",
+        "es": "Los códigos de recuperación se generan cuando se registra TOTP.",
+        "ja": "TOTP の登録時にリカバリーコードが生成されます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/mfa_totp.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -363,7 +389,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "A push MFA type exists, but the code states that approval on the device cannot be verified yet, so it cannot be used as a factor."
+        "en": "A push MFA type exists, but the code states that approval on the device cannot be verified yet, so it cannot be used as a factor.",
+        "es": "Existe un tipo de MFA push, pero el código indica que todavía no se puede verificar la aprobación en el dispositivo, por lo que no se puede usar como factor.",
+        "ja": "プッシュ MFA タイプは存在しますが、コード上ではデバイスでの承認をまだ検証できないと記載されており、要素として使用することはできません。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/mfa_push.go"],
       "plans": []
@@ -387,7 +415,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Connect provider with a per-application discovery document and JWKS."
+        "en": "OpenID Connect provider with a per-application discovery document and JWKS.",
+        "es": "Proveedor de OpenID Connect con un documento de descubrimiento y JWKS por aplicación.",
+        "ja": "アプリケーションごとのディスカバリードキュメントと JWKS を備えた OpenID Connect プロバイダー。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -396,7 +426,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 identity provider, with SAML single logout. Casdoor can also act as a SAML service provider."
+        "en": "SAML 2.0 identity provider, with SAML single logout. Casdoor can also act as a SAML service provider.",
+        "es": "Proveedor de identidad SAML 2.0, con cierre de sesión único de SAML. Casdoor también puede actuar como proveedor de servicios SAML.",
+        "ja": "SAML シングルログアウトに対応した SAML 2.0 ID プロバイダー。Casdoor は SAML サービスプロバイダーとしても動作できます。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/object/saml_idp.go",
@@ -419,7 +451,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Generic OIDC identity provider, plus Okta, GitLab, Google and others as pre-built providers."
+        "en": "Generic OIDC identity provider, plus Okta, GitLab, Google and others as pre-built providers.",
+        "es": "Proveedor de identidad OIDC genérico, además de Okta, GitLab, Google y otros como proveedores preconfigurados.",
+        "ja": "汎用の OIDC ID プロバイダーに加え、Okta、GitLab、Google などがビルド済みプロバイダーとして用意されています。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/idp/oidc.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -428,7 +462,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML identity providers can be added as sign-in providers."
+        "en": "SAML identity providers can be added as sign-in providers.",
+        "es": "Se pueden añadir proveedores de identidad SAML como proveedores de inicio de sesión.",
+        "ja": "SAML ID プロバイダーをサインインプロバイダーとして追加できます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/saml_sp.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -437,7 +473,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP directories can be synced into Casdoor, Casdoor can serve its users over LDAP, and an Active Directory syncer is included."
+        "en": "LDAP directories can be synced into Casdoor, Casdoor can serve its users over LDAP, and an Active Directory syncer is included.",
+        "es": "Los directorios LDAP se pueden sincronizar con Casdoor, Casdoor puede servir a sus usuarios mediante LDAP e incluye un sincronizador de Active Directory.",
+        "ja": "LDAP ディレクトリを Casdoor に同期でき、Casdoor は LDAP 経由でユーザーを提供でき、Active Directory シンカーも含まれています。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/ldap",
@@ -449,7 +487,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Azure AD / Entra ID and Azure AD B2C sign-in providers, plus an Azure AD user syncer."
+        "en": "Azure AD / Entra ID and Azure AD B2C sign-in providers, plus an Azure AD user syncer.",
+        "es": "Proveedores de inicio de sesión de Azure AD / Entra ID y Azure AD B2C, además de un sincronizador de usuarios de Azure AD.",
+        "ja": "Azure AD / Entra ID と Azure AD B2C のサインインプロバイダー、および Azure AD ユーザーシンカー。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/idp/azuread_b2c.go",
@@ -461,7 +501,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Users, groups and roles can be uploaded from a spreadsheet through the console or the API."
+        "en": "Users, groups and roles can be uploaded from a spreadsheet through the console or the API.",
+        "es": "Los usuarios, grupos y roles se pueden cargar desde una hoja de cálculo mediante la consola o la API.",
+        "ja": "ユーザー、グループ、ロールを、コンソールまたは API からスプレッドシートでアップロードできます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -470,7 +512,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Each user carries a password type and salt, so existing hashes are accepted. Hashes are upgraded to the organization algorithm on first sign-in."
+        "en": "Each user carries a password type and salt, so existing hashes are accepted. Hashes are upgraded to the organization algorithm on first sign-in.",
+        "es": "Cada usuario incluye un tipo de contraseña y un salt, por lo que se aceptan los hashes existentes. Los hashes se actualizan al algoritmo de la organización en el primer inicio de sesión.",
+        "ja": "各ユーザーがパスワードタイプとソルトを持つため、既存のハッシュを受け入れられます。ハッシュは初回サインイン時に組織のアルゴリズムへアップグレードされます。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/cred",
@@ -516,7 +560,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "SCIM 2.0 server at /scim for users and groups."
+        "en": "SCIM 2.0 server at /scim for users and groups.",
+        "es": "Servidor SCIM 2.0 en /scim para usuarios y grupos.",
+        "ja": "ユーザーとグループ向けの /scim の SCIM 2.0 サーバー。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/scim"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -530,7 +576,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "SCIM group resources are served next to users."
+        "en": "SCIM group resources are served next to users.",
+        "es": "Los recursos de grupo de SCIM se sirven junto con los usuarios.",
+        "ja": "SCIM グループリソースはユーザーと並んで提供されます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/scim/group_handler.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -549,7 +597,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Users edit their own profile and security settings in the account page, with fields controlled per organization."
+        "en": "Users edit their own profile and security settings in the account page, with fields controlled per organization.",
+        "es": "Los usuarios editan su propio perfil y sus ajustes de seguridad en la página de la cuenta, con campos controlados por organización.",
+        "ja": "ユーザーはアカウントページで自分のプロフィールとセキュリティ設定を編集でき、フィールドは組織ごとに制御されます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -558,7 +608,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Social identities can be linked to and unlinked from a user."
+        "en": "Social identities can be linked to and unlinked from a user.",
+        "es": "Las identidades sociales se pueden vincular a un usuario y desvincular de él.",
+        "ja": "ソーシャル ID をユーザーにリンクしたり、リンクを解除したりできます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -567,7 +619,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Users can be marked as forbidden, which blocks sign-in."
+        "en": "Users can be marked as forbidden, which blocks sign-in.",
+        "es": "Los usuarios se pueden marcar como prohibidos, lo que bloquea el inicio de sesión.",
+        "ja": "ユーザーを禁止に設定してサインインをブロックできます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/user.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -576,7 +630,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Free-form key-value properties on each user."
+        "en": "Free-form key-value properties on each user.",
+        "es": "Propiedades clave-valor de formato libre en cada usuario.",
+        "ja": "各ユーザーに自由形式のキーと値のプロパティを持たせられます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/user.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -600,7 +656,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Roles and permissions, backed by Casbin enforcers."
+        "en": "Roles and permissions, backed by Casbin enforcers.",
+        "es": "Roles y permisos, respaldados por los enforcers de Casbin.",
+        "ja": "Casbin エンフォーサーを基盤としたロールと権限。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/object/role.go",
@@ -612,7 +670,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Independent organizations, each with its own users, applications, password policy and branding."
+        "en": "Independent organizations, each with its own users, applications, password policy and branding.",
+        "es": "Organizaciones independientes, cada una con sus propios usuarios, aplicaciones, política de contraseñas e identidad de marca.",
+        "ja": "独立した組織ごとに、専用のユーザー、アプリケーション、パスワードポリシー、ブランディングを持てます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -621,7 +681,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Password complexity options per organization, plus password expiry in days."
+        "en": "Password complexity options per organization, plus password expiry in days.",
+        "es": "Opciones de complejidad de contraseña por organización, además de caducidad de la contraseña en días.",
+        "ja": "組織ごとのパスワード複雑性オプションと、日数で指定するパスワード有効期限。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -650,7 +712,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Custom scopes per application, with audience and resource parameters on the token endpoint."
+        "en": "Custom scopes per application, with audience and resource parameters on the token endpoint.",
+        "es": "Scopes personalizados por aplicación, con parámetros de audiencia y recurso en el endpoint de tokens.",
+        "ja": "アプリケーションごとのカスタムスコープと、トークンエンドポイントでの audience および resource パラメータ。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -659,7 +723,9 @@
       "identifier": "soc2_type2",
       "status": "not_supported",
       "description": {
-        "en": "Casdoor Cloud states it has no SOC 2 certification today."
+        "en": "Casdoor Cloud states it has no SOC 2 certification today.",
+        "es": "Casdoor Cloud indica que hoy no cuenta con certificación SOC 2.",
+        "ja": "Casdoor Cloud は、現時点で SOC 2 認証を取得していないと表明しています。"
       },
       "links": ["https://www.casdoor.com"],
       "plans": []
@@ -668,7 +734,9 @@
       "identifier": "iso_27001",
       "status": "not_supported",
       "description": {
-        "en": "Casdoor Cloud states it has no ISO 27001 certification today."
+        "en": "Casdoor Cloud states it has no ISO 27001 certification today.",
+        "es": "Casdoor Cloud indica que hoy no cuenta con certificación ISO 27001.",
+        "ja": "Casdoor Cloud は、現時点で ISO 27001 認証を取得していないと表明しています。"
       },
       "links": ["https://www.casdoor.com"],
       "plans": []
@@ -702,7 +770,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Users can be deleted from the console or the API."
+        "en": "Users can be deleted from the console or the API.",
+        "es": "Los usuarios se pueden eliminar desde la consola o la API.",
+        "ja": "ユーザーはコンソールまたは API から削除できます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -711,7 +781,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "OAuth consent screens per application, with stored consent records that users can revoke."
+        "en": "OAuth consent screens per application, with stored consent records that users can revoke.",
+        "es": "Pantallas de consentimiento OAuth por aplicación, con registros de consentimiento almacenados que los usuarios pueden revocar.",
+        "ja": "アプリケーションごとの OAuth 同意画面と、ユーザーが取り消せる同意記録の保存。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/user_scope.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -720,7 +792,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Casdoor Cloud runs in 23 regions across the Americas, Europe, Oceania, the Middle East and Asia. Starter is limited to Singapore or Japan."
+        "en": "Casdoor Cloud runs in 23 regions across the Americas, Europe, Oceania, the Middle East and Asia. Starter is limited to Singapore or Japan.",
+        "es": "Casdoor Cloud funciona en 23 regiones de América, Europa, Oceanía, Oriente Medio y Asia. Starter se limita a Singapur o Japón.",
+        "ja": "Casdoor Cloud は、南北アメリカ、ヨーロッパ、オセアニア、中東、アジアの 23 リージョンで稼働します。Starter はシンガポールまたは日本に限定されます。"
       },
       "links": ["https://www.casdoor.com"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -729,7 +803,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted from prebuilt binaries, Docker, Helm or a Kubernetes operator, on MySQL, PostgreSQL and other databases."
+        "en": "Self-hosted from prebuilt binaries, Docker, Helm or a Kubernetes operator, on MySQL, PostgreSQL and other databases.",
+        "es": "Autoalojado a partir de binarios precompilados, Docker, Helm o un operador de Kubernetes, sobre MySQL, PostgreSQL y otras bases de datos.",
+        "ja": "ビルド済みバイナリ、Docker、Helm、Kubernetes オペレーターからセルフホストでき、MySQL、PostgreSQL などのデータベースに対応します。"
       },
       "links": [
         "https://casdoor.ai/docs/basic/server-installation",
@@ -743,7 +819,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Audit records are kept forever by default, and an organization can set a retention period in days."
+        "en": "Audit records are kept forever by default, and an organization can set a retention period in days.",
+        "es": "Los registros de auditoría se conservan indefinidamente por defecto, y una organización puede establecer un período de retención en días.",
+        "ja": "監査記録はデフォルトで永久に保持され、組織は日数で保持期間を設定できます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/record_cleanup.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -777,7 +855,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "CAPTCHA with reCAPTCHA, hCaptcha, Cloudflare Turnstile, GeeTest or Aliyun."
+        "en": "CAPTCHA with reCAPTCHA, hCaptcha, Cloudflare Turnstile, GeeTest or Aliyun.",
+        "es": "CAPTCHA con reCAPTCHA, hCaptcha, Cloudflare Turnstile, GeeTest o Aliyun.",
+        "ja": "reCAPTCHA、hCaptcha、Cloudflare Turnstile、GeeTest、Aliyun による CAPTCHA。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/captcha"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -786,7 +866,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Sign-in is locked after repeated failures, 5 attempts for 15 minutes by default, and the limits are configurable."
+        "en": "Sign-in is locked after repeated failures, 5 attempts for 15 minutes by default, and the limits are configurable.",
+        "es": "El inicio de sesión se bloquea tras fallos repetidos, por defecto 5 intentos durante 15 minutos, y los límites son configurables.",
+        "ja": "失敗が繰り返されるとサインインがロックされ、デフォルトでは 15 分間に 5 回の試行が上限で、制限は設定可能です。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/check.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -795,7 +877,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Rules engine with IP rate limiting, IP allow and block lists, user agent and WAF rules."
+        "en": "Rules engine with IP rate limiting, IP allow and block lists, user agent and WAF rules.",
+        "es": "Motor de reglas con limitación de velocidad por IP, listas de IP permitidas y bloqueadas, y reglas de user agent y WAF.",
+        "ja": "IP レート制限、IP の許可リストとブロックリスト、ユーザーエージェントルール、WAF ルールを備えたルールエンジン。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/rule"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -814,7 +898,9 @@
       "identifier": "tenant_acl",
       "status": "supported",
       "description": {
-        "en": "Organizations can set an IP whitelist."
+        "en": "Organizations can set an IP whitelist.",
+        "es": "Las organizaciones pueden establecer una lista blanca de IP.",
+        "ja": "組織は IP ホワイトリストを設定できます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -828,7 +914,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Each organization has its own logo, favicon and theme."
+        "en": "Each organization has its own logo, favicon and theme.",
+        "es": "Cada organización tiene su propio logotipo, favicon y tema.",
+        "ja": "各組織が独自のロゴ、ファビコン、テーマを持ちます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -837,7 +925,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "MFA methods and the remember-device period are set per organization."
+        "en": "MFA methods and the remember-device period are set per organization.",
+        "es": "Los métodos de MFA y el período de recordar dispositivo se establecen por organización.",
+        "ja": "MFA 方式とデバイス記憶期間は組織ごとに設定します。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/organization.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -846,7 +936,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted sign-in and sign-up pages with password, code, WebAuthn and Face ID tabs."
+        "en": "Hosted sign-in and sign-up pages with password, code, WebAuthn and Face ID tabs.",
+        "es": "Páginas alojadas de inicio de sesión y registro con pestañas de contraseña, código, WebAuthn y Face ID.",
+        "ja": "パスワード、コード、WebAuthn、Face ID の各タブを備えたホスト型のサインインおよびサインアップページ。"
       },
       "links": ["https://github.com/casdoor/casdoor#-features"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -865,7 +957,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Multiple UI languages, with the available languages chosen per organization."
+        "en": "Multiple UI languages, with the available languages chosen per organization.",
+        "es": "Varios idiomas de interfaz, con los idiomas disponibles elegidos por organización.",
+        "ja": "複数の UI 言語に対応し、利用可能な言語は組織ごとに選択します。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/web/src/locales",
@@ -887,7 +981,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Official client SDKs for Go, Java, Python, Node.js, .NET, PHP, Rust, Ruby, JavaScript, React, Vue, Angular, Flutter, iOS and Android."
+        "en": "Official client SDKs for Go, Java, Python, Node.js, .NET, PHP, Rust, Ruby, JavaScript, React, Vue, Angular, Flutter, iOS and Android.",
+        "es": "SDK de cliente oficiales para Go, Java, Python, Node.js, .NET, PHP, Rust, Ruby, JavaScript, React, Vue, Angular, Flutter, iOS y Android.",
+        "ja": "Go、Java、Python、Node.js、.NET、PHP、Rust、Ruby、JavaScript、React、Vue、Angular、Flutter、iOS、Android 向けの公式クライアント SDK。"
       },
       "links": ["https://github.com/casdoor", "https://casdoor.ai/docs/category/integrations"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -896,7 +992,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "REST API that covers every console action, with a Swagger UI."
+        "en": "REST API that covers every console action, with a Swagger UI.",
+        "es": "API REST que cubre todas las acciones de la consola, con una interfaz Swagger UI.",
+        "ja": "コンソールのすべての操作をカバーする REST API(Swagger UI 付き)。"
       },
       "links": ["https://casdoor.ai/docs/basic/public-api", "https://door.casdoor.net/swagger"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -920,7 +1018,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain with a managed TLS certificate on Casdoor Cloud Professional and above. Self-hosted instances use any domain."
+        "en": "Custom domain with a managed TLS certificate on Casdoor Cloud Professional and above. Self-hosted instances use any domain.",
+        "es": "Dominio personalizado con un certificado TLS gestionado en Casdoor Cloud Professional y superiores. Las instancias autoalojadas pueden usar cualquier dominio.",
+        "ja": "Casdoor Cloud の Professional 以上で、マネージド TLS 証明書付きのカスタムドメインを利用できます。セルフホストのインスタンスでは任意のドメインを使用できます。"
       },
       "links": ["https://www.casdoor.com"],
       "plans": ["Professional", "Enterprise"]
@@ -944,7 +1044,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Webhooks push user and sign-in events to your systems, with delivery state, retries and replay."
+        "en": "Webhooks push user and sign-in events to your systems, with delivery state, retries and replay.",
+        "es": "Los webhooks envían eventos de usuarios y de inicio de sesión a sus sistemas, con estado de entrega, reintentos y reenvío.",
+        "ja": "Webhook がユーザーイベントとサインインイベントを外部システムにプッシュし、配信状態、再試行、リプレイに対応します。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/object/webhook.go",
@@ -956,7 +1058,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Per-application logo, theme, custom CSS and custom header, footer and sign-in HTML."
+        "en": "Per-application logo, theme, custom CSS and custom header, footer and sign-in HTML.",
+        "es": "Logotipo, tema, CSS personalizado y HTML personalizado de encabezado, pie de página e inicio de sesión por aplicación.",
+        "ja": "アプリケーションごとのロゴ、テーマ、カスタム CSS、およびカスタムのヘッダー、フッター、サインイン HTML。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/application.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -965,7 +1069,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Email providers for SMTP, SendGrid, Resend and Azure Communication Services, plus a custom HTTP provider."
+        "en": "Email providers for SMTP, SendGrid, Resend and Azure Communication Services, plus a custom HTTP provider.",
+        "es": "Proveedores de correo para SMTP, SendGrid, Resend y Azure Communication Services, además de un proveedor HTTP personalizado.",
+        "ja": "SMTP、SendGrid、Resend、Azure Communication Services のメールプロバイダーに加え、カスタム HTTP プロバイダー。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/email"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -979,7 +1085,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Choose the user fields in tokens, and add custom token attributes per application."
+        "en": "Choose the user fields in tokens, and add custom token attributes per application.",
+        "es": "Elija los campos de usuario que aparecen en los tokens y añada atributos de token personalizados por aplicación.",
+        "ja": "トークンに含めるユーザーフィールドを選択でき、アプリケーションごとにカスタムトークン属性を追加できます。"
       },
       "links": ["https://github.com/casdoor/casdoor/blob/master/object/application.go"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -993,7 +1101,9 @@
       "identifier": "identity_proofing",
       "status": "supported",
       "description": {
-        "en": "Identity verification providers for Jumio and Aliyun, and Face ID with Aliyun or a local provider."
+        "en": "Identity verification providers for Jumio and Aliyun, and Face ID with Aliyun or a local provider.",
+        "es": "Proveedores de verificación de identidad para Jumio y Aliyun, y Face ID con Aliyun o un proveedor local.",
+        "ja": "Jumio と Aliyun の本人確認プロバイダー、および Aliyun またはローカルプロバイダーによる Face ID。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/idv",
@@ -1010,7 +1120,9 @@
       "identifier": "billing_integration",
       "status": "supported",
       "description": {
-        "en": "Plans, pricing, products, subscriptions and payment providers can be managed inside Casdoor."
+        "en": "Plans, pricing, products, subscriptions and payment providers can be managed inside Casdoor.",
+        "es": "Los planes, precios, productos, suscripciones y proveedores de pago se pueden gestionar dentro de Casdoor.",
+        "ja": "プラン、価格設定、製品、サブスクリプション、決済プロバイダーを Casdoor 内で管理できます。"
       },
       "links": [
         "https://github.com/casdoor/casdoor/blob/master/object/subscription.go",
@@ -1022,7 +1134,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "description": {
-        "en": "Built-in MCP server and MCP gateway, OAuth 2.1 with dynamic client registration for AI agents, and agent-to-agent support."
+        "en": "Built-in MCP server and MCP gateway, OAuth 2.1 with dynamic client registration for AI agents, and agent-to-agent support.",
+        "es": "Servidor MCP y pasarela MCP integrados, OAuth 2.1 con registro dinámico de clientes para agentes de IA y compatibilidad entre agentes.",
+        "ja": "組み込みの MCP サーバーと MCP ゲートウェイ、AI エージェント向けの動的クライアント登録を備えた OAuth 2.1、およびエージェント間連携への対応。"
       },
       "links": ["https://casdoor.ai/", "https://github.com/casdoor/casdoor#-features"],
       "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1094,7 +1208,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh tokens are issued with the offline_access scope."
+          "en": "Refresh tokens are issued with the offline_access scope.",
+          "es": "Los tokens de actualización se emiten con el scope offline_access.",
+          "ja": "リフレッシュトークンは offline_access スコープとともに発行されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1109,7 +1225,9 @@
         "identifier": "implicit_grant",
         "status": "supported",
         "description": {
-          "en": "Token and id_token response types, enabled per application."
+          "en": "Token and id_token response types, enabled per application.",
+          "es": "Tipos de respuesta token e id_token, habilitados por aplicación.",
+          "ja": "token と id_token のレスポンスタイプで、アプリケーションごとに有効化します。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1118,7 +1236,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "supported",
         "description": {
-          "en": "RFC 8693 token exchange."
+          "en": "RFC 8693 token exchange.",
+          "es": "Intercambio de tokens según RFC 8693.",
+          "ja": "RFC 8693 トークン交換。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1127,7 +1247,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
         "description": {
-          "en": "Not listed in the discovery grant types and not found in the source."
+          "en": "Not listed in the discovery grant types and not found in the source.",
+          "es": "No figura entre los tipos de grant del documento de descubrimiento y no se encontró en el código fuente.",
+          "ja": "ディスカバリーのグラントタイプには記載されておらず、ソースにも見つかりませんでした。"
         },
         "plans": []
       },
@@ -1141,7 +1263,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "supported",
         "description": {
-          "en": "JWT bearer assertion grant, enabled per application."
+          "en": "JWT bearer assertion grant, enabled per application.",
+          "es": "Grant de aserción JWT bearer, habilitado por aplicación.",
+          "ja": "JWT bearer アサーショングラントで、アプリケーションごとに有効化します。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1155,7 +1279,9 @@
         "identifier": "password_grant",
         "status": "supported",
         "description": {
-          "en": "Resource owner password credentials grant, enabled per application."
+          "en": "Resource owner password credentials grant, enabled per application.",
+          "es": "Grant de credenciales de contraseña del propietario del recurso, habilitado por aplicación.",
+          "ja": "リソースオーナーパスワードクレデンシャルグラントで、アプリケーションごとに有効化します。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1164,7 +1290,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "End-session endpoint at /api/logout, plus OIDC back-channel logout."
+          "en": "End-session endpoint at /api/logout, plus OIDC back-channel logout.",
+          "es": "Endpoint de cierre de sesión en /api/logout, además del cierre de sesión por canal secundario de OIDC.",
+          "ja": "/api/logout のエンドセッションエンドポイントと、OIDC バックチャネルログアウト。"
         },
         "links": [
           "https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go",
@@ -1176,7 +1304,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "S256 only. Public clients can authenticate with a code verifier instead of a client secret."
+          "en": "S256 only. Public clients can authenticate with a code verifier instead of a client secret.",
+          "es": "Solo S256. Los clientes públicos pueden autenticarse con un code verifier en lugar de un secreto de cliente.",
+          "ja": "S256 のみです。パブリッククライアントは、クライアントシークレットの代わりにコード検証子で認証できます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1185,7 +1315,9 @@
         "identifier": "par_extension",
         "status": "not_supported",
         "description": {
-          "en": "No pushed authorization request endpoint in the discovery document or the source."
+          "en": "No pushed authorization request endpoint in the discovery document or the source.",
+          "es": "No hay endpoint de solicitud de autorización enviada (push) en el documento de descubrimiento ni en el código fuente.",
+          "ja": "ディスカバリードキュメントにもソースにも、Pushed Authorization Request エンドポイントはありません。"
         },
         "plans": []
       },
@@ -1198,7 +1330,9 @@
         "identifier": "jar_extension",
         "status": "partial",
         "description": {
-          "en": "Request objects are accepted through the request parameter, signed with HS256, HS384 or HS512 only."
+          "en": "Request objects are accepted through the request parameter, signed with HS256, HS384 or HS512 only.",
+          "es": "Los objetos de solicitud se aceptan mediante el parámetro request, firmados únicamente con HS256, HS384 o HS512.",
+          "ja": "リクエストオブジェクトは request パラメータで受け付けられ、署名には HS256、HS384、HS512 のみが使用できます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1207,7 +1341,9 @@
         "identifier": "authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /login/oauth/authorize."
+          "en": "Served at /login/oauth/authorize.",
+          "es": "Se sirve en /login/oauth/authorize.",
+          "ja": "/login/oauth/authorize で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1216,7 +1352,9 @@
         "identifier": "token_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /api/login/oauth/access_token."
+          "en": "Served at /api/login/oauth/access_token.",
+          "es": "Se sirve en /api/login/oauth/access_token.",
+          "ja": "/api/login/oauth/access_token で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1225,7 +1363,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /api/userinfo."
+          "en": "Served at /api/userinfo.",
+          "es": "Se sirve en /api/userinfo.",
+          "ja": "/api/userinfo で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1234,7 +1374,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "No RFC 7009 revocation endpoint in the discovery document or the router."
+          "en": "No RFC 7009 revocation endpoint in the discovery document or the router.",
+          "es": "No hay endpoint de revocación de RFC 7009 en el documento de descubrimiento ni en el router.",
+          "ja": "ディスカバリードキュメントにもルーターにも、RFC 7009 の失効エンドポイントはありません。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
         "plans": []
@@ -1243,7 +1385,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /api/login/oauth/introspect."
+          "en": "Served at /api/login/oauth/introspect.",
+          "es": "Se sirve en /api/login/oauth/introspect.",
+          "ja": "/api/login/oauth/introspect で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1252,7 +1396,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /api/device-auth."
+          "en": "Served at /api/device-auth.",
+          "es": "Se sirve en /api/device-auth.",
+          "ja": "/api/device-auth で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1261,7 +1407,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /.well-known/openid-configuration, and per application at /.well-known/<application>/openid-configuration."
+          "en": "Served at /.well-known/openid-configuration, and per application at /.well-known/<application>/openid-configuration.",
+          "es": "Se sirve en /.well-known/openid-configuration y, por aplicación, en /.well-known/<application>/openid-configuration.",
+          "ja": "/.well-known/openid-configuration で提供され、アプリケーションごとには /.well-known/<application>/openid-configuration で提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1270,7 +1418,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /.well-known/oauth-authorization-server, and per application."
+          "en": "Served at /.well-known/oauth-authorization-server, and per application.",
+          "es": "Se sirve en /.well-known/oauth-authorization-server y también por aplicación.",
+          "ja": "/.well-known/oauth-authorization-server で提供され、アプリケーションごとにも提供されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1304,7 +1454,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Public clients using PKCE."
+          "en": "Public clients using PKCE.",
+          "es": "Clientes públicos que usan PKCE.",
+          "ja": "PKCE を使用するパブリッククライアント。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1313,7 +1465,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Default method for dynamically registered clients."
+          "en": "Default method for dynamically registered clients.",
+          "es": "Método por defecto para los clientes registrados dinámicamente.",
+          "ja": "動的に登録されたクライアントのデフォルトの方式。"
         },
         "links": [
           "https://github.com/casdoor/casdoor/blob/master/controllers/token.go",
@@ -1325,7 +1479,9 @@
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Client credentials can be sent in the request body."
+          "en": "Client credentials can be sent in the request body.",
+          "es": "Las credenciales del cliente se pueden enviar en el cuerpo de la solicitud.",
+          "ja": "クライアント資格情報をリクエストボディで送信できます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/controllers/token.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1339,7 +1495,9 @@
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "JWT client assertions as defined in RFC 7523."
+          "en": "JWT client assertions as defined in RFC 7523.",
+          "es": "Aserciones de cliente JWT según se definen en RFC 7523.",
+          "ja": "RFC 7523 で定義された JWT クライアントアサーション。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/token_oauth_util.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1353,7 +1511,9 @@
         "identifier": "dynamic_client_registration",
         "status": "supported",
         "description": {
-          "en": "Registration endpoint at /api/oauth/register."
+          "en": "Registration endpoint at /api/oauth/register.",
+          "es": "Endpoint de registro en /api/oauth/register.",
+          "ja": "/api/oauth/register の登録エンドポイント。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/oauth_dcr.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1362,7 +1522,9 @@
         "identifier": "dynamic_client_registration_management",
         "status": "supported",
         "description": {
-          "en": "Registered clients can be read, updated and deleted at /api/oauth/register/<clientId>."
+          "en": "Registered clients can be read, updated and deleted at /api/oauth/register/<clientId>.",
+          "es": "Los clientes registrados se pueden leer, actualizar y eliminar en /api/oauth/register/<clientId>.",
+          "ja": "登録済みクライアントは /api/oauth/register/<clientId> で参照、更新、削除できます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/routers/router.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]
@@ -1381,7 +1543,9 @@
         "identifier": "dpop",
         "status": "supported",
         "description": {
-          "en": "DPoP proofs are accepted at the token endpoint, and the discovery document lists the signing algorithms."
+          "en": "DPoP proofs are accepted at the token endpoint, and the discovery document lists the signing algorithms.",
+          "es": "Las pruebas DPoP se aceptan en el endpoint de tokens, y el documento de descubrimiento enumera los algoritmos de firma.",
+          "ja": "DPoP プルーフはトークンエンドポイントで受け付けられ、ディスカバリードキュメントに署名アルゴリズムが一覧表示されます。"
         },
         "links": ["https://github.com/casdoor/casdoor/blob/master/object/wellknown_oidc_discovery.go"],
         "plans": ["Open Source", "Starter", "Professional", "Enterprise"]

@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Spring Security",
   "abstract": {
-    "en": "Open-source authentication and authorization framework for Java applications built on Spring. Embedded directly in your application and backed by your own user store, with form login, passkeys, one-time token (magic link) login, multi-factor authentication through factor authorities, OAuth 2.0 / OpenID Connect login and resource server, and SAML 2.0 service provider support. Spring Authorization Server adds an OAuth 2.1 and OpenID Connect 1.0 provider. Core differentiator: it is a library, not a hosted service, so there is no vendor server or per-user pricing. It ships no user management, admin console or hosted UI, and everything from user storage to MFA enrollment is assembled by the application. Commercial support is available through Tanzu Spring."
+    "en": "Open-source authentication and authorization framework for Java applications built on Spring. Embedded directly in your application and backed by your own user store, with form login, passkeys, one-time token (magic link) login, multi-factor authentication through factor authorities, OAuth 2.0 / OpenID Connect login and resource server, and SAML 2.0 service provider support. Spring Authorization Server adds an OAuth 2.1 and OpenID Connect 1.0 provider. Core differentiator: it is a library, not a hosted service, so there is no vendor server or per-user pricing. It ships no user management, admin console or hosted UI, and everything from user storage to MFA enrollment is assembled by the application. Commercial support is available through Tanzu Spring.",
+    "es": "Framework de autenticación y autorización de código abierto para aplicaciones Java basadas en Spring. Se integra directamente en tu aplicación y se apoya en tu propio almacén de usuarios, con inicio de sesión por formulario, passkeys, inicio de sesión con token de un solo uso (magic link), autenticación multifactor mediante factor authorities, inicio de sesión OAuth 2.0 / OpenID Connect y resource server, y soporte de proveedor de servicio SAML 2.0. Spring Authorization Server añade un proveedor OAuth 2.1 y OpenID Connect 1.0. Diferenciador clave: es una biblioteca, no un servicio alojado, por lo que no hay servidor del proveedor ni precio por usuario. No incluye gestión de usuarios, consola de administración ni interfaz alojada, y todo, desde el almacenamiento de usuarios hasta el registro de MFA, lo ensambla la aplicación. El soporte comercial está disponible a través de Tanzu Spring.",
+    "ja": "Spring 上に構築された Java アプリケーション向けの、オープンソースの認証・認可フレームワーク。アプリケーションに直接組み込まれ、独自のユーザーストアを基盤とし、フォームログイン、パスキー、ワンタイムトークン（マジックリンク）ログイン、ファクターオーソリティによる多要素認証、OAuth 2.0 / OpenID Connect ログインとリソースサーバー、SAML 2.0 サービスプロバイダーをサポートします。Spring Authorization Server により、OAuth 2.1 および OpenID Connect 1.0 プロバイダーが追加されます。最大の特長は、ホスト型サービスではなくライブラリであることで、ベンダーのサーバーもユーザー単位の料金もありません。ユーザー管理、管理コンソール、ホスト型 UI は含まれず、ユーザーストレージから MFA 登録まで、すべてアプリケーション側で構築します。商用サポートは Tanzu Spring を通じて利用できます。"
   },
   "identifier": "spring-security",
   "aliases": ["Acegi Security"],
@@ -58,7 +60,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (open-source library)"
+      "en": "Unlimited (open-source library)",
+      "es": "Ilimitado (biblioteca de código abierto)",
+      "ja": "無制限（オープンソースライブラリ）"
     },
     "pricingModel": "open-source",
     "pricingUrl": {
@@ -70,14 +74,18 @@
       {
         "name": "Open source",
         "price": {
-          "en": "Free (Apache-2.0)"
+          "en": "Free (Apache-2.0)",
+          "es": "Gratis (Apache-2.0)",
+          "ja": "Free（Apache-2.0）"
         },
         "amount": 0
       },
       {
         "name": "Tanzu Spring commercial support",
         "price": {
-          "en": "Custom"
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム"
         }
       }
     ]
@@ -95,7 +103,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Form login, HTTP Basic and Digest, backed by UserDetailsService and a PasswordEncoder (DelegatingPasswordEncoder with bcrypt by default; argon2, scrypt and PBKDF2 also available). In-memory, JDBC and LDAP user stores are built in."
+        "en": "Form login, HTTP Basic and Digest, backed by UserDetailsService and a PasswordEncoder (DelegatingPasswordEncoder with bcrypt by default; argon2, scrypt and PBKDF2 also available). In-memory, JDBC and LDAP user stores are built in.",
+        "es": "Inicio de sesión por formulario, HTTP Basic y Digest, respaldado por UserDetailsService y un PasswordEncoder (DelegatingPasswordEncoder con bcrypt de forma predeterminada; también están disponibles argon2, scrypt y PBKDF2). Se incluyen almacenes de usuarios en memoria, JDBC y LDAP.",
+        "ja": "フォームログイン、HTTP Basic および Digest 認証。UserDetailsService と PasswordEncoder（デフォルトは bcrypt の DelegatingPasswordEncoder。argon2、scrypt、PBKDF2 も利用可能）を基盤とします。インメモリ、JDBC、LDAP のユーザーストアが組み込まれています。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/index.html",
@@ -108,7 +118,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "OAuth 2.0 Login with OpenID Connect or plain OAuth 2.0 providers through ClientRegistration entries. Common providers such as Google, GitHub, Facebook and Okta ship as presets and any other provider can be configured with its endpoints or issuer URI."
+        "en": "OAuth 2.0 Login with OpenID Connect or plain OAuth 2.0 providers through ClientRegistration entries. Common providers such as Google, GitHub, Facebook and Okta ship as presets and any other provider can be configured with its endpoints or issuer URI.",
+        "es": "OAuth 2.0 Login con proveedores OpenID Connect o OAuth 2.0 simples mediante entradas ClientRegistration. Proveedores comunes como Google, GitHub, Facebook y Okta se incluyen como preajustes y cualquier otro proveedor se puede configurar con sus endpoints o su URI de emisor.",
+        "ja": "ClientRegistration エントリを通じた、OpenID Connect または純粋な OAuth 2.0 プロバイダーによる OAuth 2.0 ログイン。Google、GitHub、Facebook、Okta などの主要プロバイダーはプリセットとして同梱されており、その他のプロバイダーもエンドポイントまたは issuer URI で設定できます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html",
@@ -121,7 +133,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Passkeys (WebAuthn) through the spring-security-webauthn module and the webAuthn() DSL. Requires rpId and allowedOrigins, a registration step while authenticated, and in-memory or JDBC credential repositories."
+        "en": "Passkeys (WebAuthn) through the spring-security-webauthn module and the webAuthn() DSL. Requires rpId and allowedOrigins, a registration step while authenticated, and in-memory or JDBC credential repositories.",
+        "es": "Passkeys (WebAuthn) mediante el módulo spring-security-webauthn y el DSL webAuthn(). Requiere rpId y allowedOrigins, un paso de registro con la sesión iniciada y repositorios de credenciales en memoria o JDBC.",
+        "ja": "spring-security-webauthn モジュールと webAuthn() DSL によるパスキー（WebAuthn）。rpId と allowedOrigins、認証済み状態での登録ステップ、インメモリまたは JDBC のクレデンシャルリポジトリが必要です。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/passkeys.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -131,7 +145,9 @@
       "status": "partial",
       "category": "authentication_methods",
       "description": {
-        "en": "One-time token login (oneTimeTokenLogin()) issues a short-lived token for a username and the application delivers it by email through a OneTimeTokenGenerationSuccessHandler. It is a token or link flow, not a numeric OTP code, and no email delivery is built in."
+        "en": "One-time token login (oneTimeTokenLogin()) issues a short-lived token for a username and the application delivers it by email through a OneTimeTokenGenerationSuccessHandler. It is a token or link flow, not a numeric OTP code, and no email delivery is built in.",
+        "es": "El inicio de sesión con token de un solo uso (oneTimeTokenLogin()) emite un token de corta duración para un nombre de usuario y la aplicación lo entrega por correo electrónico mediante un OneTimeTokenGenerationSuccessHandler. Es un flujo de token o enlace, no un código OTP numérico, y no incluye entrega de correo electrónico.",
+        "ja": "ワンタイムトークンログイン（oneTimeTokenLogin()）は、ユーザー名に対して有効期間の短いトークンを発行し、アプリケーションが OneTimeTokenGenerationSuccessHandler を通じてメールで配信します。これはトークンまたはリンクのフローであり、数字の OTP コードではなく、メール配信は組み込まれていません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/onetimetoken.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -141,7 +157,9 @@
       "status": "partial",
       "category": "authentication_methods",
       "description": {
-        "en": "The same one-time token login can be delivered by SMS, but delivery is entirely application-supplied and there is no phone-number identity or verification built in."
+        "en": "The same one-time token login can be delivered by SMS, but delivery is entirely application-supplied and there is no phone-number identity or verification built in.",
+        "es": "El mismo inicio de sesión con token de un solo uso se puede entregar por SMS, pero la entrega la aporta íntegramente la aplicación y no hay identidad de número de teléfono ni verificación integradas.",
+        "ja": "同じワンタイムトークンログインを SMS で配信することもできますが、配信は完全にアプリケーション側で用意する必要があり、電話番号 ID や検証は組み込まれていません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/onetimetoken.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -151,7 +169,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "One-time token login with a configurable generate endpoint (POST /ott/generate) and submit page (/login/ott) that pre-fills the token from a link. Default expiry is 5 minutes. The default token service is in-memory, with JdbcOneTimeTokenService for production."
+        "en": "One-time token login with a configurable generate endpoint (POST /ott/generate) and submit page (/login/ott) that pre-fills the token from a link. Default expiry is 5 minutes. The default token service is in-memory, with JdbcOneTimeTokenService for production.",
+        "es": "Inicio de sesión con token de un solo uso con un endpoint de generación configurable (POST /ott/generate) y una página de envío (/login/ott) que rellena previamente el token desde un enlace. La caducidad predeterminada es de 5 minutos. El servicio de tokens predeterminado es en memoria, con JdbcOneTimeTokenService para producción.",
+        "ja": "生成エンドポイント（POST /ott/generate）と送信ページ（/login/ott）を設定可能なワンタイムトークンログインで、送信ページはリンクからトークンを事前入力します。デフォルトの有効期限は 5 分です。デフォルトのトークンサービスはインメモリで、本番環境では JdbcOneTimeTokenService を使用します。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/onetimetoken.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -161,7 +181,9 @@
       "status": "partial",
       "category": "authentication_methods",
       "description": {
-        "en": "The anonymous authentication filter gives unauthenticated requests an anonymous Authentication so authorization rules can target them. There are no persistent guest accounts or guest-to-registered upgrade flow."
+        "en": "The anonymous authentication filter gives unauthenticated requests an anonymous Authentication so authorization rules can target them. There are no persistent guest accounts or guest-to-registered upgrade flow.",
+        "es": "El filtro de autenticación anónima asigna a las solicitudes no autenticadas un Authentication anónimo para que las reglas de autorización puedan dirigirse a ellas. No hay cuentas de invitado persistentes ni flujo de conversión de invitado a registrado.",
+        "ja": "匿名認証フィルターは、未認証のリクエストに匿名の Authentication を付与し、認可ルールの対象にできるようにします。永続的なゲストアカウントや、ゲストから登録ユーザーへのアップグレードフローはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/anonymous.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -171,7 +193,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No built-in TOTP or authenticator-app support. It has to be implemented as a custom authentication mechanism that grants a FactorGrantedAuthority."
+        "en": "No built-in TOTP or authenticator-app support. It has to be implemented as a custom authentication mechanism that grants a FactorGrantedAuthority.",
+        "es": "No hay compatibilidad integrada con TOTP ni con aplicaciones de autenticación. Hay que implementarlo como un mecanismo de autenticación personalizado que conceda una FactorGrantedAuthority.",
+        "ja": "TOTP や認証アプリのサポートは組み込まれていません。FactorGrantedAuthority を付与するカスタム認証メカニズムとして実装する必要があります。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": []
@@ -188,7 +212,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No legacy U2F support. Hardware security keys are handled through WebAuthn."
+        "en": "No legacy U2F support. Hardware security keys are handled through WebAuthn.",
+        "es": "No hay compatibilidad con U2F heredado. Las llaves de seguridad de hardware se gestionan mediante WebAuthn.",
+        "ja": "従来の U2F サポートはありません。ハードウェアセキュリティキーは WebAuthn で扱います。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/passkeys.html"],
       "plans": []
@@ -198,7 +224,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "WebAuthn / passkeys can be required as a factor through FactorGrantedAuthority.WEBAUTHN_AUTHORITY, alone or combined with password or one-time token factors. Documented in the 7.x multi-factor authentication guide."
+        "en": "WebAuthn / passkeys can be required as a factor through FactorGrantedAuthority.WEBAUTHN_AUTHORITY, alone or combined with password or one-time token factors. Documented in the 7.x multi-factor authentication guide.",
+        "es": "WebAuthn / passkeys se pueden exigir como factor mediante FactorGrantedAuthority.WEBAUTHN_AUTHORITY, solos o combinados con factores de contraseña o de token de un solo uso. Documentado en la guía de autenticación multifactor de la versión 7.x.",
+        "ja": "WebAuthn / パスキーは、FactorGrantedAuthority.WEBAUTHN_AUTHORITY を通じて、単独で、またはパスワードやワンタイムトークンのファクターと組み合わせて、ファクターとして要求できます。7.x の多要素認証ガイドに記載されています。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html",
@@ -211,7 +239,9 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "The one-time token factor (OTT_AUTHORITY) can be required as a second factor and delivered by email, but the application supplies delivery and the token is a link or token value rather than a short code."
+        "en": "The one-time token factor (OTT_AUTHORITY) can be required as a second factor and delivered by email, but the application supplies delivery and the token is a link or token value rather than a short code.",
+        "es": "El factor de token de un solo uso (OTT_AUTHORITY) se puede exigir como segundo factor y entregar por correo electrónico, pero la entrega la aporta la aplicación y el token es un enlace o valor de token en lugar de un código corto.",
+        "ja": "ワンタイムトークンファクター（OTT_AUTHORITY）をセカンドファクターとして要求し、メールで配信できますが、配信はアプリケーション側で用意する必要があり、トークンは短いコードではなくリンクまたはトークン値です。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html",
@@ -224,7 +254,9 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "The one-time token factor can be delivered by SMS as a second factor, but delivery is application-supplied and nothing phone-specific is built in."
+        "en": "The one-time token factor can be delivered by SMS as a second factor, but delivery is application-supplied and nothing phone-specific is built in.",
+        "es": "El factor de token de un solo uso se puede entregar por SMS como segundo factor, pero la entrega la aporta la aplicación y no hay nada específico de teléfono integrado.",
+        "ja": "ワンタイムトークンファクターを、セカンドファクターとして SMS で配信できますが、配信はアプリケーション側で用意する必要があり、電話番号に固有の機能は組み込まれていません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html",
@@ -237,7 +269,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No recovery code mechanism."
+        "en": "No recovery code mechanism.",
+        "es": "No hay mecanismo de códigos de recuperación.",
+        "ja": "リカバリーコードの仕組みはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": []
@@ -247,7 +281,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No push notification factor."
+        "en": "No push notification factor.",
+        "es": "No hay factor de notificación push.",
+        "ja": "プッシュ通知ファクターはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": []
@@ -257,7 +293,9 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "MFA can be applied conditionally: per request, per authority, per user through a RequiredAuthoritiesRepository, or only for users with a registered passkey. There is no built-in risk engine or signal-based scoring."
+        "en": "MFA can be applied conditionally: per request, per authority, per user through a RequiredAuthoritiesRepository, or only for users with a registered passkey. There is no built-in risk engine or signal-based scoring.",
+        "es": "La MFA se puede aplicar de forma condicional: por solicitud, por authority, por usuario mediante un RequiredAuthoritiesRepository, o solo para usuarios con una passkey registrada. No hay un motor de riesgo ni una puntuación basada en señales integrados.",
+        "ja": "MFA は条件付きで適用できます。リクエストごと、オーソリティごと、RequiredAuthoritiesRepository によるユーザーごと、またはパスキーを登録済みのユーザーにのみ適用します。組み込みのリスクエンジンやシグナルベースのスコアリングはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -267,7 +305,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No Cisco Duo integration is provided by Spring Security."
+        "en": "No Cisco Duo integration is provided by Spring Security.",
+        "es": "Spring Security no proporciona integración con Cisco Duo.",
+        "ja": "Spring Security は Cisco Duo との連携を提供していません。"
       },
       "plans": []
     },
@@ -276,7 +316,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Requiring a specific factor authority on selected paths redirects users to obtain the missing factor. Factors can be time-bound with validDuration so users must re-authenticate after a set period."
+        "en": "Requiring a specific factor authority on selected paths redirects users to obtain the missing factor. Factors can be time-bound with validDuration so users must re-authenticate after a set period.",
+        "es": "Exigir una factor authority específica en rutas seleccionadas redirige a los usuarios para obtener el factor que falta. Los factores pueden limitarse en el tiempo con validDuration, de modo que los usuarios deban volver a autenticarse tras un periodo determinado.",
+        "ja": "選択したパスに特定のファクターオーソリティを要求すると、ユーザーは不足しているファクターを取得するためにリダイレクトされます。ファクターは validDuration で期限を設定でき、一定期間後にユーザーの再認証が必要になります。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -286,7 +328,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "Covers all three roles: OpenID Connect relying party (OAuth 2.0 Login), OAuth 2.0 resource server (JWT and opaque tokens), and OpenID Provider through the OAuth 2.1 / OIDC authorization server (Spring Authorization Server)."
+        "en": "Covers all three roles: OpenID Connect relying party (OAuth 2.0 Login), OAuth 2.0 resource server (JWT and opaque tokens), and OpenID Provider through the OAuth 2.1 / OIDC authorization server (Spring Authorization Server).",
+        "es": "Cubre los tres roles: relying party de OpenID Connect (OAuth 2.0 Login), resource server OAuth 2.0 (tokens JWT y opacos) y OpenID Provider mediante el servidor de autorización OAuth 2.1 / OIDC (Spring Authorization Server).",
+        "ja": "3 つのロールすべてをカバーします。OpenID Connect リライングパーティ（OAuth 2.0 ログイン）、OAuth 2.0 リソースサーバー（JWT と不透明トークン）、そして OAuth 2.1 / OIDC 認可サーバー（Spring Authorization Server）による OpenID Provider です。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/index.html",
@@ -300,7 +344,9 @@
       "status": "partial",
       "category": "integration_protocols",
       "description": {
-        "en": "SAML 2.0 service provider (relying party) only: login, single logout and metadata, built on OpenSAML. Spring Security cannot act as a SAML identity provider."
+        "en": "SAML 2.0 service provider (relying party) only: login, single logout and metadata, built on OpenSAML. Spring Security cannot act as a SAML identity provider.",
+        "es": "Solo proveedor de servicio SAML 2.0 (relying party): inicio de sesión, cierre de sesión único y metadatos, construido sobre OpenSAML. Spring Security no puede actuar como proveedor de identidad SAML.",
+        "ja": "SAML 2.0 サービスプロバイダー（リライングパーティ）のみ。ログイン、シングルログアウト、メタデータを提供し、OpenSAML 上に構築されています。Spring Security は SAML ID プロバイダーとして動作できません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/saml2/index.html",
@@ -319,7 +365,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "The client credentials grant is supported on the OAuth 2.0 client side and on the authorization server. Resource servers validate the resulting JWT or opaque access tokens."
+        "en": "The client credentials grant is supported on the OAuth 2.0 client side and on the authorization server. Resource servers validate the resulting JWT or opaque access tokens.",
+        "es": "El grant client credentials se admite en el lado del cliente OAuth 2.0 y en el servidor de autorización. Los resource servers validan los access tokens JWT u opacos resultantes.",
+        "ja": "クライアントクレデンシャルグラントは、OAuth 2.0 クライアント側と認可サーバーでサポートされています。リソースサーバーは、結果として得られる JWT または不透明アクセストークンを検証します。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/client/authorization-grants.html",
@@ -333,7 +381,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Authenticate users against one or more external OpenID Connect providers with oauth2Login(). Multiple ClientRegistrations are offered on a generated provider picker page."
+        "en": "Authenticate users against one or more external OpenID Connect providers with oauth2Login(). Multiple ClientRegistrations are offered on a generated provider picker page.",
+        "es": "Autentica usuarios con uno o más proveedores OpenID Connect externos mediante oauth2Login(). Se ofrecen varias ClientRegistration en una página de selección de proveedor generada.",
+        "ja": "oauth2Login() で、1 つ以上の外部 OpenID Connect プロバイダーに対してユーザーを認証します。複数の ClientRegistration は、生成されるプロバイダー選択ページに表示されます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -343,7 +393,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Multiple SAML 2.0 asserting parties can be registered, including from federation metadata with RelyingPartyRegistrations.collectionFromMetadataLocation(...). Metadata can be cached and refreshed."
+        "en": "Multiple SAML 2.0 asserting parties can be registered, including from federation metadata with RelyingPartyRegistrations.collectionFromMetadataLocation(...). Metadata can be cached and refreshed.",
+        "es": "Se pueden registrar varias asserting parties SAML 2.0, incluso desde metadatos de federación con RelyingPartyRegistrations.collectionFromMetadataLocation(...). Los metadatos se pueden almacenar en caché y actualizar.",
+        "ja": "複数の SAML 2.0 アサーティングパーティを登録でき、RelyingPartyRegistrations.collectionFromMetadataLocation(...) によるフェデレーションメタデータからの登録も可能です。メタデータはキャッシュして更新できます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/saml2/login/overview.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -353,7 +405,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "LDAP authentication and authorities lookup are built in, with bind, password-compare and Active Directory-specific authentication providers."
+        "en": "LDAP authentication and authorities lookup are built in, with bind, password-compare and Active Directory-specific authentication providers.",
+        "es": "La autenticación LDAP y la búsqueda de authorities están integradas, con proveedores de autenticación de bind, de comparación de contraseña y específicos de Active Directory.",
+        "ja": "LDAP 認証とオーソリティの検索が組み込まれており、バインド、パスワード比較、Active Directory 固有の認証プロバイダーがあります。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/ldap.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -363,7 +417,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Microsoft Entra ID is usable as an external identity provider through generic OpenID Connect (issuer URI) or SAML 2.0 relying party configuration. There is no dedicated Entra ID module in Spring Security itself."
+        "en": "Microsoft Entra ID is usable as an external identity provider through generic OpenID Connect (issuer URI) or SAML 2.0 relying party configuration. There is no dedicated Entra ID module in Spring Security itself.",
+        "es": "Microsoft Entra ID se puede usar como proveedor de identidad externo mediante OpenID Connect genérico (URI del emisor) o la configuración de relying party SAML 2.0. No hay un módulo específico de Entra ID en el propio Spring Security.",
+        "ja": "Microsoft Entra ID は、汎用の OpenID Connect（issuer URI）または SAML 2.0 リライングパーティの設定により、外部 ID プロバイダーとして利用できます。Spring Security 自体には、Entra ID 専用のモジュールはありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html",
@@ -376,7 +432,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No import tooling. User storage is the application's own (UserDetailsService, JdbcUserDetailsManager or custom repositories)."
+        "en": "No import tooling. User storage is the application's own (UserDetailsService, JdbcUserDetailsManager or custom repositories).",
+        "es": "No hay herramientas de importación. El almacenamiento de usuarios es el propio de la aplicación (UserDetailsService, JdbcUserDetailsManager o repositorios personalizados).",
+        "ja": "インポート用ツールはありません。ユーザーストレージはアプリケーション独自のもの（UserDetailsService、JdbcUserDetailsManager、またはカスタムリポジトリ）です。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html",
@@ -389,7 +447,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "DelegatingPasswordEncoder validates the stored {id}hash format, so existing hashes from several algorithms can be kept and verified alongside new bcrypt hashes. There is no import tool."
+        "en": "DelegatingPasswordEncoder validates the stored {id}hash format, so existing hashes from several algorithms can be kept and verified alongside new bcrypt hashes. There is no import tool.",
+        "es": "DelegatingPasswordEncoder valida el formato {id}hash almacenado, por lo que los hashes existentes de varios algoritmos se pueden conservar y verificar junto con nuevos hashes bcrypt. No hay herramienta de importación.",
+        "ja": "DelegatingPasswordEncoder は保存された {id}hash 形式を検証するため、複数のアルゴリズムの既存ハッシュを、新しい bcrypt ハッシュと併せて保持・検証できます。インポートツールはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/features/authentication/password-storage.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -399,7 +459,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No export tooling."
+        "en": "No export tooling.",
+        "es": "No hay herramientas de exportación.",
+        "ja": "エクスポート用ツールはありません。"
       },
       "plans": []
     },
@@ -408,7 +470,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No bulk operations. UserDetailsManager only offers single-user create, update and delete."
+        "en": "No bulk operations. UserDetailsManager only offers single-user create, update and delete.",
+        "es": "No hay operaciones masivas. UserDetailsManager solo ofrece crear, actualizar y eliminar un usuario a la vez.",
+        "ja": "一括操作はありません。UserDetailsManager が提供するのは、単一ユーザーの作成、更新、削除のみです。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/jdbc.html"],
       "plans": []
@@ -418,7 +482,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No import mechanism."
+        "en": "No import mechanism.",
+        "es": "No hay mecanismo de importación.",
+        "ja": "インポートの仕組みはありません。"
       },
       "plans": []
     },
@@ -427,7 +493,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No import mechanism."
+        "en": "No import mechanism.",
+        "es": "No hay mecanismo de importación.",
+        "ja": "インポートの仕組みはありません。"
       },
       "plans": []
     },
@@ -436,7 +504,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No import mechanism and no built-in MFA enrollment store apart from passkey credential repositories."
+        "en": "No import mechanism and no built-in MFA enrollment store apart from passkey credential repositories.",
+        "es": "No hay mecanismo de importación ni almacén integrado de registros de MFA, aparte de los repositorios de credenciales de passkeys.",
+        "ja": "インポートの仕組みも、パスキークレデンシャルリポジトリを除く組み込みの MFA 登録ストアもありません。"
       },
       "plans": []
     },
@@ -445,7 +515,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No SCIM server."
+        "en": "No SCIM server.",
+        "es": "No hay servidor SCIM.",
+        "ja": "SCIM サーバーはありません。"
       },
       "plans": []
     },
@@ -454,7 +526,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No SCIM client."
+        "en": "No SCIM client.",
+        "es": "No hay cliente SCIM.",
+        "ja": "SCIM クライアントはありません。"
       },
       "plans": []
     },
@@ -469,7 +543,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Custom OAuth2UserService, OidcUserService or SAML response authentication converters can create or update a local user on first federated login. This is application code, not a configuration option."
+        "en": "Custom OAuth2UserService, OidcUserService or SAML response authentication converters can create or update a local user on first federated login. This is application code, not a configuration option.",
+        "es": "Un OAuth2UserService, un OidcUserService o conversores de autenticación de respuestas SAML personalizados pueden crear o actualizar un usuario local en el primer inicio de sesión federado. Esto es código de la aplicación, no una opción de configuración.",
+        "ja": "カスタムの OAuth2UserService、OidcUserService、または SAML レスポンス認証コンバーターにより、初回のフェデレーションログイン時にローカルユーザーを作成または更新できます。これは設定オプションではなく、アプリケーションコードです。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html",
@@ -482,7 +558,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "A custom UserDetailsService or AuthenticationProvider can authenticate against a legacy store, and DaoAuthenticationProvider can re-encode passwords on login through UserDetailsPasswordService. There is no turnkey migration feature."
+        "en": "A custom UserDetailsService or AuthenticationProvider can authenticate against a legacy store, and DaoAuthenticationProvider can re-encode passwords on login through UserDetailsPasswordService. There is no turnkey migration feature.",
+        "es": "Un UserDetailsService o AuthenticationProvider personalizado puede autenticar contra un almacén heredado, y DaoAuthenticationProvider puede recodificar las contraseñas al iniciar sesión mediante UserDetailsPasswordService. No hay una función de migración lista para usar.",
+        "ja": "カスタムの UserDetailsService または AuthenticationProvider でレガシーストアに対して認証でき、DaoAuthenticationProvider は UserDetailsPasswordService を通じてログイン時にパスワードを再エンコードできます。すぐに使える移行機能はありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/features/authentication/password-storage.html",
@@ -495,7 +573,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No profile or account management portal. Applications build their own."
+        "en": "No profile or account management portal. Applications build their own.",
+        "es": "No hay portal de gestión de perfil ni de cuenta. Las aplicaciones crean el suyo propio.",
+        "ja": "プロフィールやアカウント管理のポータルはありません。アプリケーションが独自に構築します。"
       },
       "plans": []
     },
@@ -504,7 +584,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in account linking. Federated principals are mapped to local users in application code."
+        "en": "No built-in account linking. Federated principals are mapped to local users in application code.",
+        "es": "No hay vinculación de cuentas integrada. Las entidades federadas se asignan a usuarios locales en el código de la aplicación.",
+        "ja": "組み込みのアカウントリンク機能はありません。フェデレーションされたプリンシパルは、アプリケーションコードでローカルユーザーにマッピングします。"
       },
       "plans": []
     },
@@ -513,7 +595,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "UserDetails flags (enabled, accountNonLocked, accountNonExpired, credentialsNonExpired) are enforced at authentication and produce DisabledException, LockedException and related failure events. There is no admin UI."
+        "en": "UserDetails flags (enabled, accountNonLocked, accountNonExpired, credentialsNonExpired) are enforced at authentication and produce DisabledException, LockedException and related failure events. There is no admin UI.",
+        "es": "Los indicadores de UserDetails (enabled, accountNonLocked, accountNonExpired, credentialsNonExpired) se aplican en la autenticación y producen DisabledException, LockedException y los eventos de fallo relacionados. No hay interfaz de administración.",
+        "ja": "UserDetails のフラグ（enabled、accountNonLocked、accountNonExpired、credentialsNonExpired）は認証時に適用され、DisabledException、LockedException などの失敗イベントを発生させます。管理 UI はありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html",
@@ -526,7 +610,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "There is no built-in user profile or metadata store. Custom attributes are modelled in the application's UserDetails and database."
+        "en": "There is no built-in user profile or metadata store. Custom attributes are modelled in the application's UserDetails and database.",
+        "es": "No hay un perfil de usuario ni almacén de metadatos integrado. Los atributos personalizados se modelan en el UserDetails y la base de datos de la aplicación.",
+        "ja": "組み込みのユーザープロフィールやメタデータのストアはありません。カスタム属性は、アプリケーションの UserDetails とデータベースでモデル化します。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html"
@@ -538,7 +624,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in application metadata store."
+        "en": "No built-in application metadata store.",
+        "es": "No hay almacén de metadatos de aplicación integrado.",
+        "ja": "組み込みのアプリケーションメタデータストアはありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html"
@@ -550,7 +638,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in metadata store, so no limits are defined."
+        "en": "No built-in metadata store, so no limits are defined.",
+        "es": "No hay almacén de metadatos integrado, por lo que no se definen límites.",
+        "ja": "組み込みのメタデータストアがないため、制限は定義されていません。"
       },
       "plans": []
     },
@@ -559,7 +649,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No user search API. Lookup is by username through UserDetailsService."
+        "en": "No user search API. Lookup is by username through UserDetailsService.",
+        "es": "No hay API de búsqueda de usuarios. La consulta se hace por nombre de usuario mediante UserDetailsService.",
+        "ja": "ユーザー検索 API はありません。検索は UserDetailsService を通じたユーザー名で行います。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html"
@@ -571,7 +663,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Roles and authorities on every Authentication, enforced by request authorization rules (hasRole, hasAuthority) and method security, with role hierarchy support."
+        "en": "Roles and authorities on every Authentication, enforced by request authorization rules (hasRole, hasAuthority) and method security, with role hierarchy support.",
+        "es": "Roles y authorities en cada Authentication, aplicados mediante reglas de autorización de solicitudes (hasRole, hasAuthority) y seguridad a nivel de método, con soporte de jerarquía de roles.",
+        "ja": "すべての Authentication にロールとオーソリティがあり、リクエスト認可ルール（hasRole、hasAuthority）とメソッドセキュリティで適用されます。ロール階層もサポートされます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authorization/architecture.html",
@@ -585,7 +679,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Multi-tenant building blocks exist: multiple JWT issuers on a resource server, multiple SAML relying party registrations, and multiple issuers on the authorization server. There is no B2B organization or membership model."
+        "en": "Multi-tenant building blocks exist: multiple JWT issuers on a resource server, multiple SAML relying party registrations, and multiple issuers on the authorization server. There is no B2B organization or membership model.",
+        "es": "Existen bloques de construcción multitenant: varios emisores JWT en un resource server, varios registros de relying party SAML y varios emisores en el servidor de autorización. No hay un modelo B2B de organizaciones ni de membresías.",
+        "ja": "マルチテナントの構成要素はあります。リソースサーバーでの複数の JWT 発行者、複数の SAML リライングパーティ登録、認可サーバーでの複数の発行者です。B2B の組織やメンバーシップのモデルはありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/multitenancy.html",
@@ -598,7 +694,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "A CompromisedPasswordChecker (Have I Been Pwned) is built in. There are no composition, length or history rules, which are left to the application."
+        "en": "A CompromisedPasswordChecker (Have I Been Pwned) is built in. There are no composition, length or history rules, which are left to the application.",
+        "es": "Se incluye un CompromisedPasswordChecker (Have I Been Pwned). No hay reglas de composición, longitud ni historial, que se dejan a la aplicación.",
+        "ja": "CompromisedPasswordChecker（Have I Been Pwned）が組み込まれています。構成、長さ、履歴のルールはなく、これらはアプリケーションに委ねられます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/features/authentication/password-storage.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -608,7 +706,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in username rules. Validation is up to the application."
+        "en": "No built-in username rules. Validation is up to the application.",
+        "es": "No hay reglas integradas para nombres de usuario. La validación corresponde a la aplicación.",
+        "ja": "組み込みのユーザー名ルールはありません。検証はアプリケーション次第です。"
       },
       "plans": []
     },
@@ -617,7 +717,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No profile forms or progressive profiling."
+        "en": "No profile forms or progressive profiling.",
+        "es": "No hay formularios de perfil ni perfilado progresivo.",
+        "ja": "プロフィールフォームやプログレッシブプロファイリングはありません。"
       },
       "plans": []
     },
@@ -626,7 +728,9 @@
       "status": "supported",
       "category": "access_control",
       "description": {
-        "en": "Method security (@PreAuthorize, @PostAuthorize) evaluates Spring Expression Language and custom AuthorizationManagers against user, request and domain object attributes."
+        "en": "Method security (@PreAuthorize, @PostAuthorize) evaluates Spring Expression Language and custom AuthorizationManagers against user, request and domain object attributes.",
+        "es": "La seguridad a nivel de método (@PreAuthorize, @PostAuthorize) evalúa Spring Expression Language y AuthorizationManagers personalizados frente a atributos del usuario, de la solicitud y del objeto de dominio.",
+        "ja": "メソッドセキュリティ（@PreAuthorize、@PostAuthorize）は、Spring Expression Language とカスタム AuthorizationManager を使用して、ユーザー、リクエスト、ドメインオブジェクトの属性に対して評価します。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authorization/method-security.html",
@@ -639,7 +743,9 @@
       "status": "partial",
       "category": "access_control",
       "description": {
-        "en": "Domain object security (ACLs) assigns permissions on individual objects to principals. It is not a relationship-based (ReBAC / Zanzibar-style) engine."
+        "en": "Domain object security (ACLs) assigns permissions on individual objects to principals. It is not a relationship-based (ReBAC / Zanzibar-style) engine.",
+        "es": "La seguridad de objetos de dominio (ACL) asigna permisos sobre objetos individuales a los principales. No es un motor basado en relaciones (ReBAC / estilo Zanzibar).",
+        "ja": "ドメインオブジェクトセキュリティ（ACL）は、個々のオブジェクトに対する権限をプリンシパルに割り当てます。リレーションシップベース（ReBAC / Zanzibar 型）のエンジンではありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authorization/acls.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -649,7 +755,9 @@
       "status": "supported",
       "category": "access_control",
       "description": {
-        "en": "The resource server maps token scopes to SCOPE_ authorities and enforces them per request or method. Authorities can be customised with a JwtAuthenticationConverter."
+        "en": "The resource server maps token scopes to SCOPE_ authorities and enforces them per request or method. Authorities can be customised with a JwtAuthenticationConverter.",
+        "es": "El resource server asigna los scopes del token a authorities SCOPE_ y los aplica por solicitud o por método. Las authorities se pueden personalizar con un JwtAuthenticationConverter.",
+        "ja": "リソースサーバーは、トークンスコープを SCOPE_ オーソリティにマッピングし、リクエストごとまたはメソッドごとに適用します。オーソリティは JwtAuthenticationConverter でカスタマイズできます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html",
@@ -662,7 +770,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "No certification is published for the open-source library. Compliance depends on how the host application is built and deployed."
+        "en": "No certification is published for the open-source library. Compliance depends on how the host application is built and deployed.",
+        "es": "No se publica ninguna certificación para la biblioteca de código abierto. El cumplimiento depende de cómo se construya y despliegue la aplicación anfitriona.",
+        "ja": "オープンソースライブラリについて公開されている認証はありません。コンプライアンスは、ホストアプリケーションの構築とデプロイの方法に依存します。"
       },
       "plans": []
     },
@@ -671,7 +781,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "No certification is published for the open-source library. Compliance depends on the host application's environment."
+        "en": "No certification is published for the open-source library. Compliance depends on the host application's environment.",
+        "es": "No se publica ninguna certificación para la biblioteca de código abierto. El cumplimiento depende del entorno de la aplicación anfitriona.",
+        "ja": "オープンソースライブラリについて公開されている認証はありません。コンプライアンスは、ホストアプリケーションの環境に依存します。"
       },
       "plans": []
     },
@@ -680,7 +792,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "Not applicable to an open-source library. Any BAA would come from the host application's operator or a commercial support vendor."
+        "en": "Not applicable to an open-source library. Any BAA would come from the host application's operator or a commercial support vendor.",
+        "es": "No aplicable a una biblioteca de código abierto. Cualquier BAA procedería del operador de la aplicación anfitriona o de un proveedor de soporte comercial.",
+        "ja": "オープンソースライブラリには該当しません。BAA は、ホストアプリケーションの運用者または商用サポートベンダーから提供されることになります。"
       },
       "plans": []
     },
@@ -689,7 +803,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "No PCI DSS attestation for the library. Compliance depends on the host application."
+        "en": "No PCI DSS attestation for the library. Compliance depends on the host application.",
+        "es": "No hay atestación PCI DSS para la biblioteca. El cumplimiento depende de la aplicación anfitriona.",
+        "ja": "ライブラリに対する PCI DSS 認証はありません。コンプライアンスはホストアプリケーションに依存します。"
       },
       "plans": []
     },
@@ -698,7 +814,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "No CSA STAR listing for the library."
+        "en": "No CSA STAR listing for the library.",
+        "es": "No hay listado CSA STAR para la biblioteca.",
+        "ja": "ライブラリに対する CSA STAR の登録はありません。"
       },
       "plans": []
     },
@@ -707,7 +825,9 @@
       "status": "unknown",
       "category": "compliance",
       "description": {
-        "en": "No FedRAMP authorization for the library. It is a component of the host application's boundary."
+        "en": "No FedRAMP authorization for the library. It is a component of the host application's boundary.",
+        "es": "No hay autorización FedRAMP para la biblioteca. Es un componente del perímetro de la aplicación anfitriona.",
+        "ja": "ライブラリに対する FedRAMP 認可はありません。ホストアプリケーションの境界を構成するコンポーネントです。"
       },
       "plans": []
     },
@@ -716,7 +836,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "No data export feature. Personal data lives in the application's own stores."
+        "en": "No data export feature. Personal data lives in the application's own stores.",
+        "es": "No hay función de exportación de datos. Los datos personales residen en los almacenes propios de la aplicación.",
+        "ja": "データエクスポート機能はありません。個人データはアプリケーション独自のストアにあります。"
       },
       "plans": []
     },
@@ -725,7 +847,9 @@
       "status": "partial",
       "category": "compliance",
       "description": {
-        "en": "UserDetailsManager (including JdbcUserDetailsManager) provides deleteUser, but there is no erasure workflow covering sessions, tokens, consents or application data."
+        "en": "UserDetailsManager (including JdbcUserDetailsManager) provides deleteUser, but there is no erasure workflow covering sessions, tokens, consents or application data.",
+        "es": "UserDetailsManager (incluido JdbcUserDetailsManager) proporciona deleteUser, pero no hay un flujo de supresión que cubra sesiones, tokens, consentimientos ni datos de la aplicación.",
+        "ja": "UserDetailsManager（JdbcUserDetailsManager を含む）は deleteUser を提供しますが、セッション、トークン、同意、アプリケーションデータを対象とする消去ワークフローはありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/jdbc.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -735,7 +859,9 @@
       "status": "partial",
       "category": "compliance",
       "description": {
-        "en": "The authorization server stores OAuth 2.0 authorization consent per client and user (OAuth2AuthorizationConsentService), with a customisable consent page and device verification consent. No privacy or marketing consent management."
+        "en": "The authorization server stores OAuth 2.0 authorization consent per client and user (OAuth2AuthorizationConsentService), with a customisable consent page and device verification consent. No privacy or marketing consent management.",
+        "es": "El servidor de autorización almacena el consentimiento de autorización OAuth 2.0 por cliente y usuario (OAuth2AuthorizationConsentService), con una página de consentimiento personalizable y consentimiento de verificación de dispositivo. No hay gestión de consentimientos de privacidad ni de marketing.",
+        "ja": "認可サーバーは、クライアントとユーザーごとに OAuth 2.0 の認可同意を保存し（OAuth2AuthorizationConsentService）、カスタマイズ可能な同意ページとデバイス検証の同意に対応します。プライバシーやマーケティングの同意管理はありません。"
       },
       "links": [
         "https://docs.spring.io/spring-authorization-server/reference/core-model-components.html",
@@ -748,7 +874,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "Runs wherever the host application is deployed, so data residency is set by the application and database hosting."
+        "en": "Runs wherever the host application is deployed, so data residency is set by the application and database hosting.",
+        "es": "Se ejecuta donde se despliegue la aplicación anfitriona, por lo que la residencia de datos la determina el alojamiento de la aplicación y de la base de datos.",
+        "ja": "ホストアプリケーションがデプロイされる場所で動作するため、データレジデンシーはアプリケーションとデータベースのホスティングで決まります。"
       },
       "values": ["Self-hosted"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -758,7 +886,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "Runs inside the application on any cloud or on-premises infrastructure. There is no separate vendor service to deploy."
+        "en": "Runs inside the application on any cloud or on-premises infrastructure. There is no separate vendor service to deploy.",
+        "es": "Se ejecuta dentro de la aplicación en cualquier nube o infraestructura on-premises. No hay un servicio de proveedor independiente que desplegar.",
+        "ja": "アプリケーション内で、任意のクラウドまたはオンプレミスのインフラ上で動作します。デプロイが必要な、ベンダー提供の別個のサービスはありません。"
       },
       "values": ["On-premises", "Any cloud"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -768,7 +898,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "Authentication and authorization events are published as Spring application events, but nothing is persisted. Storage and retention must be implemented in event listeners."
+        "en": "Authentication and authorization events are published as Spring application events, but nothing is persisted. Storage and retention must be implemented in event listeners.",
+        "es": "Los eventos de autenticación y autorización se publican como eventos de aplicación de Spring, pero no se persiste nada. El almacenamiento y la retención deben implementarse en listeners de eventos.",
+        "ja": "認証・認可イベントは Spring のアプリケーションイベントとして発行されますが、何も永続化されません。保存と保持はイベントリスナーで実装する必要があります。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/events.html"],
       "plans": []
@@ -778,7 +910,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No log streaming. Events can be forwarded by custom listeners to any sink."
+        "en": "No log streaming. Events can be forwarded by custom listeners to any sink.",
+        "es": "No hay streaming de registros. Los eventos se pueden reenviar mediante listeners personalizados a cualquier destino.",
+        "ja": "ログストリーミングはありません。イベントはカスタムリスナーで任意の送信先に転送できます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/events.html"],
       "plans": []
@@ -788,7 +922,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No security dashboard."
+        "en": "No security dashboard.",
+        "es": "No hay panel de seguridad.",
+        "ja": "セキュリティダッシュボードはありません。"
       },
       "plans": []
     },
@@ -797,7 +933,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Database encryption is the host application's responsibility. The spring-security-crypto module provides Encryptors (AES-based) and key generators for application-level encryption."
+        "en": "Database encryption is the host application's responsibility. The spring-security-crypto module provides Encryptors (AES-based) and key generators for application-level encryption.",
+        "es": "El cifrado de la base de datos es responsabilidad de la aplicación anfitriona. El módulo spring-security-crypto proporciona Encryptors (basados en AES) y generadores de claves para el cifrado a nivel de aplicación.",
+        "ja": "データベースの暗号化はホストアプリケーションの責任です。spring-security-crypto モジュールは、アプリケーションレベルの暗号化のための Encryptors（AES ベース）とキージェネレーターを提供します。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/features/integrations/cryptography.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -807,7 +945,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "HTTPS redirect (requiresChannel), HSTS and other security headers, and secure cookie settings are built in. TLS itself is terminated by the container or a proxy."
+        "en": "HTTPS redirect (requiresChannel), HSTS and other security headers, and secure cookie settings are built in. TLS itself is terminated by the container or a proxy.",
+        "es": "Se incluyen redirección HTTPS (requiresChannel), HSTS y otras cabeceras de seguridad, y ajustes de cookies seguras. El propio TLS lo termina el contenedor o un proxy.",
+        "ja": "HTTPS リダイレクト（requiresChannel）、HSTS などのセキュリティヘッダー、セキュアな Cookie 設定が組み込まれています。TLS 自体は、コンテナまたはプロキシで終端されます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/exploits/http.html",
@@ -820,7 +960,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Everything is self-hosted, so keys are customer-controlled. The authorization server and JWT support take signing keys from an application-supplied JWKSource or JwtEncoder, which can be backed by a keystore or external key service."
+        "en": "Everything is self-hosted, so keys are customer-controlled. The authorization server and JWT support take signing keys from an application-supplied JWKSource or JwtEncoder, which can be backed by a keystore or external key service.",
+        "es": "Todo está autoalojado, por lo que las claves las controla el cliente. El servidor de autorización y el soporte de JWT toman las claves de firma de un JWKSource o JwtEncoder suministrado por la aplicación, que puede estar respaldado por un almacén de claves o un servicio externo de claves.",
+        "ja": "すべてセルフホストのため、鍵はお客様が管理します。認可サーバーと JWT サポートは、アプリケーションが提供する JWKSource または JwtEncoder から署名鍵を取得し、これらはキーストアまたは外部の鍵サービスで支えることができます。"
       },
       "links": [
         "https://docs.spring.io/spring-authorization-server/reference/core-model-components.html",
@@ -839,7 +981,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Locked accounts are enforced and failed attempts raise authentication failure events, but there is no built-in attempt counting, throttling or automatic lockout. Applications implement it on top of events."
+        "en": "Locked accounts are enforced and failed attempts raise authentication failure events, but there is no built-in attempt counting, throttling or automatic lockout. Applications implement it on top of events.",
+        "es": "Se aplican las cuentas bloqueadas y los intentos fallidos generan eventos de fallo de autenticación, pero no hay conteo de intentos, limitación ni bloqueo automático integrados. Las aplicaciones lo implementan sobre los eventos.",
+        "ja": "ロックされたアカウントは適用され、失敗した試行は認証失敗イベントを発生させますが、試行回数のカウント、スロットリング、自動ロックアウトは組み込まれていません。アプリケーションがイベントを基に実装します。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/events.html",
@@ -852,7 +996,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No IP reputation or throttling."
+        "en": "No IP reputation or throttling.",
+        "es": "No hay reputación de IP ni limitación.",
+        "ja": "IP レピュテーションやスロットリングはありません。"
       },
       "plans": []
     },
@@ -861,7 +1007,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "HaveIBeenPwnedRestApiPasswordChecker, published as a CompromisedPasswordChecker bean, is applied by DaoAuthenticationProvider and rejects compromised passwords with a CompromisedPasswordException."
+        "en": "HaveIBeenPwnedRestApiPasswordChecker, published as a CompromisedPasswordChecker bean, is applied by DaoAuthenticationProvider and rejects compromised passwords with a CompromisedPasswordException.",
+        "es": "HaveIBeenPwnedRestApiPasswordChecker, publicado como un bean CompromisedPasswordChecker, es aplicado por DaoAuthenticationProvider y rechaza las contraseñas comprometidas con una CompromisedPasswordException.",
+        "ja": "HaveIBeenPwnedRestApiPasswordChecker は CompromisedPasswordChecker Bean として公開され、DaoAuthenticationProvider によって適用されて、漏洩したパスワードを CompromisedPasswordException で拒否します。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/features/authentication/password-storage.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -871,7 +1019,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No dark web or credential leak monitoring beyond the Have I Been Pwned password check."
+        "en": "No dark web or credential leak monitoring beyond the Have I Been Pwned password check.",
+        "es": "No hay monitorización de la dark web ni de filtraciones de credenciales más allá de la comprobación de contraseñas de Have I Been Pwned.",
+        "ja": "Have I Been Pwned のパスワードチェック以外には、ダークウェブや認証情報漏洩の監視はありません。"
       },
       "plans": []
     },
@@ -880,7 +1030,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Requests can be restricted to IP addresses or CIDR ranges with an IpAddressMatcher in authorization rules. This is per application, not a per-tenant IP ACL."
+        "en": "Requests can be restricted to IP addresses or CIDR ranges with an IpAddressMatcher in authorization rules. This is per application, not a per-tenant IP ACL.",
+        "es": "Las solicitudes se pueden restringir a direcciones IP o rangos CIDR con un IpAddressMatcher en las reglas de autorización. Es por aplicación, no una ACL de IP por tenant.",
+        "ja": "認可ルールで IpAddressMatcher を使用して、リクエストを IP アドレスまたは CIDR 範囲に制限できます。これはアプリケーション単位であり、テナントごとの IP ACL ではありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authorization/authorize-http-requests.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -890,7 +1042,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No device fingerprinting."
+        "en": "No device fingerprinting.",
+        "es": "No hay huella digital de dispositivos.",
+        "ja": "デバイスフィンガープリンティングはありません。"
       },
       "plans": []
     },
@@ -899,7 +1053,9 @@
       "status": "not_supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "No organization model or branding."
+        "en": "No organization model or branding.",
+        "es": "No hay modelo de organizaciones ni de marca.",
+        "ja": "組織モデルやブランディングはありません。"
       },
       "plans": []
     },
@@ -908,7 +1064,9 @@
       "status": "not_supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "No organization model. MFA requirements can be set per user with a RequiredAuthoritiesRepository."
+        "en": "No organization model. MFA requirements can be set per user with a RequiredAuthoritiesRepository.",
+        "es": "No hay modelo de organizaciones. Los requisitos de MFA se pueden establecer por usuario con un RequiredAuthoritiesRepository.",
+        "ja": "組織モデルはありません。MFA の要件は RequiredAuthoritiesRepository でユーザーごとに設定できます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/mfa.html"],
       "plans": []
@@ -918,7 +1076,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "A basic default login page is generated for form login, one-time token, passkeys and OAuth 2.0 / SAML provider selection. It is served by the application itself and is meant to be replaced, not a separate hosted service."
+        "en": "A basic default login page is generated for form login, one-time token, passkeys and OAuth 2.0 / SAML provider selection. It is served by the application itself and is meant to be replaced, not a separate hosted service.",
+        "es": "Se genera una página de inicio de sesión predeterminada básica para el inicio de sesión por formulario, token de un solo uso, passkeys y selección de proveedor OAuth 2.0 / SAML. La sirve la propia aplicación y está pensada para sustituirse; no es un servicio alojado independiente.",
+        "ja": "フォームログイン、ワンタイムトークン、パスキー、OAuth 2.0 / SAML プロバイダー選択用に、基本的なデフォルトのログインページが生成されます。アプリケーション自体から提供され、置き換えることを前提としており、別個のホスト型サービスではありません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/index.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -928,7 +1088,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "Login runs inside the application with no redirect to a vendor domain, through generated or custom pages. No embeddable login components are provided."
+        "en": "Login runs inside the application with no redirect to a vendor domain, through generated or custom pages. No embeddable login components are provided.",
+        "es": "El inicio de sesión se ejecuta dentro de la aplicación, sin redirección a un dominio del proveedor, mediante páginas generadas o personalizadas. No se proporcionan componentes de inicio de sesión incrustables.",
+        "ja": "ログインはアプリケーション内で実行され、ベンダードメインへのリダイレクトはなく、生成されたページまたはカスタムページを使用します。埋め込み可能なログインコンポーネントは提供されていません。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/index.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -938,7 +1100,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "No vendor branding is shown. Default pages are plain and every page can be replaced."
+        "en": "No vendor branding is shown. Default pages are plain and every page can be replaced.",
+        "es": "No se muestra ninguna marca del proveedor. Las páginas predeterminadas son sencillas y cualquier página se puede sustituir.",
+        "ja": "ベンダーのブランディングは表示されません。デフォルトのページはシンプルで、すべてのページを置き換えられます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/index.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -948,7 +1112,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "Authentication and authorization messages are resolved through a MessageSource with bundled translations for many languages. Custom login page text is up to the application."
+        "en": "Authentication and authorization messages are resolved through a MessageSource with bundled translations for many languages. Custom login page text is up to the application.",
+        "es": "Los mensajes de autenticación y autorización se resuelven mediante un MessageSource con traducciones incluidas para muchos idiomas. El texto de la página de inicio de sesión personalizada corresponde a la aplicación.",
+        "ja": "認証・認可メッセージは MessageSource を通じて解決され、多くの言語の翻訳が同梱されています。カスタムログインページのテキストはアプリケーション次第です。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/index.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -958,7 +1124,9 @@
       "status": "not_supported",
       "category": "branding_ux",
       "description": {
-        "en": "Only the generated default pages. No UI component library or SDK widgets."
+        "en": "Only the generated default pages. No UI component library or SDK widgets.",
+        "es": "Solo las páginas predeterminadas generadas. No hay biblioteca de componentes de UI ni widgets de SDK.",
+        "ja": "生成されるデフォルトページのみ。UI コンポーネントライブラリや SDK ウィジェットはありません。"
       },
       "plans": []
     },
@@ -967,7 +1135,9 @@
       "status": "not_supported",
       "category": "analytics",
       "description": {
-        "en": "No analytics dashboard. Authentication events can feed an external analytics tool."
+        "en": "No analytics dashboard. Authentication events can feed an external analytics tool.",
+        "es": "No hay panel de análisis. Los eventos de autenticación pueden alimentar una herramienta de análisis externa.",
+        "ja": "分析ダッシュボードはありません。認証イベントは外部の分析ツールに送ることができます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/events.html"],
       "plans": []
@@ -977,7 +1147,9 @@
       "status": "partial",
       "category": "developer_integration",
       "description": {
-        "en": "JVM only. Integrates with Spring MVC (servlet) and Spring WebFlux (reactive) applications, with a Kotlin DSL."
+        "en": "JVM only. Integrates with Spring MVC (servlet) and Spring WebFlux (reactive) applications, with a Kotlin DSL.",
+        "es": "Solo JVM. Se integra con aplicaciones Spring MVC (servlet) y Spring WebFlux (reactivas), con un DSL de Kotlin.",
+        "ja": "JVM のみ。Spring MVC（サーブレット）と Spring WebFlux（リアクティブ）のアプリケーションと統合され、Kotlin DSL もあります。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/index.html"],
       "values": ["Java", "Kotlin", "Spring Boot", "Spring MVC", "Spring WebFlux"],
@@ -988,7 +1160,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No management API for users or sessions. UserDetailsManager is a programmatic interface only. The authorization server can expose an OIDC client registration endpoint, disabled by default."
+        "en": "No management API for users or sessions. UserDetailsManager is a programmatic interface only. The authorization server can expose an OIDC client registration endpoint, disabled by default.",
+        "es": "No hay API de gestión de usuarios ni de sesiones. UserDetailsManager es solo una interfaz programática. El servidor de autorización puede exponer un endpoint de registro de clientes OIDC, deshabilitado de forma predeterminada.",
+        "ja": "ユーザーやセッションの管理 API はありません。UserDetailsManager はプログラムからのインターフェースのみです。認可サーバーは OIDC クライアント登録エンドポイントを公開できますが、デフォルトでは無効です。"
       },
       "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
       "plans": []
@@ -998,7 +1172,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No built-in rate limiting."
+        "en": "No built-in rate limiting.",
+        "es": "No hay limitación de tasa integrada.",
+        "ja": "組み込みのレート制限はありません。"
       },
       "plans": []
     },
@@ -1007,7 +1183,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Extension is through code: custom filters, AuthenticationProviders, success and failure handlers, event listeners, OAuth2TokenCustomizer, and replaceable services throughout."
+        "en": "Extension is through code: custom filters, AuthenticationProviders, success and failure handlers, event listeners, OAuth2TokenCustomizer, and replaceable services throughout.",
+        "es": "La extensión se hace mediante código: filtros personalizados, AuthenticationProviders, handlers de éxito y fallo, listeners de eventos, OAuth2TokenCustomizer y servicios sustituibles en todo el sistema.",
+        "ja": "拡張はコードで行います。カスタムフィルター、AuthenticationProvider、成功・失敗ハンドラー、イベントリスナー、OAuth2TokenCustomizer、および全体にわたる置き換え可能なサービスを使用します。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/index.html",
@@ -1021,7 +1199,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "Extensions are written in Java or Kotlin."
+        "en": "Extensions are written in Java or Kotlin.",
+        "es": "Las extensiones se escriben en Java o Kotlin.",
+        "ja": "拡張は Java または Kotlin で記述します。"
       },
       "plans": []
     },
@@ -1030,7 +1210,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "The application is served on its own domain, and the authorization server issuer is set through AuthorizationServerSettings."
+        "en": "The application is served on its own domain, and the authorization server issuer is set through AuthorizationServerSettings.",
+        "es": "La aplicación se sirve en su propio dominio, y el emisor del servidor de autorización se establece mediante AuthorizationServerSettings.",
+        "ja": "アプリケーションは独自のドメインで提供され、認可サーバーの issuer は AuthorizationServerSettings で設定します。"
       },
       "links": ["https://docs.spring.io/spring-authorization-server/reference/configuration-model.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1040,7 +1222,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No CLI. Configuration is part of the application code and properties."
+        "en": "No CLI. Configuration is part of the application code and properties.",
+        "es": "No hay CLI. La configuración forma parte del código y de las propiedades de la aplicación.",
+        "ja": "CLI はありません。設定はアプリケーションのコードとプロパティの一部です。"
       },
       "plans": []
     },
@@ -1049,7 +1233,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No Terraform provider."
+        "en": "No Terraform provider.",
+        "es": "No hay proveedor de Terraform.",
+        "ja": "Terraform プロバイダーはありません。"
       },
       "plans": []
     },
@@ -1058,7 +1244,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Users come from any UserDetailsService, with built-in JDBC support. Authorization server clients, authorizations and consents can use the JDBC implementations or custom repositories."
+        "en": "Users come from any UserDetailsService, with built-in JDBC support. Authorization server clients, authorizations and consents can use the JDBC implementations or custom repositories.",
+        "es": "Los usuarios provienen de cualquier UserDetailsService, con compatibilidad JDBC integrada. Los clientes, autorizaciones y consentimientos del servidor de autorización pueden usar las implementaciones JDBC o repositorios personalizados.",
+        "ja": "ユーザーは任意の UserDetailsService から取得でき、JDBC のサポートが組み込まれています。認可サーバーのクライアント、認可、同意には、JDBC 実装またはカスタムリポジトリを使用できます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/passwords/user-details-service.html",
@@ -1072,7 +1260,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No webhooks. Events are in-process Spring application events that listeners can forward."
+        "en": "No webhooks. Events are in-process Spring application events that listeners can forward.",
+        "es": "Sin webhooks. Los eventos son eventos de aplicación de Spring en proceso que los listeners pueden reenviar.",
+        "ja": "Webhook はありません。イベントはプロセス内の Spring アプリケーションイベントで、リスナーが転送できます。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/events.html"],
       "plans": []
@@ -1082,7 +1272,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "The login page, one-time token submit page, passkey pages and consent page can each be replaced with application-owned views."
+        "en": "The login page, one-time token submit page, passkey pages and consent page can each be replaced with application-owned views.",
+        "es": "La página de inicio de sesión, la página de envío del token de un solo uso, las páginas de passkeys y la página de consentimiento pueden sustituirse cada una por vistas propias de la aplicación.",
+        "ja": "ログインページ、ワンタイムトークン送信ページ、パスキーページ、同意ページは、それぞれアプリケーション所有のビューに置き換えられます。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/authentication/index.html",
@@ -1095,7 +1287,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "No email sender is included. The application delivers one-time tokens through any provider inside a OneTimeTokenGenerationSuccessHandler."
+        "en": "No email sender is included. The application delivers one-time tokens through any provider inside a OneTimeTokenGenerationSuccessHandler.",
+        "es": "No se incluye ningún emisor de correo. La aplicación entrega los tokens de un solo uso a través de cualquier proveedor dentro de un OneTimeTokenGenerationSuccessHandler.",
+        "ja": "メール送信機能は含まれていません。アプリケーションが OneTimeTokenGenerationSuccessHandler 内で任意のプロバイダー経由でワンタイムトークンを配信します。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/onetimetoken.html"],
       "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1105,7 +1299,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "No email templates. The application writes the message."
+        "en": "No email templates. The application writes the message.",
+        "es": "Sin plantillas de correo. La aplicación redacta el mensaje.",
+        "ja": "メールテンプレートはありません。メッセージはアプリケーション側で作成します。"
       },
       "links": ["https://docs.spring.io/spring-security/reference/servlet/authentication/onetimetoken.html"],
       "plans": []
@@ -1115,7 +1311,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "OAuth2TokenCustomizer for JWT access tokens, opaque token claims and ID tokens, plus a userInfoMapper for the UserInfo endpoint, on the authorization server."
+        "en": "OAuth2TokenCustomizer for JWT access tokens, opaque token claims and ID tokens, plus a userInfoMapper for the UserInfo endpoint, on the authorization server.",
+        "es": "OAuth2TokenCustomizer para tokens de acceso JWT, claims de tokens opacos y tokens de ID, además de un userInfoMapper para el endpoint UserInfo, en el servidor de autorización.",
+        "ja": "認可サーバーでは、JWT アクセストークン、不透明トークンのクレーム、ID トークンに対する OAuth2TokenCustomizer と、UserInfo エンドポイントに対する userInfoMapper を利用できます。"
       },
       "links": [
         "https://docs.spring.io/spring-authorization-server/reference/core-model-components.html",
@@ -1128,7 +1326,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No visual or no-code flow builder."
+        "en": "No visual or no-code flow builder.",
+        "es": "Sin generador de flujos visual ni no-code.",
+        "ja": "ビジュアルまたはノーコードのフロービルダーはありません。"
       },
       "plans": []
     },
@@ -1137,7 +1337,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No identity verification or document proofing."
+        "en": "No identity verification or document proofing.",
+        "es": "Sin verificación de identidad ni comprobación de documentos.",
+        "ja": "本人確認やドキュメントによる身元確認はありません。"
       },
       "plans": []
     },
@@ -1152,7 +1354,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No billing or subscription management."
+        "en": "No billing or subscription management.",
+        "es": "Sin gestión de facturación ni de suscripciones.",
+        "ja": "課金やサブスクリプション管理はありません。"
       },
       "plans": []
     },
@@ -1161,7 +1365,9 @@
       "status": "partial",
       "category": "advanced",
       "description": {
-        "en": "Generic OAuth 2.x building blocks apply to protecting agent and MCP endpoints: resource server with Protected Resource Metadata, and an authorization server with PKCE, dynamic client registration and DPoP. There is no MCP-specific module in Spring Security."
+        "en": "Generic OAuth 2.x building blocks apply to protecting agent and MCP endpoints: resource server with Protected Resource Metadata, and an authorization server with PKCE, dynamic client registration and DPoP. There is no MCP-specific module in Spring Security.",
+        "es": "Los componentes genéricos de OAuth 2.x sirven para proteger endpoints de agentes y MCP: servidor de recursos con Protected Resource Metadata y servidor de autorización con PKCE, registro dinámico de clientes y DPoP. No hay ningún módulo específico de MCP en Spring Security.",
+        "ja": "エージェントおよび MCP エンドポイントの保護には、汎用の OAuth 2.x の構成要素を利用できます。Protected Resource Metadata を備えたリソースサーバーと、PKCE、動的クライアント登録、DPoP を備えた認可サーバーです。Spring Security には MCP 専用のモジュールはありません。"
       },
       "links": [
         "https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/protected-resource-metadata.html",
@@ -1174,7 +1380,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "TLS is terminated by the container, proxy or JDK, not by Spring Security."
+        "en": "TLS is terminated by the container, proxy or JDK, not by Spring Security.",
+        "es": "TLS lo termina el contenedor, el proxy o el JDK, no Spring Security.",
+        "ja": "TLS は Spring Security ではなく、コンテナ、プロキシ、または JDK で終端されます。"
       },
       "plans": []
     },
@@ -1183,7 +1391,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No post-quantum signature algorithms are documented for tokens or SAML."
+        "en": "No post-quantum signature algorithms are documented for tokens or SAML.",
+        "es": "No se documentan algoritmos de firma poscuánticos para tokens ni SAML.",
+        "ja": "トークンや SAML 向けの耐量子署名アルゴリズムは文書化されていません。"
       },
       "plans": []
     },
@@ -1192,7 +1402,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No published post-quantum roadmap."
+        "en": "No published post-quantum roadmap.",
+        "es": "Sin hoja de ruta poscuántica publicada.",
+        "ja": "耐量子暗号に関するロードマップは公開されていません。"
       },
       "plans": []
     },
@@ -1245,7 +1457,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Authorization code flow in the authorization server, with optional user consent. Also supported by the OAuth 2.0 client and OIDC login."
+          "en": "Authorization code flow in the authorization server, with optional user consent. Also supported by the OAuth 2.0 client and OIDC login.",
+          "es": "Flujo de código de autorización en el servidor de autorización, con consentimiento de usuario opcional. También es compatible con el cliente OAuth 2.0 y el inicio de sesión OIDC.",
+          "ja": "認可サーバーでの認可コードフローで、ユーザー同意はオプションです。OAuth 2.0 クライアントと OIDC ログインでもサポートされています。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1257,7 +1471,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh token grant on the token endpoint and in the OAuth 2.0 client."
+          "en": "Refresh token grant on the token endpoint and in the OAuth 2.0 client.",
+          "es": "Concesión de refresh token en el endpoint de tokens y en el cliente OAuth 2.0.",
+          "ja": "トークンエンドポイントおよび OAuth 2.0 クライアントでのリフレッシュトークングラントです。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1266,7 +1482,9 @@
         "identifier": "client_credentials_grant",
         "status": "supported",
         "description": {
-          "en": "Client credentials grant on the token endpoint and in the OAuth 2.0 client."
+          "en": "Client credentials grant on the token endpoint and in the OAuth 2.0 client.",
+          "es": "Concesión de credenciales de cliente en el endpoint de tokens y en el cliente OAuth 2.0.",
+          "ja": "トークンエンドポイントおよび OAuth 2.0 クライアントでのクライアントクレデンシャルグラントです。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1275,7 +1493,9 @@
         "identifier": "implicit_grant",
         "status": "not_supported",
         "description": {
-          "en": "Not offered, consistent with OAuth 2.1."
+          "en": "Not offered, consistent with OAuth 2.1.",
+          "es": "No se ofrece, en consonancia con OAuth 2.1.",
+          "ja": "OAuth 2.1 に合わせて提供されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": []
@@ -1284,7 +1504,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Token Exchange (RFC 8693) on the token endpoint. The OAuth 2.0 client can also request token exchange."
+          "en": "OAuth 2.0 Token Exchange (RFC 8693) on the token endpoint. The OAuth 2.0 client can also request token exchange.",
+          "es": "OAuth 2.0 Token Exchange (RFC 8693) en el endpoint de tokens. El cliente OAuth 2.0 también puede solicitar el intercambio de tokens.",
+          "ja": "トークンエンドポイントでの OAuth 2.0 Token Exchange (RFC 8693) です。OAuth 2.0 クライアントもトークン交換をリクエストできます。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1296,7 +1518,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
         "description": {
-          "en": "Not listed among the supported grants."
+          "en": "Not listed among the supported grants.",
+          "es": "No figura entre las concesiones admitidas.",
+          "ja": "サポート対象のグラントには記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": []
@@ -1305,7 +1529,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Device Authorization Grant (RFC 8628) with a device verification endpoint and consent."
+          "en": "OAuth 2.0 Device Authorization Grant (RFC 8628) with a device verification endpoint and consent.",
+          "es": "OAuth 2.0 Device Authorization Grant (RFC 8628) con endpoint de verificación de dispositivo y consentimiento.",
+          "ja": "デバイス検証エンドポイントと同意を備えた OAuth 2.0 Device Authorization Grant (RFC 8628) です。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1317,7 +1543,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "not_supported",
         "description": {
-          "en": "The authorization server does not accept this grant. The OAuth 2.0 client can send it as an opt-in extension."
+          "en": "The authorization server does not accept this grant. The OAuth 2.0 client can send it as an opt-in extension.",
+          "es": "El servidor de autorización no acepta esta concesión. El cliente OAuth 2.0 puede enviarla como extensión opcional.",
+          "ja": "認可サーバーはこのグラントを受け付けません。OAuth 2.0 クライアントはオプトインの拡張として送信できます。"
         },
         "links": ["https://docs.spring.io/spring-security/reference/servlet/oauth2/client/authorization-grants.html"],
         "plans": []
@@ -1326,7 +1554,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "not_supported",
         "description": {
-          "en": "Not supported."
+          "en": "Not supported.",
+          "es": "No compatible.",
+          "ja": "サポートされていません。"
         },
         "plans": []
       },
@@ -1334,7 +1564,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "Not offered, consistent with OAuth 2.1."
+          "en": "Not offered, consistent with OAuth 2.1.",
+          "es": "No se ofrece, en consonancia con OAuth 2.1.",
+          "ja": "OAuth 2.1 に合わせて提供されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": []
@@ -1343,7 +1575,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "OpenID Connect RP-Initiated Logout endpoint on the authorization server, validating post_logout_redirect_uri. The relying party side offers RP-initiated and back-channel logout."
+          "en": "OpenID Connect RP-Initiated Logout endpoint on the authorization server, validating post_logout_redirect_uri. The relying party side offers RP-initiated and back-channel logout.",
+          "es": "Endpoint de OpenID Connect RP-Initiated Logout en el servidor de autorización, que valida post_logout_redirect_uri. Por parte de la relying party se ofrece cierre de sesión iniciado por la RP y back-channel.",
+          "ja": "認可サーバーに OpenID Connect RP-Initiated Logout エンドポイントがあり、post_logout_redirect_uri を検証します。リライングパーティ側では、RP-Initiated ログアウトとバックチャネルログアウトを提供します。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html",
@@ -1355,7 +1589,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "PKCE (RFC 7636) on the authorization server, with proof key requirements per client. Automatic PKCE for public clients in the OAuth 2.0 client."
+          "en": "PKCE (RFC 7636) on the authorization server, with proof key requirements per client. Automatic PKCE for public clients in the OAuth 2.0 client.",
+          "es": "PKCE (RFC 7636) en el servidor de autorización, con requisitos de clave de prueba por cliente. PKCE automático para clientes públicos en el cliente OAuth 2.0.",
+          "ja": "認可サーバーでの PKCE (RFC 7636) で、クライアントごとにプルーフキーの要件を設定できます。OAuth 2.0 クライアントでは、パブリッククライアント向けに PKCE が自動で適用されます。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1367,7 +1603,9 @@
         "identifier": "par_extension",
         "status": "supported",
         "description": {
-          "en": "Pushed Authorization Requests (RFC 9126) endpoint on the authorization server."
+          "en": "Pushed Authorization Requests (RFC 9126) endpoint on the authorization server.",
+          "es": "Endpoint de Pushed Authorization Requests (RFC 9126) en el servidor de autorización.",
+          "ja": "認可サーバーでの Pushed Authorization Requests (RFC 9126) エンドポイントです。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1391,7 +1629,9 @@
         "identifier": "authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Authorization endpoint with consent handling and customisable consent page."
+          "en": "Authorization endpoint with consent handling and customisable consent page.",
+          "es": "Endpoint de autorización con gestión del consentimiento y página de consentimiento personalizable.",
+          "ja": "同意処理とカスタマイズ可能な同意ページを備えた認可エンドポイントです。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1400,7 +1640,9 @@
         "identifier": "token_endpoint",
         "status": "supported",
         "description": {
-          "en": "Token endpoint for authorization code, refresh token, client credentials, device code and token exchange grants."
+          "en": "Token endpoint for authorization code, refresh token, client credentials, device code and token exchange grants.",
+          "es": "Endpoint de tokens para las concesiones de código de autorización, refresh token, credenciales de cliente, device code e intercambio de tokens.",
+          "ja": "認可コード、リフレッシュトークン、クライアントクレデンシャル、デバイスコード、トークン交換の各グラントに対応するトークンエンドポイントです。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1409,7 +1651,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "OIDC UserInfo endpoint, with claims mapped from the ID token by requested scopes and customisable through userInfoMapper."
+          "en": "OIDC UserInfo endpoint, with claims mapped from the ID token by requested scopes and customisable through userInfoMapper.",
+          "es": "Endpoint OIDC UserInfo, con claims mapeados desde el token de ID según los scopes solicitados y personalizable mediante userInfoMapper.",
+          "ja": "OIDC UserInfo エンドポイントです。クレームは、リクエストされたスコープに基づいて ID トークンからマッピングされ、userInfoMapper でカスタマイズできます。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1418,7 +1662,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "supported",
         "description": {
-          "en": "Token revocation endpoint (RFC 7009)."
+          "en": "Token revocation endpoint (RFC 7009).",
+          "es": "Endpoint de revocación de tokens (RFC 7009).",
+          "ja": "トークン失効エンドポイント (RFC 7009) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1427,7 +1673,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "supported",
         "description": {
-          "en": "Token introspection endpoint (RFC 7662)."
+          "en": "Token introspection endpoint (RFC 7662).",
+          "es": "Endpoint de introspección de tokens (RFC 7662).",
+          "ja": "トークンイントロスペクションエンドポイント (RFC 7662) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1436,7 +1684,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Device authorization endpoint (RFC 8628)."
+          "en": "Device authorization endpoint (RFC 8628).",
+          "es": "Endpoint de autorización de dispositivos (RFC 8628).",
+          "ja": "デバイス認可エンドポイント (RFC 8628) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1445,7 +1695,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "OpenID Connect provider configuration endpoint, customisable through a metadata customizer."
+          "en": "OpenID Connect provider configuration endpoint, customisable through a metadata customizer.",
+          "es": "Endpoint de configuración del proveedor OpenID Connect, personalizable mediante un metadata customizer.",
+          "ja": "OpenID Connect プロバイダー構成エンドポイントで、メタデータカスタマイザーでカスタマイズできます。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1454,7 +1706,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
         "description": {
-          "en": "Authorization server metadata endpoint (RFC 8414)."
+          "en": "Authorization server metadata endpoint (RFC 8414).",
+          "es": "Endpoint de metadatos del servidor de autorización (RFC 8414).",
+          "ja": "認可サーバーメタデータエンドポイント (RFC 8414) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1463,7 +1717,9 @@
         "identifier": "none_prompt",
         "status": "unknown",
         "description": {
-          "en": "Supported prompt values are not documented in the protocol endpoint reference."
+          "en": "Supported prompt values are not documented in the protocol endpoint reference.",
+          "es": "Los valores de prompt admitidos no se documentan en la referencia de endpoints del protocolo.",
+          "ja": "サポートされる prompt の値は、プロトコルエンドポイントのリファレンスに記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": []
@@ -1472,7 +1728,9 @@
         "identifier": "login_prompt",
         "status": "unknown",
         "description": {
-          "en": "Supported prompt values are not documented in the protocol endpoint reference."
+          "en": "Supported prompt values are not documented in the protocol endpoint reference.",
+          "es": "Los valores de prompt admitidos no se documentan en la referencia de endpoints del protocolo.",
+          "ja": "サポートされる prompt の値は、プロトコルエンドポイントのリファレンスに記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": []
@@ -1481,7 +1739,9 @@
         "identifier": "consent_prompt",
         "status": "unknown",
         "description": {
-          "en": "Supported prompt values are not documented in the protocol endpoint reference."
+          "en": "Supported prompt values are not documented in the protocol endpoint reference.",
+          "es": "Los valores de prompt admitidos no se documentan en la referencia de endpoints del protocolo.",
+          "ja": "サポートされる prompt の値は、プロトコルエンドポイントのリファレンスに記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": []
@@ -1490,7 +1750,9 @@
         "identifier": "select_account_prompt",
         "status": "unknown",
         "description": {
-          "en": "Supported prompt values are not documented in the protocol endpoint reference."
+          "en": "Supported prompt values are not documented in the protocol endpoint reference.",
+          "es": "Los valores de prompt admitidos no se documentan en la referencia de endpoints del protocolo.",
+          "ja": "サポートされる prompt の値は、プロトコルエンドポイントのリファレンスに記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": []
@@ -1499,7 +1761,9 @@
         "identifier": "create_prompt",
         "status": "unknown",
         "description": {
-          "en": "Supported prompt values are not documented in the protocol endpoint reference."
+          "en": "Supported prompt values are not documented in the protocol endpoint reference.",
+          "es": "Los valores de prompt admitidos no se documentan en la referencia de endpoints del protocolo.",
+          "ja": "サポートされる prompt の値は、プロトコルエンドポイントのリファレンスに記載されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": []
@@ -1508,7 +1772,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Public clients, typically with PKCE."
+          "en": "Public clients, typically with PKCE.",
+          "es": "Clientes públicos, normalmente con PKCE.",
+          "ja": "パブリッククライアントで、通常は PKCE を併用します。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1517,7 +1783,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Client secret in the HTTP Basic header."
+          "en": "Client secret in the HTTP Basic header.",
+          "es": "Secreto de cliente en la cabecera HTTP Basic.",
+          "ja": "HTTP Basic ヘッダーでクライアントシークレットを送信します。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1532,7 +1800,9 @@
         "identifier": "client_secret_jwt_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "JWT client assertion signed with the client secret (RFC 7523)."
+          "en": "JWT client assertion signed with the client secret (RFC 7523).",
+          "es": "Aserción de cliente JWT firmada con el secreto de cliente (RFC 7523).",
+          "ja": "クライアントシークレットで署名した JWT クライアントアサーション (RFC 7523) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1541,7 +1811,9 @@
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "JWT client assertion signed with the client's private key (RFC 7523)."
+          "en": "JWT client assertion signed with the client's private key (RFC 7523).",
+          "es": "Aserción de cliente JWT firmada con la clave privada del cliente (RFC 7523).",
+          "ja": "クライアントの秘密鍵で署名した JWT クライアントアサーション (RFC 7523) です。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1550,7 +1822,9 @@
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Mutual-TLS client authentication (RFC 8705), with both CA-issued (tls_client_auth) and self-signed certificate (self_signed_tls_client_auth) methods."
+          "en": "Mutual-TLS client authentication (RFC 8705), with both CA-issued (tls_client_auth) and self-signed certificate (self_signed_tls_client_auth) methods.",
+          "es": "Autenticación de cliente con TLS mutuo (RFC 8705), con los métodos de certificado emitido por una CA (tls_client_auth) y de certificado autofirmado (self_signed_tls_client_auth).",
+          "ja": "相互 TLS クライアント認証 (RFC 8705) で、CA 発行証明書 (tls_client_auth) と自己署名証明書 (self_signed_tls_client_auth) の両方の方式に対応します。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1559,7 +1833,9 @@
         "identifier": "dynamic_client_registration",
         "status": "supported",
         "description": {
-          "en": "OIDC Dynamic Client Registration endpoint, disabled by default and protected by a bearer token carrying the client.create scope."
+          "en": "OIDC Dynamic Client Registration endpoint, disabled by default and protected by a bearer token carrying the client.create scope.",
+          "es": "Endpoint OIDC Dynamic Client Registration, deshabilitado por defecto y protegido por un bearer token con el scope client.create.",
+          "ja": "OIDC Dynamic Client Registration エンドポイントで、デフォルトでは無効になっており、client.create スコープを持つベアラートークンで保護されます。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1568,7 +1844,9 @@
         "identifier": "dynamic_client_registration_management",
         "status": "partial",
         "description": {
-          "en": "A client configuration endpoint supports reading a registered client (client.read scope). Updating and deleting through the registration management protocol is not documented."
+          "en": "A client configuration endpoint supports reading a registered client (client.read scope). Updating and deleting through the registration management protocol is not documented.",
+          "es": "Un endpoint de configuración de cliente permite leer un cliente registrado (scope client.read). No se documenta la actualización ni la eliminación mediante el protocolo de gestión del registro.",
+          "ja": "クライアント構成エンドポイントで、登録済みクライアントの読み取り (client.read スコープ) をサポートします。登録管理プロトコルによる更新と削除は文書化されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/protocol-endpoints.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1577,7 +1855,9 @@
         "identifier": "refresh_token_rotation",
         "status": "supported",
         "description": {
-          "en": "A new refresh token is issued on each use when reuseRefreshTokens is disabled in TokenSettings. Refresh tokens are reused by default."
+          "en": "A new refresh token is issued on each use when reuseRefreshTokens is disabled in TokenSettings. Refresh tokens are reused by default.",
+          "es": "Se emite un nuevo refresh token en cada uso cuando reuseRefreshTokens está deshabilitado en TokenSettings. Por defecto, los refresh tokens se reutilizan.",
+          "ja": "TokenSettings で reuseRefreshTokens を無効にすると、使用のたびに新しいリフレッシュトークンが発行されます。デフォルトではリフレッシュトークンは再利用されます。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/core-model-components.html"],
         "plans": ["Open source", "Tanzu Spring commercial support"]
@@ -1592,7 +1872,9 @@
         "identifier": "dpop",
         "status": "supported",
         "description": {
-          "en": "DPoP-bound access tokens (RFC 9449) are issued by the authorization server for all grant types, with cnf.jkt in JWT access tokens. The resource server validates DPoP proofs for JWT and opaque tokens."
+          "en": "DPoP-bound access tokens (RFC 9449) are issued by the authorization server for all grant types, with cnf.jkt in JWT access tokens. The resource server validates DPoP proofs for JWT and opaque tokens.",
+          "es": "El servidor de autorización emite access tokens vinculados con DPoP (RFC 9449) para todos los tipos de concesión, con cnf.jkt en los access tokens JWT. El servidor de recursos valida las pruebas DPoP para tokens JWT y opacos.",
+          "ja": "DPoP バインドアクセストークン (RFC 9449) は、すべてのグラントタイプで認可サーバーによって発行され、JWT アクセストークンには cnf.jkt が含まれます。リソースサーバーは、JWT トークンと不透明トークンの DPoP プルーフを検証します。"
         },
         "links": [
           "https://docs.spring.io/spring-authorization-server/reference/overview.html",
@@ -1615,7 +1897,9 @@
         "identifier": "fapi_2_0_security_profile",
         "status": "unknown",
         "description": {
-          "en": "Building blocks are present (PAR, PKCE, DPoP or mutual TLS, private_key_jwt) but no FAPI 2.0 conformance is claimed."
+          "en": "Building blocks are present (PAR, PKCE, DPoP or mutual TLS, private_key_jwt) but no FAPI 2.0 conformance is claimed.",
+          "es": "Existen los componentes básicos (PAR, PKCE, DPoP o TLS mutuo, private_key_jwt), pero no se declara conformidad con FAPI 2.0.",
+          "ja": "構成要素 (PAR、PKCE、DPoP または相互 TLS、private_key_jwt) は揃っていますが、FAPI 2.0 への準拠は表明されていません。"
         },
         "links": ["https://docs.spring.io/spring-authorization-server/reference/overview.html"],
         "plans": []

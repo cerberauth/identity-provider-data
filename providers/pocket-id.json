@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Pocket ID",
   "abstract": {
-    "en": "Simple self-hosted OpenID Connect and OAuth 2.0 provider that only supports passwordless sign-in, primarily passkeys. Each app is registered as an OIDC client, and user groups control which users can sign in to which client and are passed to apps in tokens. Admins can issue one-time login codes to enrol a first passkey. Includes LDAP sync and SCIM provisioning, plus authentication proxies for apps without OIDC support. Self-hosted only under BSD-2-Clause, aimed at homelabs and small teams."
+    "en": "Simple self-hosted OpenID Connect and OAuth 2.0 provider that only supports passwordless sign-in, primarily passkeys. Each app is registered as an OIDC client, and user groups control which users can sign in to which client and are passed to apps in tokens. Admins can issue one-time login codes to enrol a first passkey. Includes LDAP sync and SCIM provisioning, plus authentication proxies for apps without OIDC support. Self-hosted only under BSD-2-Clause, aimed at homelabs and small teams.",
+    "es": "Proveedor OpenID Connect y OAuth 2.0 autoalojado y sencillo que solo admite el inicio de sesión sin contraseña, principalmente con passkeys. Cada aplicación se registra como cliente OIDC, y los grupos de usuarios controlan qué usuarios pueden iniciar sesión en cada cliente y se transmiten a las aplicaciones en los tokens. Los administradores pueden emitir códigos de inicio de sesión de un solo uso para registrar una primera passkey. Incluye sincronización LDAP y aprovisionamiento SCIM, además de proxies de autenticación para aplicaciones sin compatibilidad con OIDC. Solo autoalojado bajo BSD-2-Clause, orientado a homelabs y equipos pequeños.",
+    "ja": "パスワードレスのサインイン（主にパスキー）のみをサポートする、シンプルなセルフホストのOpenID ConnectおよびOAuth 2.0プロバイダー。各アプリはOIDCクライアントとして登録され、ユーザーグループによってどのユーザーがどのクライアントにサインインできるかを制御し、トークンでアプリに渡されます。管理者は、最初のパスキーを登録するためのワンタイムログインコードを発行できます。LDAP同期とSCIMプロビジョニングに加え、OIDC非対応のアプリ向けの認証プロキシも含まれます。BSD-2-Clauseの下でセルフホストのみ。ホームラボや小規模チーム向けです。"
   },
   "identifier": "pocket-id",
   "status": "active",
@@ -32,7 +34,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Free and open source, no usage limits."
+      "en": "Free and open source, no usage limits.",
+      "es": "Gratuito y de código abierto, sin límites de uso.",
+      "ja": "無料のオープンソースで、利用上限はありません。"
     },
     "pricingModel": "open-source",
     "hasEnterprisePlan": false,
@@ -41,7 +45,9 @@
       {
         "name": "Open source",
         "price": {
-          "en": "Free"
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料"
         }
       }
     ],
@@ -73,7 +79,9 @@
       "identifier": "username_and_password_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Passwords are not supported, sign-in is passwordless only."
+        "en": "Passwords are not supported, sign-in is passwordless only.",
+        "es": "Las contraseñas no son compatibles; el inicio de sesión es exclusivamente sin contraseña.",
+        "ja": "パスワードはサポートされません。サインインはパスワードレスのみです。"
       },
       "links": ["https://pocket-id.org/docs"],
       "plans": []
@@ -87,7 +95,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Primary and default way to sign in."
+        "en": "Primary and default way to sign in.",
+        "es": "Forma principal y predeterminada de iniciar sesión.",
+        "ja": "主要かつデフォルトのサインイン方法。"
       },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
@@ -202,7 +212,9 @@
       "identifier": "active_directory_ldap",
       "status": "partial",
       "description": {
-        "en": "LDAP configuration documented for syncing users and groups."
+        "en": "LDAP configuration documented for syncing users and groups.",
+        "es": "Configuración LDAP documentada para sincronizar usuarios y grupos.",
+        "ja": "ユーザーとグループを同期するためのLDAP設定が文書化されています。"
       },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
@@ -251,7 +263,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "unknown",
       "description": {
-        "en": "A SCIM provisioning page exists in the docs, details unconfirmed."
+        "en": "A SCIM provisioning page exists in the docs, details unconfirmed.",
+        "es": "Existe una página sobre aprovisionamiento SCIM en la documentación, pero los detalles no están confirmados.",
+        "ja": "ドキュメントにSCIMプロビジョニングのページがありますが、詳細は未確認です。"
       },
       "plans": []
     },
@@ -314,7 +328,9 @@
       "identifier": "rbac",
       "status": "partial",
       "description": {
-        "en": "User groups restrict client access and are passed to apps in tokens."
+        "en": "User groups restrict client access and are passed to apps in tokens.",
+        "es": "Los grupos de usuarios restringen el acceso a los clientes y se transmiten a las aplicaciones en los tokens.",
+        "ja": "ユーザーグループがクライアントへのアクセスを制限し、トークンでアプリに渡されます。"
       },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]
@@ -408,7 +424,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted behind an HTTPS reverse proxy."
+        "en": "Self-hosted behind an HTTPS reverse proxy.",
+        "es": "Autoalojado detrás de un proxy inverso HTTPS.",
+        "ja": "HTTPSリバースプロキシの背後でのセルフホスト。"
       },
       "plans": ["Open source"]
     },
@@ -526,7 +544,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "REST API reference documented."
+        "en": "REST API reference documented.",
+        "es": "Referencia de la API REST documentada.",
+        "ja": "RESTのAPIリファレンスが文書化されています。"
       },
       "links": ["https://pocket-id.org/docs"],
       "plans": ["Open source"]

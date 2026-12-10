@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Okta",
   "abstract": {
-    "en": "Enterprise cloud identity platform from the USA offering workforce and customer identity. Features Universal Directory, Adaptive MFA, SSO to 7,000+ app integrations, lifecycle management, and zero-trust security. Native AD/LDAP integration, outbound SCIM provisioning, FIDO2 passkeys, and Okta Workflows no-code automation. FedRAMP and DoD IL4 authorized. SaaS-only deployment."
+    "en": "Enterprise cloud identity platform from the USA offering workforce and customer identity. Features Universal Directory, Adaptive MFA, SSO to 7,000+ app integrations, lifecycle management, and zero-trust security. Native AD/LDAP integration, outbound SCIM provisioning, FIDO2 passkeys, and Okta Workflows no-code automation. FedRAMP and DoD IL4 authorized. SaaS-only deployment.",
+    "es": "Plataforma de identidad empresarial en la nube de EE. UU. que ofrece identidad para el personal y para clientes. Incluye Universal Directory, Adaptive MFA, SSO con más de 7 000 integraciones de aplicaciones, gestión del ciclo de vida y seguridad de confianza cero. Integración nativa con AD/LDAP, aprovisionamiento SCIM saliente, passkeys FIDO2 y automatización sin código con Okta Workflows. Autorizada para FedRAMP y DoD IL4. Despliegue solo SaaS.",
+    "ja": "米国発のエンタープライズ向けクラウド ID プラットフォームで、従業員向けと顧客向けの ID を提供します。Universal Directory、Adaptive MFA、7,000 以上のアプリ連携への SSO、ライフサイクル管理、ゼロトラストセキュリティを備えています。ネイティブの AD/LDAP 連携、アウトバウンド SCIM プロビジョニング、FIDO2 パスキー、ノーコード自動化の Okta Workflows に対応します。FedRAMP および DoD IL4 の認可を取得しています。SaaS のみのデプロイです。"
   },
   "identifier": "okta",
   "status": "active",
@@ -47,7 +49,9 @@
   "pricing": {
     "hasFreeTier": false,
     "freeTierLimit": {
-      "en": "Developer Edition available for non-production use only"
+      "en": "Developer Edition available for non-production use only",
+      "es": "Developer Edition disponible solo para uso fuera de producción",
+      "ja": "Developer Edition は非本番用途のみ利用できます"
     },
     "pricingModel": "per_user",
     "pricingUrl": {
@@ -60,7 +64,9 @@
       {
         "name": "Starter",
         "price": {
-          "en": "US$6/user/month (SSO + MFA + Universal Directory), annual contract minimum"
+          "en": "US$6/user/month (SSO + MFA + Universal Directory), annual contract minimum",
+          "es": "US$6/usuario/mes (SSO + MFA + Universal Directory), mínimo de contrato anual",
+          "ja": "US$6/ユーザー/月(SSO + MFA + Universal Directory)、年間契約の最低額あり"
         },
         "deployment": "saas",
         "amount": 0,
@@ -77,7 +83,9 @@
       {
         "name": "Core Essentials",
         "price": {
-          "en": "US$14/user/month"
+          "en": "US$14/user/month",
+          "es": "US$14/usuario/mes",
+          "ja": "US$14/ユーザー/月"
         },
         "deployment": "saas",
         "amount": 0,
@@ -93,7 +101,9 @@
       {
         "name": "Essentials",
         "price": {
-          "en": "US$17/user/month (Adaptive MFA, Lifecycle Management, Access Governance)"
+          "en": "US$17/user/month (Adaptive MFA, Lifecycle Management, Access Governance)",
+          "es": "US$17/usuario/mes (Adaptive MFA, Lifecycle Management, Access Governance)",
+          "ja": "US$17/ユーザー/月(Adaptive MFA、Lifecycle Management、Access Governance)"
         },
         "deployment": "saas",
         "amount": 0,
@@ -109,14 +119,18 @@
       {
         "name": "Professional",
         "price": {
-          "en": "Custom (Device Access, Identity Threat Protection)"
+          "en": "Custom (Device Access, Identity Threat Protection)",
+          "es": "Personalizado (Device Access, Identity Threat Protection)",
+          "ja": "カスタム(Device Access、Identity Threat Protection)"
         },
         "deployment": "saas"
       },
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (API Access Management, Access Gateway)"
+          "en": "Custom (API Access Management, Access Gateway)",
+          "es": "Personalizado (API Access Management, Access Gateway)",
+          "ja": "カスタム(API Access Management、Access Gateway)"
         },
         "deployment": "saas"
       }
@@ -132,7 +146,9 @@
       "en": "https://www.businesswire.com/news/home/20200702005101/en/Okta-Raises-the-Industry-Bar-With-99.99-Uptime-for-Every-Customer"
     },
     "scope": {
-      "en": "All customers"
+      "en": "All customers",
+      "es": "Todos los clientes",
+      "ja": "すべてのお客様"
     }
   },
   "supportChannels": ["email", "chat", "phone", "community"],
@@ -225,7 +241,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Pre-built social IdP integrations for Google, Facebook, Apple, LinkedIn, Microsoft, GitHub, and any generic OIDC/SAML provider via the App Integration Network."
+        "en": "Pre-built social IdP integrations for Google, Facebook, Apple, LinkedIn, Microsoft, GitHub, and any generic OIDC/SAML provider via the App Integration Network.",
+        "es": "Integraciones de IdP social predefinidas para Google, Facebook, Apple, LinkedIn, Microsoft, GitHub y cualquier proveedor OIDC/SAML genérico a través de la App Integration Network.",
+        "ja": "Google、Facebook、Apple、LinkedIn、Microsoft、GitHub、および App Integration Network 経由の任意の汎用 OIDC/SAML プロバイダー向けの、構築済みソーシャル IdP 連携。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/idp-social.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -234,7 +252,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn passkeys as a first-factor passwordless method via Okta Identity Engine. Supports platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys. Also available through Okta FastPass for device-bound authentication."
+        "en": "FIDO2/WebAuthn passkeys as a first-factor passwordless method via Okta Identity Engine. Supports platform authenticators (Face ID, Touch ID, Windows Hello) and roaming security keys. Also available through Okta FastPass for device-bound authentication.",
+        "es": "Passkeys FIDO2/WebAuthn como método sin contraseña de primer factor mediante Okta Identity Engine. Admite autenticadores de plataforma (Face ID, Touch ID, Windows Hello) y llaves de seguridad itinerantes. También disponible a través de Okta FastPass para autenticación vinculada al dispositivo.",
+        "ja": "Okta Identity Engine による、第 1 要素のパスワードレス方式としての FIDO2/WebAuthn パスキー。プラットフォーム認証器(Face ID、Touch ID、Windows Hello)とローミングセキュリティキーをサポートします。デバイスバインド認証向けに Okta FastPass でも利用できます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/mfa-webauthn.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -243,7 +263,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email magic link or one-time passcode for passwordless sign-in via the Email Authenticator."
+        "en": "Email magic link or one-time passcode for passwordless sign-in via the Email Authenticator.",
+        "es": "Enlace mágico o código de acceso de un solo uso por correo electrónico para el inicio de sesión sin contraseña mediante el Email Authenticator.",
+        "ja": "Email Authenticator によるパスワードレスサインイン向けの、メールのマジックリンクまたはワンタイムパスコード。"
       },
       "links": [
         "https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-email-authenticator.htm"
@@ -254,7 +276,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "SMS or voice OTP as a passwordless first-factor authenticator."
+        "en": "SMS or voice OTP as a passwordless first-factor authenticator.",
+        "es": "OTP por SMS o por voz como autenticador de primer factor sin contraseña.",
+        "ja": "パスワードレスの第 1 要素認証器としての SMS または音声 OTP。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/identity-engine/authenticators/configure-phone.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -263,7 +287,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Email magic link for passwordless sign-in via the Email Authenticator. Users receive a link that signs them in without entering a password."
+        "en": "Email magic link for passwordless sign-in via the Email Authenticator. Users receive a link that signs them in without entering a password.",
+        "es": "Enlace mágico por correo electrónico para el inicio de sesión sin contraseña mediante el Email Authenticator. Los usuarios reciben un enlace que los autentica sin introducir una contraseña.",
+        "ja": "Email Authenticator によるパスワードレスサインイン向けのメールのマジックリンク。ユーザーはパスワードを入力せずにサインインできるリンクを受け取ります。"
       },
       "links": [
         "https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-email-authenticator.htm"
@@ -274,7 +300,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Okta requires authenticated user identity. Anonymous or guest sessions are not a built-in feature."
+        "en": "Okta requires authenticated user identity. Anonymous or guest sessions are not a built-in feature.",
+        "es": "Okta requiere una identidad de usuario autenticada. Las sesiones anónimas o de invitado no son una función integrada.",
+        "ja": "Okta では認証済みのユーザー ID が必要です。匿名セッションやゲストセッションは組み込み機能ではありません。"
       },
       "plans": []
     },
@@ -282,7 +310,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Time-based OTP via Okta Verify app or any TOTP-compatible authenticator (Google Authenticator, Authy, Microsoft Authenticator, etc.)."
+        "en": "Time-based OTP via Okta Verify app or any TOTP-compatible authenticator (Google Authenticator, Authy, Microsoft Authenticator, etc.).",
+        "es": "OTP basado en tiempo mediante la aplicación Okta Verify o cualquier autenticador compatible con TOTP (Google Authenticator, Authy, Microsoft Authenticator, etc.).",
+        "ja": "Okta Verify アプリ、または TOTP 互換の任意の認証アプリ(Google Authenticator、Authy、Microsoft Authenticator など)による時間ベース OTP。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/identity-engine/authenticators/configure-okta-verify.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -291,7 +321,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Only TOTP (time-based OTP) is natively supported. HOTP (counter-based OTP) is not available."
+        "en": "Only TOTP (time-based OTP) is natively supported. HOTP (counter-based OTP) is not available.",
+        "es": "Solo se admite de forma nativa TOTP (OTP basado en tiempo). HOTP (OTP basado en contador) no está disponible.",
+        "ja": "ネイティブでサポートされるのは TOTP(時間ベース OTP)のみです。HOTP(カウンターベース OTP)は利用できません。"
       },
       "plans": []
     },
@@ -299,7 +331,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn security keys (YubiKey, etc.) as a second factor."
+        "en": "FIDO2/WebAuthn security keys (YubiKey, etc.) as a second factor.",
+        "es": "Llaves de seguridad FIDO2/WebAuthn (YubiKey, etc.) como segundo factor.",
+        "ja": "第 2 要素としての FIDO2/WebAuthn セキュリティキー(YubiKey など)。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/mfa-webauthn.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -308,7 +342,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn as second factor, supporting both platform authenticators and roaming security keys."
+        "en": "WebAuthn as second factor, supporting both platform authenticators and roaming security keys.",
+        "es": "WebAuthn como segundo factor, compatible con autenticadores de plataforma y llaves de seguridad itinerantes.",
+        "ja": "第 2 要素としての WebAuthn。プラットフォーム認証器とローミングセキュリティキーの両方をサポートします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/mfa-webauthn.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -317,7 +353,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "description": {
-        "en": "One-time passcode sent via email as a second factor."
+        "en": "One-time passcode sent via email as a second factor.",
+        "es": "Código de acceso de un solo uso enviado por correo electrónico como segundo factor.",
+        "ja": "第 2 要素としてメールで送信されるワンタイムパスコード。"
       },
       "links": [
         "https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-email-authenticator.htm"
@@ -328,7 +366,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS or voice OTP as a second factor."
+        "en": "SMS or voice OTP as a second factor.",
+        "es": "OTP por SMS o por voz como segundo factor.",
+        "ja": "第 2 要素としての SMS または音声 OTP。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/identity-engine/authenticators/configure-phone.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -337,7 +377,9 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Okta does not provide dedicated one-time backup/recovery codes. Account recovery is handled via email or phone factors."
+        "en": "Okta does not provide dedicated one-time backup/recovery codes. Account recovery is handled via email or phone factors.",
+        "es": "Okta no ofrece códigos de respaldo/recuperación de un solo uso dedicados. La recuperación de cuentas se gestiona mediante factores de correo electrónico o teléfono.",
+        "ja": "Okta は、専用のワンタイムバックアップ/リカバリーコードを提供していません。アカウントリカバリーはメールまたは電話の要素で処理されます。"
       },
       "plans": []
     },
@@ -345,7 +387,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "description": {
-        "en": "Okta Verify push notifications: users approve sign-in requests with a single tap on the Okta Verify mobile app. Number challenge support available to prevent MFA fatigue attacks."
+        "en": "Okta Verify push notifications: users approve sign-in requests with a single tap on the Okta Verify mobile app. Number challenge support available to prevent MFA fatigue attacks.",
+        "es": "Notificaciones push de Okta Verify: los usuarios aprueban las solicitudes de inicio de sesión con un solo toque en la aplicación móvil Okta Verify. Compatible con desafío numérico para prevenir ataques de fatiga de MFA.",
+        "ja": "Okta Verify プッシュ通知:ユーザーは Okta Verify モバイルアプリでワンタップするだけでサインインリクエストを承認できます。MFA 疲労攻撃を防ぐために、番号チャレンジに対応しています。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/identity-engine/authenticators/configure-okta-verify.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -354,7 +398,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Okta Adaptive MFA evaluates risk signals (device context, network zone, location, behavior analytics via ThreatInsight) and dynamically requires step-up authentication for high-risk sign-in attempts."
+        "en": "Okta Adaptive MFA evaluates risk signals (device context, network zone, location, behavior analytics via ThreatInsight) and dynamically requires step-up authentication for high-risk sign-in attempts.",
+        "es": "Okta Adaptive MFA evalúa señales de riesgo (contexto del dispositivo, zona de red, ubicación, analítica de comportamiento mediante ThreatInsight) y exige dinámicamente step-up authentication en los intentos de inicio de sesión de alto riesgo.",
+        "ja": "Okta Adaptive MFA は、リスクシグナル(デバイスコンテキスト、ネットワークゾーン、場所、ThreatInsight による行動分析)を評価し、リスクの高いサインイン試行に対して動的にステップアップ認証を要求します。"
       },
       "links": ["https://www.okta.com/products/adaptive-multi-factor-authentication/"],
       "plans": ["Essentials", "Professional", "Enterprise"]
@@ -363,7 +409,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Okta does not natively integrate with Cisco Duo. Okta Verify is Okta's own push MFA product and competes with Cisco Duo."
+        "en": "Okta does not natively integrate with Cisco Duo. Okta Verify is Okta's own push MFA product and competes with Cisco Duo.",
+        "es": "Okta no se integra de forma nativa con Cisco Duo. Okta Verify es el producto propio de MFA push de Okta y compite con Cisco Duo.",
+        "ja": "Okta は Cisco Duo とネイティブには連携しません。Okta Verify は Okta 独自のプッシュ MFA 製品であり、Cisco Duo と競合します。"
       },
       "plans": []
     },
@@ -371,7 +419,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Step-up authentication via authentication policies with assurance levels and ACR (Authentication Context Class Reference) values, requiring re-authentication or additional factors for sensitive resources."
+        "en": "Step-up authentication via authentication policies with assurance levels and ACR (Authentication Context Class Reference) values, requiring re-authentication or additional factors for sensitive resources.",
+        "es": "Step-up authentication mediante políticas de autenticación con niveles de garantía y valores ACR (Authentication Context Class Reference), que exigen reautenticación o factores adicionales para recursos sensibles.",
+        "ja": "保証レベルと ACR(Authentication Context Class Reference)値を持つ認証ポリシーによるステップアップ認証で、機密性の高いリソースに対して再認証または追加要素を要求します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/identity-engine/policies/about-app-sign-on-policies.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -386,7 +436,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 Identity Provider for enterprise SSO. Supports SP-initiated and IdP-initiated flows with 7,000+ pre-built app integrations."
+        "en": "SAML 2.0 Identity Provider for enterprise SSO. Supports SP-initiated and IdP-initiated flows with 7,000+ pre-built app integrations.",
+        "es": "Proveedor de identidad SAML 2.0 para SSO empresarial. Admite flujos iniciados por SP y por IdP con más de 7 000 integraciones de aplicaciones predefinidas.",
+        "ja": "エンタープライズ SSO 向けの SAML 2.0 ID プロバイダー。SP 開始および IdP 開始のフローをサポートし、7,000 以上の構築済みアプリ連携があります。"
       },
       "links": ["https://developer.okta.com/docs/concepts/saml/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -395,7 +447,9 @@
       "identifier": "ws_federation_protocol",
       "status": "supported",
       "description": {
-        "en": "WS-Federation support for Microsoft AD FS integration. Okta can act as a WS-Federation Identity Provider for SharePoint, Dynamics, and other WS-Fed-aware apps."
+        "en": "WS-Federation support for Microsoft AD FS integration. Okta can act as a WS-Federation Identity Provider for SharePoint, Dynamics, and other WS-Fed-aware apps.",
+        "es": "Compatibilidad con WS-Federation para la integración con Microsoft AD FS. Okta puede actuar como proveedor de identidad WS-Federation para SharePoint, Dynamics y otras aplicaciones compatibles con WS-Fed.",
+        "ja": "Microsoft AD FS 連携のための WS-Federation サポート。Okta は、SharePoint、Dynamics、その他の WS-Fed 対応アプリ向けの WS-Federation ID プロバイダーとして動作できます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/apps/apps_configuring_ws-federation.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -404,7 +458,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 Client Credentials grant for service-to-service and machine-to-machine authentication. Enterprise tier adds dedicated M2M Token management."
+        "en": "OAuth 2.0 Client Credentials grant for service-to-service and machine-to-machine authentication. Enterprise tier adds dedicated M2M Token management.",
+        "es": "Concesión OAuth 2.0 Client Credentials para autenticación de servicio a servicio y de máquina a máquina. El nivel Enterprise añade gestión dedicada de tokens M2M.",
+        "ja": "サービス間およびマシン間認証のための OAuth 2.0 クライアント資格情報グラント。Enterprise ティアでは、専用の M2M トークン管理が追加されます。"
       },
       "links": ["https://developer.okta.com/docs/guides/implement-grant-type/clientcreds/main/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -413,7 +469,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Generic OIDC identity provider federation for connecting per-tenant enterprise IdPs. Pre-built templates for Google Workspace, Salesforce, LinkedIn, GitHub, and others."
+        "en": "Generic OIDC identity provider federation for connecting per-tenant enterprise IdPs. Pre-built templates for Google Workspace, Salesforce, LinkedIn, GitHub, and others.",
+        "es": "Federación genérica de proveedores de identidad OIDC para conectar IdP empresariales por tenant. Plantillas predefinidas para Google Workspace, Salesforce, LinkedIn, GitHub y otros.",
+        "ja": "テナントごとのエンタープライズ IdP を接続するための、汎用 OIDC ID プロバイダーフェデレーション。Google Workspace、Salesforce、LinkedIn、GitHub などの構築済みテンプレートがあります。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/idp-social.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -422,7 +480,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 identity provider federation via Okta's Identity Provider Routing Rules for per-tenant enterprise SSO."
+        "en": "SAML 2.0 identity provider federation via Okta's Identity Provider Routing Rules for per-tenant enterprise SSO.",
+        "es": "Federación de proveedores de identidad SAML 2.0 mediante las Identity Provider Routing Rules de Okta para SSO empresarial por tenant.",
+        "ja": "テナントごとのエンタープライズ SSO 向けに、Okta の Identity Provider Routing Rules を通じて行う SAML 2.0 ID プロバイダーフェデレーション。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/configure-routing-rules.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -431,7 +491,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "Native Okta Active Directory Agent for bidirectional AD sync with delegated authentication. Okta LDAP Interface exposes a virtual LDAP directory backed by Universal Directory for legacy LDAP-dependent apps."
+        "en": "Native Okta Active Directory Agent for bidirectional AD sync with delegated authentication. Okta LDAP Interface exposes a virtual LDAP directory backed by Universal Directory for legacy LDAP-dependent apps.",
+        "es": "Okta Active Directory Agent nativo para sincronización bidireccional con AD con autenticación delegada. Okta LDAP Interface expone un directorio LDAP virtual respaldado por Universal Directory para aplicaciones heredadas que dependen de LDAP.",
+        "ja": "委任認証による双方向の AD 同期のための、ネイティブの Okta Active Directory Agent。Okta LDAP Interface は、LDAP に依存するレガシーアプリ向けに、Universal Directory をバックエンドとする仮想 LDAP ディレクトリを公開します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/directory/ad-agent-main.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -440,7 +502,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Native Okta integration with Microsoft Entra ID (Azure AD) for bidirectional user sync, OIDC federation, and SAML SSO."
+        "en": "Native Okta integration with Microsoft Entra ID (Azure AD) for bidirectional user sync, OIDC federation, and SAML SSO.",
+        "es": "Integración nativa de Okta con Microsoft Entra ID (Azure AD) para sincronización bidireccional de usuarios, federación OIDC y SSO SAML.",
+        "ja": "双方向のユーザー同期、OIDC フェデレーション、SAML SSO のための、Microsoft Entra ID(Azure AD)とのネイティブな Okta 連携。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/apps/apps_moving_microsoft.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -449,7 +513,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Bulk user import via CSV upload in the admin console or via the Users API."
+        "en": "Bulk user import via CSV upload in the admin console or via the Users API.",
+        "es": "Importación masiva de usuarios mediante carga de CSV en la consola de administración o a través de la API Users.",
+        "ja": "管理コンソールでの CSV アップロード、または Users API による一括ユーザーインポート。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-import-users-main.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -458,7 +524,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import users with existing password hashes via the Users API. Supported formats: bcrypt, SHA-512, SHA-256, SHA-1, MD5. Hashes are re-hashed on first successful login."
+        "en": "Import users with existing password hashes via the Users API. Supported formats: bcrypt, SHA-512, SHA-256, SHA-1, MD5. Hashes are re-hashed on first successful login.",
+        "es": "Importe usuarios con hashes de contraseña existentes mediante la API Users. Formatos admitidos: bcrypt, SHA-512, SHA-256, SHA-1, MD5. Los hashes se recalculan en el primer inicio de sesión correcto.",
+        "ja": "Users API で既存のパスワードハッシュ付きのユーザーをインポートします。サポートされる形式:bcrypt、SHA-512、SHA-256、SHA-1、MD5。ハッシュは最初のログイン成功時に再ハッシュされます。"
       },
       "links": ["https://developer.okta.com/docs/reference/api/users/#create-user-with-imported-hashed-password"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -467,7 +535,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via the Users API with pagination and filtering support."
+        "en": "Export users via the Users API with pagination and filtering support.",
+        "es": "Exporte usuarios mediante la API Users con compatibilidad con paginación y filtrado.",
+        "ja": "ページネーションとフィルタリングに対応した Users API によるユーザーのエクスポート。"
       },
       "links": ["https://developer.okta.com/docs/reference/api/users/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -476,7 +546,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk user update and delete operations via the Users API and Okta admin console."
+        "en": "Bulk user update and delete operations via the Users API and Okta admin console.",
+        "es": "Operaciones masivas de actualización y eliminación de usuarios mediante la API Users y la consola de administración de Okta.",
+        "ja": "Users API と Okta 管理コンソールによる、ユーザーの一括更新および削除操作。"
       },
       "links": ["https://developer.okta.com/docs/reference/api/users/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -485,7 +557,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "CSV imports and API operations support upsert behavior — creating new users or updating existing ones based on a matching identifier."
+        "en": "CSV imports and API operations support upsert behavior — creating new users or updating existing ones based on a matching identifier.",
+        "es": "Las importaciones CSV y las operaciones de API admiten comportamiento upsert: crear nuevos usuarios o actualizar los existentes según un identificador coincidente.",
+        "ja": "CSV インポートと API 操作はアップサートの動作に対応しており、一致する識別子に基づいて、新しいユーザーを作成するか既存のユーザーを更新します。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -493,7 +567,9 @@
       "identifier": "legacy_username_import",
       "status": "partial",
       "description": {
-        "en": "Username format is constrained by Okta's Universal Directory login format rules. Usernames with special characters may require transformation during migration."
+        "en": "Username format is constrained by Okta's Universal Directory login format rules. Usernames with special characters may require transformation during migration.",
+        "es": "El formato del nombre de usuario está limitado por las reglas de formato de inicio de sesión de Universal Directory de Okta. Los nombres de usuario con caracteres especiales pueden requerir una transformación durante la migración.",
+        "ja": "ユーザー名の形式は、Okta の Universal Directory のログイン形式ルールによって制約されます。特殊文字を含むユーザー名は、移行時に変換が必要になる場合があります。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -501,7 +577,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "MFA enrollments (TOTP secrets, WebAuthn credentials) cannot be imported from external systems. Users must re-enroll in Okta authenticators after migration."
+        "en": "MFA enrollments (TOTP secrets, WebAuthn credentials) cannot be imported from external systems. Users must re-enroll in Okta authenticators after migration.",
+        "es": "Las inscripciones de MFA (secretos TOTP, credenciales WebAuthn) no se pueden importar desde sistemas externos. Los usuarios deben volver a inscribirse en los autenticadores de Okta tras la migración.",
+        "ja": "MFA 登録(TOTP シークレット、WebAuthn 資格情報)は外部システムからインポートできません。移行後、ユーザーは Okta の認証器に再登録する必要があります。"
       },
       "plans": []
     },
@@ -509,7 +587,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "Okta supports inbound SCIM 2.0 provisioning from external identity sources to push users and groups into Universal Directory."
+        "en": "Okta supports inbound SCIM 2.0 provisioning from external identity sources to push users and groups into Universal Directory.",
+        "es": "Okta admite el aprovisionamiento SCIM 2.0 entrante desde fuentes de identidad externas para enviar usuarios y grupos a Universal Directory.",
+        "ja": "Okta は、外部 ID ソースからのインバウンド SCIM 2.0 プロビジョニングをサポートし、ユーザーとグループを Universal Directory にプッシュします。"
       },
       "links": ["https://developer.okta.com/docs/concepts/scim/"],
       "plans": ["Essentials", "Professional", "Enterprise"]
@@ -518,7 +598,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "supported",
       "description": {
-        "en": "Okta acts as a SCIM 2.0 client to push user lifecycle changes (create, update, deactivate) to SCIM-enabled downstream applications. Core feature of Okta Lifecycle Management."
+        "en": "Okta acts as a SCIM 2.0 client to push user lifecycle changes (create, update, deactivate) to SCIM-enabled downstream applications. Core feature of Okta Lifecycle Management.",
+        "es": "Okta actúa como cliente SCIM 2.0 para enviar los cambios del ciclo de vida de los usuarios (crear, actualizar, desactivar) a las aplicaciones posteriores compatibles con SCIM. Función central de Okta Lifecycle Management.",
+        "ja": "Okta は SCIM 2.0 クライアントとして動作し、ユーザーのライフサイクルの変更(作成、更新、無効化)を、SCIM 対応のダウンストリームアプリケーションにプッシュします。Okta Lifecycle Management の中核機能です。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/apps/provisioning_deprovisioning_overview.htm"],
       "plans": ["Essentials", "Professional", "Enterprise"]
@@ -527,7 +609,9 @@
       "identifier": "scim_groups",
       "status": "supported",
       "description": {
-        "en": "Group Push synchronizes Okta groups to SCIM-enabled apps for access control."
+        "en": "Group Push synchronizes Okta groups to SCIM-enabled apps for access control.",
+        "es": "Group Push sincroniza los grupos de Okta con las aplicaciones compatibles con SCIM para el control de acceso.",
+        "ja": "Group Push は、アクセス制御のために Okta のグループを SCIM 対応アプリに同期します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/apps/provisioning_deprovisioning_overview.htm"],
       "plans": ["Essentials", "Professional", "Enterprise"]
@@ -536,7 +620,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-time user provisioning creates Okta user accounts on first login via federated IdP without pre-provisioning."
+        "en": "Just-in-time user provisioning creates Okta user accounts on first login via federated IdP without pre-provisioning.",
+        "es": "El aprovisionamiento just-in-time de usuarios crea cuentas de usuario de Okta en el primer inicio de sesión mediante un IdP federado, sin aprovisionamiento previo.",
+        "ja": "ジャストインタイムのユーザープロビジョニングにより、事前プロビジョニングなしで、フェデレーション IdP 経由の初回ログイン時に Okta ユーザーアカウントを作成します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-add-users-jit.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -545,7 +631,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Trickle migration via the Okta Password Import Inline Hook: on first login, Okta delegates password validation to a legacy system endpoint, migrates the credential on success, and re-hashes it in Universal Directory — no forced password reset."
+        "en": "Trickle migration via the Okta Password Import Inline Hook: on first login, Okta delegates password validation to a legacy system endpoint, migrates the credential on success, and re-hashes it in Universal Directory — no forced password reset.",
+        "es": "Migración gradual (trickle) mediante el Okta Password Import Inline Hook: en el primer inicio de sesión, Okta delega la validación de la contraseña en un endpoint del sistema heredado, migra la credencial si se valida correctamente y la vuelve a calcular en Universal Directory, sin restablecimiento forzado de contraseña.",
+        "ja": "Okta Password Import Inline Hook によるトリクル移行:初回ログイン時に、Okta がパスワード検証をレガシーシステムのエンドポイントに委任し、成功すると資格情報を移行して Universal Directory で再ハッシュします。パスワードの強制リセットは不要です。"
       },
       "links": ["https://developer.okta.com/docs/reference/password-hook/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -554,7 +642,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Okta End-User Dashboard for managing profile information, connected apps, MFA device enrollment, and security settings."
+        "en": "Okta End-User Dashboard for managing profile information, connected apps, MFA device enrollment, and security settings.",
+        "es": "Okta End-User Dashboard para gestionar la información del perfil, las aplicaciones conectadas, la inscripción de dispositivos MFA y la configuración de seguridad.",
+        "ja": "プロフィール情報、接続済みアプリ、MFA デバイス登録、セキュリティ設定を管理するための Okta End-User Dashboard。"
       },
       "links": ["https://help.okta.com/eu/en-us/content/topics/end-user/ov-overview.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -563,7 +653,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Link multiple authentication identities (social, enterprise, local) to a single Okta user account via profile enrollment policies."
+        "en": "Link multiple authentication identities (social, enterprise, local) to a single Okta user account via profile enrollment policies.",
+        "es": "Vincule varias identidades de autenticación (social, empresarial, local) a una única cuenta de usuario de Okta mediante políticas de inscripción de perfil.",
+        "ja": "プロファイル登録ポリシーを通じて、複数の認証 ID(ソーシャル、エンタープライズ、ローカル)を 1 つの Okta ユーザーアカウントにリンクします。"
       },
       "links": [
         "https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/about-profile-enrollment-policies.htm"
@@ -574,7 +666,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Users can be deactivated (preventing all sign-in) or suspended (temporary block) via the admin console or Users API."
+        "en": "Users can be deactivated (preventing all sign-in) or suspended (temporary block) via the admin console or Users API.",
+        "es": "Los usuarios pueden desactivarse (impide todo inicio de sesión) o suspenderse (bloqueo temporal) mediante la consola de administración o la API Users.",
+        "ja": "ユーザーは、管理コンソールまたは Users API で、無効化(すべてのサインインを防止)または一時停止(一時的なブロック)にできます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-deactivate-user-account.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -583,7 +677,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Universal Directory custom attributes: store arbitrary user-editable profile attributes beyond the standard Okta schema."
+        "en": "Universal Directory custom attributes: store arbitrary user-editable profile attributes beyond the standard Okta schema.",
+        "es": "Atributos personalizados de Universal Directory: almacenan atributos de perfil arbitrarios editables por el usuario más allá del esquema estándar de Okta.",
+        "ja": "Universal Directory のカスタム属性:標準の Okta スキーマを超える、ユーザーが編集可能な任意のプロファイル属性を保存します。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -591,7 +687,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Per-user app profile attributes store app-specific metadata not exposed to end users."
+        "en": "Per-user app profile attributes store app-specific metadata not exposed to end users.",
+        "es": "Los atributos de perfil de aplicación por usuario almacenan metadatos específicos de la aplicación que no se exponen a los usuarios finales.",
+        "ja": "ユーザー単位のアプリプロファイル属性に、エンドユーザーには公開されないアプリ固有のメタデータを保存します。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -599,7 +697,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "Universal Directory limits: up to 100 custom attributes per schema (base + app profiles), string attributes max 1,024 characters. Limits are documented in the developer reference."
+        "en": "Universal Directory limits: up to 100 custom attributes per schema (base + app profiles), string attributes max 1,024 characters. Limits are documented in the developer reference.",
+        "es": "Límites de Universal Directory: hasta 100 atributos personalizados por esquema (base + perfiles de aplicación), atributos de cadena de 1,024 caracteres como máximo. Los límites están documentados en la referencia para desarrolladores.",
+        "ja": "Universal Directory の制限:スキーマ(ベース + アプリプロファイル)あたり最大 100 のカスタム属性、文字列属性は最大 1,024 文字。制限は開発者向けリファレンスにドキュメント化されています。"
       },
       "links": ["https://developer.okta.com/docs/reference/api/schemas/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -608,7 +708,9 @@
       "identifier": "user_search",
       "status": "supported",
       "description": {
-        "en": "Universal Directory search with filtering by any profile attribute, group membership, and status via the admin console and Users API."
+        "en": "Universal Directory search with filtering by any profile attribute, group membership, and status via the admin console and Users API.",
+        "es": "Búsqueda de Universal Directory con filtrado por cualquier atributo de perfil, pertenencia a grupos y estado mediante la consola de administración y la API Users.",
+        "ja": "管理コンソールと Users API による、任意のプロファイル属性、グループメンバーシップ、ステータスでのフィルタリングに対応した Universal Directory 検索。"
       },
       "links": ["https://developer.okta.com/docs/reference/api/users/#list-users-with-search"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -617,7 +719,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Role-based access control via Okta Groups and admin roles. Groups are surfaced in tokens as claims. Custom admin roles provide fine-grained admin RBAC."
+        "en": "Role-based access control via Okta Groups and admin roles. Groups are surfaced in tokens as claims. Custom admin roles provide fine-grained admin RBAC.",
+        "es": "Control de acceso basado en roles mediante grupos de Okta y roles de administrador. Los grupos se exponen en los tokens como claims. Los roles de administrador personalizados ofrecen RBAC de administración de grano fino.",
+        "ja": "Okta のグループと管理者ロールによるロールベースのアクセス制御。グループはクレームとしてトークンに含まれます。カスタム管理者ロールにより、きめ細かな管理者 RBAC を実現します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/administrators-admin-comparison.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -626,7 +730,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Okta is architected as a single-org, single-tenant platform per customer. B2B multi-tenancy is typically implemented via separate Okta orgs per tenant (Hub-and-Spoke) or using groups/attributes within a single org. No native first-class 'Organization' isolation concept within a single Okta tenant."
+        "en": "Okta is architected as a single-org, single-tenant platform per customer. B2B multi-tenancy is typically implemented via separate Okta orgs per tenant (Hub-and-Spoke) or using groups/attributes within a single org. No native first-class 'Organization' isolation concept within a single Okta tenant.",
+        "es": "Okta está diseñado como una plataforma de una sola organización y un solo tenant por cliente. La multitenencia B2B se implementa normalmente con organizaciones de Okta independientes por tenant (Hub-and-Spoke) o con grupos/atributos dentro de una sola organización. No existe un concepto nativo de primer nivel de aislamiento por «Organization» dentro de un único tenant de Okta.",
+        "ja": "Okta は、顧客ごとに単一組織・単一テナントのプラットフォームとして設計されています。B2B のマルチテナンシーは、通常、テナントごとに別々の Okta 組織を使用する(ハブアンドスポーク)か、単一組織内でグループや属性を使用して実装します。単一の Okta テナント内には、ネイティブで第一級の「Organization」分離の概念はありません。"
       },
       "links": ["https://developer.okta.com/docs/concepts/multi-tenancy/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -635,7 +741,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Configurable password policies: minimum length, complexity requirements, history, lockout, and expiration at the org or group level."
+        "en": "Configurable password policies: minimum length, complexity requirements, history, lockout, and expiration at the org or group level.",
+        "es": "Políticas de contraseñas configurables: longitud mínima, requisitos de complejidad, historial, bloqueo y caducidad a nivel de organización o de grupo.",
+        "ja": "構成可能なパスワードポリシー:最小長、複雑性要件、履歴、ロックアウト、有効期限を、組織またはグループレベルで設定できます。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -643,7 +751,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Login format restrictions configurable via the Profile Editor. Okta enforces email format by default; alternate username formats can be configured."
+        "en": "Login format restrictions configurable via the Profile Editor. Okta enforces email format by default; alternate username formats can be configured.",
+        "es": "Restricciones del formato de inicio de sesión configurables mediante el Profile Editor. Okta exige el formato de correo electrónico de forma predeterminada; se pueden configurar formatos de nombre de usuario alternativos.",
+        "ja": "Profile Editor で構成可能なログイン形式の制限。Okta は既定でメール形式を強制しますが、別のユーザー名形式も構成できます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-main.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -652,7 +762,9 @@
       "identifier": "progressive_profiling",
       "status": "supported",
       "description": {
-        "en": "Progressive profiling via Identity Engine Profile Enrollment Policies: collect additional user attributes at sign-up or on subsequent logins based on policy conditions."
+        "en": "Progressive profiling via Identity Engine Profile Enrollment Policies: collect additional user attributes at sign-up or on subsequent logins based on policy conditions.",
+        "es": "Perfilado progresivo mediante las Profile Enrollment Policies de Identity Engine: recopile atributos de usuario adicionales en el registro o en inicios de sesión posteriores según las condiciones de la política.",
+        "ja": "Identity Engine のプロファイル登録ポリシーによるプログレッシブプロファイリング:ポリシー条件に基づいて、サインアップ時またはその後のログイン時に追加のユーザー属性を収集します。"
       },
       "links": [
         "https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/about-profile-enrollment-policies.htm"
@@ -663,7 +775,9 @@
       "identifier": "abac",
       "status": "supported",
       "description": {
-        "en": "Attribute-based access control via Okta Expression Language in Group Rules, authentication policies, and Sign-On Policies. Evaluate user profile attributes, device context, network zone, and risk level in access decisions."
+        "en": "Attribute-based access control via Okta Expression Language in Group Rules, authentication policies, and Sign-On Policies. Evaluate user profile attributes, device context, network zone, and risk level in access decisions.",
+        "es": "Control de acceso basado en atributos mediante Okta Expression Language en reglas de grupo, políticas de autenticación y políticas de inicio de sesión. Evalúa atributos del perfil de usuario, contexto del dispositivo, zona de red y nivel de riesgo en las decisiones de acceso.",
+        "ja": "グループルール、認証ポリシー、サインオンポリシーでの Okta Expression Language による属性ベースのアクセス制御。アクセス判断において、ユーザープロファイル属性、デバイスコンテキスト、ネットワークゾーン、リスクレベルを評価します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-group-rules-main.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -672,7 +786,9 @@
       "identifier": "fine_grained_authorization",
       "status": "partial",
       "description": {
-        "en": "Okta Identity Governance includes entitlement management and access certification. A dedicated Fine-Grained Authorization (FGA) capability is in development. No built-in Zanzibar-style ReBAC engine in the standard platform."
+        "en": "Okta Identity Governance includes entitlement management and access certification. A dedicated Fine-Grained Authorization (FGA) capability is in development. No built-in Zanzibar-style ReBAC engine in the standard platform.",
+        "es": "Okta Identity Governance incluye gestión de derechos y certificación de accesos. Una capacidad dedicada de Fine-Grained Authorization (FGA) está en desarrollo. No hay un motor ReBAC estilo Zanzibar integrado en la plataforma estándar.",
+        "ja": "Okta Identity Governance には、エンタイトルメント管理とアクセス認定が含まれます。専用の Fine-Grained Authorization(FGA)機能は開発中です。標準プラットフォームには、Zanzibar スタイルの ReBAC エンジンは組み込まれていません。"
       },
       "links": ["https://www.okta.com/products/identity-governance/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -681,7 +797,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Okta API Access Management: custom OAuth 2.0 authorization servers with configurable scopes, claims, and access policies for API protection."
+        "en": "Okta API Access Management: custom OAuth 2.0 authorization servers with configurable scopes, claims, and access policies for API protection.",
+        "es": "Okta API Access Management: servidores de autorización OAuth 2.0 personalizados con scopes, claims y políticas de acceso configurables para proteger las API.",
+        "ja": "Okta API Access Management:API を保護するための、スコープ、クレーム、アクセスポリシーを構成できるカスタム OAuth 2.0 認可サーバー。"
       },
       "links": ["https://developer.okta.com/docs/concepts/auth-servers/"],
       "plans": ["Enterprise"]
@@ -696,7 +814,9 @@
       "identifier": "iso_27001",
       "status": "supported",
       "description": {
-        "en": "ISO/IEC 27001:2022, ISO 27017:2015 (cloud security), and ISO 27018:2019 (cloud privacy) certified."
+        "en": "ISO/IEC 27001:2022, ISO 27017:2015 (cloud security), and ISO 27018:2019 (cloud privacy) certified.",
+        "es": "Certificada ISO/IEC 27001:2022, ISO 27017:2015 (seguridad en la nube) e ISO 27018:2019 (privacidad en la nube).",
+        "ja": "ISO/IEC 27001:2022、ISO 27017:2015(クラウドセキュリティ)、ISO 27018:2019(クラウドプライバシー)の認証を取得しています。"
       },
       "links": ["https://security.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -711,7 +831,9 @@
       "identifier": "pci_dss",
       "status": "supported",
       "description": {
-        "en": "PCI DSS v4.0 compliant."
+        "en": "PCI DSS v4.0 compliant.",
+        "es": "Cumple PCI DSS v4.0.",
+        "ja": "PCI DSS v4.0 に準拠しています。"
       },
       "links": ["https://security.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -720,7 +842,9 @@
       "identifier": "csa_star",
       "status": "supported",
       "description": {
-        "en": "CSA STAR Level 1 and Level 2 certified. CSA Trusted Cloud Provider."
+        "en": "CSA STAR Level 1 and Level 2 certified. CSA Trusted Cloud Provider.",
+        "es": "Certificada CSA STAR Nivel 1 y Nivel 2. CSA Trusted Cloud Provider.",
+        "ja": "CSA STAR レベル 1 およびレベル 2 の認証を取得しています。CSA Trusted Cloud Provider。"
       },
       "links": ["https://security.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -729,7 +853,9 @@
       "identifier": "fedramp",
       "status": "supported",
       "description": {
-        "en": "FedRAMP Authorized (Class C and Class D) via Okta Government product. Also holds DoD IL4 authorization."
+        "en": "FedRAMP Authorized (Class C and Class D) via Okta Government product. Also holds DoD IL4 authorization.",
+        "es": "Autorizada por FedRAMP (Class C y Class D) mediante el producto Okta Government. También cuenta con la autorización DoD IL4.",
+        "ja": "Okta Government 製品により FedRAMP の認可(Class C および Class D)を取得しています。DoD IL4 の認可も保持しています。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -737,7 +863,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "User data exportable via the Users API and admin console for GDPR Article 20 portability requests."
+        "en": "User data exportable via the Users API and admin console for GDPR Article 20 portability requests.",
+        "es": "Los datos de usuario se pueden exportar mediante la API Users y la consola de administración para las solicitudes de portabilidad del artículo 20 del RGPD.",
+        "ja": "GDPR 第 20 条のポータビリティ要求に対応するため、ユーザーデータを Users API と管理コンソールからエクスポートできます。"
       },
       "links": ["https://www.okta.com/gdpr/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -746,7 +874,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Users can be fully deleted via the Users API or admin console to satisfy GDPR Article 17 right to erasure."
+        "en": "Users can be fully deleted via the Users API or admin console to satisfy GDPR Article 17 right to erasure.",
+        "es": "Los usuarios se pueden eliminar por completo mediante la API Users o la consola de administración para cumplir el derecho de supresión del artículo 17 del RGPD.",
+        "ja": "GDPR 第 17 条の消去権を満たすため、Users API または管理コンソールでユーザーを完全に削除できます。"
       },
       "links": ["https://www.okta.com/gdpr/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -755,7 +885,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 consent screen presented during authorization. Privacy consent management available via Okta's Privacy module."
+        "en": "OAuth 2.0 consent screen presented during authorization. Privacy consent management available via Okta's Privacy module.",
+        "es": "Pantalla de consentimiento de OAuth 2.0 durante la autorización. Gestión del consentimiento de privacidad disponible mediante el módulo Privacy de Okta.",
+        "ja": "認可時に OAuth 2.0 の同意画面が表示されます。プライバシー同意管理は Okta の Privacy モジュールで利用できます。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -763,7 +895,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Available in US, EU, Canada, and Australia regions for data residency requirements."
+        "en": "Available in US, EU, Canada, and Australia regions for data residency requirements.",
+        "es": "Disponible en las regiones de EE. UU., UE, Canadá y Australia para requisitos de residencia de datos.",
+        "ja": "データレジデンシー要件に対応するため、米国、EU、カナダ、オーストラリアのリージョンで利用できます。"
       },
       "links": ["https://www.okta.com/trust/"],
       "values": ["US", "EU", "Canada", "Australia"],
@@ -773,7 +907,9 @@
       "identifier": "private_cloud_deployment",
       "status": "not_supported",
       "description": {
-        "en": "Okta is SaaS-only with no self-hosted or on-premises deployment option. Enterprise customers can request dedicated cell infrastructure, but the platform is fully managed by Okta."
+        "en": "Okta is SaaS-only with no self-hosted or on-premises deployment option. Enterprise customers can request dedicated cell infrastructure, but the platform is fully managed by Okta.",
+        "es": "Okta es solo SaaS, sin opción de despliegue autoalojado ni local. Los clientes Enterprise pueden solicitar infraestructura de celda dedicada, pero la plataforma está totalmente gestionada por Okta.",
+        "ja": "Okta は SaaS のみで、セルフホスト型やオンプレミスのデプロイオプションはありません。Enterprise のお客様は専用のセルインフラストラクチャをリクエストできますが、プラットフォームは Okta によって完全に管理されます。"
       },
       "plans": []
     },
@@ -781,7 +917,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Okta System Log retains events for 90 days by default; longer retention configurable via Log Streaming to external storage."
+        "en": "Okta System Log retains events for 90 days by default; longer retention configurable via Log Streaming to external storage.",
+        "es": "El System Log de Okta conserva los eventos 90 días de forma predeterminada; una retención más larga es configurable mediante Log Streaming a almacenamiento externo.",
+        "ja": "Okta System Log はイベントを既定で 90 日間保持します。より長期の保持は、外部ストレージへの Log Streaming で構成できます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/reports/reports_syslog.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -790,7 +928,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Log Streaming natively pushes System Log events to AWS EventBridge, Splunk Cloud, and Sumo Logic in real time."
+        "en": "Log Streaming natively pushes System Log events to AWS EventBridge, Splunk Cloud, and Sumo Logic in real time.",
+        "es": "Log Streaming envía de forma nativa los eventos del System Log a AWS EventBridge, Splunk Cloud y Sumo Logic en tiempo real.",
+        "ja": "Log Streaming は、System Log イベントを AWS EventBridge、Splunk Cloud、Sumo Logic にリアルタイムでネイティブにプッシュします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/reports/log-streaming/about-log-streams.htm"],
       "plans": ["Professional", "Enterprise"]
@@ -799,7 +939,9 @@
       "identifier": "security_center",
       "status": "supported",
       "description": {
-        "en": "Security Dashboard with authentication analytics and ThreatInsight threat monitoring, showing suspicious activity, attack patterns, and blocked sign-in attempts."
+        "en": "Security Dashboard with authentication analytics and ThreatInsight threat monitoring, showing suspicious activity, attack patterns, and blocked sign-in attempts.",
+        "es": "Security Dashboard con analítica de autenticación y monitorización de amenazas de ThreatInsight, que muestra actividad sospechosa, patrones de ataque e intentos de inicio de sesión bloqueados.",
+        "ja": "認証分析と ThreatInsight による脅威監視を備えた Security Dashboard。不審なアクティビティ、攻撃パターン、ブロックされたサインイン試行を表示します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/dashboard/monitor-org-security.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -808,7 +950,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "All data encrypted at rest. Okta manages encryption keys using AES-256."
+        "en": "All data encrypted at rest. Okta manages encryption keys using AES-256.",
+        "es": "Todos los datos se cifran en reposo. Okta gestiona las claves de cifrado con AES-256.",
+        "ja": "すべてのデータは保存時に暗号化されます。Okta は AES-256 で暗号化キーを管理します。"
       },
       "links": ["https://security.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -817,7 +961,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "All endpoints enforced over TLS 1.2+."
+        "en": "All endpoints enforced over TLS 1.2+.",
+        "es": "Todos los endpoints se imponen sobre TLS 1.2+.",
+        "ja": "すべてのエンドポイントで TLS 1.2 以上が強制されます。"
       },
       "links": ["https://security.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -826,7 +972,9 @@
       "identifier": "customer_managed_keys",
       "status": "partial",
       "description": {
-        "en": "Bring-your-own-key (BYOK) available for Enterprise tier customers with AWS KMS-managed encryption keys. Not available on standard tiers."
+        "en": "Bring-your-own-key (BYOK) available for Enterprise tier customers with AWS KMS-managed encryption keys. Not available on standard tiers.",
+        "es": "Bring-your-own-key (BYOK) disponible para clientes del nivel Enterprise con claves de cifrado administradas en AWS KMS. No disponible en los niveles estándar.",
+        "ja": "Enterprise ティアのお客様は、AWS KMS 管理の暗号化キーによる Bring-your-own-key(BYOK)を利用できます。標準ティアでは利用できません。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/apps/manage-signing-certificates.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -835,7 +983,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "Okta ThreatInsight uses ML-based signals to detect and block bot activity, credential stuffing, and automated attacks on authentication endpoints."
+        "en": "Okta ThreatInsight uses ML-based signals to detect and block bot activity, credential stuffing, and automated attacks on authentication endpoints.",
+        "es": "Okta ThreatInsight usa señales basadas en ML para detectar y bloquear la actividad de bots, el credential stuffing y los ataques automatizados a los endpoints de autenticación.",
+        "ja": "Okta ThreatInsight は、ML ベースのシグナルを使用して、認証エンドポイントに対するボットのアクティビティ、クレデンシャルスタッフィング、自動化された攻撃を検出してブロックします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/threat-insight/ti-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -844,7 +994,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Configurable account lockout after failed attempts. ThreatInsight adds IP-level blocking for coordinated brute force attacks."
+        "en": "Configurable account lockout after failed attempts. ThreatInsight adds IP-level blocking for coordinated brute force attacks.",
+        "es": "Bloqueo de cuenta configurable tras intentos fallidos. ThreatInsight añade bloqueo a nivel de IP para ataques coordinados de fuerza bruta.",
+        "ja": "失敗した試行の後に、構成可能なアカウントロックアウトが行われます。ThreatInsight は、組織的なブルートフォース攻撃に対する IP レベルのブロックを追加します。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -852,7 +1004,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Okta ThreatInsight detects and automatically throttles or blocks sign-in attempts from IPs associated with credential stuffing and other threats."
+        "en": "Okta ThreatInsight detects and automatically throttles or blocks sign-in attempts from IPs associated with credential stuffing and other threats.",
+        "es": "Okta ThreatInsight detecta y limita o bloquea automáticamente los intentos de inicio de sesión desde IP asociadas con credential stuffing y otras amenazas.",
+        "ja": "Okta ThreatInsight は、クレデンシャルスタッフィングなどの脅威に関連する IP からのサインイン試行を検出し、自動的にスロットリングまたはブロックします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/threat-insight/ti-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -861,7 +1015,9 @@
       "identifier": "breached_password_detection",
       "status": "partial",
       "description": {
-        "en": "Okta ThreatInsight monitors for suspicious authentication patterns associated with credential compromise. No direct integration with breach databases (e.g., Have I Been Pwned) for password validation."
+        "en": "Okta ThreatInsight monitors for suspicious authentication patterns associated with credential compromise. No direct integration with breach databases (e.g., Have I Been Pwned) for password validation.",
+        "es": "Okta ThreatInsight supervisa patrones de autenticación sospechosos asociados con el compromiso de credenciales. No hay integración directa con bases de datos de filtraciones (p. ej., Have I Been Pwned) para validar contraseñas.",
+        "ja": "Okta ThreatInsight は、資格情報の侵害に関連する不審な認証パターンを監視します。パスワード検証のための漏えいデータベース(Have I Been Pwned など)との直接連携はありません。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/threat-insight/ti-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -870,7 +1026,9 @@
       "identifier": "credential_guard",
       "status": "partial",
       "description": {
-        "en": "Okta Identity Threat Protection (Professional/Enterprise) detects compromised credentials using continuous risk evaluation. Dedicated dark web monitoring is not available as a built-in feature."
+        "en": "Okta Identity Threat Protection (Professional/Enterprise) detects compromised credentials using continuous risk evaluation. Dedicated dark web monitoring is not available as a built-in feature.",
+        "es": "Okta Identity Threat Protection (Professional/Enterprise) detecta credenciales comprometidas mediante evaluación continua del riesgo. La monitorización dedicada de la dark web no está disponible como función integrada.",
+        "ja": "Okta Identity Threat Protection(Professional/Enterprise)は、継続的なリスク評価により侵害された資格情報を検出します。専用のダークウェブ監視は、組み込み機能としては利用できません。"
       },
       "links": ["https://www.okta.com/products/identity-threat-protection/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -879,7 +1037,9 @@
       "identifier": "tenant_acl",
       "status": "supported",
       "description": {
-        "en": "Network Zones: define IP allowlists, blocklists, and geographic zones to restrict or enforce authentication from specific IP ranges. Dynamic Zones integrate with threat intelligence feeds."
+        "en": "Network Zones: define IP allowlists, blocklists, and geographic zones to restrict or enforce authentication from specific IP ranges. Dynamic Zones integrate with threat intelligence feeds.",
+        "es": "Network Zones: defina listas de IP permitidas, listas de bloqueo y zonas geográficas para restringir o exigir la autenticación desde rangos de IP concretos. Las Dynamic Zones se integran con fuentes de inteligencia de amenazas.",
+        "ja": "Network Zones:IP の許可リスト、ブロックリスト、地理ゾーンを定義して、特定の IP 範囲からの認証を制限または強制します。Dynamic Zones は脅威インテリジェンスフィードと連携します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/security/network/network-zones.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -888,7 +1048,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "description": {
-        "en": "Okta Device Trust tracks registered devices and evaluates device health signals (managed status, OS version, disk encryption) in authentication policies. Device context is available as a risk signal in Adaptive MFA."
+        "en": "Okta Device Trust tracks registered devices and evaluates device health signals (managed status, OS version, disk encryption) in authentication policies. Device context is available as a risk signal in Adaptive MFA.",
+        "es": "Okta Device Trust registra los dispositivos y evalúa señales de estado del dispositivo (estado de administración, versión del SO, cifrado de disco) en las políticas de autenticación. El contexto del dispositivo está disponible como señal de riesgo en Adaptive MFA.",
+        "ja": "Okta Device Trust は登録済みデバイスを追跡し、認証ポリシーでデバイスの健全性シグナル(管理状態、OS バージョン、ディスク暗号化)を評価します。デバイスコンテキストは Adaptive MFA のリスクシグナルとして利用できます。"
       },
       "links": ["https://help.okta.com/oie/en-us/content/topics/identity-engine/devices/config-device-mgmt-mobile.htm"],
       "plans": ["Essentials", "Professional", "Enterprise"]
@@ -897,7 +1059,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Custom branding (logo, colors, background, domain) configurable per application. Supports separate branded experiences for different B2B tenants."
+        "en": "Custom branding (logo, colors, background, domain) configurable per application. Supports separate branded experiences for different B2B tenants.",
+        "es": "Imagen de marca personalizada (logotipo, colores, fondo, dominio) configurable por aplicación. Admite experiencias con marca propia independientes para distintos tenants B2B.",
+        "ja": "アプリケーションごとに、カスタムブランディング(ロゴ、色、背景、ドメイン)を構成できます。B2B テナントごとに異なるブランド体験をサポートします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/customizations-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -906,7 +1070,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Authentication policies configurable per application and per group, allowing different MFA requirements for different tenants or user populations."
+        "en": "Authentication policies configurable per application and per group, allowing different MFA requirements for different tenants or user populations.",
+        "es": "Políticas de autenticación configurables por aplicación y por grupo, lo que permite requisitos de MFA distintos para diferentes tenants o poblaciones de usuarios.",
+        "ja": "認証ポリシーはアプリケーションごと、グループごとに構成でき、テナントやユーザー集団ごとに異なる MFA 要件を設定できます。"
       },
       "links": ["https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/about-policies.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -915,7 +1081,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Okta-hosted Sign-In Page with full HTML/CSS/JavaScript customization. Redirect-based flow managed by Okta."
+        "en": "Okta-hosted Sign-In Page with full HTML/CSS/JavaScript customization. Redirect-based flow managed by Okta.",
+        "es": "Página de inicio de sesión alojada por Okta con personalización completa de HTML/CSS/JavaScript. Flujo basado en redirección gestionado por Okta.",
+        "ja": "HTML/CSS/JavaScript を完全にカスタマイズできる、Okta ホスト型のサインインページ。Okta が管理するリダイレクトベースのフローです。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/settings-customization-general.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -924,7 +1092,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Okta Sign-In Widget can be embedded directly in the application for an inline login experience without redirect. Okta Identity Engine also provides an Embedded SDK for building fully custom UI."
+        "en": "Okta Sign-In Widget can be embedded directly in the application for an inline login experience without redirect. Okta Identity Engine also provides an Embedded SDK for building fully custom UI.",
+        "es": "El Okta Sign-In Widget puede incrustarse directamente en la aplicación para una experiencia de inicio de sesión en línea sin redirección. Okta Identity Engine también ofrece un SDK incrustado para crear una interfaz totalmente personalizada.",
+        "ja": "Okta Sign-In Widget をアプリケーションに直接埋め込み、リダイレクトなしのインラインのログイン体験を提供できます。Okta Identity Engine は、完全にカスタムな UI を構築するための Embedded SDK も提供します。"
       },
       "links": ["https://developer.okta.com/docs/guides/embedded-siw/main/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -933,7 +1103,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-labeling: custom logos, colors, fonts, domain, and removal of Okta branding from the sign-in experience."
+        "en": "Full white-labeling: custom logos, colors, fonts, domain, and removal of Okta branding from the sign-in experience.",
+        "es": "Marca blanca completa: logotipos, colores, fuentes y dominio personalizados, y eliminación de la marca de Okta de la experiencia de inicio de sesión.",
+        "ja": "完全なホワイトラベル:カスタムロゴ、色、フォント、ドメインに対応し、サインイン体験から Okta のブランドを削除できます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/customizations-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -942,7 +1114,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Okta Sign-In Widget supports multiple languages with built-in translations and custom i18n string overrides."
+        "en": "Okta Sign-In Widget supports multiple languages with built-in translations and custom i18n string overrides.",
+        "es": "El Okta Sign-In Widget admite varios idiomas con traducciones integradas y sobrescritura de cadenas i18n personalizadas.",
+        "ja": "Okta Sign-In Widget は、組み込みの翻訳とカスタムの i18n 文字列の上書きにより、複数の言語をサポートします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/settings-customization-general.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -951,7 +1125,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Okta Sign-In Widget (JavaScript), Auth JS SDK, and framework-specific SDKs (React, Angular, Vue) provide prebuilt UI components for rapid integration."
+        "en": "Okta Sign-In Widget (JavaScript), Auth JS SDK, and framework-specific SDKs (React, Angular, Vue) provide prebuilt UI components for rapid integration.",
+        "es": "Okta Sign-In Widget (JavaScript), Auth JS SDK y SDK específicos de framework (React, Angular, Vue) ofrecen componentes de interfaz predefinidos para una integración rápida.",
+        "ja": "Okta Sign-In Widget(JavaScript)、Auth JS SDK、フレームワーク固有の SDK(React、Angular、Vue)が、迅速な統合のための構築済み UI コンポーネントを提供します。"
       },
       "links": ["https://developer.okta.com/code/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -960,7 +1136,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "System Log reports, Security Dashboard, and Reports section provide authentication success rates, active users, MFA adoption, suspicious activity, and sign-in funnel metrics."
+        "en": "System Log reports, Security Dashboard, and Reports section provide authentication success rates, active users, MFA adoption, suspicious activity, and sign-in funnel metrics.",
+        "es": "Los informes del System Log, el Security Dashboard y la sección Reports ofrecen tasas de éxito de autenticación, usuarios activos, adopción de MFA, actividad sospechosa y métricas del embudo de inicio de sesión.",
+        "ja": "System Log レポート、Security Dashboard、Reports セクションが、認証成功率、アクティブユーザー、MFA の採用状況、不審なアクティビティ、サインインファネルの指標を提供します。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/reports/report-types.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -969,7 +1147,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Official SDKs for JavaScript/TypeScript, iOS/Swift, Android/Kotlin, Java, .NET, Python, Go, React, Angular, and Vue."
+        "en": "Official SDKs for JavaScript/TypeScript, iOS/Swift, Android/Kotlin, Java, .NET, Python, Go, React, Angular, and Vue.",
+        "es": "SDK oficiales para JavaScript/TypeScript, iOS/Swift, Android/Kotlin, Java, .NET, Python, Go, React, Angular y Vue.",
+        "ja": "JavaScript/TypeScript、iOS/Swift、Android/Kotlin、Java、.NET、Python、Go、React、Angular、Vue の公式 SDK。"
       },
       "links": ["https://developer.okta.com/code/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -978,7 +1158,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Comprehensive Okta REST API for managing users, groups, applications, policies, and all IAM resources."
+        "en": "Comprehensive Okta REST API for managing users, groups, applications, policies, and all IAM resources.",
+        "es": "API REST completa de Okta para gestionar usuarios, grupos, aplicaciones, políticas y todos los recursos de IAM.",
+        "ja": "ユーザー、グループ、アプリケーション、ポリシー、およびすべての IAM リソースを管理するための包括的な Okta REST API。"
       },
       "links": ["https://developer.okta.com/docs/reference/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -987,7 +1169,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "Per-endpoint rate limits documented and enforced. Rate limit headers returned in all API responses. Dynamic Scale add-on available for high-traffic scenarios."
+        "en": "Per-endpoint rate limits documented and enforced. Rate limit headers returned in all API responses. Dynamic Scale add-on available for high-traffic scenarios.",
+        "es": "Límites de velocidad por endpoint documentados y aplicados. Las cabeceras de límite de velocidad se devuelven en todas las respuestas de la API. Complemento Dynamic Scale disponible para escenarios de alto tráfico.",
+        "ja": "エンドポイントごとのレート制限がドキュメント化され、適用されています。レート制限ヘッダーはすべての API レスポンスで返されます。トラフィックの多いシナリオ向けに、Dynamic Scale アドオンが利用できます。"
       },
       "links": ["https://developer.okta.com/docs/reference/rate-limits/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -996,7 +1180,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Okta Hooks: Event Hooks push authentication events to external endpoints; Inline Hooks intercept flows (token, import, password, SAML, registration) for real-time customization."
+        "en": "Okta Hooks: Event Hooks push authentication events to external endpoints; Inline Hooks intercept flows (token, import, password, SAML, registration) for real-time customization.",
+        "es": "Okta Hooks: los Event Hooks envían eventos de autenticación a endpoints externos; los Inline Hooks interceptan los flujos (token, importación, contraseña, SAML, registro) para personalización en tiempo real.",
+        "ja": "Okta Hooks:Event Hooks は認証イベントを外部エンドポイントにプッシュします。Inline Hooks はフロー(トークン、インポート、パスワード、SAML、登録)に介入し、リアルタイムでカスタマイズします。"
       },
       "links": ["https://developer.okta.com/docs/concepts/event-hooks/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1005,7 +1191,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "Okta Hooks are external HTTP endpoints with no restrictions on implementation language, but Okta does not provide a managed TypeScript/JavaScript runtime for hooks — you host the endpoint yourself."
+        "en": "Okta Hooks are external HTTP endpoints with no restrictions on implementation language, but Okta does not provide a managed TypeScript/JavaScript runtime for hooks — you host the endpoint yourself.",
+        "es": "Los Okta Hooks son endpoints HTTP externos sin restricciones sobre el lenguaje de implementación, pero Okta no ofrece un entorno de ejecución TypeScript/JavaScript administrado para los hooks: usted aloja el endpoint.",
+        "ja": "Okta Hooks は外部の HTTP エンドポイントであり、実装言語に制限はありませんが、Okta はフック向けのマネージドな TypeScript/JavaScript ランタイムを提供しません。エンドポイントは自分でホストします。"
       },
       "plans": []
     },
@@ -1013,7 +1201,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain for the Okta Sign-In Page and authentication endpoints."
+        "en": "Custom domain for the Okta Sign-In Page and authentication endpoints.",
+        "es": "Dominio personalizado para la página de inicio de sesión de Okta y los endpoints de autenticación.",
+        "ja": "Okta サインインページと認証エンドポイント向けのカスタムドメイン。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/settings-customization-general.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1022,7 +1212,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "Okta CLI for scaffolding and managing Okta resources. Okta Terraform provider enables full infrastructure-as-code configuration."
+        "en": "Okta CLI for scaffolding and managing Okta resources. Okta Terraform provider enables full infrastructure-as-code configuration.",
+        "es": "Okta CLI para generar la estructura inicial y gestionar recursos de Okta. El proveedor de Terraform de Okta permite una configuración completa como infraestructura como código.",
+        "ja": "Okta リソースのスキャフォールディングと管理のための Okta CLI。Okta Terraform プロバイダーにより、インフラストラクチャ・アズ・コードによる完全な構成が可能です。"
       },
       "links": ["https://cli.okta.com/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1031,7 +1223,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "description": {
-        "en": "Official Okta Terraform provider (registry.terraform.io/providers/okta/okta) for managing all Okta resources as code."
+        "en": "Official Okta Terraform provider (registry.terraform.io/providers/okta/okta) for managing all Okta resources as code.",
+        "es": "Proveedor oficial de Terraform de Okta (registry.terraform.io/providers/okta/okta) para gestionar todos los recursos de Okta como código.",
+        "ja": "すべての Okta リソースをコードとして管理するための公式 Okta Terraform プロバイダー(registry.terraform.io/providers/okta/okta)。"
       },
       "links": ["https://registry.terraform.io/providers/okta/okta/latest/docs"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1040,7 +1234,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "Okta Password Import Inline Hook enables delegated authentication to a legacy credential store. On first login, Okta calls a hosted endpoint to validate the password, then migrates the credential to Universal Directory."
+        "en": "Okta Password Import Inline Hook enables delegated authentication to a legacy credential store. On first login, Okta calls a hosted endpoint to validate the password, then migrates the credential to Universal Directory.",
+        "es": "El Okta Password Import Inline Hook permite la autenticación delegada a un almacén de credenciales heredado. En el primer inicio de sesión, Okta llama a un endpoint alojado para validar la contraseña y luego migra la credencial a Universal Directory.",
+        "ja": "Okta Password Import Inline Hook により、レガシーの資格情報ストアへの委任認証が可能になります。初回ログイン時に、Okta はホストされたエンドポイントを呼び出してパスワードを検証し、その後、資格情報を Universal Directory に移行します。"
       },
       "links": ["https://developer.okta.com/docs/reference/password-hook/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1049,7 +1245,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Okta Event Hooks deliver real-time event notifications to external HTTP endpoints."
+        "en": "Okta Event Hooks deliver real-time event notifications to external HTTP endpoints.",
+        "es": "Los Okta Event Hooks entregan notificaciones de eventos en tiempo real a endpoints HTTP externos.",
+        "ja": "Okta Event Hooks は、リアルタイムのイベント通知を外部の HTTP エンドポイントに配信します。"
       },
       "links": ["https://developer.okta.com/docs/concepts/event-hooks/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1058,7 +1256,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Okta-hosted Sign-In Page supports full HTML/CSS/JavaScript customization including Okta Sign-In Widget configuration."
+        "en": "Okta-hosted Sign-In Page supports full HTML/CSS/JavaScript customization including Okta Sign-In Widget configuration.",
+        "es": "La página de inicio de sesión alojada por Okta admite personalización completa de HTML/CSS/JavaScript, incluida la configuración del Okta Sign-In Widget.",
+        "ja": "Okta ホスト型のサインインページは、Okta Sign-In Widget の構成を含む、HTML/CSS/JavaScript の完全なカスタマイズをサポートします。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/customizations-index.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1067,7 +1267,9 @@
       "identifier": "custom_email_provider",
       "status": "partial",
       "description": {
-        "en": "Custom email sender domain supported via verified domain configuration. Sending via a fully custom SMTP relay requires additional setup and is not available on all tiers."
+        "en": "Custom email sender domain supported via verified domain configuration. Sending via a fully custom SMTP relay requires additional setup and is not available on all tiers.",
+        "es": "Dominio de remitente de correo personalizado admitido mediante la configuración de dominio verificado. El envío mediante un relé SMTP totalmente personalizado requiere configuración adicional y no está disponible en todos los niveles.",
+        "ja": "検証済みドメインの構成により、カスタムのメール送信ドメインをサポートします。完全にカスタムな SMTP リレー経由での送信には追加のセットアップが必要で、すべてのティアで利用できるわけではありません。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/settings_email.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1076,7 +1278,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Fully customizable email templates for OTP, activation, password reset, and notification flows via the Email Template editor."
+        "en": "Fully customizable email templates for OTP, activation, password reset, and notification flows via the Email Template editor.",
+        "es": "Plantillas de correo totalmente personalizables para los flujos de OTP, activación, restablecimiento de contraseña y notificaciones mediante el editor de plantillas de correo.",
+        "ja": "Email Template エディターにより、OTP、アクティベーション、パスワードリセット、通知フロー用のメールテンプレートを完全にカスタマイズできます。"
       },
       "links": ["https://help.okta.com/en-us/content/topics/settings/settings_email.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1085,7 +1289,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims added to access tokens and ID tokens via Okta Expression Language or Token Inline Hook for dynamic, real-time claim enrichment."
+        "en": "Custom claims added to access tokens and ID tokens via Okta Expression Language or Token Inline Hook for dynamic, real-time claim enrichment.",
+        "es": "Claims personalizados añadidos a los tokens de acceso y a los tokens de ID mediante Okta Expression Language o Token Inline Hook para un enriquecimiento de claims dinámico y en tiempo real.",
+        "ja": "Okta Expression Language または Token Inline Hook により、アクセストークンと ID トークンにカスタムクレームを追加し、動的でリアルタイムなクレームの拡充を行います。"
       },
       "links": ["https://developer.okta.com/docs/guides/customize-tokens-returned-from-okta/main/"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1094,7 +1300,9 @@
       "identifier": "nocode_flow_builder",
       "status": "supported",
       "description": {
-        "en": "Okta Workflows: no-code automation platform with 600+ pre-built connectors for building identity lifecycle and event-driven automation flows without writing code."
+        "en": "Okta Workflows: no-code automation platform with 600+ pre-built connectors for building identity lifecycle and event-driven automation flows without writing code.",
+        "es": "Okta Workflows: plataforma de automatización sin código con más de 600 conectores predefinidos para crear flujos de automatización del ciclo de vida de identidades y basados en eventos sin escribir código.",
+        "ja": "Okta Workflows:600 以上の構築済みコネクタを備えたノーコード自動化プラットフォームで、コードを書かずに ID ライフサイクルやイベント駆動の自動化フローを構築できます。"
       },
       "links": ["https://help.okta.com/wf/en-us/content/topics/workflows/workflows-main.htm"],
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
@@ -1103,7 +1311,9 @@
       "identifier": "identity_proofing",
       "status": "supported",
       "description": {
-        "en": "Okta Identity Verification add-on: government-issued document verification and biometric liveness checks powered by Persona."
+        "en": "Okta Identity Verification add-on: government-issued document verification and biometric liveness checks powered by Persona.",
+        "es": "Complemento Okta Identity Verification: verificación de documentos oficiales y comprobaciones biométricas de prueba de vida con tecnología de Persona.",
+        "ja": "Okta Identity Verification アドオン:Persona を基盤とする、政府発行ドキュメントの検証と生体ライブネスチェック。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -1111,7 +1321,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "No built-in support for W3C Verifiable Credentials or decentralized identity (DID) standards."
+        "en": "No built-in support for W3C Verifiable Credentials or decentralized identity (DID) standards.",
+        "es": "Sin compatibilidad integrada con W3C Verifiable Credentials ni con los estándares de identidad descentralizada (DID).",
+        "ja": "W3C Verifiable Credentials や分散型 ID(DID)標準の組み込みサポートはありません。"
       },
       "plans": []
     },
@@ -1124,7 +1336,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "Okta for AI Agents provides OAuth 2.0 M2M tokens and Cross App Access Protocol (CAAP) for AI agent authentication. Dedicated agentic identity features (agent governance, MCP server auth) are actively being developed."
+        "en": "Okta for AI Agents provides OAuth 2.0 M2M tokens and Cross App Access Protocol (CAAP) for AI agent authentication. Dedicated agentic identity features (agent governance, MCP server auth) are actively being developed.",
+        "es": "Okta for AI Agents ofrece tokens M2M de OAuth 2.0 y Cross App Access Protocol (CAAP) para la autenticación de agentes de IA. Las funciones dedicadas de identidad agéntica (gobernanza de agentes, autenticación de servidores MCP) están en desarrollo activo.",
+        "ja": "Okta for AI Agents は、AI エージェント認証のために OAuth 2.0 M2M トークンと Cross App Access Protocol(CAAP)を提供します。専用のエージェント ID 機能(エージェントガバナンス、MCP サーバー認証)は開発中です。"
       },
       "plans": ["Starter", "Core Essentials", "Essentials", "Professional", "Enterprise"]
     },
@@ -1133,7 +1347,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public vendor statement found on PQC TLS support for Okta's authentication endpoints. Okta's published architecture describes self-managed 'cell-based' infrastructure hosted on AWS and GCP with its own load balancers, not a documented reliance on Cloudflare or CloudFront/Front Door - so no infra-inheritance argument applies either."
+        "en": "No public vendor statement found on PQC TLS support for Okta's authentication endpoints. Okta's published architecture describes self-managed 'cell-based' infrastructure hosted on AWS and GCP with its own load balancers, not a documented reliance on Cloudflare or CloudFront/Front Door - so no infra-inheritance argument applies either.",
+        "es": "No se ha encontrado ninguna declaración pública del proveedor sobre la compatibilidad con TLS PQC en los endpoints de autenticación de Okta. La arquitectura publicada de Okta describe una infraestructura «basada en celdas» autogestionada, alojada en AWS y GCP con sus propios balanceadores de carga, sin una dependencia documentada de Cloudflare ni de CloudFront/Front Door, por lo que tampoco se aplica ningún argumento de infraestructura heredada.",
+        "ja": "Okta の認証エンドポイントにおける PQC TLS サポートについて、ベンダーの公式な声明は見つかっていません。Okta が公開しているアーキテクチャは、AWS と GCP 上でホストされ独自のロードバランサーを備えた、自己管理の「セルベース」インフラストラクチャを説明しており、Cloudflare や CloudFront/Front Door への依存はドキュメント化されていません。そのため、インフラからの継承という議論も当てはまりません。"
       },
       "links": ["https://www.okta.com/sites/default/files/2020-10/Okta's-Architecture-eBook.pdf"],
       "plans": []
@@ -1143,7 +1359,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Okta signs OIDC ID tokens and SAML assertions with RS256; no public documentation of ML-DSA/SLH-DSA signature support was found."
+        "en": "Okta signs OIDC ID tokens and SAML assertions with RS256; no public documentation of ML-DSA/SLH-DSA signature support was found.",
+        "es": "Okta firma los tokens de ID de OIDC y las aserciones SAML con RS256; no se encontró documentación pública sobre compatibilidad con firmas ML-DSA/SLH-DSA.",
+        "ja": "Oktaは、OIDC IDトークンとSAMLアサーションにRS256で署名します。ML-DSA/SLH-DSA署名のサポートに関する公開ドキュメントは見つかりませんでした。"
       },
       "plans": []
     },
@@ -1152,7 +1370,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Okta has published marketing/research content acknowledging the PQC threat (citing that 67% of financial-services orgs are evaluating PQC, discussing quantum-resistant needs for non-human identity) but no concrete internal roadmap or timeline for migrating Okta's own platform to NIST PQC standards was found."
+        "en": "Okta has published marketing/research content acknowledging the PQC threat (citing that 67% of financial-services orgs are evaluating PQC, discussing quantum-resistant needs for non-human identity) but no concrete internal roadmap or timeline for migrating Okta's own platform to NIST PQC standards was found.",
+        "es": "Okta ha publicado contenido de marketing e investigación que reconoce la amenaza de la PQC (señalando que el 67 % de las organizaciones de servicios financieros está evaluando la PQC y analizando las necesidades de resistencia cuántica para la identidad no humana), pero no se encontró ninguna hoja de ruta interna concreta ni calendario para migrar la propia plataforma de Okta a los estándares PQC del NIST.",
+        "ja": "Oktaは、PQCの脅威を認識したマーケティング/リサーチコンテンツ（金融サービス組織の67%がPQCを評価中であること、非人間アイデンティティにおける耐量子の必要性などに言及）を公開していますが、Oktaプラットフォーム自体をNIST PQC標準へ移行するための具体的な社内ロードマップやスケジュールは見つかりませんでした。"
       },
       "links": [
         "https://www.okta.com/blog/customers-and-partners/okta-ventures-request-for-builders-five-key-focus-areas-in-identity-and-security/",

@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "OneLogin",
   "abstract": {
-    "en": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list."
+    "en": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list.",
+    "es": "Producto comercial de gestión de identidades y accesos en la nube para el inicio de sesión único de la plantilla, ahora el producto principal de One Identity, que adquirió OneLogin en 2021. Actúa como proveedor de identidad OpenID Connect y SAML, con una API OIDC que admite los flujos de código de autorización, implícito, token de actualización, contraseña, credenciales de cliente y código de dispositivo, PKCE, introspección y revocación de tokens, y registro dinámico de clientes. Se vende mediante planes presupuestados por el área comercial, sin lista de precios pública.",
+    "ja": "ワークフォース向けシングルサインオンのための商用クラウドIDおよびアクセス管理製品。2021年にOneLoginを買収したOne Identityの主力製品となっています。OpenID ConnectおよびSAMLのIDプロバイダーとして動作し、OIDC APIは認可コード、インプリシット、リフレッシュトークン、パスワード、クライアントクレデンシャル、デバイスコードの各フロー、PKCE、トークンイントロスペクションと失効、動的クライアント登録をサポートします。営業見積もり制のプランで販売されており、公開価格表はありません。"
   },
   "identifier": "onelogin",
   "status": "active",
@@ -47,7 +49,9 @@
       {
         "name": "Custom",
         "price": {
-          "en": "Quoted per user by sales"
+          "en": "Quoted per user by sales",
+          "es": "Presupuestado por usuario por el área comercial",
+          "ja": "ユーザーあたりの金額は営業が見積もり"
         }
       }
     ]
@@ -148,7 +152,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Connect API under /oidc/2."
+        "en": "OpenID Connect API under /oidc/2.",
+        "es": "API de OpenID Connect en /oidc/2.",
+        "ja": "/oidc/2 配下のOpenID Connect API。"
       },
       "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
       "plans": ["Custom"]
@@ -168,7 +174,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OIDC client credentials grant for machine-to-machine access."
+        "en": "OIDC client credentials grant for machine-to-machine access.",
+        "es": "Concesión de credenciales de cliente OIDC para el acceso máquina a máquina.",
+        "ja": "マシン間アクセスのためのOIDCクライアントクレデンシャルグラント。"
       },
       "links": ["https://developers.onelogin.com/docs/openid-connect/api/client-credentials-grant/"],
       "plans": ["Custom"]
@@ -706,7 +714,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "S256 and plain."
+          "en": "S256 and plain.",
+          "es": "S256 y plain.",
+          "ja": "S256とplain。"
         },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
@@ -742,7 +752,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /oidc/2/me."
+          "en": "Served at /oidc/2/me.",
+          "es": "Servido en /oidc/2/me.",
+          "ja": "/oidc/2/me で提供されます。"
         },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
@@ -769,7 +781,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "Per-subdomain document at /oidc/2/.well-known/openid-configuration."
+          "en": "Per-subdomain document at /oidc/2/.well-known/openid-configuration.",
+          "es": "Documento por subdominio en /oidc/2/.well-known/openid-configuration.",
+          "ja": "サブドメインごとのドキュメントが /oidc/2/.well-known/openid-configuration にあります。"
         },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]

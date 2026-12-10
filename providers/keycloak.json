@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Keycloak",
   "abstract": {
-    "en": "Open-source (Apache 2.0) IAM/CIAM by Red Hat. Zero licensing cost with unlimited users. Most feature-rich open-source option with full SPI extensibility. Requires self-hosting and DevOps expertise."
+    "en": "Open-source (Apache 2.0) IAM/CIAM by Red Hat. Zero licensing cost with unlimited users. Most feature-rich open-source option with full SPI extensibility. Requires self-hosting and DevOps expertise.",
+    "es": "IAM/CIAM de código abierto (Apache 2.0) de Red Hat. Coste de licencia cero con usuarios ilimitados. La opción de código abierto con más funciones, con extensibilidad completa mediante SPI. Requiere autoalojamiento y experiencia en DevOps.",
+    "ja": "Red Hat によるオープンソース（Apache 2.0）の IAM/CIAM。ライセンス費用はゼロで、ユーザー数は無制限です。完全な SPI 拡張性を備えた、最も機能が豊富なオープンソースの選択肢です。セルフホスティングと DevOps の専門知識が必要です。"
   },
   "identifier": "keycloak",
   "aliases": ["Red Hat SSO", "RH-SSO", "Red Hat build of Keycloak"],
@@ -60,7 +62,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (self-hosted, open source)"
+      "en": "Unlimited (self-hosted, open source)",
+      "es": "Ilimitado (autoalojado, código abierto)",
+      "ja": "無制限（セルフホスト、オープンソース）"
     },
     "pricingModel": "open-source",
     "pricingUrl": {
@@ -72,14 +76,18 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted)"
+          "en": "Free (self-hosted)",
+          "es": "Gratis (autoalojado)",
+          "ja": "無料(セルフホスト)"
         },
         "amount": 0
       },
       {
         "name": "Red Hat SSO",
         "price": {
-          "en": "Commercial support available"
+          "en": "Commercial support available",
+          "es": "Soporte comercial disponible",
+          "ja": "商用サポートあり"
         }
       }
     ]
@@ -119,7 +127,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "12+ built-in providers plus any custom OIDC or SAML identity provider."
+        "en": "12+ built-in providers plus any custom OIDC or SAML identity provider.",
+        "es": "Más de 12 proveedores integrados, además de cualquier proveedor de identidad OIDC o SAML personalizado.",
+        "ja": "12 以上の組み込みプロバイダーに加え、任意のカスタム OIDC または SAML ID プロバイダー。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#social-identity-providers"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -128,7 +138,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "WebAuthn passwordless and two-factor authentication."
+        "en": "WebAuthn passwordless and two-factor authentication.",
+        "es": "Autenticación sin contraseña y de dos factores con WebAuthn.",
+        "ja": "WebAuthn によるパスワードレス認証と二要素認証。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#webauthn_server_administration_guide"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -137,7 +149,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP for passwordless authentication."
+        "en": "Email OTP for passwordless authentication.",
+        "es": "OTP por correo electrónico para la autenticación sin contraseña.",
+        "ja": "パスワードレス認証向けのメール OTP。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#one-time-password-otp-policies"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -146,7 +160,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "partial",
       "description": {
-        "en": "Phone OTP via custom SPI extension or third-party provider. No built-in SMS gateway."
+        "en": "Phone OTP via custom SPI extension or third-party provider. No built-in SMS gateway.",
+        "es": "OTP por teléfono mediante una extensión SPI personalizada o un proveedor de terceros. No hay pasarela SMS integrada.",
+        "ja": "カスタム SPI 拡張またはサードパーティプロバイダー経由の電話 OTP。組み込みの SMS ゲートウェイはありません。"
       },
       "links": ["https://github.com/cooperlyt/keycloak-phone-provider"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -155,7 +171,9 @@
       "identifier": "magic_link_authentication",
       "status": "partial",
       "description": {
-        "en": "Magic link via custom authenticator SPI. Not available out-of-the-box. The p2-inc/keycloak-magic-link extension is the most widely used community solution."
+        "en": "Magic link via custom authenticator SPI. Not available out-of-the-box. The p2-inc/keycloak-magic-link extension is the most widely used community solution.",
+        "es": "Magic link mediante un SPI de autenticador personalizado. No está disponible de serie. La extensión p2-inc/keycloak-magic-link es la solución comunitaria más utilizada.",
+        "ja": "カスタム authenticator SPI によるマジックリンク。すぐに使える形では提供されていません。p2-inc/keycloak-magic-link 拡張が、コミュニティで最も広く使われているソリューションです。"
       },
       "links": ["https://github.com/p2-inc/keycloak-magic-link"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -164,7 +182,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not natively support anonymous or guest user authentication sessions. Users must authenticate with credentials or an external identity provider."
+        "en": "Keycloak does not natively support anonymous or guest user authentication sessions. Users must authenticate with credentials or an external identity provider.",
+        "es": "Keycloak no admite de forma nativa sesiones de autenticación anónimas o de invitado. Los usuarios deben autenticarse con credenciales o con un proveedor de identidad externo.",
+        "ja": "Keycloak は匿名ユーザーやゲストユーザーの認証セッションをネイティブではサポートしていません。ユーザーは資格情報または外部 ID プロバイダーで認証する必要があります。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#user-sessions",
@@ -182,7 +202,9 @@
       "identifier": "hotp_mfa",
       "status": "supported",
       "description": {
-        "en": "HOTP (counter-based OTP) supported alongside TOTP."
+        "en": "HOTP (counter-based OTP) supported alongside TOTP.",
+        "es": "HOTP (OTP basado en contador) compatible junto con TOTP.",
+        "ja": "TOTP に加えて HOTP（カウンターベースの OTP）をサポートしています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#one-time-password-otp-policies"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -191,7 +213,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn security keys for U2F-style authentication."
+        "en": "WebAuthn security keys for U2F-style authentication.",
+        "es": "Llaves de seguridad WebAuthn para autenticación de tipo U2F.",
+        "ja": "U2F 方式の認証には WebAuthn セキュリティキーを使用します。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#webauthn_server_administration_guide"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -212,7 +236,9 @@
       "identifier": "phone_code_mfa",
       "status": "partial",
       "description": {
-        "en": "SMS OTP via SPI extension. No built-in SMS provider."
+        "en": "SMS OTP via SPI extension. No built-in SMS provider.",
+        "es": "OTP por SMS mediante una extensión SPI. No hay proveedor de SMS integrado.",
+        "ja": "SPI 拡張による SMS OTP。組み込みの SMS プロバイダーはありません。"
       },
       "links": ["https://github.com/cooperlyt/keycloak-phone-provider"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -221,7 +247,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Recovery Codes are a built-in required action since Keycloak 22+. Single-use backup codes generated at MFA enrollment."
+        "en": "Recovery Codes are a built-in required action since Keycloak 22+. Single-use backup codes generated at MFA enrollment.",
+        "es": "Los códigos de recuperación son una acción obligatoria integrada desde Keycloak 22+. Códigos de respaldo de un solo uso generados en el registro de MFA.",
+        "ja": "リカバリーコードは、Keycloak 22 以降で組み込みの必須アクションとなっています。MFA 登録時に、1 回限り有効なバックアップコードが生成されます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_recovery-codes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -230,7 +258,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No built-in push notification MFA. Community extensions exist (e.g. ba-itsys/keycloak-push-mfa-extension) but are not officially maintained."
+        "en": "No built-in push notification MFA. Community extensions exist (e.g. ba-itsys/keycloak-push-mfa-extension) but are not officially maintained.",
+        "es": "No hay MFA integrada mediante notificación push. Existen extensiones comunitarias (p. ej., ba-itsys/keycloak-push-mfa-extension), pero no cuentan con mantenimiento oficial.",
+        "ja": "組み込みのプッシュ通知 MFA はありません。コミュニティ拡張（例：ba-itsys/keycloak-push-mfa-extension）はありますが、公式にはメンテナンスされていません。"
       },
       "links": ["https://github.com/ba-itsys/keycloak-push-mfa-extension"],
       "plans": []
@@ -239,7 +269,9 @@
       "identifier": "adaptive_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No built-in adaptive/risk-based MFA. Can be implemented via custom SPI or community extensions such as mabartos/keycloak-adaptive-authn."
+        "en": "No built-in adaptive/risk-based MFA. Can be implemented via custom SPI or community extensions such as mabartos/keycloak-adaptive-authn.",
+        "es": "No hay MFA adaptativa o basada en riesgo integrada. Se puede implementar mediante un SPI personalizado o extensiones comunitarias como mabartos/keycloak-adaptive-authn.",
+        "ja": "組み込みのアダプティブ/リスクベース MFA はありません。カスタム SPI、または mabartos/keycloak-adaptive-authn などのコミュニティ拡張で実装できます。"
       },
       "links": ["https://github.com/mabartos/keycloak-adaptive-authn"],
       "plans": []
@@ -248,7 +280,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "partial",
       "description": {
-        "en": "Cisco Duo provides official SSO integration via OIDC/SAML. For direct authenticator-level integration, the community-maintained instipod/DuoUniversalKeycloakAuthenticator extension (tested with Keycloak 26.x) is available."
+        "en": "Cisco Duo provides official SSO integration via OIDC/SAML. For direct authenticator-level integration, the community-maintained instipod/DuoUniversalKeycloakAuthenticator extension (tested with Keycloak 26.x) is available.",
+        "es": "Cisco Duo ofrece una integración SSO oficial mediante OIDC/SAML. Para una integración directa a nivel de autenticador, está disponible la extensión mantenida por la comunidad instipod/DuoUniversalKeycloakAuthenticator (probada con Keycloak 26.x).",
+        "ja": "Cisco Duo は OIDC/SAML による公式の SSO 連携を提供します。authenticator レベルでの直接連携には、コミュニティがメンテナンスしている instipod/DuoUniversalKeycloakAuthenticator 拡張（Keycloak 26.x でテスト済み）を利用できます。"
       },
       "links": [
         "https://duo.com/docs/sso-oidc-redhat-keycloak",
@@ -278,7 +312,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "WS-Federation is not natively supported. A community extension (cloudtrust/keycloak-wsfed) exists but is not officially maintained or vetted by the Keycloak team."
+        "en": "WS-Federation is not natively supported. A community extension (cloudtrust/keycloak-wsfed) exists but is not officially maintained or vetted by the Keycloak team.",
+        "es": "WS-Federation no es compatible de forma nativa. Existe una extensión comunitaria (cloudtrust/keycloak-wsfed), pero no cuenta con mantenimiento oficial ni está verificada por el equipo de Keycloak.",
+        "ja": "WS-Federation はネイティブではサポートされていません。コミュニティ拡張（cloudtrust/keycloak-wsfed）はありますが、公式にはメンテナンスされておらず、Keycloak チームによる検証も受けていません。"
       },
       "links": ["https://github.com/cloudtrust/keycloak-wsfed"],
       "plans": []
@@ -287,7 +323,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 client credentials grant natively supported."
+        "en": "OAuth 2.0 client credentials grant natively supported.",
+        "es": "El grant de credenciales de cliente de OAuth 2.0 es compatible de forma nativa.",
+        "ja": "OAuth 2.0 クライアントクレデンシャルグラントをネイティブにサポートしています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_client-credentials"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -308,7 +346,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "Full LDAP and Active Directory federation with read/write sync."
+        "en": "Full LDAP and Active Directory federation with read/write sync.",
+        "es": "Federación completa con LDAP y Active Directory con sincronización de lectura/escritura.",
+        "ja": "読み取り/書き込み同期に対応した、LDAP と Active Directory の完全なフェデレーション。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_ldap"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -317,7 +357,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Azure AD/Entra ID federation via OIDC or SAML identity brokering."
+        "en": "Azure AD/Entra ID federation via OIDC or SAML identity brokering.",
+        "es": "Federación con Azure AD/Entra ID mediante brokering de identidad con OIDC o SAML.",
+        "ja": "OIDC または SAML の ID ブローカリングによる Azure AD/Entra ID フェデレーション。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_identity_broker"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -326,7 +368,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Import users via Admin REST API (POST /admin/realms/{realm}/users), Partial Import API, or LDAP sync."
+        "en": "Import users via Admin REST API (POST /admin/realms/{realm}/users), Partial Import API, or LDAP sync.",
+        "es": "Importación de usuarios mediante la API REST de administración (POST /admin/realms/{realm}/users), la API de importación parcial o la sincronización LDAP.",
+        "ja": "Admin REST API（POST /admin/realms/{realm}/users）、Partial Import API、または LDAP 同期でユーザーをインポートします。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -335,7 +379,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import password hashes via Admin API with custom hashing algorithm support."
+        "en": "Import password hashes via Admin API with custom hashing algorithm support.",
+        "es": "Importación de hashes de contraseña mediante la API de administración, con compatibilidad con algoritmos de hash personalizados.",
+        "ja": "Admin API でパスワードハッシュをインポートでき、カスタムハッシュアルゴリズムにも対応しています。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -344,7 +390,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via Admin REST API or realm export."
+        "en": "Export users via Admin REST API or realm export.",
+        "es": "Exportación de usuarios mediante la API REST de administración o la exportación del realm.",
+        "ja": "Admin REST API またはレルムのエクスポートでユーザーをエクスポートします。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -353,7 +401,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk operations via Admin REST API."
+        "en": "Bulk operations via Admin REST API.",
+        "es": "Operaciones masivas mediante la API REST de administración.",
+        "ja": "Admin REST API による一括操作。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -362,7 +412,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "Partial Import API supports OVERWRITE, SKIP, and FAIL conflict strategies, enabling upsert behavior."
+        "en": "Partial Import API supports OVERWRITE, SKIP, and FAIL conflict strategies, enabling upsert behavior.",
+        "es": "La API de importación parcial admite las estrategias de conflicto OVERWRITE, SKIP y FAIL, lo que permite el comportamiento de upsert.",
+        "ja": "Partial Import API は OVERWRITE、SKIP、FAIL の競合ストラテジーをサポートしており、アップサート動作が可能です。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -371,7 +423,9 @@
       "identifier": "legacy_username_import",
       "status": "partial",
       "description": {
-        "en": "Keycloak allows customizing username validation regex via the declarative User Profile feature, but legacy usernames containing non-standard special characters or spaces may require custom validator configuration."
+        "en": "Keycloak allows customizing username validation regex via the declarative User Profile feature, but legacy usernames containing non-standard special characters or spaces may require custom validator configuration.",
+        "es": "Keycloak permite personalizar la expresión regular de validación de nombres de usuario mediante la función declarativa User Profile, pero los nombres de usuario heredados que contengan caracteres especiales no estándar o espacios pueden requerir una configuración de validador personalizada.",
+        "ja": "Keycloak では、宣言型の User Profile 機能でユーザー名検証用の正規表現をカスタマイズできますが、標準的でない特殊文字やスペースを含むレガシーのユーザー名には、カスタムのバリデーター設定が必要になる場合があります。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_user_profile"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -380,7 +434,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "supported",
       "description": {
-        "en": "TOTP secrets can be imported via the JSON realm import format or the admin REST API using the credentials array with fields: secret (BASE32), digits, period, and algorithm."
+        "en": "TOTP secrets can be imported via the JSON realm import format or the admin REST API using the credentials array with fields: secret (BASE32), digits, period, and algorithm.",
+        "es": "Los secretos TOTP se pueden importar mediante el formato de importación de realm en JSON o la API REST de administración, usando el array credentials con los campos: secret (BASE32), digits, period y algorithm.",
+        "ja": "TOTP シークレットは、JSON のレルムインポート形式、または secret（BASE32）、digits、period、algorithm の各フィールドを持つ credentials 配列を使った Admin REST API でインポートできます。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -389,7 +445,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "partial",
       "description": {
-        "en": "Keycloak 26.6+ includes native SCIM 2.0 API support as an experimental/preview feature (enabled via --features=scim-api). It enables Keycloak to act as a SCIM Service Provider for inbound provisioning of users from IdPs like Microsoft Entra ID."
+        "en": "Keycloak 26.6+ includes native SCIM 2.0 API support as an experimental/preview feature (enabled via --features=scim-api). It enables Keycloak to act as a SCIM Service Provider for inbound provisioning of users from IdPs like Microsoft Entra ID.",
+        "es": "Keycloak 26.6+ incluye compatibilidad nativa con la API SCIM 2.0 como función experimental/en versión preliminar (se habilita con --features=scim-api). Permite que Keycloak actúe como proveedor de servicios SCIM para el aprovisionamiento entrante de usuarios desde IdP como Microsoft Entra ID.",
+        "ja": "Keycloak 26.6 以降には、実験的/プレビュー機能として SCIM 2.0 API のネイティブサポートが含まれています（--features=scim-api で有効化）。これにより Keycloak は SCIM Service Provider として動作し、Microsoft Entra ID などの IdP からのユーザーのインバウンドプロビジョニングを受け付けられます。"
       },
       "links": [
         "https://www.keycloak.org/2026/04/scim-as-experimental-feature",
@@ -403,7 +461,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak acts as a SCIM Service Provider (inbound provisioning) and does not natively support outbound SCIM client provisioning to third-party applications."
+        "en": "Keycloak acts as a SCIM Service Provider (inbound provisioning) and does not natively support outbound SCIM client provisioning to third-party applications.",
+        "es": "Keycloak actúa como proveedor de servicios SCIM (aprovisionamiento entrante) y no admite de forma nativa el aprovisionamiento saliente como cliente SCIM hacia aplicaciones de terceros.",
+        "ja": "Keycloak は SCIM Service Provider（インバウンドプロビジョニング）として動作し、サードパーティアプリケーションへのアウトバウンド SCIM クライアントプロビジョニングはネイティブではサポートしていません。"
       },
       "links": [
         "https://www.keycloak.org/2026/04/scim-as-experimental-feature",
@@ -415,7 +475,9 @@
       "identifier": "scim_groups",
       "status": "partial",
       "description": {
-        "en": "Keycloak 26.6+ SCIM API supports the /Groups endpoint for provisioning and managing group memberships when the experimental --features=scim-api flag is enabled."
+        "en": "Keycloak 26.6+ SCIM API supports the /Groups endpoint for provisioning and managing group memberships when the experimental --features=scim-api flag is enabled.",
+        "es": "La API SCIM de Keycloak 26.6+ admite el endpoint /Groups para aprovisionar y gestionar la pertenencia a grupos cuando está habilitado el indicador experimental --features=scim-api.",
+        "ja": "Keycloak 26.6 以降の SCIM API は、実験的な --features=scim-api フラグを有効にすると、グループメンバーシップのプロビジョニングと管理のための /Groups エンドポイントをサポートします。"
       },
       "links": [
         "https://www.keycloak.org/2026/04/scim-as-experimental-feature",
@@ -428,7 +490,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "JIT user provisioning during first federation login."
+        "en": "JIT user provisioning during first federation login.",
+        "es": "Aprovisionamiento JIT de usuarios durante el primer inicio de sesión federado.",
+        "ja": "初回のフェデレーションログイン時の JIT ユーザープロビジョニング。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_identity_broker_first_login"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -437,7 +501,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Lazy migration via User Storage SPI for gradual migration from existing user stores."
+        "en": "Lazy migration via User Storage SPI for gradual migration from existing user stores.",
+        "es": "Migración diferida (lazy migration) mediante el SPI User Storage para la migración gradual desde almacenes de usuarios existentes.",
+        "ja": "User Storage SPI による遅延移行で、既存のユーザーストアから段階的に移行できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_user-storage-spi"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -446,7 +512,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Keycloak Account Console for self-service profile, MFA, and session management."
+        "en": "Keycloak Account Console for self-service profile, MFA, and session management.",
+        "es": "Keycloak Account Console para la gestión de perfil, MFA y sesiones en autoservicio.",
+        "ja": "プロフィール、MFA、セッションをセルフサービスで管理するための Keycloak Account Console。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#using-the-account-console"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -455,7 +523,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Link multiple identity providers to a single Keycloak account."
+        "en": "Link multiple identity providers to a single Keycloak account.",
+        "es": "Vincule varios proveedores de identidad a una única cuenta de Keycloak.",
+        "ja": "複数の ID プロバイダーを 1 つの Keycloak アカウントにリンクします。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_account-linking"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -464,7 +534,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Disable user accounts to prevent authentication via the Admin Console or Admin REST API."
+        "en": "Disable user accounts to prevent authentication via the Admin Console or Admin REST API.",
+        "es": "Deshabilite cuentas de usuario para impedir la autenticación mediante la Admin Console o la API REST de administración.",
+        "ja": "Admin Console または Admin REST API でユーザーアカウントを無効化し、認証を防止します。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#assembly-managing-users_server_administration_guide"
@@ -475,7 +547,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom user attributes stored as user attributes in Keycloak."
+        "en": "Custom user attributes stored as user attributes in Keycloak.",
+        "es": "Atributos de usuario personalizados almacenados como atributos de usuario en Keycloak.",
+        "ja": "カスタムユーザー属性は、Keycloak のユーザー属性として保存されます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-profile"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -484,7 +558,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Client attributes (custom metadata per client/application) can be stored via the Admin REST API."
+        "en": "Client attributes (custom metadata per client/application) can be stored via the Admin REST API.",
+        "es": "Los atributos de cliente (metadatos personalizados por cliente/aplicación) se pueden almacenar mediante la API REST de administración.",
+        "ja": "クライアント属性（クライアント/アプリケーションごとのカスタムメタデータ）は、Admin REST API で保存できます。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -493,7 +569,9 @@
       "identifier": "metadata_size_limits",
       "status": "partial",
       "description": {
-        "en": "User attribute value lengths in Keycloak are bounded by underlying database column definitions (defaulting to 2048 characters for unmanaged attributes) rather than configurable per-tenant policies."
+        "en": "User attribute value lengths in Keycloak are bounded by underlying database column definitions (defaulting to 2048 characters for unmanaged attributes) rather than configurable per-tenant policies.",
+        "es": "La longitud de los valores de los atributos de usuario en Keycloak está limitada por las definiciones de columna de la base de datos subyacente (2048 caracteres por defecto para los atributos no gestionados), y no por políticas configurables por tenant.",
+        "ja": "Keycloak のユーザー属性値の長さは、テナントごとに設定可能なポリシーではなく、基盤となるデータベースのカラム定義によって制限されます（管理対象外の属性ではデフォルトで 2048 文字）。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-attributes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -508,7 +586,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Realm roles and client roles with composite roles support."
+        "en": "Realm roles and client roles with composite roles support.",
+        "es": "Roles de realm y roles de cliente con compatibilidad con roles compuestos.",
+        "ja": "コンポジットロールをサポートする、レルムロールとクライアントロール。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#assigning-permissions-and-roles-to-users"
@@ -519,7 +599,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Organizations feature (since v26.0) and Realms for full tenant isolation."
+        "en": "Organizations feature (since v26.0) and Realms for full tenant isolation.",
+        "es": "Función Organizations (desde la v26.0) y Realms para un aislamiento completo de tenants.",
+        "ja": "完全なテナント分離のための Organizations 機能（v26.0 以降）と Realms。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_managing_organizations"],
       "sinceVersion": "26.0",
@@ -535,7 +617,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Username validation via user profile validators (regex, length) configurable per realm."
+        "en": "Username validation via user profile validators (regex, length) configurable per realm.",
+        "es": "Validación de nombres de usuario mediante validadores del perfil de usuario (regex, longitud), configurable por realm.",
+        "ja": "ユーザープロフィールのバリデーター（正規表現、長さ）によるユーザー名の検証で、レルムごとに設定できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-profile"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -544,7 +628,9 @@
       "identifier": "progressive_profiling",
       "status": "supported",
       "description": {
-        "en": "Progressive profiling supported since Keycloak v24.0."
+        "en": "Progressive profiling supported since Keycloak v24.0.",
+        "es": "Perfilado progresivo compatible desde Keycloak v24.0.",
+        "ja": "プログレッシブプロファイリングは Keycloak v24.0 以降でサポートされています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-profile"],
       "sinceVersion": "24.0",
@@ -554,7 +640,9 @@
       "identifier": "abac",
       "status": "supported",
       "description": {
-        "en": "Attribute-based access control via Keycloak Authorization Services."
+        "en": "Attribute-based access control via Keycloak Authorization Services.",
+        "es": "Control de acceso basado en atributos mediante Keycloak Authorization Services.",
+        "ja": "Keycloak Authorization Services による属性ベースのアクセス制御。"
       },
       "links": ["https://www.keycloak.org/docs/latest/authorization_services/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -563,7 +651,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Resource, scope, and policy-based authorization via Keycloak Authorization Services."
+        "en": "Resource, scope, and policy-based authorization via Keycloak Authorization Services.",
+        "es": "Autorización basada en recursos, ámbitos y políticas mediante Keycloak Authorization Services.",
+        "ja": "Keycloak Authorization Services による、リソース、スコープ、ポリシーベースの認可。"
       },
       "links": ["https://www.keycloak.org/docs/latest/authorization_services/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -578,7 +668,9 @@
       "identifier": "soc2_type2",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is open-source self-hosted software. SOC 2 Type II compliance depends entirely on the hosting infrastructure, cloud provider, and operational controls of the deploying organization."
+        "en": "Keycloak is open-source self-hosted software. SOC 2 Type II compliance depends entirely on the hosting infrastructure, cloud provider, and operational controls of the deploying organization.",
+        "es": "Keycloak es software de código abierto autoalojado. El cumplimiento de SOC 2 Type II depende por completo de la infraestructura de alojamiento, el proveedor de nube y los controles operativos de la organización que lo despliega.",
+        "ja": "Keycloak はオープンソースのセルフホスト型ソフトウェアです。SOC 2 Type II への準拠は、導入する組織のホスティングインフラ、クラウドプロバイダー、運用上の統制に完全に依存します。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -587,7 +679,9 @@
       "identifier": "iso_27001",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is open-source software. ISO 27001 certification applies to the organization and cloud environment operating Keycloak rather than the standalone software codebase."
+        "en": "Keycloak is open-source software. ISO 27001 certification applies to the organization and cloud environment operating Keycloak rather than the standalone software codebase.",
+        "es": "Keycloak es software de código abierto. La certificación ISO 27001 se aplica a la organización y al entorno de nube que operan Keycloak, y no al código base del software independiente.",
+        "ja": "Keycloak はオープンソースソフトウェアです。ISO 27001 認証は、ソフトウェア単体のコードベースではなく、Keycloak を運用する組織とクラウド環境に適用されます。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -596,7 +690,9 @@
       "identifier": "hipaa_baa",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is self-hosted software. HIPAA compliance and BAA agreements are established with the underlying cloud hosting provider and operating entity."
+        "en": "Keycloak is self-hosted software. HIPAA compliance and BAA agreements are established with the underlying cloud hosting provider and operating entity.",
+        "es": "Keycloak es software autoalojado. El cumplimiento de HIPAA y los acuerdos BAA se establecen con el proveedor de alojamiento en la nube subyacente y la entidad operadora.",
+        "ja": "Keycloak はセルフホスト型ソフトウェアです。HIPAA 準拠と BAA 契約は、基盤となるクラウドホスティングプロバイダーおよび運用主体との間で締結されます。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -605,7 +701,9 @@
       "identifier": "pci_dss",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is open-source software. PCI DSS compliance validation depends on the hosting architecture and deployment security controls."
+        "en": "Keycloak is open-source software. PCI DSS compliance validation depends on the hosting architecture and deployment security controls.",
+        "es": "Keycloak es software de código abierto. La validación del cumplimiento de PCI DSS depende de la arquitectura de alojamiento y de los controles de seguridad del despliegue.",
+        "ja": "Keycloak はオープンソースソフトウェアです。PCI DSS 準拠の検証は、ホスティングアーキテクチャとデプロイのセキュリティ統制に依存します。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -614,7 +712,9 @@
       "identifier": "csa_star",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is open-source software. CSA STAR certification applies to cloud service providers hosting the software."
+        "en": "Keycloak is open-source software. CSA STAR certification applies to cloud service providers hosting the software.",
+        "es": "Keycloak es software de código abierto. La certificación CSA STAR se aplica a los proveedores de servicios en la nube que alojan el software.",
+        "ja": "Keycloak はオープンソースソフトウェアです。CSA STAR 認証は、このソフトウェアをホストするクラウドサービスプロバイダーに適用されます。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -623,7 +723,9 @@
       "identifier": "fedramp",
       "status": "unknown",
       "description": {
-        "en": "Keycloak is open-source software. It is frequently deployed within FedRAMP-authorized cloud environments (e.g., AWS GovCloud, Red Hat OpenShift), but the open-source project itself does not hold a centralized FedRAMP authorization."
+        "en": "Keycloak is open-source software. It is frequently deployed within FedRAMP-authorized cloud environments (e.g., AWS GovCloud, Red Hat OpenShift), but the open-source project itself does not hold a centralized FedRAMP authorization.",
+        "es": "Keycloak es software de código abierto. Se despliega con frecuencia en entornos de nube con autorización FedRAMP (p. ej., AWS GovCloud, Red Hat OpenShift), pero el propio proyecto de código abierto no posee una autorización FedRAMP centralizada.",
+        "ja": "Keycloak はオープンソースソフトウェアです。FedRAMP 認可を受けたクラウド環境（例：AWS GovCloud、Red Hat OpenShift）にデプロイされることが多いものの、オープンソースプロジェクト自体が一元的な FedRAMP 認可を保有しているわけではありません。"
       },
       "links": ["https://www.keycloak.org/security"],
       "plans": []
@@ -632,7 +734,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "Export user data via Admin REST API."
+        "en": "Export user data via Admin REST API.",
+        "es": "Exporte los datos de usuario mediante la API REST de administración.",
+        "ja": "Admin REST API でユーザーデータをエクスポートします。"
       },
       "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html#UsersResource"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -641,7 +745,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "description": {
-        "en": "Delete user accounts and associated data via Admin REST API (DELETE /admin/realms/{realm}/users/{id}) or Admin Console."
+        "en": "Delete user accounts and associated data via Admin REST API (DELETE /admin/realms/{realm}/users/{id}) or Admin Console.",
+        "es": "Elimine cuentas de usuario y los datos asociados mediante la API REST de administración (DELETE /admin/realms/{realm}/users/{id}) o la Admin Console.",
+        "ja": "Admin REST API（DELETE /admin/realms/{realm}/users/{id}）または Admin Console で、ユーザーアカウントと関連データを削除します。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#proc-deleting-user_server_administration_guide"
@@ -652,7 +758,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 consent screen and scope management built-in."
+        "en": "OAuth 2.0 consent screen and scope management built-in.",
+        "es": "Pantalla de consentimiento de OAuth 2.0 y gestión de ámbitos integradas.",
+        "ja": "OAuth 2.0 の同意画面とスコープ管理が組み込まれています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#openid-connect-scopes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -661,7 +769,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted deployment anywhere with cross-datacenter replication support."
+        "en": "Self-hosted deployment anywhere with cross-datacenter replication support.",
+        "es": "Despliegue autoalojado en cualquier lugar con compatibilidad con replicación entre centros de datos.",
+        "ja": "クロスデータセンターレプリケーションをサポートし、任意の場所にセルフホストできます。"
       },
       "links": ["https://www.keycloak.org/high-availability/introduction"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -670,7 +780,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-host on AWS (EC2, EKS, ROSA), Azure (VMs, AKS), GCP, or any other cloud."
+        "en": "Self-host on AWS (EC2, EKS, ROSA), Azure (VMs, AKS), GCP, or any other cloud.",
+        "es": "Autoaloje en AWS (EC2, EKS, ROSA), Azure (VM, AKS), GCP o cualquier otra nube.",
+        "ja": "AWS（EC2、EKS、ROSA）、Azure（VM、AKS）、GCP、またはその他の任意のクラウドにセルフホストできます。"
       },
       "links": ["https://www.keycloak.org/guides#server"],
       "values": ["AWS", "Azure", "GCP"],
@@ -686,7 +798,9 @@
       "identifier": "audit_log_streaming",
       "status": "partial",
       "description": {
-        "en": "Event listener SPI supports syslog, JSON, and Gelf log handlers."
+        "en": "Event listener SPI supports syslog, JSON, and Gelf log handlers.",
+        "es": "El SPI de event listener admite los manejadores de registro syslog, JSON y Gelf.",
+        "ja": "Event listener SPI は、syslog、JSON、Gelf のログハンドラーをサポートします。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#event-listener"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -695,7 +809,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not have a built-in SIEM or threat monitoring security dashboard. Security and login events can be logged and forwarded to external monitoring systems (ELK, Splunk, Grafana) via Event Listener SPI."
+        "en": "Keycloak does not have a built-in SIEM or threat monitoring security dashboard. Security and login events can be logged and forwarded to external monitoring systems (ELK, Splunk, Grafana) via Event Listener SPI.",
+        "es": "Keycloak no tiene un panel de seguridad integrado de SIEM o de monitorización de amenazas. Los eventos de seguridad e inicio de sesión se pueden registrar y reenviar a sistemas de monitorización externos (ELK, Splunk, Grafana) mediante el SPI Event Listener.",
+        "ja": "Keycloak には、組み込みの SIEM や脅威監視のセキュリティダッシュボードはありません。セキュリティイベントとログインイベントは記録でき、Event Listener SPI を通じて外部の監視システム（ELK、Splunk、Grafana）に転送できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_events"],
       "plans": []
@@ -704,7 +820,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "Encryption at rest via database-level Transparent Data Encryption (TDE) or filesystem/block-device encryption. Operator-dependent; Keycloak itself does not encrypt data at rest by default."
+        "en": "Encryption at rest via database-level Transparent Data Encryption (TDE) or filesystem/block-device encryption. Operator-dependent; Keycloak itself does not encrypt data at rest by default.",
+        "es": "Cifrado en reposo mediante Transparent Data Encryption (TDE) a nivel de base de datos o cifrado del sistema de archivos/dispositivo de bloques. Depende del operador; Keycloak por sí mismo no cifra los datos en reposo por defecto.",
+        "ja": "データベースレベルの Transparent Data Encryption（TDE）、またはファイルシステム/ブロックデバイスの暗号化による保存データの暗号化。運用者に依存し、Keycloak 自体はデフォルトでは保存データを暗号化しません。"
       },
       "links": ["https://www.keycloak.org/server/db"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -713,7 +831,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "TLS/HTTPS is supported and configurable. Keycloak recommends TLS for all traffic."
+        "en": "TLS/HTTPS is supported and configurable. Keycloak recommends TLS for all traffic.",
+        "es": "TLS/HTTPS es compatible y configurable. Keycloak recomienda TLS para todo el tráfico.",
+        "ja": "TLS/HTTPS がサポートされており、設定可能です。Keycloak はすべての通信で TLS を使用することを推奨しています。"
       },
       "links": ["https://www.keycloak.org/server/enabletls"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -722,7 +842,9 @@
       "identifier": "customer_managed_keys",
       "status": "supported",
       "description": {
-        "en": "Manage your own encryption keys via the deployment infrastructure."
+        "en": "Manage your own encryption keys via the deployment infrastructure.",
+        "es": "Gestione sus propias claves de cifrado a través de la infraestructura de despliegue.",
+        "ja": "デプロイ基盤を通じて、独自の暗号鍵を管理します。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_keys"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -731,7 +853,9 @@
       "identifier": "bot_detection",
       "status": "partial",
       "description": {
-        "en": "Built-in Google reCAPTCHA support for registration flows (v2 and v3, including reCAPTCHA Enterprise). Login flow CAPTCHA requires a community extension. Third-party privacy-friendly CAPTCHA providers (Friendly Captcha, ALTCHA) are available via extensions."
+        "en": "Built-in Google reCAPTCHA support for registration flows (v2 and v3, including reCAPTCHA Enterprise). Login flow CAPTCHA requires a community extension. Third-party privacy-friendly CAPTCHA providers (Friendly Captcha, ALTCHA) are available via extensions.",
+        "es": "Compatibilidad integrada con Google reCAPTCHA para los flujos de registro (v2 y v3, incluido reCAPTCHA Enterprise). El CAPTCHA en el flujo de inicio de sesión requiere una extensión comunitaria. Hay proveedores de CAPTCHA de terceros respetuosos con la privacidad (Friendly Captcha, ALTCHA) disponibles mediante extensiones.",
+        "ja": "登録フロー向けに Google reCAPTCHA を組み込みでサポートしています（v2 と v3、reCAPTCHA Enterprise を含む）。ログインフローの CAPTCHA にはコミュニティ拡張が必要です。プライバシーに配慮したサードパーティの CAPTCHA プロバイダー（Friendly Captcha、ALTCHA）は、拡張を通じて利用できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#enabling-recaptcha"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -746,7 +870,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
       "description": {
-        "en": "Brute force detection locks accounts per user after repeated failures. Native per-IP throttling across multiple accounts is not built-in; a reverse proxy or WAF is recommended for IP-level rate limiting."
+        "en": "Brute force detection locks accounts per user after repeated failures. Native per-IP throttling across multiple accounts is not built-in; a reverse proxy or WAF is recommended for IP-level rate limiting.",
+        "es": "La detección de fuerza bruta bloquea cuentas por usuario tras fallos repetidos. La limitación nativa por IP a través de varias cuentas no está integrada; se recomienda un proxy inverso o un WAF para la limitación de tasa a nivel de IP.",
+        "ja": "ブルートフォース検知は、失敗が繰り返された場合にユーザー単位でアカウントをロックします。複数アカウントにまたがるネイティブの IP 単位スロットリングは組み込まれておらず、IP レベルのレート制限にはリバースプロキシまたは WAF が推奨されます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#password-guess-brute-force-attacks"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -755,7 +881,9 @@
       "identifier": "breached_password_detection",
       "status": "not_supported",
       "description": {
-        "en": "No built-in HaveIBeenPwned integration. Community extensions are available (e.g. alvinbaena/keycloak-pwned-password-policy). Keycloak does support a password blacklist feature that can use the HIBP list."
+        "en": "No built-in HaveIBeenPwned integration. Community extensions are available (e.g. alvinbaena/keycloak-pwned-password-policy). Keycloak does support a password blacklist feature that can use the HIBP list.",
+        "es": "No hay integración integrada con HaveIBeenPwned. Hay extensiones comunitarias disponibles (p. ej., alvinbaena/keycloak-pwned-password-policy). Keycloak admite una función de lista negra de contraseñas que puede usar la lista de HIBP.",
+        "ja": "HaveIBeenPwned との連携は組み込まれていません。コミュニティ拡張（例：alvinbaena/keycloak-pwned-password-policy）を利用できます。Keycloak は、HIBP のリストを利用できるパスワードブラックリスト機能をサポートしています。"
       },
       "links": ["https://github.com/alvinbaena/keycloak-pwned-password-policy"],
       "plans": []
@@ -764,7 +892,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not include native dark web compromised credential monitoring out-of-the-box. Breached password checks can be enabled using custom SPIs or password blacklists."
+        "en": "Keycloak does not include native dark web compromised credential monitoring out-of-the-box. Breached password checks can be enabled using custom SPIs or password blacklists.",
+        "es": "Keycloak no incluye de serie la monitorización nativa de credenciales comprometidas en la dark web. Las comprobaciones de contraseñas filtradas se pueden habilitar mediante SPI personalizados o listas negras de contraseñas.",
+        "ja": "Keycloak には、ダークウェブで漏えいした資格情報をすぐに使える形で監視するネイティブ機能は含まれていません。漏えいしたパスワードのチェックは、カスタム SPI またはパスワードブラックリストを使って有効化できます。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#password-policies",
@@ -776,7 +906,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "description": {
-        "en": "IP allow/deny lists are not built into the core Quarkus-based Keycloak distribution. This capability was removed from the legacy distribution. Per-realm IP filtering is available via deployment infrastructure (reverse proxy, WAF) or some managed Keycloak hosting providers."
+        "en": "IP allow/deny lists are not built into the core Quarkus-based Keycloak distribution. This capability was removed from the legacy distribution. Per-realm IP filtering is available via deployment infrastructure (reverse proxy, WAF) or some managed Keycloak hosting providers.",
+        "es": "Las listas de IP permitidas/denegadas no están integradas en la distribución principal de Keycloak basada en Quarkus. Esta capacidad se eliminó de la distribución heredada. El filtrado de IP por realm está disponible mediante la infraestructura de despliegue (proxy inverso, WAF) o algunos proveedores de alojamiento gestionado de Keycloak.",
+        "ja": "IP の許可/拒否リストは、コアの Quarkus ベースの Keycloak ディストリビューションには組み込まれていません。この機能はレガシーディストリビューションから削除されました。レルム単位の IP フィルタリングは、デプロイ基盤（リバースプロキシ、WAF）や、一部のマネージド Keycloak ホスティングプロバイダーで利用できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_authentication-flows"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -785,7 +917,9 @@
       "identifier": "device_fingerprinting",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not provide native device fingerprinting or behavioral risk scoring. User sessions record client IP address and user-agent string."
+        "en": "Keycloak does not provide native device fingerprinting or behavioral risk scoring. User sessions record client IP address and user-agent string.",
+        "es": "Keycloak no ofrece huella digital de dispositivo nativa ni puntuación de riesgo conductual. Las sesiones de usuario registran la dirección IP del cliente y la cadena user-agent.",
+        "ja": "Keycloak は、ネイティブのデバイスフィンガープリンティングや行動に基づくリスクスコアリングを提供しません。ユーザーセッションには、クライアントの IP アドレスとユーザーエージェント文字列が記録されます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-sessions"],
       "plans": []
@@ -794,7 +928,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Per-realm (tenant) FreeMarker theming for custom branding."
+        "en": "Per-realm (tenant) FreeMarker theming for custom branding.",
+        "es": "Tematización FreeMarker por realm (tenant) para una marca personalizada.",
+        "ja": "カスタムブランディングのための、レルム（テナント）単位の FreeMarker テーマ。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -803,7 +939,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Per-realm MFA policies and authentication flows."
+        "en": "Per-realm MFA policies and authentication flows.",
+        "es": "Políticas de MFA y flujos de autenticación por realm.",
+        "ja": "レルム単位の MFA ポリシーと認証フロー。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_authentication-flows"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -818,7 +956,9 @@
       "identifier": "embedded_login",
       "status": "partial",
       "description": {
-        "en": "Direct grant API allows credential-based flows for embedded auth. Hosted redirect flow is standard."
+        "en": "Direct grant API allows credential-based flows for embedded auth. Hosted redirect flow is standard.",
+        "es": "La API de concesión directa permite flujos basados en credenciales para la autenticación integrada. El flujo de redirección alojado es el estándar.",
+        "ja": "Direct grant API により、埋め込み認証向けの資格情報ベースのフローが可能です。ホスト型のリダイレクトフローが標準です。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#resource-owner-password-credentials-grant-legacy"
@@ -829,7 +969,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full FreeMarker theming enables complete brand customization."
+        "en": "Full FreeMarker theming enables complete brand customization.",
+        "es": "La tematización completa con FreeMarker permite una personalización total de la marca.",
+        "ja": "FreeMarker テーマにより、ブランドを完全にカスタマイズできます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -838,7 +980,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "20+ built-in language packs with custom translation support."
+        "en": "20+ built-in language packs with custom translation support.",
+        "es": "Más de 20 paquetes de idioma integrados con compatibilidad con traducciones personalizadas.",
+        "ja": "20 以上の組み込み言語パックを備え、カスタム翻訳にも対応しています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -847,7 +991,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Account Console and configurable Login theme served by Keycloak."
+        "en": "Account Console and configurable Login theme served by Keycloak.",
+        "es": "Account Console y tema de inicio de sesión configurable servidos por Keycloak.",
+        "ja": "Keycloak が提供する Account Console と、設定可能な Login テーマ。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#using-the-account-console"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -856,7 +1002,9 @@
       "identifier": "login_analytics",
       "status": "partial",
       "description": {
-        "en": "Events API for login analytics. External dashboards (Grafana, ELK) recommended."
+        "en": "Events API for login analytics. External dashboards (Grafana, ELK) recommended.",
+        "es": "API de eventos para la analítica de inicio de sesión. Se recomiendan paneles externos (Grafana, ELK).",
+        "ja": "ログイン分析のための Events API。外部ダッシュボード（Grafana、ELK）が推奨されます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#event-listener"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -865,7 +1013,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Keycloak adapters for Java (Spring Boot, Quarkus), JavaScript, Node.js, Go, Python, PHP. Keycloak SDKs via community."
+        "en": "Keycloak adapters for Java (Spring Boot, Quarkus), JavaScript, Node.js, Go, Python, PHP. Keycloak SDKs via community.",
+        "es": "Adaptadores de Keycloak para Java (Spring Boot, Quarkus), JavaScript, Node.js, Go, Python, PHP. SDK de Keycloak aportados por la comunidad.",
+        "ja": "Java（Spring Boot、Quarkus）、JavaScript、Node.js、Go、Python、PHP 向けの Keycloak アダプター。Keycloak SDK はコミュニティが提供しています。"
       },
       "links": ["https://www.keycloak.org/securing-apps/overview"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -880,7 +1030,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak provides per-user brute force detection and temporary lockouts, but does not provide built-in IP-level API rate limiting. IP rate limiting must be configured at the reverse proxy or API gateway."
+        "en": "Keycloak provides per-user brute force detection and temporary lockouts, but does not provide built-in IP-level API rate limiting. IP rate limiting must be configured at the reverse proxy or API gateway.",
+        "es": "Keycloak ofrece detección de fuerza bruta por usuario y bloqueos temporales, pero no proporciona limitación de tasa de API a nivel de IP integrada. La limitación de tasa por IP debe configurarse en el proxy inverso o en la pasarela de API.",
+        "ja": "Keycloak はユーザー単位のブルートフォース検知と一時的なロックアウトを提供しますが、IP レベルの API レート制限は組み込まれていません。IP のレート制限は、リバースプロキシまたは API ゲートウェイで設定する必要があります。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#password-guess-brute-force-attacks",
@@ -892,7 +1044,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Full SPI extensibility: custom authenticators, identity providers, user federation, event listeners, token mappers, and more."
+        "en": "Full SPI extensibility: custom authenticators, identity providers, user federation, event listeners, token mappers, and more.",
+        "es": "Extensibilidad completa mediante SPI: autenticadores personalizados, proveedores de identidad, federación de usuarios, event listeners, mappers de tokens y más.",
+        "ja": "カスタム authenticator、ID プロバイダー、ユーザーフェデレーション、イベントリスナー、トークンマッパーなど、完全な SPI 拡張性を備えています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -901,7 +1055,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak Service Provider Interfaces (SPIs) are implemented in Java. TypeScript/JavaScript is not supported for server-side extensions."
+        "en": "Keycloak Service Provider Interfaces (SPIs) are implemented in Java. TypeScript/JavaScript is not supported for server-side extensions.",
+        "es": "Los Service Provider Interfaces (SPI) de Keycloak se implementan en Java. TypeScript/JavaScript no es compatible con las extensiones del lado del servidor.",
+        "ja": "Keycloak の Service Provider Interface（SPI）は Java で実装されます。サーバー側の拡張では、TypeScript/JavaScript はサポートされていません。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_providers"],
       "plans": []
@@ -910,7 +1066,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Deploy on any custom domain via reverse proxy configuration."
+        "en": "Deploy on any custom domain via reverse proxy configuration.",
+        "es": "Despliegue en cualquier dominio personalizado mediante la configuración de un proxy inverso.",
+        "ja": "リバースプロキシの設定により、任意のカスタムドメインにデプロイできます。"
       },
       "links": ["https://www.keycloak.org/server/hostname"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -919,7 +1077,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "kcadm.sh CLI for configuration management and CI/CD pipelines."
+        "en": "kcadm.sh CLI for configuration management and CI/CD pipelines.",
+        "es": "CLI kcadm.sh para la gestión de la configuración y los pipelines de CI/CD.",
+        "ja": "設定管理と CI/CD パイプライン向けの kcadm.sh CLI。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#the-admin-cli"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -928,7 +1088,9 @@
       "identifier": "terraform_provider",
       "status": "partial",
       "description": {
-        "en": "Community-maintained Terraform provider: mrparkers/keycloak."
+        "en": "Community-maintained Terraform provider: mrparkers/keycloak.",
+        "es": "Proveedor de Terraform mantenido por la comunidad: mrparkers/keycloak.",
+        "ja": "コミュニティがメンテナンスしている Terraform プロバイダー：mrparkers/keycloak。"
       },
       "links": ["https://registry.terraform.io/providers/mrparkers/keycloak/latest/docs"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -937,7 +1099,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "User Storage SPI for connecting to any external user store."
+        "en": "User Storage SPI for connecting to any external user store.",
+        "es": "SPI User Storage para conectar con cualquier almacén de usuarios externo.",
+        "ja": "User Storage SPI により、任意の外部ユーザーストアに接続できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_user-storage-spi"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -946,7 +1110,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Event listener SPI supports custom HTTP webhooks for authentication events."
+        "en": "Event listener SPI supports custom HTTP webhooks for authentication events.",
+        "es": "El SPI de event listener admite webhooks HTTP personalizados para los eventos de autenticación.",
+        "ja": "Event listener SPI は、認証イベント向けのカスタム HTTP Webhook をサポートします。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#event-listener"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -955,7 +1121,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Full FreeMarker templating for all login page customization."
+        "en": "Full FreeMarker templating for all login page customization.",
+        "es": "Plantillas FreeMarker completas para la personalización de todas las páginas de inicio de sesión.",
+        "ja": "すべてのログインページのカスタマイズに、FreeMarker テンプレートを全面的に使用できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -964,7 +1132,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Configure custom SMTP server in realm settings."
+        "en": "Configure custom SMTP server in realm settings.",
+        "es": "Configure un servidor SMTP personalizado en los ajustes del realm.",
+        "ja": "レルム設定でカスタム SMTP サーバーを設定します。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_email"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -973,7 +1143,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "FreeMarker email templates for all transactional emails."
+        "en": "FreeMarker email templates for all transactional emails.",
+        "es": "Plantillas de correo FreeMarker para todos los correos transaccionales.",
+        "ja": "すべてのトランザクションメールに FreeMarker のメールテンプレートを使用できます。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -982,7 +1154,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Protocol mappers and scripted mappers for custom token claims."
+        "en": "Protocol mappers and scripted mappers for custom token claims.",
+        "es": "Protocol mappers y mappers con scripts para claims de token personalizados.",
+        "ja": "カスタムトークンクレーム向けのプロトコルマッパーとスクリプトマッパー。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_protocol-mappers"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -991,7 +1165,9 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak offers authentication flow configuration via an administrative tree editor in the Admin Console, but does not offer a visual drag-and-drop no-code flow builder."
+        "en": "Keycloak offers authentication flow configuration via an administrative tree editor in the Admin Console, but does not offer a visual drag-and-drop no-code flow builder.",
+        "es": "Keycloak ofrece la configuración de flujos de autenticación mediante un editor de árbol administrativo en la Admin Console, pero no ofrece un constructor visual de flujos sin código de arrastrar y soltar.",
+        "ja": "Keycloak は Admin Console の管理用ツリーエディターで認証フローを設定できますが、ビジュアルなドラッグアンドドロップ式のノーコードフロービルダーは提供していません。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_authentication-flows"],
       "plans": []
@@ -1000,7 +1176,9 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not offer built-in identity document verification or biometric liveness proofing. Third-party identity proofing providers must be integrated via custom authenticator SPIs."
+        "en": "Keycloak does not offer built-in identity document verification or biometric liveness proofing. Third-party identity proofing providers must be integrated via custom authenticator SPIs.",
+        "es": "Keycloak no ofrece verificación de documentos de identidad integrada ni comprobación biométrica de vida. Los proveedores de verificación de identidad de terceros deben integrarse mediante SPI de autenticador personalizados.",
+        "ja": "Keycloak には、組み込みの本人確認書類の検証や生体認証によるライブネス確認はありません。サードパーティの本人確認プロバイダーは、カスタム authenticator SPI を通じて統合する必要があります。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_auth_spi"],
       "plans": []
@@ -1009,7 +1187,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak does not natively support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or Self-Sovereign Identity (SSI) protocols."
+        "en": "Keycloak does not natively support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or Self-Sovereign Identity (SSI) protocols.",
+        "es": "Keycloak no admite de forma nativa las Verifiable Credentials de W3C, los identificadores descentralizados (DID) ni los protocolos de identidad autosoberana (SSI).",
+        "ja": "Keycloak は、W3C Verifiable Credentials、分散型識別子（DID）、自己主権型アイデンティティ（SSI）プロトコルをネイティブではサポートしていません。"
       },
       "links": [
         "https://github.com/keycloak/keycloak/discussions/21447",
@@ -1021,7 +1201,9 @@
       "identifier": "billing_integration",
       "status": "not_supported",
       "description": {
-        "en": "Keycloak is an open-source identity and access management solution with no built-in billing, subscription management, or payment gateway functionality."
+        "en": "Keycloak is an open-source identity and access management solution with no built-in billing, subscription management, or payment gateway functionality.",
+        "es": "Keycloak es una solución de gestión de identidades y accesos de código abierto sin funciones integradas de facturación, gestión de suscripciones ni pasarela de pago.",
+        "ja": "Keycloak はオープンソースの ID・アクセス管理ソリューションであり、課金、サブスクリプション管理、決済ゲートウェイの機能は組み込まれていません。"
       },
       "links": ["https://www.keycloak.org/documentation"],
       "plans": []
@@ -1030,7 +1212,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "Keycloak serves as an OAuth 2.1/OIDC authorization server for MCP (Model Context Protocol) servers. MCP spec 2025-03-26 is fully supported; MCP 2025-06-18 and later are partially supported (missing RFC 8707 Resource Indicators). OAuth Client ID Metadata Document support is experimental."
+        "en": "Keycloak serves as an OAuth 2.1/OIDC authorization server for MCP (Model Context Protocol) servers. MCP spec 2025-03-26 is fully supported; MCP 2025-06-18 and later are partially supported (missing RFC 8707 Resource Indicators). OAuth Client ID Metadata Document support is experimental.",
+        "es": "Keycloak actúa como servidor de autorización OAuth 2.1/OIDC para servidores MCP (Model Context Protocol). La especificación MCP 2025-03-26 es totalmente compatible; MCP 2025-06-18 y posteriores son parcialmente compatibles (falta RFC 8707 Resource Indicators). La compatibilidad con OAuth Client ID Metadata Document es experimental.",
+        "ja": "Keycloak は、MCP（Model Context Protocol）サーバー向けの OAuth 2.1/OIDC 認可サーバーとして機能します。MCP 仕様 2025-03-26 は完全にサポートされており、MCP 2025-06-18 以降は部分的にサポートされています（RFC 8707 Resource Indicators が未対応）。OAuth Client ID Metadata Document のサポートは実験的です。"
       },
       "links": ["https://www.keycloak.org/securing-apps/mcp-authz-server"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -1040,7 +1224,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak runs on Quarkus/OpenJDK. OpenJDK's TLS provider (SunJSSE) does not yet support ML-KEM as a TLS 1.3 named group - that work is JEP 527 ('Post-Quantum Hybrid Key Exchange for TLS 1.3'), targeted for JDK 27, still in early-access. Keycloak's own docs also recommend terminating TLS at a reverse proxy (nginx/HAProxy/ALB) rather than on Keycloak itself, so PQC TLS support would depend on that proxy's stack, not Keycloak/JDK."
+        "en": "Keycloak runs on Quarkus/OpenJDK. OpenJDK's TLS provider (SunJSSE) does not yet support ML-KEM as a TLS 1.3 named group - that work is JEP 527 ('Post-Quantum Hybrid Key Exchange for TLS 1.3'), targeted for JDK 27, still in early-access. Keycloak's own docs also recommend terminating TLS at a reverse proxy (nginx/HAProxy/ALB) rather than on Keycloak itself, so PQC TLS support would depend on that proxy's stack, not Keycloak/JDK.",
+        "es": "Keycloak se ejecuta sobre Quarkus/OpenJDK. El proveedor TLS de OpenJDK (SunJSSE) aún no admite ML-KEM como grupo con nombre de TLS 1.3: ese trabajo es JEP 527 ('Post-Quantum Hybrid Key Exchange for TLS 1.3'), previsto para JDK 27 y todavía en acceso anticipado. La propia documentación de Keycloak también recomienda terminar TLS en un proxy inverso (nginx/HAProxy/ALB) en lugar de en Keycloak, por lo que la compatibilidad con TLS poscuántico dependería de la pila de ese proxy, no de Keycloak/JDK.",
+        "ja": "Keycloak は Quarkus/OpenJDK 上で動作します。OpenJDK の TLS プロバイダー（SunJSSE）は、ML-KEM を TLS 1.3 の名前付きグループとしてまだサポートしていません。この対応は JEP 527（「Post-Quantum Hybrid Key Exchange for TLS 1.3」）で、JDK 27 を目標としており、現在は早期アクセス段階です。Keycloak 自身のドキュメントも、Keycloak 自体ではなくリバースプロキシ（nginx/HAProxy/ALB）で TLS を終端することを推奨しているため、PQC の TLS サポートは Keycloak/JDK ではなく、そのプロキシのスタックに依存します。"
       },
       "links": ["https://openjdk.org/jeps/527", "https://www.keycloak.org/server/reverseproxy"],
       "plans": []
@@ -1050,7 +1236,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak maintainers opened a dedicated GitHub discussion evaluating ML-DSA/Dilithium, Falcon, and SLH-DSA/SPHINCS+ for token signing, but concluded standards aren't ready - JWK representation of PQC keys is unresolved, hybrid signatures aren't supported by JWS, and PQC-only signatures aren't yet recommended for production. No PQC signing algorithm is implemented."
+        "en": "Keycloak maintainers opened a dedicated GitHub discussion evaluating ML-DSA/Dilithium, Falcon, and SLH-DSA/SPHINCS+ for token signing, but concluded standards aren't ready - JWK representation of PQC keys is unresolved, hybrid signatures aren't supported by JWS, and PQC-only signatures aren't yet recommended for production. No PQC signing algorithm is implemented.",
+        "es": "Los mantenedores de Keycloak abrieron un debate dedicado en GitHub para evaluar ML-DSA/Dilithium, Falcon y SLH-DSA/SPHINCS+ para la firma de tokens, pero concluyeron que los estándares no están listos: la representación JWK de las claves PQC no está resuelta, las firmas híbridas no son compatibles con JWS y las firmas solo PQC aún no se recomiendan para producción. No se ha implementado ningún algoritmo de firma PQC.",
+        "ja": "Keycloak のメンテナーは、トークン署名に向けた ML-DSA/Dilithium、Falcon、SLH-DSA/SPHINCS+ を評価する専用の GitHub ディスカッションを開きましたが、標準が整っていないと結論づけました。PQC 鍵の JWK 表現は未解決で、ハイブリッド署名は JWS ではサポートされず、PQC のみの署名は本番環境ではまだ推奨されていません。PQC 署名アルゴリズムは実装されていません。"
       },
       "links": [
         "https://github.com/keycloak/keycloak/discussions/40496",
@@ -1063,7 +1251,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak has an active, product-specific public roadmap: tracking issue #43690 'Post-Quantum Cryptography (PQC) readiness,' targeting milestone 27.0.0, explicitly scoped to add optional PQC algorithms without making them default or removing legacy algorithms. A follow-up research spike (#45168) was scheduled for milestone 26.7.0 - the most concrete, product-specific PQC roadmap found across all researched IAM vendors."
+        "en": "Keycloak has an active, product-specific public roadmap: tracking issue #43690 'Post-Quantum Cryptography (PQC) readiness,' targeting milestone 27.0.0, explicitly scoped to add optional PQC algorithms without making them default or removing legacy algorithms. A follow-up research spike (#45168) was scheduled for milestone 26.7.0 - the most concrete, product-specific PQC roadmap found across all researched IAM vendors.",
+        "es": "Keycloak tiene una hoja de ruta pública activa y específica del producto: la incidencia de seguimiento #43690 'Post-Quantum Cryptography (PQC) readiness', con hito 27.0.0, cuyo alcance es explícitamente añadir algoritmos PQC opcionales sin convertirlos en predeterminados ni eliminar los algoritmos heredados. Se programó un spike de investigación posterior (#45168) para el hito 26.7.0; es la hoja de ruta PQC específica de producto más concreta encontrada entre todos los proveedores de IAM investigados.",
+        "ja": "Keycloak には、製品固有の公開ロードマップがあります。トラッキング課題 #43690「Post-Quantum Cryptography (PQC) readiness」がマイルストーン 27.0.0 を目標としており、PQC アルゴリズムをオプションとして追加し、デフォルトにはせず、レガシーアルゴリズムも削除しない範囲であることが明記されています。フォローアップのリサーチスパイク（#45168）はマイルストーン 26.7.0 に予定されており、調査したすべての IAM ベンダーの中で、製品固有の PQC ロードマップとして最も具体的です。"
       },
       "links": [
         "https://github.com/keycloak/keycloak/issues/43690",
@@ -1076,7 +1266,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak supports standard JWE encryption algorithms (RSA-OAEP, AES-GCM) but does not support Post-Quantum KEMs (such as ML-KEM) or HPKE (RFC 9180)."
+        "en": "Keycloak supports standard JWE encryption algorithms (RSA-OAEP, AES-GCM) but does not support Post-Quantum KEMs (such as ML-KEM) or HPKE (RFC 9180).",
+        "es": "Keycloak admite algoritmos de cifrado JWE estándar (RSA-OAEP, AES-GCM), pero no admite KEM poscuánticos (como ML-KEM) ni HPKE (RFC 9180).",
+        "ja": "Keycloak は標準的な JWE 暗号化アルゴリズム（RSA-OAEP、AES-GCM）をサポートしていますが、ポスト量子 KEM（ML-KEM など）や HPKE（RFC 9180）はサポートしていません。"
       },
       "links": [
         "https://www.keycloak.org/docs/latest/server_admin/index.html#_keys",
@@ -1089,7 +1281,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak mTLS client authentication relies on standard classical X.509 RSA/ECDSA certificates. Post-quantum hybrid or PQC certificates are not supported."
+        "en": "Keycloak mTLS client authentication relies on standard classical X.509 RSA/ECDSA certificates. Post-quantum hybrid or PQC certificates are not supported.",
+        "es": "La autenticación de cliente mTLS de Keycloak se basa en certificados X.509 RSA/ECDSA clásicos estándar. No se admiten certificados poscuánticos híbridos ni PQC.",
+        "ja": "Keycloak の mTLS クライアント認証は、標準的な従来型の X.509 RSA/ECDSA 証明書に依存しています。ポスト量子ハイブリッド証明書や PQC 証明書はサポートされていません。"
       },
       "links": ["https://www.keycloak.org/server/enabletls", "https://github.com/keycloak/keycloak/issues/43690"],
       "plans": []
@@ -1099,7 +1293,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Keycloak does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS)."
+        "en": "Keycloak does not support NIST SP 800-208 stateful hash-based signature schemes (LMS/HSS, XMSS).",
+        "es": "Keycloak no admite los esquemas de firma basados en hash con estado de NIST SP 800-208 (LMS/HSS, XMSS).",
+        "ja": "Keycloak は、NIST SP 800-208 のステートフルなハッシュベース署名方式（LMS/HSS、XMSS）をサポートしていません。"
       },
       "links": [
         "https://github.com/keycloak/keycloak/discussions/40496",
@@ -1124,7 +1320,9 @@
       "status": "supported",
       "category": "token_formats",
       "description": {
-        "en": "Keycloak supports CWT (CBOR Web Token) proofs and COSE algorithm mappings in its OID4VCI (OpenID for Verifiable Credential Issuance) and ISO/IEC 18013-5 mdoc mobile credential modules (ProofTypeCWT and MdocAlgorithm)."
+        "en": "Keycloak supports CWT (CBOR Web Token) proofs and COSE algorithm mappings in its OID4VCI (OpenID for Verifiable Credential Issuance) and ISO/IEC 18013-5 mdoc mobile credential modules (ProofTypeCWT and MdocAlgorithm).",
+        "es": "Keycloak admite pruebas CWT (CBOR Web Token) y asignaciones de algoritmos COSE en sus módulos de credenciales móviles OID4VCI (OpenID for Verifiable Credential Issuance) e ISO/IEC 18013-5 mdoc (ProofTypeCWT y MdocAlgorithm).",
+        "ja": "Keycloak は、OID4VCI（OpenID for Verifiable Credential Issuance）と ISO/IEC 18013-5 mdoc モバイル資格情報モジュール（ProofTypeCWT と MdocAlgorithm）で、CWT（CBOR Web Token）プルーフと COSE アルゴリズムマッピングをサポートしています。"
       },
       "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html", "https://github.com/keycloak/keycloak"],
       "plans": ["Open Source", "Red Hat SSO"]
@@ -1267,7 +1465,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "partial",
         "description": {
-          "en": "Supports through OpenID Connect Discovery"
+          "en": "Supports through OpenID Connect Discovery",
+          "es": "Compatible mediante OpenID Connect Discovery",
+          "ja": "OpenID Connect Discoveryを通じてサポートしています"
         },
         "links": ["https://www.keycloak.org/securing-apps/oidc-layers#_endpoints"],
         "plans": ["Open Source", "Red Hat SSO"]
@@ -1382,7 +1582,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
         "description": {
-          "en": "Configurable via a realm's 'Revoke Refresh Token' and 'Refresh Token Max Reuse' settings, letting a rotated-out refresh token be reused a limited number of times to absorb race conditions."
+          "en": "Configurable via a realm's 'Revoke Refresh Token' and 'Refresh Token Max Reuse' settings, letting a rotated-out refresh token be reused a limited number of times to absorb race conditions.",
+          "es": "Configurable mediante los ajustes 'Revoke Refresh Token' y 'Refresh Token Max Reuse' de un realm, lo que permite reutilizar un número limitado de veces un refresh token rotado para absorber condiciones de carrera.",
+          "ja": "レルムの「Revoke Refresh Token」と「Refresh Token Max Reuse」の設定で構成でき、ローテーションで置き換えられたリフレッシュトークンを限られた回数だけ再利用できるため、競合状態を吸収できます。"
         },
         "links": ["https://www.keycloak.org/docs/latest/server_admin/"],
         "plans": ["Open Source", "Red Hat SSO"]

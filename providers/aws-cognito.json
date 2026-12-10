@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Amazon Cognito",
   "abstract": {
-    "en": "AWS-native CIAM with three feature tiers (Lite/Essentials/Plus). Offers the lowest per-MAU cost at scale and deep AWS ecosystem integration via Lambda triggers."
+    "en": "AWS-native CIAM with three feature tiers (Lite/Essentials/Plus). Offers the lowest per-MAU cost at scale and deep AWS ecosystem integration via Lambda triggers.",
+    "es": "CIAM nativo de AWS con tres niveles de funciones (Lite/Essentials/Plus). Ofrece el coste por MAU más bajo a gran escala y una profunda integración con el ecosistema de AWS mediante triggers de Lambda.",
+    "ja": "3 つの機能ティア（Lite/Essentials/Plus）を備えた AWS ネイティブの CIAM。大規模利用時の MAU あたりコストが最も低く、Lambda トリガーによって AWS エコシステムと深く統合できます。"
   },
   "identifier": "aws-cognito",
   "status": "active",
@@ -47,7 +49,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "50,000 MAU/month"
+      "en": "50,000 MAU/month",
+      "es": "50.000 MAU/mes",
+      "ja": "50,000 MAU/月"
     },
     "freeTierMau": 50000,
     "pricingModel": "mau",
@@ -61,7 +65,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (50K MAU)"
+          "en": "Free (50K MAU)",
+          "es": "Gratis (50 K MAU)",
+          "ja": "無料（50K MAU）"
         },
         "amount": 0,
         "usage": {
@@ -136,7 +142,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Google, Facebook, Apple, Amazon, custom OIDC/SAML providers."
+        "en": "Google, Facebook, Apple, Amazon, custom OIDC/SAML providers.",
+        "es": "Google, Facebook, Apple, Amazon, proveedores OIDC/SAML personalizados.",
+        "ja": "Google、Facebook、Apple、Amazon、カスタム OIDC/SAML プロバイダー。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-social-idp.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -145,7 +153,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Available on Essentials and Plus tiers."
+        "en": "Available on Essentials and Plus tiers.",
+        "es": "Disponible en los niveles Essentials y Plus.",
+        "ja": "Essentials および Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pools-passkeys.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -154,7 +164,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP available on Essentials tier and above."
+        "en": "Email OTP available on Essentials tier and above.",
+        "es": "OTP por correo electrónico disponible en el nivel Essentials y superiores.",
+        "ja": "メール OTP は Essentials ティア以上で利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-authentication-flow-methods.html"
@@ -165,7 +177,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Phone OTP (SMS) available on Essentials tier and above."
+        "en": "Phone OTP (SMS) available on Essentials tier and above.",
+        "es": "OTP por teléfono (SMS) disponible en el nivel Essentials y superiores.",
+        "ja": "電話の OTP（SMS）は Essentials ティア以上で利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-authentication-flow-methods.html"
@@ -176,7 +190,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Magic link authentication is not natively supported by Amazon Cognito."
+        "en": "Magic link authentication is not natively supported by Amazon Cognito.",
+        "es": "Amazon Cognito no admite de forma nativa la autenticación con enlace mágico.",
+        "ja": "マジックリンク認証は Amazon Cognito ではネイティブにサポートされていません。"
       },
       "plans": []
     },
@@ -184,7 +200,9 @@
       "identifier": "anonymous_authentication",
       "status": "supported",
       "description": {
-        "en": "Supported via Amazon Cognito Identity Pools (Federated Identities) for unauthenticated guest access."
+        "en": "Supported via Amazon Cognito Identity Pools (Federated Identities) for unauthenticated guest access.",
+        "es": "Compatible mediante Amazon Cognito Identity Pools (Federated Identities) para acceso de invitados no autenticados.",
+        "ja": "未認証のゲストアクセス向けに、Amazon Cognito Identity Pools（Federated Identities）経由でサポートされます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -193,7 +211,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "TOTP MFA available on Essentials and Plus tiers."
+        "en": "TOTP MFA available on Essentials and Plus tiers.",
+        "es": "MFA TOTP disponible en los niveles Essentials y Plus.",
+        "ja": "TOTP MFA は Essentials および Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-mfa.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -202,7 +222,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not natively supported. Requires custom authentication flow via Lambda triggers."
+        "en": "Not natively supported. Requires custom authentication flow via Lambda triggers.",
+        "es": "No es compatible de forma nativa. Requiere un flujo de autenticación personalizado mediante triggers de Lambda.",
+        "ja": "ネイティブにはサポートされていません。Lambda トリガーによるカスタム認証フローが必要です。"
       },
       "plans": []
     },
@@ -210,7 +232,9 @@
       "identifier": "u2f_mfa",
       "status": "partial",
       "description": {
-        "en": "Not natively supported as U2F. Modern hardware keys (YubiKeys) are supported via native WebAuthn/Passkey support."
+        "en": "Not natively supported as U2F. Modern hardware keys (YubiKeys) are supported via native WebAuthn/Passkey support.",
+        "es": "No es compatible de forma nativa como U2F. Las llaves de hardware modernas (YubiKeys) son compatibles mediante el soporte nativo de WebAuthn/Passkey.",
+        "ja": "U2F としてはネイティブにサポートされていません。最新のハードウェアキー（YubiKey）は、ネイティブの WebAuthn/パスキーのサポートによって利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pools-passkeys.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -219,7 +243,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "WebAuthn MFA available via passkeys on Essentials tier and above."
+        "en": "WebAuthn MFA available via passkeys on Essentials tier and above.",
+        "es": "MFA WebAuthn disponible mediante passkeys en el nivel Essentials y superiores.",
+        "ja": "WebAuthn MFA は、Essentials ティア以上でパスキー経由で利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pools-passkeys.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -228,7 +254,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Email OTP MFA available on Essentials and Plus tiers."
+        "en": "Email OTP MFA available on Essentials and Plus tiers.",
+        "es": "MFA por OTP de correo electrónico disponible en los niveles Essentials y Plus.",
+        "ja": "メール OTP MFA は Essentials および Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-mfa-email-message.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -237,7 +265,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS OTP MFA available on Essentials and Plus tiers."
+        "en": "SMS OTP MFA available on Essentials and Plus tiers.",
+        "es": "MFA por OTP de SMS disponible en los niveles Essentials y Plus.",
+        "ja": "SMS OTP MFA は Essentials および Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-mfa-sms-message.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -246,7 +276,9 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Static backup codes not supported. MFA recovery requires admin reset or custom implementation."
+        "en": "Static backup codes not supported. MFA recovery requires admin reset or custom implementation.",
+        "es": "No se admiten códigos de respaldo estáticos. La recuperación de MFA requiere un restablecimiento por parte del administrador o una implementación personalizada.",
+        "ja": "静的なバックアップコードはサポートされていません。MFA の復旧には、管理者によるリセットまたはカスタム実装が必要です。"
       },
       "plans": []
     },
@@ -254,7 +286,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not natively supported. Requires custom implementation via SNS/Lambda."
+        "en": "Not natively supported. Requires custom implementation via SNS/Lambda.",
+        "es": "No es compatible de forma nativa. Requiere una implementación personalizada mediante SNS/Lambda.",
+        "ja": "ネイティブにはサポートされていません。SNS/Lambda によるカスタム実装が必要です。"
       },
       "plans": []
     },
@@ -262,7 +296,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Adaptive authentication with risk-based MFA on Plus tier."
+        "en": "Adaptive authentication with risk-based MFA on Plus tier.",
+        "es": "Autenticación adaptativa con MFA basada en el riesgo en el nivel Plus.",
+        "ja": "Plus ティアで、リスクベース MFA によるアダプティブ認証を利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-adaptive-authentication.html"
@@ -273,7 +309,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not natively supported. Requires custom integration via Lambda triggers."
+        "en": "Not natively supported. Requires custom integration via Lambda triggers.",
+        "es": "No es compatible de forma nativa. Requiere una integración personalizada mediante triggers de Lambda.",
+        "ja": "ネイティブにはサポートされていません。Lambda トリガーによるカスタム連携が必要です。"
       },
       "plans": []
     },
@@ -281,7 +319,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Supported via custom authentication flows using Lambda triggers (Pre-token generation or custom auth challenges)."
+        "en": "Supported via custom authentication flows using Lambda triggers (Pre-token generation or custom auth challenges).",
+        "es": "Compatible mediante flujos de autenticación personalizados con triggers de Lambda (Pre-token generation o desafíos de autenticación personalizados).",
+        "ja": "Lambda トリガー（トークン生成前、またはカスタム認証チャレンジ）を使用したカスタム認証フローによりサポートされます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-lambda-challenge-answer.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -309,7 +349,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 client credentials grant for M2M authentication. M2M app-client fee was removed in November 2025."
+        "en": "OAuth 2.0 client credentials grant for M2M authentication. M2M app-client fee was removed in November 2025.",
+        "es": "Grant de credenciales de cliente de OAuth 2.0 para la autenticación M2M. La tarifa por app-client M2M se eliminó en noviembre de 2025.",
+        "ja": "M2M 認証向けの OAuth 2.0 クライアントクレデンシャルグラント。M2M アプリクライアント料金は 2025 年 11 月に廃止されました。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-idp-settings.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -318,7 +360,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Configure OIDC identity providers per user pool."
+        "en": "Configure OIDC identity providers per user pool.",
+        "es": "Configura proveedores de identidad OIDC por cada user pool.",
+        "ja": "OIDC ID プロバイダーをユーザープールごとに設定します。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-oidc-idp.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -327,7 +371,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "Configure SAML identity providers per user pool."
+        "en": "Configure SAML identity providers per user pool.",
+        "es": "Configura proveedores de identidad SAML por cada user pool.",
+        "ja": "SAML ID プロバイダーをユーザープールごとに設定します。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-saml-idp.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -336,7 +382,9 @@
       "identifier": "active_directory_ldap",
       "status": "partial",
       "description": {
-        "en": "Active Directory/LDAP integration via SAML or OIDC federation only. No native LDAP connector."
+        "en": "Active Directory/LDAP integration via SAML or OIDC federation only. No native LDAP connector.",
+        "es": "Integración con Active Directory/LDAP solo mediante federación SAML u OIDC. No hay conector LDAP nativo.",
+        "ja": "Active Directory/LDAP との連携は、SAML または OIDC フェデレーション経由のみです。ネイティブの LDAP コネクタはありません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-saml-idp.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -345,7 +393,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) integration via SAML or OIDC federation."
+        "en": "Microsoft Entra ID (Azure AD) integration via SAML or OIDC federation.",
+        "es": "Integración con Microsoft Entra ID (Azure AD) mediante federación SAML u OIDC.",
+        "ja": "Microsoft Entra ID（Azure AD）との連携は、SAML または OIDC フェデレーション経由で行います。"
       },
       "links": [
         "https://aws.amazon.com/blogs/security/how-to-set-up-amazon-cognito-for-federated-authentication-using-azure-ad/"
@@ -362,7 +412,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Password hash import supported via the import job API."
+        "en": "Password hash import supported via the import job API.",
+        "es": "Importación de hashes de contraseñas compatible mediante la API de trabajos de importación.",
+        "ja": "パスワードハッシュのインポートは、インポートジョブ API でサポートされます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-import-users.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -371,7 +423,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via ListUsers API with pagination."
+        "en": "Export users via ListUsers API with pagination.",
+        "es": "Exportación de usuarios mediante la API ListUsers con paginación.",
+        "ja": "ページネーション付きの ListUsers API でユーザーをエクスポートします。"
       },
       "links": ["https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_ListUsers.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -380,7 +434,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
       "description": {
-        "en": "No native bulk update or delete API. Operations must be performed per-user via AdminUpdateUserAttributes or AdminDeleteUser."
+        "en": "No native bulk update or delete API. Operations must be performed per-user via AdminUpdateUserAttributes or AdminDeleteUser.",
+        "es": "No hay una API nativa de actualización o eliminación masiva. Las operaciones deben realizarse por usuario mediante AdminUpdateUserAttributes o AdminDeleteUser.",
+        "ja": "ネイティブの一括更新または一括削除 API はありません。AdminUpdateUserAttributes または AdminDeleteUser により、ユーザーごとに実行する必要があります。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AdminUpdateUserAttributes.html"
@@ -391,7 +447,9 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "description": {
-        "en": "CSV import only creates new users; existing users are skipped with a [SKIPPED] status. Upsert is not supported."
+        "en": "CSV import only creates new users; existing users are skipped with a [SKIPPED] status. Upsert is not supported.",
+        "es": "La importación CSV solo crea usuarios nuevos; los usuarios existentes se omiten con el estado [SKIPPED]. No se admite upsert.",
+        "ja": "CSV インポートは新規ユーザーの作成のみを行い、既存ユーザーは [SKIPPED] ステータスでスキップされます。アップサートはサポートされていません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-using-import-tool.html"],
       "plans": []
@@ -400,7 +458,9 @@
       "identifier": "legacy_username_import",
       "status": "not_supported",
       "description": {
-        "en": "Cognito enforces username constraints (max 128 chars, ASCII). Legacy usernames with arbitrary special characters cannot be directly imported."
+        "en": "Cognito enforces username constraints (max 128 chars, ASCII). Legacy usernames with arbitrary special characters cannot be directly imported.",
+        "es": "Cognito impone restricciones a los nombres de usuario (máx. 128 caracteres, ASCII). Los nombres de usuario heredados con caracteres especiales arbitrarios no se pueden importar directamente.",
+        "ja": "Cognito はユーザー名に制約（最大 128 文字、ASCII）を課しています。任意の特殊文字を含むレガシーなユーザー名は、そのままではインポートできません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-using-import-tool.html"],
       "plans": []
@@ -409,7 +469,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "CSV import can flag MFA as enabled but cannot import existing TOTP secrets or SMS enrollments. Users must re-enroll MFA after import."
+        "en": "CSV import can flag MFA as enabled but cannot import existing TOTP secrets or SMS enrollments. Users must re-enroll MFA after import.",
+        "es": "La importación CSV puede marcar MFA como activada, pero no puede importar secretos TOTP ni registros de SMS existentes. Los usuarios deben volver a registrar MFA tras la importación.",
+        "ja": "CSV インポートでは MFA を有効としてフラグ付けできますが、既存の TOTP シークレットや SMS 登録はインポートできません。インポート後、ユーザーは MFA を再登録する必要があります。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-using-import-tool.html"],
       "plans": []
@@ -418,7 +480,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Amazon Cognito User Pools do not support the SCIM protocol. SCIM is only available in AWS IAM Identity Center, which is a separate service."
+        "en": "Amazon Cognito User Pools do not support the SCIM protocol. SCIM is only available in AWS IAM Identity Center, which is a separate service.",
+        "es": "Los user pools de Amazon Cognito no admiten el protocolo SCIM. SCIM solo está disponible en AWS IAM Identity Center, que es un servicio independiente.",
+        "ja": "Amazon Cognito User Pools は SCIM プロトコルをサポートしていません。SCIM は、別サービスである AWS IAM Identity Center でのみ利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/managing-users.html"],
       "plans": []
@@ -427,7 +491,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Amazon Cognito User Pools do not support outbound SCIM provisioning."
+        "en": "Amazon Cognito User Pools do not support outbound SCIM provisioning.",
+        "es": "Los user pools de Amazon Cognito no admiten el aprovisionamiento SCIM saliente.",
+        "ja": "Amazon Cognito User Pools は、アウトバウンドの SCIM プロビジョニングをサポートしていません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/managing-users.html"],
       "plans": []
@@ -436,7 +502,9 @@
       "identifier": "scim_groups",
       "status": "not_supported",
       "description": {
-        "en": "Amazon Cognito User Pools do not support SCIM groups provisioning."
+        "en": "Amazon Cognito User Pools do not support SCIM groups provisioning.",
+        "es": "Los user pools de Amazon Cognito no admiten el aprovisionamiento de grupos SCIM.",
+        "ja": "Amazon Cognito User Pools は、SCIM グループのプロビジョニングをサポートしていません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/managing-users.html"],
       "plans": []
@@ -445,7 +513,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-time provisioning supported via SAML/OIDC federation. Amazon Cognito creates a user profile on first federated sign-in by mapping IdP attributes."
+        "en": "Just-in-time provisioning supported via SAML/OIDC federation. Amazon Cognito creates a user profile on first federated sign-in by mapping IdP attributes.",
+        "es": "Aprovisionamiento just-in-time compatible mediante federación SAML/OIDC. Amazon Cognito crea un perfil de usuario en el primer inicio de sesión federado mapeando los atributos del IdP.",
+        "ja": "ジャストインタイムプロビジョニングは、SAML/OIDC フェデレーションでサポートされます。Amazon Cognito は、初回のフェデレーションサインイン時に IdP の属性をマッピングしてユーザープロファイルを作成します。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html"
@@ -456,7 +526,9 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "description": {
-        "en": "Zero-downtime user migration via Lambda user migration trigger."
+        "en": "Zero-downtime user migration via Lambda user migration trigger.",
+        "es": "Migración de usuarios sin tiempo de inactividad mediante el trigger de Lambda de migración de usuarios.",
+        "ja": "Lambda のユーザー移行トリガーによる、ダウンタイムなしのユーザー移行。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-lambda-migrate-user.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -465,7 +537,9 @@
       "identifier": "self_service_profile_management",
       "status": "not_supported",
       "description": {
-        "en": "Managed Login does not support user self-service profile management such as attribute changes or MFA preference. Custom UI using Cognito APIs is required."
+        "en": "Managed Login does not support user self-service profile management such as attribute changes or MFA preference. Custom UI using Cognito APIs is required.",
+        "es": "Managed Login no admite la gestión del perfil por el propio usuario, como cambios de atributos o preferencias de MFA. Se requiere una interfaz personalizada que use las API de Cognito.",
+        "ja": "Managed Login は、属性の変更や MFA 設定など、ユーザーによるセルフサービスのプロファイル管理をサポートしていません。Cognito API を使用したカスタム UI が必要です。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-managed-login.html"],
       "plans": []
@@ -482,7 +556,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "Disable user accounts to prevent authentication via AdminDisableUser API."
+        "en": "Disable user accounts to prevent authentication via AdminDisableUser API.",
+        "es": "Desactiva cuentas de usuario para impedir la autenticación mediante la API AdminDisableUser.",
+        "ja": "AdminDisableUser API でユーザーアカウントを無効化し、認証を防止します。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AdminDisableUser.html"
@@ -493,7 +569,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom user attributes stored in the user pool. Up to 50 custom attributes, max 2048 characters each."
+        "en": "Custom user attributes stored in the user pool. Up to 50 custom attributes, max 2048 characters each.",
+        "es": "Atributos de usuario personalizados almacenados en el user pool. Hasta 50 atributos personalizados, de un máximo de 2048 caracteres cada uno.",
+        "ja": "カスタムユーザー属性はユーザープールに保存されます。カスタム属性は最大 50 個、各最大 2048 文字です。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-attributes.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -502,7 +580,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom attributes can be marked as write-protected for end users, functioning as app-managed metadata."
+        "en": "Custom attributes can be marked as write-protected for end users, functioning as app-managed metadata.",
+        "es": "Los atributos personalizados se pueden marcar como protegidos contra escritura para los usuarios finales, funcionando como metadatos gestionados por la aplicación.",
+        "ja": "カスタム属性にはエンドユーザーによる書き込みを禁止する設定ができ、アプリ管理のメタデータとして機能します。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-attributes.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -511,7 +591,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "Custom attribute values are limited to 2048 characters. A maximum of 50 custom attributes can be added per user pool."
+        "en": "Custom attribute values are limited to 2048 characters. A maximum of 50 custom attributes can be added per user pool.",
+        "es": "Los valores de los atributos personalizados están limitados a 2048 caracteres. Se pueden añadir un máximo de 50 atributos personalizados por user pool.",
+        "ja": "カスタム属性の値は 2048 文字までに制限されます。ユーザープールごとに追加できるカスタム属性は最大 50 個です。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/quotas.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -526,7 +608,9 @@
       "identifier": "rbac",
       "status": "partial",
       "description": {
-        "en": "Group-based access control. No fine-grained RBAC UI. Full RBAC requires Amazon Verified Permissions."
+        "en": "Group-based access control. No fine-grained RBAC UI. Full RBAC requires Amazon Verified Permissions.",
+        "es": "Control de acceso basado en grupos. Sin interfaz de RBAC detallado. El RBAC completo requiere Amazon Verified Permissions.",
+        "ja": "グループベースのアクセス制御。きめ細かな RBAC 用の UI はありません。完全な RBAC には Amazon Verified Permissions が必要です。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-user-groups.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -535,7 +619,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Multi-tenancy via separate user pools per tenant. No native B2B organization model."
+        "en": "Multi-tenancy via separate user pools per tenant. No native B2B organization model.",
+        "es": "Multitenencia mediante user pools independientes por tenant. Sin modelo nativo de organizaciones B2B.",
+        "ja": "テナントごとに別々のユーザープールを使用するマルチテナンシー。ネイティブの B2B 組織モデルはありません。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -549,7 +635,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Usernames are limited to 128 characters. Case sensitivity is configurable. Aliases (email, phone) can substitute for username at sign-in."
+        "en": "Usernames are limited to 128 characters. Case sensitivity is configurable. Aliases (email, phone) can substitute for username at sign-in.",
+        "es": "Los nombres de usuario están limitados a 128 caracteres. La distinción entre mayúsculas y minúsculas es configurable. Los alias (correo electrónico, teléfono) pueden sustituir al nombre de usuario al iniciar sesión.",
+        "ja": "ユーザー名は 128 文字までに制限されます。大文字小文字の区別は設定可能です。サインイン時には、エイリアス（メール、電話）をユーザー名の代わりに使用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-attributes.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -563,7 +651,9 @@
       "identifier": "abac",
       "status": "supported",
       "description": {
-        "en": "Attribute-based access control via Amazon Verified Permissions (Cedar policy language)."
+        "en": "Attribute-based access control via Amazon Verified Permissions (Cedar policy language).",
+        "es": "Control de acceso basado en atributos mediante Amazon Verified Permissions (lenguaje de políticas Cedar).",
+        "ja": "Amazon Verified Permissions（Cedar ポリシー言語）による属性ベースのアクセス制御。"
       },
       "links": ["https://aws.amazon.com/verified-permissions/"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -572,7 +662,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Fine-grained authorization via Amazon Verified Permissions using Cedar-based policies."
+        "en": "Fine-grained authorization via Amazon Verified Permissions using Cedar-based policies.",
+        "es": "Autorización detallada mediante Amazon Verified Permissions con políticas basadas en Cedar.",
+        "ja": "Cedar ベースのポリシーを使用した Amazon Verified Permissions による、きめ細かな認可。"
       },
       "links": ["https://aws.amazon.com/verified-permissions/"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -616,7 +708,9 @@
       "identifier": "fedramp",
       "status": "supported",
       "description": {
-        "en": "Amazon Cognito has FedRAMP authorization in select AWS GovCloud regions."
+        "en": "Amazon Cognito has FedRAMP authorization in select AWS GovCloud regions.",
+        "es": "Amazon Cognito tiene autorización FedRAMP en regiones seleccionadas de AWS GovCloud.",
+        "ja": "Amazon Cognito は、一部の AWS GovCloud リージョンで FedRAMP の認可を取得しています。"
       },
       "links": ["https://aws.amazon.com/compliance/fedramp/"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -640,7 +734,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Deploy in 29+ AWS regions worldwide."
+        "en": "Deploy in 29+ AWS regions worldwide.",
+        "es": "Despliegue en más de 29 regiones de AWS en todo el mundo.",
+        "ja": "世界 29 以上の AWS リージョンにデプロイできます。"
       },
       "links": ["https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/"],
       "values": ["US", "EU", "AP", "CA", "SA", "ME", "AF"],
@@ -650,7 +746,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Runs natively on AWS infrastructure. Dedicated GovCloud option available."
+        "en": "Runs natively on AWS infrastructure. Dedicated GovCloud option available.",
+        "es": "Se ejecuta de forma nativa en la infraestructura de AWS. Opción dedicada de GovCloud disponible.",
+        "ja": "AWS インフラストラクチャ上でネイティブに動作します。専用の GovCloud オプションを利用できます。"
       },
       "values": ["AWS"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -659,7 +757,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "CloudTrail logging for all Cognito API calls."
+        "en": "CloudTrail logging for all Cognito API calls.",
+        "es": "Registro con CloudTrail de todas las llamadas a la API de Cognito.",
+        "ja": "すべての Cognito API 呼び出しを CloudTrail に記録します。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/logging-using-cloudtrail.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -668,7 +768,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Stream logs to CloudWatch, S3, and Amazon Kinesis Firehose."
+        "en": "Stream logs to CloudWatch, S3, and Amazon Kinesis Firehose.",
+        "es": "Transmite los registros a CloudWatch, S3 y Amazon Kinesis Firehose.",
+        "ja": "ログを CloudWatch、S3、Amazon Kinesis Firehose にストリーミングします。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-advanced-security.html"
@@ -679,7 +781,9 @@
       "identifier": "security_center",
       "status": "partial",
       "description": {
-        "en": "Advanced security features available on Plus tier via the Cognito console."
+        "en": "Advanced security features available on Plus tier via the Cognito console.",
+        "es": "Funciones de seguridad avanzadas disponibles en el nivel Plus a través de la consola de Cognito.",
+        "ja": "高度なセキュリティ機能は、Cognito コンソールから Plus ティアで利用できます。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -697,7 +801,9 @@
       "identifier": "customer_managed_keys",
       "status": "not_supported",
       "description": {
-        "en": "Amazon Cognito encrypts user pool data internally and does not support customer-provided or customer-managed KMS keys for user pool encryption."
+        "en": "Amazon Cognito encrypts user pool data internally and does not support customer-provided or customer-managed KMS keys for user pool encryption.",
+        "es": "Amazon Cognito cifra internamente los datos del user pool y no admite claves KMS proporcionadas o gestionadas por el cliente para el cifrado de los user pools.",
+        "ja": "Amazon Cognito はユーザープールのデータを内部で暗号化しており、ユーザープールの暗号化に顧客提供または顧客管理の KMS キーを使用することをサポートしていません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/data-protection.html"],
       "plans": []
@@ -706,7 +812,9 @@
       "identifier": "bot_detection",
       "status": "partial",
       "description": {
-        "en": "Bot detection via AWS WAF integration. Not built-in to Cognito directly."
+        "en": "Bot detection via AWS WAF integration. Not built-in to Cognito directly.",
+        "es": "Detección de bots mediante la integración con AWS WAF. No está integrada directamente en Cognito.",
+        "ja": "ボット検出は AWS WAF との連携で行います。Cognito に直接組み込まれているわけではありません。"
       },
       "links": ["https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-acfp.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -723,7 +831,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Available on Plus tier."
+        "en": "Available on Plus tier.",
+        "es": "Disponible en el nivel Plus.",
+        "ja": "Plus ティアで利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-adaptive-authentication.html"
@@ -734,7 +844,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "description": {
-        "en": "Compromised credential detection available on Plus tier."
+        "en": "Compromised credential detection available on Plus tier.",
+        "es": "Detección de credenciales comprometidas disponible en el nivel Plus.",
+        "ja": "漏洩した認証情報の検出は、Plus ティアで利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-advanced-security.html"
@@ -745,7 +857,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated dark web credential monitoring. Cognito's compromised credentials detection (Plus tier) checks credentials against public breach lists, which is covered under breached_password_detection."
+        "en": "No dedicated dark web credential monitoring. Cognito's compromised credentials detection (Plus tier) checks credentials against public breach lists, which is covered under breached_password_detection.",
+        "es": "No hay monitorización específica de credenciales en la dark web. La detección de credenciales comprometidas de Cognito (nivel Plus) comprueba las credenciales frente a listas públicas de filtraciones, lo cual se cubre en breached_password_detection.",
+        "ja": "ダークウェブ上の認証情報を専用に監視する機能はありません。Cognito の漏洩認証情報検出（Plus ティア）は、公開されている漏洩リストと認証情報を照合するもので、breached_password_detection に含まれます。"
       },
       "plans": []
     },
@@ -753,7 +867,9 @@
       "identifier": "tenant_acl",
       "status": "not_supported",
       "description": {
-        "en": "No native per-tenant IP allowlist/blocklist. IP-based access control requires AWS WAF integration with a web ACL attached to the user pool."
+        "en": "No native per-tenant IP allowlist/blocklist. IP-based access control requires AWS WAF integration with a web ACL attached to the user pool.",
+        "es": "No hay lista de IP permitidas/bloqueadas nativa por tenant. El control de acceso basado en IP requiere la integración con AWS WAF con una web ACL asociada al user pool.",
+        "ja": "ネイティブのテナントごとの IP 許可リスト/拒否リストはありません。IP ベースのアクセス制御には、ユーザープールに関連付けた Web ACL を使用する AWS WAF との連携が必要です。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-waf.html"],
       "plans": []
@@ -762,7 +878,9 @@
       "identifier": "device_fingerprinting",
       "status": "supported",
       "description": {
-        "en": "Device tracking available on Plus tier for adaptive authentication."
+        "en": "Device tracking available on Plus tier for adaptive authentication.",
+        "es": "Seguimiento de dispositivos disponible en el nivel Plus para la autenticación adaptativa.",
+        "ja": "アダプティブ認証向けのデバイストラッキングは、Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-remember-devices.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -771,7 +889,9 @@
       "identifier": "per_org_branding",
       "status": "partial",
       "description": {
-        "en": "Per-app-client branding via Managed Login on Essentials tier and above."
+        "en": "Per-app-client branding via Managed Login on Essentials tier and above.",
+        "es": "Marca por app-client mediante Managed Login en el nivel Essentials y superiores.",
+        "ja": "アプリクライアントごとのブランディングは、Essentials ティア以上の Managed Login で利用できます。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -784,7 +904,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Managed Login hosted UI with visual editor on Essentials and Plus tiers."
+        "en": "Managed Login hosted UI with visual editor on Essentials and Plus tiers.",
+        "es": "Interfaz de inicio de sesión alojada Managed Login con editor visual en los niveles Essentials y Plus.",
+        "ja": "ビジュアルエディターを備えた Managed Login のホスト型 UI は、Essentials および Plus ティアで利用できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/hosted-ui-overview.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -793,7 +915,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Amplify UI components for embedding authentication in web and mobile apps."
+        "en": "Amplify UI components for embedding authentication in web and mobile apps.",
+        "es": "Componentes de Amplify UI para integrar la autenticación en aplicaciones web y móviles.",
+        "ja": "ウェブアプリやモバイルアプリに認証を埋め込むための Amplify UI コンポーネント。"
       },
       "links": ["https://ui.docs.amplify.aws/react/connected-components/authenticator"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -802,7 +926,9 @@
       "identifier": "white_label",
       "status": "partial",
       "description": {
-        "en": "Custom branding available on Essentials and Plus tiers. Full white-labeling requires custom domain and Managed Login."
+        "en": "Custom branding available on Essentials and Plus tiers. Full white-labeling requires custom domain and Managed Login.",
+        "es": "Marca personalizada disponible en los niveles Essentials y Plus. La marca blanca completa requiere un dominio personalizado y Managed Login.",
+        "ja": "カスタムブランディングは Essentials および Plus ティアで利用できます。完全なホワイトラベル化には、カスタムドメインと Managed Login が必要です。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -810,7 +936,9 @@
       "identifier": "localization",
       "status": "partial",
       "description": {
-        "en": "Hosted UI supports some localization; full i18n requires custom UI."
+        "en": "Hosted UI supports some localization; full i18n requires custom UI.",
+        "es": "La interfaz alojada admite cierta localización; la internacionalización completa requiere una interfaz personalizada.",
+        "ja": "ホスト型 UI は一部のローカライズに対応しています。完全な i18n にはカスタム UI が必要です。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -818,7 +946,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "partial",
       "description": {
-        "en": "Amplify UI Authenticator provides React, Vue, Angular, and React Native components."
+        "en": "Amplify UI Authenticator provides React, Vue, Angular, and React Native components.",
+        "es": "Amplify UI Authenticator ofrece componentes para React, Vue, Angular y React Native.",
+        "ja": "Amplify UI Authenticator は、React、Vue、Angular、React Native のコンポーネントを提供します。"
       },
       "links": ["https://ui.docs.amplify.aws/react/connected-components/authenticator"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -827,7 +957,9 @@
       "identifier": "login_analytics",
       "status": "partial",
       "description": {
-        "en": "Authentication metrics available via Amazon CloudWatch."
+        "en": "Authentication metrics available via Amazon CloudWatch.",
+        "es": "Métricas de autenticación disponibles a través de Amazon CloudWatch.",
+        "ja": "認証メトリクスは Amazon CloudWatch で確認できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-advanced-security.html"
@@ -838,7 +970,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "Amplify SDK covers JavaScript, React, React Native, iOS, Android, Flutter. AWS SDKs for all major languages."
+        "en": "Amplify SDK covers JavaScript, React, React Native, iOS, Android, Flutter. AWS SDKs for all major languages.",
+        "es": "El SDK de Amplify cubre JavaScript, React, React Native, iOS, Android y Flutter. SDK de AWS para todos los lenguajes principales.",
+        "ja": "Amplify SDK は JavaScript、React、React Native、iOS、Android、Flutter に対応しています。AWS SDK は主要なすべての言語に対応しています。"
       },
       "links": ["https://aws-amplify.github.io/"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -859,7 +993,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Lambda triggers for all authentication events (Pre-signup, Post-authentication, Pre-token generation, etc.)."
+        "en": "Lambda triggers for all authentication events (Pre-signup, Post-authentication, Pre-token generation, etc.).",
+        "es": "Triggers de Lambda para todos los eventos de autenticación (Pre-signup, Post-authentication, Pre-token generation, etc.).",
+        "ja": "すべての認証イベント（サインアップ前、認証後、トークン生成前など）に対する Lambda トリガー。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-identity-pools-working-with-aws-lambda-triggers.html"
@@ -870,7 +1006,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "description": {
-        "en": "AWS Lambda supports TypeScript natively."
+        "en": "AWS Lambda supports TypeScript natively.",
+        "es": "AWS Lambda admite TypeScript de forma nativa.",
+        "ja": "AWS Lambda は TypeScript をネイティブにサポートしています。"
       },
       "plans": ["Free", "Lite", "Essentials", "Plus"]
     },
@@ -884,7 +1022,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "Supported via AWS CDK, AWS CloudFormation, AWS SAM, and Amplify CLI. CDK provides L2 constructs for both User Pools and Identity Pools."
+        "en": "Supported via AWS CDK, AWS CloudFormation, AWS SAM, and Amplify CLI. CDK provides L2 constructs for both User Pools and Identity Pools.",
+        "es": "Compatible mediante AWS CDK, AWS CloudFormation, AWS SAM y Amplify CLI. CDK ofrece constructos L2 tanto para User Pools como para Identity Pools.",
+        "ja": "AWS CDK、AWS CloudFormation、AWS SAM、Amplify CLI でサポートされます。CDK は User Pools と Identity Pools の両方に L2 コンストラクトを提供します。"
       },
       "links": ["https://docs.aws.amazon.com/cdk/v2/guide/home.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -893,7 +1033,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "description": {
-        "en": "AWS Terraform provider covers all Cognito resources."
+        "en": "AWS Terraform provider covers all Cognito resources.",
+        "es": "El proveedor de Terraform de AWS cubre todos los recursos de Cognito.",
+        "ja": "AWS Terraform プロバイダーは、すべての Cognito リソースを対象としています。"
       },
       "links": ["https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/cognito_user_pool"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -902,7 +1044,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "User migration Lambda trigger connects to legacy databases."
+        "en": "User migration Lambda trigger connects to legacy databases.",
+        "es": "El trigger de Lambda de migración de usuarios se conecta a bases de datos heredadas.",
+        "ja": "ユーザー移行 Lambda トリガーが、レガシーなデータベースに接続します。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-lambda-migrate-user.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -911,7 +1055,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Lambda triggers fire on authentication events, acting as webhooks."
+        "en": "Lambda triggers fire on authentication events, acting as webhooks.",
+        "es": "Los triggers de Lambda se activan con los eventos de autenticación y actúan como webhooks.",
+        "ja": "Lambda トリガーが認証イベントで起動し、Webhook として機能します。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-identity-pools-working-with-aws-lambda-triggers.html"
@@ -922,7 +1068,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Managed Login visual editor available on Essentials and Plus tiers."
+        "en": "Managed Login visual editor available on Essentials and Plus tiers.",
+        "es": "Editor visual de Managed Login disponible en los niveles Essentials y Plus.",
+        "ja": "Managed Login のビジュアルエディターは、Essentials および Plus ティアで利用できます。"
       },
       "links": [
         "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-ui-customization.html"
@@ -933,7 +1081,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Amazon SES required for production email. Custom SMTP not natively supported."
+        "en": "Amazon SES required for production email. Custom SMTP not natively supported.",
+        "es": "Se requiere Amazon SES para el correo electrónico en producción. SMTP personalizado no es compatible de forma nativa.",
+        "ja": "本番環境のメール送信には Amazon SES が必要です。カスタム SMTP はネイティブにはサポートされていません。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-email.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -948,7 +1098,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Pre-token generation Lambda trigger allows adding custom claims to tokens."
+        "en": "Pre-token generation Lambda trigger allows adding custom claims to tokens.",
+        "es": "El trigger de Lambda Pre-token generation permite añadir claims personalizados a los tokens.",
+        "ja": "トークン生成前の Lambda トリガーにより、トークンにカスタムクレームを追加できます。"
       },
       "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-lambda-pre-token-generation.html"],
       "plans": ["Free", "Lite", "Essentials", "Plus"]
@@ -983,7 +1135,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Cognito's Hosted UI / managed login runs behind Amazon CloudFront. AWS announced (September 2025) that CloudFront TLS security policies now automatically enable hybrid post-quantum key exchange (ECDH + ML-KEM) for viewer-facing connections with no customer action required. This is infrastructure-level support inherited from CloudFront, not a Cognito-specific announcement."
+        "en": "Cognito's Hosted UI / managed login runs behind Amazon CloudFront. AWS announced (September 2025) that CloudFront TLS security policies now automatically enable hybrid post-quantum key exchange (ECDH + ML-KEM) for viewer-facing connections with no customer action required. This is infrastructure-level support inherited from CloudFront, not a Cognito-specific announcement.",
+        "es": "El Hosted UI / Managed Login de Cognito se ejecuta detrás de Amazon CloudFront. AWS anunció (septiembre de 2025) que las políticas de seguridad TLS de CloudFront ahora activan automáticamente el intercambio de claves híbrido poscuántico (ECDH + ML-KEM) para las conexiones de cara al visor, sin que el cliente tenga que hacer nada. Se trata de un soporte a nivel de infraestructura heredado de CloudFront, no de un anuncio específico de Cognito.",
+        "ja": "Cognito のホスト型 UI/Managed Login は Amazon CloudFront の背後で動作します。AWS は 2025 年 9 月に、CloudFront の TLS セキュリティポリシーが、ビューアー向け接続でハイブリッドのポスト量子鍵交換（ECDH + ML-KEM）を、お客様の操作なしで自動的に有効にするようになったと発表しました。これは CloudFront から引き継がれたインフラレベルのサポートであり、Cognito 固有の発表ではありません。"
       },
       "links": [
         "https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-cloudfront-TLS-policy-post-quantum-support",
@@ -996,7 +1150,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Cognito User Pools sign ID/access tokens with RS256; no ML-DSA/Dilithium signing option is documented for token issuance. AWS KMS and AWS Private CA gained ML-DSA support in November 2025 for code signing and certificate issuance, but this is not wired into Cognito's OIDC token signing."
+        "en": "Cognito User Pools sign ID/access tokens with RS256; no ML-DSA/Dilithium signing option is documented for token issuance. AWS KMS and AWS Private CA gained ML-DSA support in November 2025 for code signing and certificate issuance, but this is not wired into Cognito's OIDC token signing.",
+        "es": "Los user pools de Cognito firman los tokens de ID/acceso con RS256; no se documenta ninguna opción de firma ML-DSA/Dilithium para la emisión de tokens. AWS KMS y AWS Private CA incorporaron compatibilidad con ML-DSA en noviembre de 2025 para la firma de código y la emisión de certificados, pero esto no está integrado en la firma de tokens OIDC de Cognito.",
+        "ja": "Cognito User Pools は ID/アクセストークンを RS256 で署名しており、トークン発行用の ML-DSA/Dilithium 署名オプションはドキュメントに記載がありません。AWS KMS と AWS Private CA は 2025 年 11 月にコード署名と証明書発行向けの ML-DSA サポートを追加しましたが、Cognito の OIDC トークン署名には組み込まれていません。"
       },
       "links": ["https://aws.amazon.com/about-aws/whats-new/2025/11/aws-private-ca-post-quantum-digital-certificates/"],
       "plans": []
@@ -1006,7 +1162,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "AWS publishes a detailed, ongoing company-wide PQC migration program covering KMS, ACM, Private CA, S3, CloudFront, Secrets Manager, and ALB/NLB. Amazon Cognito itself is not named in any of these service lists, so the roadmap is AWS-wide/infra-level rather than Cognito-specific."
+        "en": "AWS publishes a detailed, ongoing company-wide PQC migration program covering KMS, ACM, Private CA, S3, CloudFront, Secrets Manager, and ALB/NLB. Amazon Cognito itself is not named in any of these service lists, so the roadmap is AWS-wide/infra-level rather than Cognito-specific.",
+        "es": "AWS publica un programa detallado y continuo de migración a PQC para toda la empresa que abarca KMS, ACM, Private CA, S3, CloudFront, Secrets Manager y ALB/NLB. Amazon Cognito en sí no aparece en ninguna de estas listas de servicios, por lo que la hoja de ruta es de AWS en conjunto y a nivel de infraestructura, no específica de Cognito.",
+        "ja": "AWS は、KMS、ACM、Private CA、S3、CloudFront、Secrets Manager、ALB/NLB を対象とする、詳細で継続的な全社規模の PQC 移行プログラムを公開しています。Amazon Cognito 自体はこれらのサービス一覧のどこにも挙げられていないため、このロードマップは Cognito 固有ではなく、AWS 全体のインフラレベルのものです。"
       },
       "links": [
         "https://aws.amazon.com/security/post-quantum-cryptography/",
@@ -1178,7 +1336,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "partial",
         "description": {
-          "en": "Supports through OpenID Connect Discovery"
+          "en": "Supports through OpenID Connect Discovery",
+          "es": "Compatible mediante OpenID Connect Discovery",
+          "ja": "OpenID Connect Discoveryを通じてサポートしています"
         },
         "plans": ["Free", "Lite", "Essentials", "Plus"]
       },
@@ -1293,7 +1453,9 @@
         "identifier": "rp_initiated_logout",
         "status": "partial",
         "description": {
-          "en": "AWS Cognito has a logout endpoint but it does not conform to the RP-Initiated Logout specification"
+          "en": "AWS Cognito has a logout endpoint but it does not conform to the RP-Initiated Logout specification",
+          "es": "AWS Cognito tiene un endpoint de cierre de sesión, pero no cumple con la especificación RP-Initiated Logout",
+          "ja": "AWS Cognito にはログアウトエンドポイントがありますが、RP-Initiated Logout の仕様には準拠していません"
         },
         "links": ["https://docs.aws.amazon.com/cognito/latest/developerguide/logout-endpoint.html"],
         "plans": ["Free", "Lite", "Essentials", "Plus"]

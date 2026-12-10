@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Dex",
   "abstract": {
-    "en": "Open-source OpenID Connect identity service written in Go that fronts other identity providers through pluggable connectors (LDAP, SAML 2.0, GitHub, GitLab, Google, Microsoft, LinkedIn, upstream OIDC and OAuth 2.0, and others). Applications and Kubernetes only need to speak OpenID Connect, and Dex issues the signed ID tokens. It is a federation layer rather than a user directory, with a local password connector for simple setups, customizable login templates, a gRPC API, and storage on PostgreSQL, MySQL, SQLite, etcd or Kubernetes CRDs. Self-hosted only, under Apache-2.0."
+    "en": "Open-source OpenID Connect identity service written in Go that fronts other identity providers through pluggable connectors (LDAP, SAML 2.0, GitHub, GitLab, Google, Microsoft, LinkedIn, upstream OIDC and OAuth 2.0, and others). Applications and Kubernetes only need to speak OpenID Connect, and Dex issues the signed ID tokens. It is a federation layer rather than a user directory, with a local password connector for simple setups, customizable login templates, a gRPC API, and storage on PostgreSQL, MySQL, SQLite, etcd or Kubernetes CRDs. Self-hosted only, under Apache-2.0.",
+    "es": "Servicio de identidad OpenID Connect de código abierto escrito en Go que actúa como frontal de otros proveedores de identidad mediante conectores enchufables (LDAP, SAML 2.0, GitHub, GitLab, Google, Microsoft, LinkedIn, OIDC y OAuth 2.0 upstream, entre otros). Las aplicaciones y Kubernetes solo necesitan hablar OpenID Connect, y Dex emite los ID tokens firmados. Es una capa de federación y no un directorio de usuarios, con un conector de contraseñas local para configuraciones sencillas, plantillas de inicio de sesión personalizables, una API gRPC y almacenamiento en PostgreSQL, MySQL, SQLite, etcd o CRD de Kubernetes. Solo autoalojado, bajo Apache-2.0.",
+    "ja": "Go で書かれたオープンソースの OpenID Connect ID サービス。プラグイン可能なコネクター (LDAP、SAML 2.0、GitHub、GitLab、Google、Microsoft、LinkedIn、アップストリームの OIDC と OAuth 2.0 など) を通じて、他の ID プロバイダーのフロントとして機能します。アプリケーションと Kubernetes は OpenID Connect を話せればよく、署名付き ID トークンは Dex が発行します。ユーザーディレクトリではなくフェデレーションレイヤーであり、シンプルな構成向けのローカルパスワードコネクター、カスタマイズ可能なログインテンプレート、gRPC API、PostgreSQL、MySQL、SQLite、etcd、Kubernetes CRD によるストレージを備えています。セルフホストのみで、Apache-2.0 ライセンスです。"
   },
   "identifier": "dex",
   "status": "active",
@@ -31,7 +33,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Free and open source, no usage limits."
+      "en": "Free and open source, no usage limits.",
+      "es": "Gratuito y de código abierto, sin límites de uso.",
+      "ja": "無料のオープンソースで、利用上限はありません。"
     },
     "pricingModel": "open-source",
     "pricingUrl": {
@@ -43,7 +47,9 @@
       {
         "name": "Open source",
         "price": {
-          "en": "Free"
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料"
         }
       }
     ]
@@ -74,7 +80,9 @@
       "identifier": "username_and_password_authentication",
       "status": "partial",
       "description": {
-        "en": "Static passwords in the configuration or the built-in local connector. There is no self-service sign-up or password reset."
+        "en": "Static passwords in the configuration or the built-in local connector. There is no self-service sign-up or password reset.",
+        "es": "Contraseñas estáticas en la configuración o en el conector local integrado. No hay registro ni restablecimiento de contraseña en autoservicio.",
+        "ja": "設定ファイル内の静的パスワード、または組み込みのローカルコネクター。セルフサービスのサインアップやパスワードリセットはありません。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -83,7 +91,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Connectors for GitHub, GitLab, Google, LinkedIn, Microsoft, Bitbucket Cloud and Gitea, plus generic OAuth 2.0."
+        "en": "Connectors for GitHub, GitLab, Google, LinkedIn, Microsoft, Bitbucket Cloud and Gitea, plus generic OAuth 2.0.",
+        "es": "Conectores para GitHub, GitLab, Google, LinkedIn, Microsoft, Bitbucket Cloud y Gitea, además de OAuth 2.0 genérico.",
+        "ja": "GitHub、GitLab、Google、LinkedIn、Microsoft、Bitbucket Cloud、Gitea 向けのコネクターと、汎用の OAuth 2.0 コネクター。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -172,7 +182,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Connect provider that issues signed JWT ID tokens."
+        "en": "OpenID Connect provider that issues signed JWT ID tokens.",
+        "es": "Proveedor OpenID Connect que emite ID tokens JWT firmados.",
+        "ja": "署名付き JWT ID トークンを発行する OpenID Connect プロバイダー。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -181,7 +193,9 @@
       "identifier": "saml2_protocol",
       "status": "not_supported",
       "description": {
-        "en": "Dex is an OIDC provider only. SAML is supported as an upstream connector."
+        "en": "Dex is an OIDC provider only. SAML is supported as an upstream connector.",
+        "es": "Dex es únicamente un proveedor OIDC. SAML es compatible como conector upstream.",
+        "ja": "Dex は OIDC プロバイダーのみです。SAML はアップストリームコネクターとしてサポートされます。"
       },
       "plans": []
     },
@@ -200,7 +214,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Upstream OpenID Connect connector."
+        "en": "Upstream OpenID Connect connector.",
+        "es": "Conector OpenID Connect upstream.",
+        "ja": "アップストリームの OpenID Connect コネクター。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -209,7 +225,9 @@
       "identifier": "saml_federation",
       "status": "partial",
       "description": {
-        "en": "Upstream SAML 2.0 connector. The README warns it is unmaintained and likely vulnerable to authentication bypasses, and it issues no refresh tokens."
+        "en": "Upstream SAML 2.0 connector. The README warns it is unmaintained and likely vulnerable to authentication bypasses, and it issues no refresh tokens.",
+        "es": "Conector SAML 2.0 upstream. El README advierte de que no tiene mantenimiento y de que probablemente sea vulnerable a elusiones de autenticación, y no emite refresh tokens.",
+        "ja": "アップストリームの SAML 2.0 コネクター。README は、これがメンテナンスされておらず、認証バイパスの脆弱性がある可能性が高いと警告しており、リフレッシュトークンも発行しません。"
       },
       "links": ["https://github.com/dexidp/dex#connectors"],
       "plans": ["Open source"]
@@ -218,7 +236,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP connector, rated stable."
+        "en": "LDAP connector, rated stable.",
+        "es": "Conector LDAP, calificado como estable.",
+        "ja": "LDAP コネクター。安定版と評価されています。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -417,7 +437,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Runs on any Kubernetes cluster, with Kubernetes CRDs or an SQL database as storage."
+        "en": "Runs on any Kubernetes cluster, with Kubernetes CRDs or an SQL database as storage.",
+        "es": "Se ejecuta en cualquier clúster de Kubernetes, con CRD de Kubernetes o una base de datos SQL como almacenamiento.",
+        "ja": "任意の Kubernetes クラスター上で動作し、ストレージには Kubernetes CRD または SQL データベースを使用します。"
       },
       "links": ["https://github.com/dexidp/dex"],
       "plans": ["Open source"]
@@ -501,7 +523,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Connector selection and login pages served by Dex."
+        "en": "Connector selection and login pages served by Dex.",
+        "es": "Páginas de selección de conector y de inicio de sesión servidas por Dex.",
+        "ja": "コネクターの選択画面とログインページは Dex が提供します。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -540,7 +564,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "gRPC API to manage clients and passwords."
+        "en": "gRPC API to manage clients and passwords.",
+        "es": "API gRPC para gestionar clientes y contraseñas.",
+        "ja": "クライアントとパスワードを管理する gRPC API。"
       },
       "links": ["https://dexidp.io/docs/"],
       "plans": ["Open source"]
@@ -698,7 +724,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh token support depends on the connector. The SAML connector issues none."
+          "en": "Refresh token support depends on the connector. The SAML connector issues none.",
+          "es": "La compatibilidad con refresh tokens depende del conector. El conector SAML no emite ninguno.",
+          "ja": "リフレッシュトークンのサポートはコネクターによって異なります。SAML コネクターは発行しません。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": ["Open source"]
@@ -745,7 +773,9 @@
         "identifier": "password_grant",
         "status": "supported",
         "description": {
-          "en": "Available for connectors that can verify a username and password, such as LDAP."
+          "en": "Available for connectors that can verify a username and password, such as LDAP.",
+          "es": "Disponible para los conectores que pueden verificar un nombre de usuario y una contraseña, como LDAP.",
+          "ja": "LDAP など、ユーザー名とパスワードを検証できるコネクターで利用できます。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": ["Open source"]
@@ -754,7 +784,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "The discovery document advertises end_session_endpoint, plus back-channel logout."
+          "en": "The discovery document advertises end_session_endpoint, plus back-channel logout.",
+          "es": "El documento de descubrimiento anuncia end_session_endpoint, además de logout por canal de retorno (back-channel).",
+          "ja": "ディスカバリードキュメントで end_session_endpoint とバックチャネルログアウトが公開されています。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": ["Open source"]
@@ -763,7 +795,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "Code challenge methods are configurable."
+          "en": "Code challenge methods are configurable.",
+          "es": "Los métodos de code challenge son configurables.",
+          "ja": "コードチャレンジメソッドは設定可能です。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": ["Open source"]
@@ -816,7 +850,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /device/code."
+          "en": "Served at /device/code.",
+          "es": "Servido en /device/code.",
+          "ja": "/device/code で提供されます。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": ["Open source"]
@@ -894,7 +930,9 @@
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
         "description": {
-          "en": "The discovery document has no registration_endpoint. Clients are static or created through the gRPC API."
+          "en": "The discovery document has no registration_endpoint. Clients are static or created through the gRPC API.",
+          "es": "El documento de descubrimiento no tiene registration_endpoint. Los clientes son estáticos o se crean mediante la API gRPC.",
+          "ja": "ディスカバリードキュメントに registration_endpoint はありません。クライアントは静的に定義するか、gRPC API で作成します。"
         },
         "links": ["https://github.com/dexidp/dex/tree/master/server"],
         "plans": []

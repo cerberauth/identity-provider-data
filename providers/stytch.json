@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Stytch",
   "abstract": {
-    "en": "Zero feature-gating CIAM platform. All features available from the free tier up to 10K MAU. Purpose-built B2B and B2C products with built-in fraud and risk protection."
+    "en": "Zero feature-gating CIAM platform. All features available from the free tier up to 10K MAU. Purpose-built B2B and B2C products with built-in fraud and risk protection.",
+    "es": "Plataforma CIAM sin restricción de funciones por plan. Todas las funciones están disponibles desde el nivel gratuito hasta 10K MAU. Productos B2B y B2C diseñados a medida con protección integrada contra fraude y riesgo.",
+    "ja": "機能制限のない CIAM プラットフォームです。すべての機能が、無料枠から 10K MAU まで利用できます。不正およびリスク対策を組み込んだ、B2B と B2C それぞれに特化した製品を提供します。"
   },
   "identifier": "stytch",
   "status": "active",
@@ -62,7 +64,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (10K MAU)"
+          "en": "Free (10K MAU)",
+          "es": "Gratis (10K MAU)",
+          "ja": "無料 (10K MAU)"
         },
         "amount": 0,
         "deployment": "saas",
@@ -75,7 +79,9 @@
       {
         "name": "Growth",
         "price": {
-          "en": "$0.04/MAU beyond the 10K free MAU"
+          "en": "$0.04/MAU beyond the 10K free MAU",
+          "es": "$0.04/MAU por encima de los 10K MAU gratuitos",
+          "ja": "無料の 10K MAU を超える分は $0.04/MAU"
         },
         "amount": 0,
         "deployment": "saas",
@@ -92,7 +98,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom"
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム"
         },
         "deployment": "saas"
       }
@@ -115,7 +123,9 @@
       "en": "https://stytch.com/pricing"
     },
     "scope": {
-      "en": "Enterprise plan"
+      "en": "Enterprise plan",
+      "es": "Plan Enterprise",
+      "ja": "Enterprise プラン"
     }
   },
   "lastVerified": "2026-09-21",
@@ -176,7 +186,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Email-and-password authentication via Stytch Passwords API. Uses zxcvbn (strength score 0–4) for password quality checking with configurable minimum strength. Supports both synchronous strength validation and async HaveIBeenPwned breach checking at signup. Password reset via email magic link or OTP. bcrypt hashing internally. Minimum 8 characters required by default."
+        "en": "Email-and-password authentication via Stytch Passwords API. Uses zxcvbn (strength score 0–4) for password quality checking with configurable minimum strength. Supports both synchronous strength validation and async HaveIBeenPwned breach checking at signup. Password reset via email magic link or OTP. bcrypt hashing internally. Minimum 8 characters required by default.",
+        "es": "Autenticación con correo y contraseña mediante la API Passwords de Stytch. Usa zxcvbn (puntuación de fortaleza de 0 a 4) para comprobar la calidad de la contraseña con una fortaleza mínima configurable. Admite tanto la validación de fortaleza síncrona como la comprobación asíncrona de filtraciones con HaveIBeenPwned en el registro. Restablecimiento de contraseña mediante magic link por correo u OTP. Hash bcrypt internamente. Por defecto se exige un mínimo de 8 caracteres.",
+        "ja": "Stytch Passwords API によるメールとパスワードの認証です。パスワード品質のチェックには zxcvbn (強度スコア 0～4) を使用し、最小強度は設定可能です。同期的な強度検証と、サインアップ時の非同期 HaveIBeenPwned による漏えいチェックの両方をサポートします。パスワードリセットはメールのマジックリンクまたは OTP で行います。内部では bcrypt でハッシュ化します。デフォルトでは最低 8 文字が必要です。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/passwords/overview", "https://stytch.com/docs/api/passwords"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -186,7 +198,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "OAuth 2.0 social login with 15+ built-in providers: Google, Apple, Facebook, GitHub, Microsoft, Discord, Slack, GitLab, LinkedIn, Spotify, TikTok, Twitter/X, Amazon, Coinbase, and Salesforce. Custom OAuth providers can be added via the Generic OAuth flow. Social accounts are automatically linked to an existing user profile if the email matches. All social providers are included on all plans."
+        "en": "OAuth 2.0 social login with 15+ built-in providers: Google, Apple, Facebook, GitHub, Microsoft, Discord, Slack, GitLab, LinkedIn, Spotify, TikTok, Twitter/X, Amazon, Coinbase, and Salesforce. Custom OAuth providers can be added via the Generic OAuth flow. Social accounts are automatically linked to an existing user profile if the email matches. All social providers are included on all plans.",
+        "es": "Inicio de sesión social OAuth 2.0 con más de 15 proveedores integrados: Google, Apple, Facebook, GitHub, Microsoft, Discord, Slack, GitLab, LinkedIn, Spotify, TikTok, Twitter/X, Amazon, Coinbase y Salesforce. Pueden añadirse proveedores OAuth personalizados mediante el flujo Generic OAuth. Las cuentas sociales se vinculan automáticamente a un perfil de usuario existente si el correo coincide. Todos los proveedores sociales están incluidos en todos los planes.",
+        "ja": "15 以上の組み込みプロバイダーによる OAuth 2.0 ソーシャルログインです。Google、Apple、Facebook、GitHub、Microsoft、Discord、Slack、GitLab、LinkedIn、Spotify、TikTok、Twitter/X、Amazon、Coinbase、Salesforce に対応します。カスタム OAuth プロバイダーは Generic OAuth フローで追加できます。メールアドレスが一致する場合、ソーシャルアカウントは既存のユーザープロフィールに自動的にリンクされます。すべてのソーシャルプロバイダーはすべてのプランに含まれます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/oauth/overview", "https://stytch.com/docs/api/oauth-overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -196,7 +210,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "FIDO2/WebAuthn passkeys supported as a primary authentication factor. Supports both platform authenticators (Touch ID, Face ID, Windows Hello) and roaming authenticators (YubiKey). Multiple passkeys per user supported. Requires a custom domain configured for the relying party ID. Passkeys are available on all plans."
+        "en": "FIDO2/WebAuthn passkeys supported as a primary authentication factor. Supports both platform authenticators (Touch ID, Face ID, Windows Hello) and roaming authenticators (YubiKey). Multiple passkeys per user supported. Requires a custom domain configured for the relying party ID. Passkeys are available on all plans.",
+        "es": "Passkeys FIDO2/WebAuthn admitidas como factor de autenticación principal. Admite autenticadores de plataforma (Touch ID, Face ID, Windows Hello) y autenticadores itinerantes (YubiKey). Se admiten varias passkeys por usuario. Requiere un dominio personalizado configurado para el ID de la relying party. Las passkeys están disponibles en todos los planes.",
+        "ja": "FIDO2/WebAuthn パスキーを主要な認証要素としてサポートします。プラットフォーム認証器 (Touch ID、Face ID、Windows Hello) とローミング認証器 (YubiKey) の両方に対応します。ユーザーごとに複数のパスキーを登録できます。リライングパーティ ID にはカスタムドメインの設定が必要です。パスキーはすべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/webauthn/overview",
@@ -209,7 +225,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "6-digit OTP codes delivered to the user's email address. Configurable expiration (default 10 minutes). Code is single-use. Works alongside magic links as a complementary passwordless method. Supports whitelabel email sending via custom SMTP or email providers. Available on all plans."
+        "en": "6-digit OTP codes delivered to the user's email address. Configurable expiration (default 10 minutes). Code is single-use. Works alongside magic links as a complementary passwordless method. Supports whitelabel email sending via custom SMTP or email providers. Available on all plans.",
+        "es": "Códigos OTP de 6 dígitos enviados a la dirección de correo del usuario. Caducidad configurable (10 minutos por defecto). El código es de un solo uso. Funciona junto con los magic links como método sin contraseña complementario. Admite el envío de correos de marca blanca mediante SMTP personalizado o proveedores de correo. Disponible en todos los planes.",
+        "ja": "ユーザーのメールアドレスに 6 桁の OTP コードを配信します。有効期限は設定可能です (デフォルトは 10 分)。コードは 1 回限り有効です。補完的なパスワードレス方式として、マジックリンクと併用できます。カスタム SMTP またはメールプロバイダー経由のホワイトラベルメール送信に対応します。すべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/email-otp/overview",
@@ -222,7 +240,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "6-digit OTP codes delivered via SMS. WhatsApp OTP also supported as an alternative delivery channel. Uses Stytch's built-in SMS sending (Twilio-backed) by default. Custom SMS provider configuration available. International phone numbers supported. Rate limiting applied per phone number to prevent abuse. Available on all plans."
+        "en": "6-digit OTP codes delivered via SMS. WhatsApp OTP also supported as an alternative delivery channel. Uses Stytch's built-in SMS sending (Twilio-backed) by default. Custom SMS provider configuration available. International phone numbers supported. Rate limiting applied per phone number to prevent abuse. Available on all plans.",
+        "es": "Códigos OTP de 6 dígitos enviados por SMS. También se admite OTP por WhatsApp como canal de entrega alternativo. Usa por defecto el envío de SMS integrado de Stytch (con Twilio). Se puede configurar un proveedor de SMS personalizado. Se admiten números de teléfono internacionales. Se aplica limitación de frecuencia por número de teléfono para evitar abusos. Disponible en todos los planes.",
+        "ja": "SMS で 6 桁の OTP コードを配信します。代替の配信チャネルとして WhatsApp OTP にも対応します。デフォルトでは Stytch 組み込みの SMS 送信 (Twilio ベース) を使用します。カスタム SMS プロバイダーの設定も可能です。国際電話番号に対応します。不正利用を防ぐため、電話番号ごとにレート制限が適用されます。すべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/sms-otp/overview",
@@ -235,7 +255,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "One-click email magic links — Stytch's signature feature. Token embedded in a URL with configurable redirect URI. Expiration configurable (default 1 hour). Supports login, signup, invite, and password reset flows. Cross-device usage requires browser continuity. Login and token retrieval happen server-side via the /authenticate endpoint. Available on all plans."
+        "en": "One-click email magic links — Stytch's signature feature. Token embedded in a URL with configurable redirect URI. Expiration configurable (default 1 hour). Supports login, signup, invite, and password reset flows. Cross-device usage requires browser continuity. Login and token retrieval happen server-side via the /authenticate endpoint. Available on all plans.",
+        "es": "Magic links por correo con un solo clic: la función distintiva de Stytch. Token incrustado en una URL con URI de redirección configurable. Caducidad configurable (1 hora por defecto). Admite flujos de inicio de sesión, registro, invitación y restablecimiento de contraseña. El uso entre dispositivos requiere continuidad del navegador. El inicio de sesión y la obtención del token se realizan en el servidor mediante el endpoint /authenticate. Disponible en todos los planes.",
+        "ja": "ワンクリックのメールマジックリンクで、Stytch の看板機能です。トークンは、リダイレクト URI を設定可能な URL に埋め込まれます。有効期限は設定可能です (デフォルトは 1 時間)。ログイン、サインアップ、招待、パスワードリセットの各フローに対応します。デバイスをまたいで利用するにはブラウザーの継続性が必要です。ログインとトークンの取得はサーバー側で /authenticate エンドポイントを通じて行われます。すべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/magic-links/overview",
@@ -248,7 +270,9 @@
       "status": "not_supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Stytch does not support anonymous or guest authentication as a first-class flow. All users must authenticate with a real credential. Developers can implement a guest-like experience by issuing short-lived sessions gated on full authentication, but there is no API for creating an anonymous user identity."
+        "en": "Stytch does not support anonymous or guest authentication as a first-class flow. All users must authenticate with a real credential. Developers can implement a guest-like experience by issuing short-lived sessions gated on full authentication, but there is no API for creating an anonymous user identity.",
+        "es": "Stytch no admite la autenticación anónima o de invitado como flujo de primera clase. Todos los usuarios deben autenticarse con una credencial real. Los desarrolladores pueden implementar una experiencia similar a la de invitado emitiendo sesiones de corta duración condicionadas a una autenticación completa, pero no hay ninguna API para crear una identidad de usuario anónimo.",
+        "ja": "Stytch は、匿名認証またはゲスト認証を第一級のフローとしてサポートしていません。すべてのユーザーは実際のクレデンシャルで認証する必要があります。開発者は、完全な認証を条件とする短寿命のセッションを発行することでゲストのような体験を実装できますが、匿名ユーザー ID を作成する API はありません。"
       },
       "links": [],
       "plans": []
@@ -258,7 +282,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "TOTP (RFC 6238) MFA using authenticator apps (Google Authenticator, Authy, 1Password, Microsoft Authenticator). QR code + manual secret provided at enrollment. 30-second time window with 1-window clock drift tolerance. Upon enrollment, 10 single-use backup codes are automatically generated. TOTP seed is 160-bit (SHA-1 HMAC per standard). Available on all plans."
+        "en": "TOTP (RFC 6238) MFA using authenticator apps (Google Authenticator, Authy, 1Password, Microsoft Authenticator). QR code + manual secret provided at enrollment. 30-second time window with 1-window clock drift tolerance. Upon enrollment, 10 single-use backup codes are automatically generated. TOTP seed is 160-bit (SHA-1 HMAC per standard). Available on all plans.",
+        "es": "MFA TOTP (RFC 6238) con aplicaciones de autenticación (Google Authenticator, Authy, 1Password, Microsoft Authenticator). Se proporcionan un código QR y un secreto manual durante el registro. Ventana de tiempo de 30 segundos con tolerancia de desfase de reloj de 1 ventana. Al registrarse se generan automáticamente 10 códigos de respaldo de un solo uso. La semilla TOTP es de 160 bits (HMAC SHA-1 según el estándar). Disponible en todos los planes.",
+        "ja": "認証アプリ (Google Authenticator、Authy、1Password、Microsoft Authenticator) を使用した TOTP (RFC 6238) による MFA です。登録時に QR コードと手動入力用のシークレットが提供されます。30 秒の時間ウィンドウで、1 ウィンドウ分の時計のずれを許容します。登録時に、1 回限り有効なバックアップコードが 10 個自動生成されます。TOTP シードは 160 ビットです (標準どおり SHA-1 HMAC)。すべてのプランで利用できます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/mfa/totp", "https://stytch.com/docs/api/totp-create"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -268,7 +294,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "HOTP (counter-based OTP per RFC 4226) is not natively supported as an MFA factor. Stytch implements only TOTP (time-based). Custom HOTP logic can be implemented server-side outside of Stytch but cannot be surfaced as a first-class Stytch MFA factor."
+        "en": "HOTP (counter-based OTP per RFC 4226) is not natively supported as an MFA factor. Stytch implements only TOTP (time-based). Custom HOTP logic can be implemented server-side outside of Stytch but cannot be surfaced as a first-class Stytch MFA factor.",
+        "es": "HOTP (OTP basado en contador según RFC 4226) no es compatible de forma nativa como factor MFA. Stytch implementa solo TOTP (basado en tiempo). Se puede implementar lógica HOTP personalizada en el servidor fuera de Stytch, pero no puede exponerse como factor MFA de primera clase de Stytch.",
+        "ja": "HOTP (RFC 4226 のカウンターベース OTP) は、MFA 要素としてネイティブにはサポートされていません。Stytch が実装しているのは TOTP (時間ベース) のみです。カスタムの HOTP ロジックは Stytch の外のサーバー側で実装できますが、Stytch の第一級の MFA 要素として提供することはできません。"
       },
       "links": [],
       "plans": []
@@ -278,7 +306,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "U2F hardware security keys (YubiKey, Titan Key) are supported through Stytch's WebAuthn implementation (FIDO2 supersedes the original U2F spec but maintains backward compatibility with U2F-enrolled devices). Biometric authenticators and hardware tokens are both supported as MFA factors. Available on all plans."
+        "en": "U2F hardware security keys (YubiKey, Titan Key) are supported through Stytch's WebAuthn implementation (FIDO2 supersedes the original U2F spec but maintains backward compatibility with U2F-enrolled devices). Biometric authenticators and hardware tokens are both supported as MFA factors. Available on all plans.",
+        "es": "Las llaves de seguridad de hardware U2F (YubiKey, Titan Key) se admiten mediante la implementación WebAuthn de Stytch (FIDO2 sustituye a la especificación U2F original, pero mantiene la retrocompatibilidad con dispositivos registrados con U2F). Los autenticadores biométricos y los tokens de hardware se admiten como factores MFA. Disponible en todos los planes.",
+        "ja": "U2F ハードウェアセキュリティキー (YubiKey、Titan Key) は、Stytch の WebAuthn 実装を通じてサポートされます (FIDO2 は元の U2F 仕様に取って代わりますが、U2F で登録済みのデバイスとの後方互換性は維持されます)。生体認証器とハードウェアトークンの両方が MFA 要素としてサポートされています。すべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/api/webauthn-register",
@@ -291,7 +321,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "WebAuthn / FIDO2 supported as both a primary authentication factor and as an MFA second factor. Supports platform authenticators (Touch ID, Face ID, Windows Hello) and roaming authenticators (hardware security keys). Multiple authenticators can be registered per user. Passkeys and WebAuthn are implemented via the same unified API. Available on all plans."
+        "en": "WebAuthn / FIDO2 supported as both a primary authentication factor and as an MFA second factor. Supports platform authenticators (Touch ID, Face ID, Windows Hello) and roaming authenticators (hardware security keys). Multiple authenticators can be registered per user. Passkeys and WebAuthn are implemented via the same unified API. Available on all plans.",
+        "es": "WebAuthn / FIDO2 compatible como factor de autenticación principal y como segundo factor MFA. Admite autenticadores de plataforma (Touch ID, Face ID, Windows Hello) y autenticadores itinerantes (llaves de seguridad de hardware). Se pueden registrar varios autenticadores por usuario. Las passkeys y WebAuthn se implementan mediante la misma API unificada. Disponible en todos los planes.",
+        "ja": "WebAuthn / FIDO2 は、主要な認証要素と MFA の第 2 要素の両方としてサポートされています。プラットフォーム認証器 (Touch ID、Face ID、Windows Hello) とローミング認証器 (ハードウェアセキュリティキー) に対応します。ユーザーごとに複数の認証器を登録できます。パスキーと WebAuthn は同じ統合 API で実装されています。すべてのプランで利用できます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/webauthn/overview",
@@ -304,7 +336,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Email OTP as a second factor. 6-digit code sent to the user's verified email address. Configurable expiration (default 10 minutes). Cannot simultaneously use email OTP as primary factor and as MFA factor in the same session flow without careful session management. Available on all plans."
+        "en": "Email OTP as a second factor. 6-digit code sent to the user's verified email address. Configurable expiration (default 10 minutes). Cannot simultaneously use email OTP as primary factor and as MFA factor in the same session flow without careful session management. Available on all plans.",
+        "es": "OTP por correo como segundo factor. Código de 6 dígitos enviado a la dirección de correo verificada del usuario. Caducidad configurable (10 minutos por defecto). No se puede usar a la vez el OTP por correo como factor principal y como factor MFA en el mismo flujo de sesión sin una gestión cuidadosa de la sesión. Disponible en todos los planes.",
+        "ja": "第 2 要素としてのメール OTP です。ユーザーの確認済みメールアドレスに 6 桁のコードが送信されます。有効期限は設定可能です (デフォルトは 10 分)。慎重なセッション管理を行わない限り、同じセッションフローでメール OTP を主要要素と MFA 要素の両方として同時に使用することはできません。すべてのプランで利用できます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/mfa/overview", "https://stytch.com/docs/api/otps-email-send"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -314,7 +348,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "SMS OTP as a second factor. 6-digit code sent to the user's verified phone number. WhatsApp delivery also available. Configurable expiration. Rate limiting applied per phone number. Using the same phone number for both primary passwordless auth and MFA is technically possible but requires session flow design to avoid confusion. Available on all plans."
+        "en": "SMS OTP as a second factor. 6-digit code sent to the user's verified phone number. WhatsApp delivery also available. Configurable expiration. Rate limiting applied per phone number. Using the same phone number for both primary passwordless auth and MFA is technically possible but requires session flow design to avoid confusion. Available on all plans.",
+        "es": "OTP por SMS como segundo factor. Código de 6 dígitos enviado al número de teléfono verificado del usuario. También está disponible la entrega por WhatsApp. Caducidad configurable. Se aplica limitación de frecuencia por número de teléfono. Usar el mismo número de teléfono tanto para la autenticación principal sin contraseña como para la MFA es técnicamente posible, pero requiere diseñar el flujo de sesión para evitar confusiones. Disponible en todos los planes.",
+        "ja": "第 2 要素としての SMS OTP です。ユーザーの確認済み電話番号に 6 桁のコードが送信されます。WhatsApp での配信も利用できます。有効期限は設定可能です。電話番号ごとにレート制限が適用されます。同じ電話番号をプライマリのパスワードレス認証と MFA の両方に使用することは技術的には可能ですが、混乱を避けるためのセッションフロー設計が必要です。すべてのプランで利用できます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/mfa/sms", "https://stytch.com/docs/api/otps-sms-send"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -324,7 +360,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "10 single-use backup codes automatically generated when a user enrolls in TOTP MFA. Each code is a 12-character alphanumeric string. Codes are shown once and must be saved by the user. Individual codes can be used to recover access. New codes can be regenerated (invalidating all previous ones) via the /backup_codes/rotate endpoint."
+        "en": "10 single-use backup codes automatically generated when a user enrolls in TOTP MFA. Each code is a 12-character alphanumeric string. Codes are shown once and must be saved by the user. Individual codes can be used to recover access. New codes can be regenerated (invalidating all previous ones) via the /backup_codes/rotate endpoint.",
+        "es": "10 códigos de respaldo de un solo uso generados automáticamente cuando un usuario se registra en la MFA TOTP. Cada código es una cadena alfanumérica de 12 caracteres. Los códigos se muestran una sola vez y el usuario debe guardarlos. Cada código puede usarse para recuperar el acceso. Se pueden regenerar códigos nuevos (invalidando todos los anteriores) mediante el endpoint /backup_codes/rotate.",
+        "ja": "ユーザーが TOTP MFA に登録すると、1 回限り有効なバックアップコードが 10 個自動生成されます。各コードは 12 文字の英数字の文字列です。コードは 1 度だけ表示されるため、ユーザーが保存する必要があります。個々のコードを使ってアクセスを回復できます。新しいコードは /backup_codes/rotate エンドポイントで再生成でき、以前のコードはすべて無効になります。"
       },
       "links": ["https://stytch.com/docs/api/backup-codes-create", "https://stytch.com/docs/api/backup-codes-recover"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -334,7 +372,9 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "Stytch has no native push notification MFA app or SDK. Push-based MFA can be achieved by configuring Cisco Duo or another push MFA provider as an upstream SAML or OIDC identity provider within Stytch's B2B SSO flow, allowing Duo to handle the push challenge before issuing a SAML assertion to Stytch. This is an integration pattern, not a built-in Stytch MFA factor."
+        "en": "Stytch has no native push notification MFA app or SDK. Push-based MFA can be achieved by configuring Cisco Duo or another push MFA provider as an upstream SAML or OIDC identity provider within Stytch's B2B SSO flow, allowing Duo to handle the push challenge before issuing a SAML assertion to Stytch. This is an integration pattern, not a built-in Stytch MFA factor.",
+        "es": "Stytch no tiene una aplicación ni un SDK nativos de MFA con notificaciones push. La MFA basada en push puede lograrse configurando Cisco Duo u otro proveedor de MFA push como proveedor de identidad SAML u OIDC ascendente dentro del flujo SSO B2B de Stytch, de modo que Duo gestione el desafío push antes de emitir una aserción SAML a Stytch. Es un patrón de integración, no un factor MFA integrado de Stytch.",
+        "ja": "Stytch には、ネイティブのプッシュ通知 MFA アプリや SDK はありません。プッシュベースの MFA は、Cisco Duo などのプッシュ MFA プロバイダーを Stytch の B2B SSO フロー内で上流の SAML または OIDC ID プロバイダーとして構成し、Stytch に SAML アサーションを発行する前に Duo にプッシュチャレンジを処理させることで実現できます。これは連携パターンであり、Stytch に組み込まれた MFA 要素ではありません。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/saml/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -344,7 +384,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Adaptive MFA is powered by Stytch Device Intelligence. Risk signals include device fingerprint (new vs. known device), IP reputation, impossible travel detection, and bot probability score. Developers trigger step-up MFA requirements in application logic when the Device Intelligence risk score exceeds a configured threshold. The Device Intelligence API returns a structured verdict and risk factors. 10,000 Device Intelligence lookups included free; $0.005 per lookup thereafter."
+        "en": "Adaptive MFA is powered by Stytch Device Intelligence. Risk signals include device fingerprint (new vs. known device), IP reputation, impossible travel detection, and bot probability score. Developers trigger step-up MFA requirements in application logic when the Device Intelligence risk score exceeds a configured threshold. The Device Intelligence API returns a structured verdict and risk factors. 10,000 Device Intelligence lookups included free; $0.005 per lookup thereafter.",
+        "es": "La MFA adaptativa se basa en Stytch Device Intelligence. Las señales de riesgo incluyen la huella digital del dispositivo (nuevo o conocido), la reputación de la IP, la detección de viaje imposible y la puntuación de probabilidad de bot. Los desarrolladores activan requisitos de MFA de step-up en la lógica de la aplicación cuando la puntuación de riesgo de Device Intelligence supera un umbral configurado. La API de Device Intelligence devuelve un veredicto estructurado y factores de riesgo. 10,000 consultas de Device Intelligence incluidas gratis; $0.005 por consulta a partir de ahí.",
+        "ja": "アダプティブ MFA は Stytch Device Intelligence によって実現されます。リスクシグナルには、デバイスフィンガープリント (新規デバイスか既知のデバイスか)、IP レピュテーション、不可能な移動の検知、ボットの確率スコアが含まれます。開発者は、Device Intelligence のリスクスコアが設定したしきい値を超えたときに、アプリケーションロジックでステップアップ MFA の要件をトリガーします。Device Intelligence API は構造化された判定結果とリスク要因を返します。10,000 回の Device Intelligence ルックアップは無料で、それ以降は 1 回あたり $0.005 です。"
       },
       "links": [
         "https://stytch.com/docs/device-intelligence/overview",
@@ -357,7 +399,9 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "Cisco Duo can be integrated with Stytch via SAML or OIDC federation in the B2B product, where Duo acts as the upstream identity provider and handles MFA challenges (including Duo Push) before returning a signed SAML assertion to Stytch. This is a federation integration pattern, not a native Duo API integration. Stytch does not call the Duo API directly; the user is redirected to Duo's hosted authentication page."
+        "en": "Cisco Duo can be integrated with Stytch via SAML or OIDC federation in the B2B product, where Duo acts as the upstream identity provider and handles MFA challenges (including Duo Push) before returning a signed SAML assertion to Stytch. This is a federation integration pattern, not a native Duo API integration. Stytch does not call the Duo API directly; the user is redirected to Duo's hosted authentication page.",
+        "es": "Cisco Duo puede integrarse con Stytch mediante federación SAML u OIDC en el producto B2B, donde Duo actúa como proveedor de identidad ascendente y gestiona los desafíos MFA (incluido Duo Push) antes de devolver una aserción SAML firmada a Stytch. Es un patrón de integración por federación, no una integración nativa con la API de Duo. Stytch no llama directamente a la API de Duo; el usuario es redirigido a la página de autenticación alojada de Duo.",
+        "ja": "Cisco Duo は、B2B 製品の SAML または OIDC フェデレーションを通じて Stytch と連携できます。この場合、Duo が上流の ID プロバイダーとして動作し、署名付き SAML アサーションを Stytch に返す前に MFA チャレンジ (Duo Push を含む) を処理します。これはフェデレーション連携パターンであり、ネイティブな Duo API 連携ではありません。Stytch は Duo API を直接呼び出さず、ユーザーは Duo のホスト型認証ページにリダイレクトされます。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/saml/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -367,7 +411,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Step-up authentication is natively supported via session factor inspection. After initial login, developers call the /sessions/authenticate endpoint and inspect the returned authentication_factors array. If a required factor is missing or the last MFA event is too old, the application redirects the user to complete the required factor. Token-based session management means step-up re-authentication updates the existing session rather than creating a new one."
+        "en": "Step-up authentication is natively supported via session factor inspection. After initial login, developers call the /sessions/authenticate endpoint and inspect the returned authentication_factors array. If a required factor is missing or the last MFA event is too old, the application redirects the user to complete the required factor. Token-based session management means step-up re-authentication updates the existing session rather than creating a new one.",
+        "es": "La autenticación step-up es compatible de forma nativa mediante la inspección de los factores de la sesión. Tras el inicio de sesión inicial, los desarrolladores llaman al endpoint /sessions/authenticate e inspeccionan el array authentication_factors devuelto. Si falta un factor requerido o el último evento MFA es demasiado antiguo, la aplicación redirige al usuario para completar el factor requerido. Con la gestión de sesiones basada en tokens, la reautenticación step-up actualiza la sesión existente en lugar de crear una nueva.",
+        "ja": "ステップアップ認証は、セッション要素の検査によってネイティブにサポートされています。初回ログイン後、開発者は /sessions/authenticate エンドポイントを呼び出し、返された authentication_factors 配列を検査します。必要な要素が欠けている場合、または最後の MFA イベントが古すぎる場合は、アプリケーションがユーザーを必要な要素の完了にリダイレクトします。トークンベースのセッション管理のため、ステップアップ再認証では新しいセッションを作成せず、既存のセッションを更新します。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/mfa/step-up-auth",
@@ -380,7 +426,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "Stytch acts as an OAuth 2.0 authorization server and OpenID Connect identity provider. Supports Authorization Code flow (with PKCE), Client Credentials (M2M), and token refresh. Issues signed JWTs for access tokens and ID tokens. OIDC Discovery document available at the tenant's /.well-known/openid-configuration endpoint. Supports custom claims enrichment. Available on all plans."
+        "en": "Stytch acts as an OAuth 2.0 authorization server and OpenID Connect identity provider. Supports Authorization Code flow (with PKCE), Client Credentials (M2M), and token refresh. Issues signed JWTs for access tokens and ID tokens. OIDC Discovery document available at the tenant's /.well-known/openid-configuration endpoint. Supports custom claims enrichment. Available on all plans.",
+        "es": "Stytch actúa como servidor de autorización OAuth 2.0 y proveedor de identidad OpenID Connect. Admite el flujo de código de autorización (con PKCE), credenciales de cliente (M2M) y renovación de tokens. Emite JWT firmados para los tokens de acceso y de ID. El documento OIDC Discovery está disponible en el endpoint /.well-known/openid-configuration del tenant. Admite el enriquecimiento con claims personalizados. Disponible en todos los planes.",
+        "ja": "Stytch は OAuth 2.0 認可サーバーおよび OpenID Connect ID プロバイダーとして動作します。Authorization Code フロー (PKCE 対応)、Client Credentials (M2M)、トークンのリフレッシュをサポートします。アクセストークンと ID トークンには署名付き JWT を発行します。OIDC Discovery ドキュメントは、テナントの /.well-known/openid-configuration エンドポイントで利用できます。カスタムクレームの追加に対応します。すべてのプランで利用できます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/oidc/overview", "https://stytch.com/docs/api/oauth-overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -390,7 +438,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "SAML 2.0 supported as both Service Provider (SP) and Identity Provider (IdP). In B2B, each organization can have its own SAML SSO connection. Free plan includes 5 SAML connections (across B2B orgs). Custom attribute mappings supported. SP-initiated and IdP-initiated flows both supported. Metadata auto-configuration from IdP metadata URL."
+        "en": "SAML 2.0 supported as both Service Provider (SP) and Identity Provider (IdP). In B2B, each organization can have its own SAML SSO connection. Free plan includes 5 SAML connections (across B2B orgs). Custom attribute mappings supported. SP-initiated and IdP-initiated flows both supported. Metadata auto-configuration from IdP metadata URL.",
+        "es": "SAML 2.0 compatible tanto como Service Provider (SP) como Identity Provider (IdP). En B2B, cada organización puede tener su propia conexión SSO SAML. El plan Free incluye 5 conexiones SAML (entre las organizaciones B2B). Se admiten mapeos de atributos personalizados. Se admiten flujos iniciados por el SP y por el IdP. Configuración automática de metadatos a partir de la URL de metadatos del IdP.",
+        "ja": "SAML 2.0 は、サービスプロバイダー (SP) と ID プロバイダー (IdP) の両方としてサポートされます。B2B では、各組織が独自の SAML SSO 接続を持てます。Free プランには 5 つの SAML 接続が含まれます (B2B 組織全体で)。カスタム属性マッピングに対応します。SP 起点と IdP 起点の両方のフローをサポートします。IdP メタデータ URL からのメタデータ自動構成に対応します。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/saml/overview",
@@ -400,7 +450,9 @@
       "addOn": {
         "name": "Enterprise SSO",
         "price": {
-          "en": "$50/connection/month"
+          "en": "$50/connection/month",
+          "es": "$50/conexión/mes",
+          "ja": "$50/接続/月"
         },
         "amount": 50,
         "period": "month",
@@ -413,7 +465,9 @@
       "status": "not_supported",
       "category": "integration_protocols",
       "description": {
-        "en": "WS-Federation protocol is not supported by Stytch. Stytch's federation and SSO capabilities are built exclusively on SAML 2.0 and OIDC. Organizations requiring WS-Federation integration (e.g., legacy Microsoft environments using ADFS) must use SAML 2.0 as the integration protocol instead."
+        "en": "WS-Federation protocol is not supported by Stytch. Stytch's federation and SSO capabilities are built exclusively on SAML 2.0 and OIDC. Organizations requiring WS-Federation integration (e.g., legacy Microsoft environments using ADFS) must use SAML 2.0 as the integration protocol instead.",
+        "es": "Stytch no admite el protocolo WS-Federation. Las capacidades de federación y SSO de Stytch se basan exclusivamente en SAML 2.0 y OIDC. Las organizaciones que necesiten integración WS-Federation (por ejemplo, entornos Microsoft heredados con ADFS) deben usar SAML 2.0 como protocolo de integración.",
+        "ja": "WS-Federation プロトコルは Stytch ではサポートされていません。Stytch のフェデレーションと SSO 機能は、SAML 2.0 と OIDC のみに基づいて構築されています。WS-Federation との連携が必要な組織 (ADFS を使用するレガシーな Microsoft 環境など) は、代わりに SAML 2.0 を連携プロトコルとして使用する必要があります。"
       },
       "links": [],
       "plans": []
@@ -423,7 +477,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "M2M tokens via OAuth 2.0 Client Credentials grant. M2M clients are issued a client ID and secret and can request access tokens with specific scopes. Stytch's M2M API supports custom scopes, configurable token TTL, and multiple clients per project. Tokens are signed JWTs verifiable locally or via the /m2m/authenticate endpoint. Available on all plans."
+        "en": "M2M tokens via OAuth 2.0 Client Credentials grant. M2M clients are issued a client ID and secret and can request access tokens with specific scopes. Stytch's M2M API supports custom scopes, configurable token TTL, and multiple clients per project. Tokens are signed JWTs verifiable locally or via the /m2m/authenticate endpoint. Available on all plans.",
+        "es": "Tokens M2M mediante la concesión de credenciales de cliente de OAuth 2.0. A los clientes M2M se les asigna un ID y un secreto de cliente y pueden solicitar access tokens con scopes específicos. La API M2M de Stytch admite scopes personalizados, TTL de token configurable y varios clientes por proyecto. Los tokens son JWT firmados verificables localmente o mediante el endpoint /m2m/authenticate. Disponible en todos los planes.",
+        "ja": "OAuth 2.0 Client Credentials グラントによる M2M トークンです。M2M クライアントにはクライアント ID とシークレットが発行され、特定のスコープでアクセストークンをリクエストできます。Stytch の M2M API は、カスタムスコープ、設定可能なトークン TTL、プロジェクトごとの複数クライアントをサポートします。トークンは署名付き JWT で、ローカルまたは /m2m/authenticate エンドポイントで検証できます。すべてのプランで利用できます。"
       },
       "links": ["https://stytch.com/docs/api/m2m-client", "https://stytch.com/docs/api/m2m-access-token"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -433,7 +489,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Per-organization OIDC SSO connections in the B2B product. Each B2B org can configure its own OIDC identity provider (Google Workspace, Microsoft Entra ID, Okta, etc.). Attribute mapping from the upstream ID token to Stytch user profile fields is configurable. OIDC Discovery auto-configuration from provider's well-known endpoint is supported. JIT provisioning creates a Stytch user on first SSO login. Free plan includes 5 SSO connections total (shared with SAML)."
+        "en": "Per-organization OIDC SSO connections in the B2B product. Each B2B org can configure its own OIDC identity provider (Google Workspace, Microsoft Entra ID, Okta, etc.). Attribute mapping from the upstream ID token to Stytch user profile fields is configurable. OIDC Discovery auto-configuration from provider's well-known endpoint is supported. JIT provisioning creates a Stytch user on first SSO login. Free plan includes 5 SSO connections total (shared with SAML).",
+        "es": "Conexiones SSO OIDC por organización en el producto B2B. Cada organización B2B puede configurar su propio proveedor de identidad OIDC (Google Workspace, Microsoft Entra ID, Okta, etc.). El mapeo de atributos del token de ID ascendente a los campos del perfil de usuario de Stytch es configurable. Se admite la configuración automática de OIDC Discovery desde el endpoint well-known del proveedor. El aprovisionamiento JIT crea un usuario de Stytch en el primer inicio de sesión SSO. El plan Free incluye 5 conexiones SSO en total (compartidas con SAML).",
+        "ja": "B2B 製品での組織ごとの OIDC SSO 接続です。各 B2B 組織は独自の OIDC ID プロバイダー (Google Workspace、Microsoft Entra ID、Okta など) を構成できます。上流の ID トークンから Stytch のユーザープロフィールフィールドへの属性マッピングは設定可能です。プロバイダーの well-known エンドポイントからの OIDC Discovery 自動構成に対応します。JIT プロビジョニングにより、初回の SSO ログイン時に Stytch ユーザーが作成されます。Free プランには合計 5 つの SSO 接続が含まれます (SAML と共有)。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/oidc/overview",
@@ -446,7 +504,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Per-organization SAML 2.0 SSO connections in the B2B product. Supports SP-initiated login and optionally IdP-initiated login. Custom attribute statements from the upstream IdP are mapped to Stytch user profile fields and RBAC roles. Certificate rotation and metadata refresh handled by Stytch. Free plan includes 5 SSO connections total (shared with OIDC)."
+        "en": "Per-organization SAML 2.0 SSO connections in the B2B product. Supports SP-initiated login and optionally IdP-initiated login. Custom attribute statements from the upstream IdP are mapped to Stytch user profile fields and RBAC roles. Certificate rotation and metadata refresh handled by Stytch. Free plan includes 5 SSO connections total (shared with OIDC).",
+        "es": "Conexiones SSO SAML 2.0 por organización en el producto B2B. Admite inicio de sesión iniciado por el SP y, opcionalmente, por el IdP. Las declaraciones de atributos personalizadas del IdP ascendente se mapean a campos del perfil de usuario de Stytch y a roles RBAC. Stytch gestiona la rotación de certificados y la actualización de metadatos. El plan Free incluye 5 conexiones SSO en total (compartidas con OIDC).",
+        "ja": "B2B 製品での組織ごとの SAML 2.0 SSO 接続です。SP 起点のログインに対応し、オプションで IdP 起点のログインにも対応します。上流の IdP からのカスタム属性ステートメントは、Stytch のユーザープロフィールフィールドと RBAC ロールにマッピングされます。証明書のローテーションとメタデータの更新は Stytch が処理します。Free プランには合計 5 つの SSO 接続が含まれます (OIDC と共有)。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/saml/overview",
@@ -456,7 +516,9 @@
       "addOn": {
         "name": "Enterprise SSO",
         "price": {
-          "en": "$50/connection/month"
+          "en": "$50/connection/month",
+          "es": "$50/conexión/mes",
+          "ja": "$50/接続/月"
         },
         "amount": 50,
         "period": "month",
@@ -469,7 +531,9 @@
       "status": "not_supported",
       "category": "identity_federation",
       "description": {
-        "en": "Stytch does not support direct on-premises Active Directory or LDAP directory integration. There is no connector agent for AD/LDAP synchronization. Organizations using on-premises AD can integrate via SAML 2.0 (using ADFS, Azure AD Connect, or similar as the SAML IdP) or migrate users via bulk import."
+        "en": "Stytch does not support direct on-premises Active Directory or LDAP directory integration. There is no connector agent for AD/LDAP synchronization. Organizations using on-premises AD can integrate via SAML 2.0 (using ADFS, Azure AD Connect, or similar as the SAML IdP) or migrate users via bulk import.",
+        "es": "Stytch no admite la integración directa con Active Directory o directorios LDAP on-premises. No hay agente conector para la sincronización con AD/LDAP. Las organizaciones que usan AD on-premises pueden integrarse mediante SAML 2.0 (usando ADFS, Azure AD Connect o similar como IdP SAML) o migrar usuarios mediante importación masiva.",
+        "ja": "Stytch は、オンプレミスの Active Directory または LDAP ディレクトリとの直接連携をサポートしていません。AD/LDAP 同期用のコネクターエージェントはありません。オンプレミスの AD を使用する組織は、SAML 2.0 (ADFS、Azure AD Connect などを SAML IdP として使用) で連携するか、一括インポートでユーザーを移行できます。"
       },
       "links": [],
       "plans": []
@@ -479,7 +543,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) is supported as an upstream SSO provider via both OIDC and SAML 2.0 connections. In the B2B product, each org can link its Entra ID tenant as the SSO connection. Attribute mapping from Entra ID claims to Stytch profile fields is configurable. SCIM provisioning from Entra ID is also supported for automatic user lifecycle management."
+        "en": "Microsoft Entra ID (Azure AD) is supported as an upstream SSO provider via both OIDC and SAML 2.0 connections. In the B2B product, each org can link its Entra ID tenant as the SSO connection. Attribute mapping from Entra ID claims to Stytch profile fields is configurable. SCIM provisioning from Entra ID is also supported for automatic user lifecycle management.",
+        "es": "Microsoft Entra ID (Azure AD) es compatible como proveedor SSO ascendente mediante conexiones OIDC y SAML 2.0. En el producto B2B, cada organización puede vincular su tenant de Entra ID como conexión SSO. El mapeo de atributos de los claims de Entra ID a los campos del perfil de Stytch es configurable. También se admite el aprovisionamiento SCIM desde Entra ID para la gestión automática del ciclo de vida de los usuarios.",
+        "ja": "Microsoft Entra ID (Azure AD) は、OIDC と SAML 2.0 の両方の接続による上流 SSO プロバイダーとしてサポートされます。B2B 製品では、各組織が自身の Entra ID テナントを SSO 接続としてリンクできます。Entra ID のクレームから Stytch のプロフィールフィールドへの属性マッピングは設定可能です。ユーザーのライフサイクルを自動管理するための Entra ID からの SCIM プロビジョニングにも対応します。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/saml/overview", "https://stytch.com/docs/b2b/guides/scim/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -489,7 +555,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Users can be imported via the Management API (/users/import or migration endpoints). Import accepts email, phone, name, metadata fields, and optionally an existing password hash. Each user is created individually via API — there is no file-upload batch job interface. For large-scale migrations, the lazy migration (migrate endpoint) approach is recommended as the primary path, with bulk import for non-password-based users."
+        "en": "Users can be imported via the Management API (/users/import or migration endpoints). Import accepts email, phone, name, metadata fields, and optionally an existing password hash. Each user is created individually via API — there is no file-upload batch job interface. For large-scale migrations, the lazy migration (migrate endpoint) approach is recommended as the primary path, with bulk import for non-password-based users.",
+        "es": "Los usuarios pueden importarse mediante la API de gestión (/users/import o endpoints de migración). La importación acepta correo, teléfono, nombre, campos de metadatos y, opcionalmente, un hash de contraseña existente. Cada usuario se crea individualmente mediante la API: no hay una interfaz de trabajos por lotes con carga de archivos. Para migraciones a gran escala se recomienda como vía principal la migración lazy (endpoint migrate), con importación masiva para los usuarios sin contraseña.",
+        "ja": "ユーザーは Management API (/users/import または移行エンドポイント) でインポートできます。インポートでは、メールアドレス、電話番号、名前、メタデータフィールド、およびオプションで既存のパスワードハッシュを受け付けます。各ユーザーは API で個別に作成され、ファイルアップロードによるバッチジョブのインターフェースはありません。大規模な移行では、遅延移行 (migrate エンドポイント) を主な手段として推奨し、パスワードを使用しないユーザーには一括インポートを使用します。"
       },
       "links": [
         "https://stytch.com/docs/api/migrate-user",
@@ -502,7 +570,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Existing password hashes can be imported via the /passwords/migrate endpoint. Supported hash formats: bcrypt ($2a$, $2b$, $2y$), scrypt, argon2i, argon2id, MD5, SHA-1, SHA-256, SHA-512, and the PHC string format. Password hash parameters (salt, iterations, memory) must be provided alongside the hash. On next login, Stytch verifies the imported hash and transparently re-hashes to its internal format."
+        "en": "Existing password hashes can be imported via the /passwords/migrate endpoint. Supported hash formats: bcrypt ($2a$, $2b$, $2y$), scrypt, argon2i, argon2id, MD5, SHA-1, SHA-256, SHA-512, and the PHC string format. Password hash parameters (salt, iterations, memory) must be provided alongside the hash. On next login, Stytch verifies the imported hash and transparently re-hashes to its internal format.",
+        "es": "Los hashes de contraseña existentes pueden importarse mediante el endpoint /passwords/migrate. Formatos de hash admitidos: bcrypt ($2a$, $2b$, $2y$), scrypt, argon2i, argon2id, MD5, SHA-1, SHA-256, SHA-512 y el formato de cadena PHC. Los parámetros del hash (sal, iteraciones, memoria) deben proporcionarse junto con el hash. En el siguiente inicio de sesión, Stytch verifica el hash importado y lo vuelve a calcular de forma transparente en su formato interno.",
+        "ja": "既存のパスワードハッシュは /passwords/migrate エンドポイントでインポートできます。サポートされるハッシュ形式は、bcrypt ($2a$、$2b$、$2y$)、scrypt、argon2i、argon2id、MD5、SHA-1、SHA-256、SHA-512、および PHC 文字列形式です。パスワードハッシュのパラメーター (ソルト、反復回数、メモリ) をハッシュと併せて指定する必要があります。次回のログイン時に、Stytch はインポートされたハッシュを検証し、内部形式に透過的に再ハッシュします。"
       },
       "links": [
         "https://stytch.com/docs/api/migrate-user",
@@ -515,7 +585,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "User data can be exported via the Search Users API (/users/search) which supports paginated retrieval of all users with filtering by email, phone, name, creation date, and metadata fields. No dedicated single-click export UI or file generation — developers must paginate through results using the cursor returned in the response. JSON format only."
+        "en": "User data can be exported via the Search Users API (/users/search) which supports paginated retrieval of all users with filtering by email, phone, name, creation date, and metadata fields. No dedicated single-click export UI or file generation — developers must paginate through results using the cursor returned in the response. JSON format only.",
+        "es": "Los datos de usuario pueden exportarse mediante la API Search Users (/users/search), que admite la recuperación paginada de todos los usuarios con filtrado por correo, teléfono, nombre, fecha de creación y campos de metadatos. No hay una interfaz de exportación con un solo clic ni generación de archivos: los desarrolladores deben paginar los resultados con el cursor devuelto en la respuesta. Solo formato JSON.",
+        "ja": "ユーザーデータは Search Users API (/users/search) でエクスポートできます。この API は、メールアドレス、電話番号、名前、作成日、メタデータフィールドによるフィルタリングで、全ユーザーのページネーション取得をサポートします。ワンクリックのエクスポート UI やファイル生成機能はなく、開発者はレスポンスで返されるカーソルを使って結果をページネーションする必要があります。JSON 形式のみです。"
       },
       "links": ["https://stytch.com/docs/api/user-search"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -525,7 +597,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Individual user update and delete operations are fully supported via the Management API (PUT /users/{user_id} and DELETE /users/{user_id}). There is no native batch or bulk update/delete endpoint — each operation must be called per user. High-volume operations must be scripted against individual API calls subject to rate limiting. User metadata can be partially updated (PATCH semantics for metadata fields)."
+        "en": "Individual user update and delete operations are fully supported via the Management API (PUT /users/{user_id} and DELETE /users/{user_id}). There is no native batch or bulk update/delete endpoint — each operation must be called per user. High-volume operations must be scripted against individual API calls subject to rate limiting. User metadata can be partially updated (PATCH semantics for metadata fields).",
+        "es": "Las operaciones individuales de actualización y eliminación de usuarios son totalmente compatibles mediante la API de gestión (PUT /users/{user_id} y DELETE /users/{user_id}). No existe un endpoint nativo de actualización o eliminación por lotes o masiva: cada operación debe llamarse por usuario. Las operaciones de gran volumen deben programarse mediante llamadas individuales a la API, sujetas a limitación de frecuencia. Los metadatos de usuario pueden actualizarse parcialmente (semántica PATCH para los campos de metadatos).",
+        "ja": "個々のユーザーの更新と削除は、Management API (PUT /users/{user_id} と DELETE /users/{user_id}) で完全にサポートされています。ネイティブなバッチまたは一括の更新・削除エンドポイントはなく、操作はユーザーごとに呼び出す必要があります。大量の操作は、レート制限の対象となる個別の API 呼び出しでスクリプト化する必要があります。ユーザーメタデータは部分的に更新できます (メタデータフィールドは PATCH セマンティクス)。"
       },
       "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/api/delete-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -535,7 +609,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "The /passwords/migrate and user creation endpoints support upsert semantics: if a user with the given email already exists in Stytch, the request links the new authentication factor (or updates the password hash) to the existing user rather than creating a duplicate. Metadata provided during upsert is merged with existing metadata by default."
+        "en": "The /passwords/migrate and user creation endpoints support upsert semantics: if a user with the given email already exists in Stytch, the request links the new authentication factor (or updates the password hash) to the existing user rather than creating a duplicate. Metadata provided during upsert is merged with existing metadata by default.",
+        "es": "Los endpoints /passwords/migrate y de creación de usuarios admiten semántica de upsert: si ya existe en Stytch un usuario con el correo indicado, la solicitud vincula el nuevo factor de autenticación (o actualiza el hash de contraseña) al usuario existente en lugar de crear un duplicado. Los metadatos proporcionados durante el upsert se combinan por defecto con los metadatos existentes.",
+        "ja": "/passwords/migrate とユーザー作成のエンドポイントは、アップサートのセマンティクスをサポートします。指定されたメールアドレスを持つユーザーが Stytch にすでに存在する場合、リクエストは重複を作成するのではなく、新しい認証要素を既存のユーザーにリンクします (またはパスワードハッシュを更新します)。アップサート時に指定されたメタデータは、デフォルトで既存のメタデータにマージされます。"
       },
       "links": ["https://stytch.com/docs/api/migrate-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -545,7 +621,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Stytch's primary user identifier is email address; username-as-identifier is not a first-class concept. Username authentication exists via the Passwords API where an email is always required. Users with legacy usernames that are not valid email addresses must be mapped to an email-format identifier or use an alternative authentication method. Special characters are generally not an issue since the identifier is typically an email."
+        "en": "Stytch's primary user identifier is email address; username-as-identifier is not a first-class concept. Username authentication exists via the Passwords API where an email is always required. Users with legacy usernames that are not valid email addresses must be mapped to an email-format identifier or use an alternative authentication method. Special characters are generally not an issue since the identifier is typically an email.",
+        "es": "El identificador principal de usuario en Stytch es la dirección de correo; el nombre de usuario como identificador no es un concepto de primera clase. La autenticación por nombre de usuario existe mediante la API Passwords, donde siempre se requiere un correo. Los usuarios con nombres de usuario heredados que no sean direcciones de correo válidas deben mapearse a un identificador con formato de correo o usar un método de autenticación alternativo. Los caracteres especiales no suelen ser un problema, ya que el identificador suele ser un correo.",
+        "ja": "Stytch のプライマリユーザー識別子はメールアドレスであり、識別子としてのユーザー名は第一級の概念ではありません。ユーザー名による認証は Passwords API を通じて存在しますが、その場合もメールアドレスが必須です。有効なメールアドレスではないレガシーなユーザー名を持つユーザーは、メール形式の識別子にマッピングするか、別の認証方式を使用する必要があります。識別子は通常メールアドレスであるため、特殊文字は一般的に問題になりません。"
       },
       "links": ["https://stytch.com/docs/api/migrate-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -555,7 +633,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "TOTP seeds can be imported alongside user accounts during migration using the /totps/migrate endpoint, which allows supplying the existing TOTP secret so users do not need to re-enroll their authenticator app. Phone numbers (for SMS MFA) are imported as part of user profile import. Importing pre-existing WebAuthn authenticator registrations is not supported — users must re-enroll WebAuthn after migration."
+        "en": "TOTP seeds can be imported alongside user accounts during migration using the /totps/migrate endpoint, which allows supplying the existing TOTP secret so users do not need to re-enroll their authenticator app. Phone numbers (for SMS MFA) are imported as part of user profile import. Importing pre-existing WebAuthn authenticator registrations is not supported — users must re-enroll WebAuthn after migration.",
+        "es": "Las semillas TOTP pueden importarse junto con las cuentas de usuario durante la migración mediante el endpoint /totps/migrate, que permite proporcionar el secreto TOTP existente para que los usuarios no tengan que volver a registrar su aplicación de autenticación. Los números de teléfono (para MFA por SMS) se importan como parte de la importación del perfil de usuario. No se admite importar los registros de autenticadores WebAuthn existentes: los usuarios deben volver a registrar WebAuthn tras la migración.",
+        "ja": "移行時に /totps/migrate エンドポイントを使用して、ユーザーアカウントと併せて TOTP シードをインポートできます。既存の TOTP シークレットを指定できるため、ユーザーは認証アプリを再登録する必要がありません。電話番号 (SMS MFA 用) は、ユーザープロフィールのインポートの一部としてインポートされます。既存の WebAuthn 認証器の登録のインポートはサポートされておらず、移行後にユーザーは WebAuthn を再登録する必要があります。"
       },
       "links": ["https://stytch.com/docs/api/totp-migrate"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -565,7 +645,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "SCIM 2.0 inbound provisioning from enterprise IdPs (Okta, Microsoft Entra ID, Google Workspace, etc.) into Stytch B2B Organizations. Supports user create, update, deactivate (suspend), and delete lifecycle events. SCIM tokens are generated per organization. Free plan includes 5 SCIM connections. SCIM provisioning maps to Stytch Organization member roles via group-to-role mapping."
+        "en": "SCIM 2.0 inbound provisioning from enterprise IdPs (Okta, Microsoft Entra ID, Google Workspace, etc.) into Stytch B2B Organizations. Supports user create, update, deactivate (suspend), and delete lifecycle events. SCIM tokens are generated per organization. Free plan includes 5 SCIM connections. SCIM provisioning maps to Stytch Organization member roles via group-to-role mapping.",
+        "es": "Aprovisionamiento entrante SCIM 2.0 desde IdP empresariales (Okta, Microsoft Entra ID, Google Workspace, etc.) hacia las organizaciones B2B de Stytch. Admite los eventos del ciclo de vida de crear, actualizar, desactivar (suspender) y eliminar usuarios. Los tokens SCIM se generan por organización. El plan Free incluye 5 conexiones SCIM. El aprovisionamiento SCIM se asigna a los roles de miembro de la organización de Stytch mediante el mapeo de grupo a rol.",
+        "ja": "エンタープライズ IdP (Okta、Microsoft Entra ID、Google Workspace など) から Stytch B2B 組織への SCIM 2.0 インバウンドプロビジョニングです。ユーザーの作成、更新、無効化 (停止)、削除のライフサイクルイベントをサポートします。SCIM トークンは組織ごとに生成されます。Free プランには 5 つの SCIM 接続が含まれます。SCIM プロビジョニングは、グループからロールへのマッピングを通じて Stytch 組織のメンバーロールにマッピングされます。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/scim/overview",
@@ -575,7 +657,9 @@
       "addOn": {
         "name": "SCIM",
         "price": {
-          "en": "$50/connection/month"
+          "en": "$50/connection/month",
+          "es": "$50/conexión/mes",
+          "ja": "$50/接続/月"
         },
         "amount": 50,
         "period": "month",
@@ -588,7 +672,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "Stytch does not support outbound SCIM 2.0 provisioning from Stytch to third-party applications. Stytch is a SCIM consumer (inbound), not a SCIM provider (outbound). Propagating user changes from Stytch to downstream systems requires custom webhook-based automation."
+        "en": "Stytch does not support outbound SCIM 2.0 provisioning from Stytch to third-party applications. Stytch is a SCIM consumer (inbound), not a SCIM provider (outbound). Propagating user changes from Stytch to downstream systems requires custom webhook-based automation.",
+        "es": "Stytch no admite el aprovisionamiento SCIM 2.0 saliente desde Stytch hacia aplicaciones de terceros. Stytch es un consumidor SCIM (entrante), no un proveedor SCIM (saliente). Propagar los cambios de usuario desde Stytch a sistemas posteriores requiere automatización personalizada basada en webhooks.",
+        "ja": "Stytch は、Stytch からサードパーティアプリケーションへのアウトバウンド SCIM 2.0 プロビジョニングをサポートしていません。Stytch は SCIM コンシューマー (インバウンド) であり、SCIM プロバイダー (アウトバウンド) ではありません。Stytch からダウンストリームシステムへユーザーの変更を伝播するには、Webhook ベースのカスタム自動化が必要です。"
       },
       "links": [],
       "plans": []
@@ -598,7 +684,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "SCIM Groups are supported in the B2B product. Groups synced from the enterprise IdP via SCIM are mapped to Stytch Organization member roles using configurable group-to-role mapping rules. Adding a user to or removing them from a group in the upstream IdP automatically updates their role assignment in the Stytch Organization."
+        "en": "SCIM Groups are supported in the B2B product. Groups synced from the enterprise IdP via SCIM are mapped to Stytch Organization member roles using configurable group-to-role mapping rules. Adding a user to or removing them from a group in the upstream IdP automatically updates their role assignment in the Stytch Organization.",
+        "es": "Los grupos SCIM son compatibles en el producto B2B. Los grupos sincronizados desde el IdP empresarial mediante SCIM se asignan a los roles de miembro de la organización de Stytch mediante reglas configurables de mapeo de grupo a rol. Añadir un usuario a un grupo del IdP ascendente o quitarlo de él actualiza automáticamente su asignación de rol en la organización de Stytch.",
+        "ja": "SCIM グループは B2B 製品でサポートされています。エンタープライズ IdP から SCIM で同期されたグループは、設定可能なグループからロールへのマッピングルールを使って Stytch 組織のメンバーロールにマッピングされます。上流の IdP でユーザーをグループに追加または削除すると、Stytch 組織でのロール割り当てが自動的に更新されます。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/scim/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -608,7 +696,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Just-in-time provisioning is supported for both SAML and OIDC SSO connections in the B2B product. On the first SSO login, if no Stytch member exists matching the SSO email, a new member is automatically created in the Organization with the role configured for the connection (default: member). JIT provisioning is enabled by default and can be disabled per SSO connection if pre-provisioning is preferred."
+        "en": "Just-in-time provisioning is supported for both SAML and OIDC SSO connections in the B2B product. On the first SSO login, if no Stytch member exists matching the SSO email, a new member is automatically created in the Organization with the role configured for the connection (default: member). JIT provisioning is enabled by default and can be disabled per SSO connection if pre-provisioning is preferred.",
+        "es": "El aprovisionamiento just-in-time es compatible con las conexiones SSO SAML y OIDC en el producto B2B. En el primer inicio de sesión SSO, si no existe ningún miembro de Stytch que coincida con el correo SSO, se crea automáticamente un nuevo miembro en la organización con el rol configurado para la conexión (por defecto: member). El aprovisionamiento JIT está habilitado por defecto y puede deshabilitarse por conexión SSO si se prefiere el preaprovisionamiento.",
+        "ja": "ジャストインタイムプロビジョニングは、B2B 製品の SAML と OIDC の両方の SSO 接続でサポートされています。初回の SSO ログイン時に、SSO のメールアドレスに一致する Stytch メンバーが存在しない場合、その接続に設定されたロール (デフォルトは member) で組織に新しいメンバーが自動的に作成されます。JIT プロビジョニングはデフォルトで有効で、事前プロビジョニングを希望する場合は SSO 接続ごとに無効化できます。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/saml/jit-provisioning",
@@ -621,7 +711,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Stytch's /passwords/migrate endpoint enables lazy (trickle) migration from a legacy identity store. On login, the developer's backend calls the migrate endpoint with the user's email and plaintext password; Stytch calls a developer-configured webhook to verify the credentials against the legacy system. If successful, Stytch creates the user (or links the password to an existing account) and returns a session. The legacy system must remain online and reachable until migration completes. Subsequent logins use Stytch natively without touching the legacy system."
+        "en": "Stytch's /passwords/migrate endpoint enables lazy (trickle) migration from a legacy identity store. On login, the developer's backend calls the migrate endpoint with the user's email and plaintext password; Stytch calls a developer-configured webhook to verify the credentials against the legacy system. If successful, Stytch creates the user (or links the password to an existing account) and returns a session. The legacy system must remain online and reachable until migration completes. Subsequent logins use Stytch natively without touching the legacy system.",
+        "es": "El endpoint /passwords/migrate de Stytch permite la migración lazy (gradual) desde un almacén de identidades heredado. En el inicio de sesión, el backend del desarrollador llama al endpoint migrate con el correo y la contraseña en texto plano del usuario; Stytch llama a un webhook configurado por el desarrollador para verificar las credenciales en el sistema heredado. Si es correcto, Stytch crea el usuario (o vincula la contraseña a una cuenta existente) y devuelve una sesión. El sistema heredado debe seguir en línea y accesible hasta que termine la migración. Los inicios de sesión posteriores usan Stytch de forma nativa sin tocar el sistema heredado.",
+        "ja": "Stytch の /passwords/migrate エンドポイントにより、レガシーな ID ストアからの遅延 (トリクル) 移行が可能です。ログイン時に、開発者のバックエンドがユーザーのメールアドレスと平文パスワードを指定して migrate エンドポイントを呼び出し、Stytch は開発者が設定した Webhook を呼び出してレガシーシステムに対してクレデンシャルを検証します。成功すると、Stytch はユーザーを作成し (または既存のアカウントにパスワードをリンクし)、セッションを返します。移行が完了するまで、レガシーシステムはオンラインで到達可能な状態を維持する必要があります。以降のログインでは、レガシーシステムに触れることなく Stytch がネイティブに処理します。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/passwords/migration",
@@ -634,7 +726,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "The B2B product includes a prebuilt embeddable Admin Portal where organization administrators can manage members, configure SSO, and update organization settings without developer effort. There is no equivalent end-user self-service profile portal for B2C — developers must build their own profile management UI using the Stytch Management API (update user, manage MFA factors, etc.)."
+        "en": "The B2B product includes a prebuilt embeddable Admin Portal where organization administrators can manage members, configure SSO, and update organization settings without developer effort. There is no equivalent end-user self-service profile portal for B2C — developers must build their own profile management UI using the Stytch Management API (update user, manage MFA factors, etc.).",
+        "es": "El producto B2B incluye un Admin Portal incrustable prediseñado donde los administradores de la organización pueden gestionar miembros, configurar SSO y actualizar los ajustes de la organización sin esfuerzo de desarrollo. No existe un portal equivalente de autoservicio de perfil para el usuario final en B2C: los desarrolladores deben crear su propia interfaz de gestión de perfiles con la API de gestión de Stytch (actualizar usuario, gestionar factores MFA, etc.).",
+        "ja": "B2B 製品には、組織の管理者が開発作業なしでメンバーの管理、SSO の構成、組織設定の更新を行える、構築済みの組み込み可能な管理者ポータルが含まれます。B2C 向けの同等のエンドユーザー向けセルフサービスプロフィールポータルはなく、開発者は Stytch Management API (ユーザーの更新、MFA 要素の管理など) を使って独自のプロフィール管理 UI を構築する必要があります。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/admin-portal/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -644,7 +738,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Multiple authentication factors and identity sources (social OAuth, email, phone, passkeys) are automatically linked to a single Stytch user when the email address matches. Explicit account linking via API also supported: existing authentication methods from one user can be merged into another. By default, OAuth sign-in with a matching email links to the existing user rather than creating a duplicate."
+        "en": "Multiple authentication factors and identity sources (social OAuth, email, phone, passkeys) are automatically linked to a single Stytch user when the email address matches. Explicit account linking via API also supported: existing authentication methods from one user can be merged into another. By default, OAuth sign-in with a matching email links to the existing user rather than creating a duplicate.",
+        "es": "Varios factores de autenticación y fuentes de identidad (OAuth social, correo, teléfono, passkeys) se vinculan automáticamente a un único usuario de Stytch cuando la dirección de correo coincide. También se admite la vinculación explícita de cuentas mediante API: los métodos de autenticación existentes de un usuario pueden fusionarse en otro. Por defecto, el inicio de sesión OAuth con un correo coincidente se vincula al usuario existente en lugar de crear un duplicado.",
+        "ja": "複数の認証要素と ID ソース (ソーシャル OAuth、メール、電話、パスキー) は、メールアドレスが一致すると 1 人の Stytch ユーザーに自動的にリンクされます。API による明示的なアカウントリンクもサポートされており、あるユーザーの既存の認証方式を別のユーザーにマージできます。デフォルトでは、メールアドレスが一致する OAuth サインインは、重複を作成するのではなく既存のユーザーにリンクされます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/oauth/account-linking",
@@ -657,7 +753,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Users can be blocked (revoked) via the Management API. A revoked user cannot authenticate and all active sessions for that user are invalidated. The user record and associated data remain intact for audit purposes. Revocation takes effect immediately and is reflected in all session validation calls. Users can be re-activated via API."
+        "en": "Users can be blocked (revoked) via the Management API. A revoked user cannot authenticate and all active sessions for that user are invalidated. The user record and associated data remain intact for audit purposes. Revocation takes effect immediately and is reflected in all session validation calls. Users can be re-activated via API.",
+        "es": "Los usuarios pueden bloquearse (revocarse) mediante la API de gestión. Un usuario revocado no puede autenticarse y se invalidan todas sus sesiones activas. El registro del usuario y sus datos asociados se conservan para fines de auditoría. La revocación surte efecto de inmediato y se refleja en todas las llamadas de validación de sesión. Los usuarios pueden reactivarse mediante la API.",
+        "ja": "ユーザーは Management API でブロック (失効) できます。失効したユーザーは認証できず、そのユーザーのすべてのアクティブなセッションが無効化されます。ユーザーレコードと関連データは監査のためにそのまま残ります。失効は即座に反映され、すべてのセッション検証呼び出しに反映されます。ユーザーは API で再有効化できます。"
       },
       "links": ["https://stytch.com/docs/api/revoke-user", "https://stytch.com/docs/api/delete-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -667,7 +765,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Stytch distinguishes two metadata types: untrusted_metadata (user-editable, suitable for non-sensitive preferences) and trusted_metadata (admin-only, never writeable via client SDKs). Both are stored as arbitrary JSON objects on the user profile. Metadata is returned in session and user GET responses. Metadata fields can be targeted in user search queries."
+        "en": "Stytch distinguishes two metadata types: untrusted_metadata (user-editable, suitable for non-sensitive preferences) and trusted_metadata (admin-only, never writeable via client SDKs). Both are stored as arbitrary JSON objects on the user profile. Metadata is returned in session and user GET responses. Metadata fields can be targeted in user search queries.",
+        "es": "Stytch distingue dos tipos de metadatos: untrusted_metadata (editable por el usuario, adecuado para preferencias no sensibles) y trusted_metadata (solo para administradores, nunca escribible mediante los SDK de cliente). Ambos se almacenan como objetos JSON arbitrarios en el perfil de usuario. Los metadatos se devuelven en las respuestas GET de sesión y de usuario. Los campos de metadatos pueden usarse como criterio en las búsquedas de usuarios.",
+        "ja": "Stytch は 2 種類のメタデータを区別します。untrusted_metadata (ユーザーが編集可能で、機密性のない設定に適しています) と trusted_metadata (管理者専用で、クライアント SDK からは書き込めません) です。どちらも任意の JSON オブジェクトとしてユーザープロフィールに保存されます。メタデータは、セッションおよびユーザーの GET レスポンスで返されます。メタデータフィールドは、ユーザー検索クエリの対象にできます。"
       },
       "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/consumer/guides/users/metadata"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -677,7 +777,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Stytch's trusted_metadata field is the equivalent of application metadata — it is admin-only and cannot be written by client-side SDK calls or by the user. It is set exclusively via the backend Management API (requires a secret API key). Use cases include internal user flags, subscription tier, feature flags, and compliance attributes."
+        "en": "Stytch's trusted_metadata field is the equivalent of application metadata — it is admin-only and cannot be written by client-side SDK calls or by the user. It is set exclusively via the backend Management API (requires a secret API key). Use cases include internal user flags, subscription tier, feature flags, and compliance attributes.",
+        "es": "El campo trusted_metadata de Stytch es el equivalente de los metadatos de aplicación: es solo para administradores y no puede escribirse mediante llamadas al SDK del lado del cliente ni por el usuario. Se establece exclusivamente mediante la API de gestión del backend (requiere una clave de API secreta). Casos de uso: indicadores internos de usuario, nivel de suscripción, feature flags y atributos de cumplimiento.",
+        "ja": "Stytch の trusted_metadata フィールドはアプリケーションメタデータに相当し、管理者専用で、クライアント側の SDK 呼び出しやユーザーからは書き込めません。バックエンドの Management API (シークレット API キーが必要) からのみ設定されます。ユースケースには、内部用ユーザーフラグ、サブスクリプション階層、フィーチャーフラグ、コンプライアンス属性などがあります。"
       },
       "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/consumer/guides/users/metadata"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -687,7 +789,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Stytch stores both trusted_metadata and untrusted_metadata as JSON objects. Both fields accept arbitrary JSON. Specific per-field or total size limits are not prominently documented in the public docs as of mid-2025. Overly large metadata objects may cause issues with JWT claim sizes if metadata is embedded in tokens. Developers should keep metadata lean for session-performance reasons."
+        "en": "Stytch stores both trusted_metadata and untrusted_metadata as JSON objects. Both fields accept arbitrary JSON. Specific per-field or total size limits are not prominently documented in the public docs as of mid-2025. Overly large metadata objects may cause issues with JWT claim sizes if metadata is embedded in tokens. Developers should keep metadata lean for session-performance reasons.",
+        "es": "Stytch almacena trusted_metadata y untrusted_metadata como objetos JSON. Ambos campos aceptan JSON arbitrario. Los límites de tamaño específicos por campo o totales no están documentados de forma destacada en la documentación pública a mediados de 2025. Los objetos de metadatos demasiado grandes pueden causar problemas con el tamaño de los claims del JWT si los metadatos se incrustan en los tokens. Los desarrolladores deben mantener los metadatos reducidos por motivos de rendimiento de la sesión.",
+        "ja": "Stytch は trusted_metadata と untrusted_metadata の両方を JSON オブジェクトとして保存します。どちらのフィールドも任意の JSON を受け付けます。フィールドごと、または合計の具体的なサイズ制限は、2025 年半ば時点で公開ドキュメントに目立つ形では記載されていません。メタデータがトークンに埋め込まれている場合、大きすぎるメタデータオブジェクトは JWT クレームのサイズに関する問題を引き起こす可能性があります。セッションのパフォーマンスのため、開発者はメタデータを小さく保つ必要があります。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/users/metadata"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -697,7 +801,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "The /users/search endpoint supports paginated full-text and field-specific search. Operators include exact match, contains, and range filters on fields: email, phone number, name, creation date, and arbitrary metadata keys. Results are cursor-paginated (100 users/page by default). Suitable for admin tooling and user management dashboards; not intended for use in authentication hot paths."
+        "en": "The /users/search endpoint supports paginated full-text and field-specific search. Operators include exact match, contains, and range filters on fields: email, phone number, name, creation date, and arbitrary metadata keys. Results are cursor-paginated (100 users/page by default). Suitable for admin tooling and user management dashboards; not intended for use in authentication hot paths.",
+        "es": "El endpoint /users/search admite búsqueda paginada de texto completo y por campos específicos. Los operadores incluyen coincidencia exacta, contiene y filtros de rango sobre los campos: correo, número de teléfono, nombre, fecha de creación y claves de metadatos arbitrarias. Los resultados se paginan con cursor (100 usuarios por página por defecto). Adecuado para herramientas de administración y paneles de gestión de usuarios; no está pensado para usarse en rutas críticas de autenticación.",
+        "ja": "/users/search エンドポイントは、ページネーション付きの全文検索とフィールド指定検索をサポートします。演算子には、完全一致、部分一致、範囲フィルターがあり、対象フィールドはメールアドレス、電話番号、名前、作成日、任意のメタデータキーです。結果はカーソルでページネーションされます (デフォルトは 1 ページあたり 100 ユーザー)。管理ツールやユーザー管理ダッシュボードには適していますが、認証のホットパスでの使用は想定されていません。"
       },
       "links": ["https://stytch.com/docs/api/user-search"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -707,7 +813,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Full RBAC available in the B2B product via the Stytch RBAC API. Custom roles with arbitrary permission sets can be created per project. Members are assigned one or more roles within an Organization. SCIM group-to-role mapping is supported for SSO-based provisioning. Permissions are embedded in session JWTs and can be enforced server-side via the /sessions/authenticate endpoint which returns the effective permissions list. B2C RBAC via custom RBAC API also available."
+        "en": "Full RBAC available in the B2B product via the Stytch RBAC API. Custom roles with arbitrary permission sets can be created per project. Members are assigned one or more roles within an Organization. SCIM group-to-role mapping is supported for SSO-based provisioning. Permissions are embedded in session JWTs and can be enforced server-side via the /sessions/authenticate endpoint which returns the effective permissions list. B2C RBAC via custom RBAC API also available.",
+        "es": "RBAC completo disponible en el producto B2B mediante la API RBAC de Stytch. Pueden crearse roles personalizados con conjuntos de permisos arbitrarios por proyecto. A los miembros se les asignan uno o más roles dentro de una organización. Se admite el mapeo de grupo SCIM a rol para el aprovisionamiento basado en SSO. Los permisos se incrustan en los JWT de sesión y pueden aplicarse en el servidor mediante el endpoint /sessions/authenticate, que devuelve la lista de permisos efectivos. También está disponible RBAC para B2C mediante la API RBAC personalizada.",
+        "ja": "B2B 製品では、Stytch RBAC API による完全な RBAC を利用できます。任意の権限セットを持つカスタムロールをプロジェクトごとに作成できます。メンバーには、組織内で 1 つ以上のロールが割り当てられます。SSO ベースのプロビジョニングに向けて、SCIM のグループからロールへのマッピングをサポートします。権限はセッション JWT に埋め込まれ、有効な権限の一覧を返す /sessions/authenticate エンドポイントを通じてサーバー側で適用できます。カスタム RBAC API による B2C RBAC も利用できます。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/rbac/overview", "https://stytch.com/docs/api/rbac-policy-get"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -717,7 +825,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Stytch B2B is built on an organization-first data model. Each Organization is an isolated tenant with its own members, SSO connections, SCIM connections, MFA policies, and branding. Organizations have configurable auth methods (which login methods are allowed per org), JIT provisioning settings, session token duration, and role defaults. The number of Organizations per project scales to meet enterprise needs. Organizations API supports full CRUD."
+        "en": "Stytch B2B is built on an organization-first data model. Each Organization is an isolated tenant with its own members, SSO connections, SCIM connections, MFA policies, and branding. Organizations have configurable auth methods (which login methods are allowed per org), JIT provisioning settings, session token duration, and role defaults. The number of Organizations per project scales to meet enterprise needs. Organizations API supports full CRUD.",
+        "es": "Stytch B2B se basa en un modelo de datos centrado en la organización. Cada organización es un tenant aislado con sus propios miembros, conexiones SSO, conexiones SCIM, políticas MFA y marca. Las organizaciones tienen métodos de autenticación configurables (qué métodos de inicio de sesión se permiten por organización), ajustes de aprovisionamiento JIT, duración del token de sesión y roles predeterminados. El número de organizaciones por proyecto escala para cubrir las necesidades empresariales. La API Organizations admite CRUD completo.",
+        "ja": "Stytch B2B は、組織を最優先するデータモデルで構築されています。各組織は、独自のメンバー、SSO 接続、SCIM 接続、MFA ポリシー、ブランディングを持つ独立したテナントです。組織ごとに、認証方式 (組織ごとに許可されるログイン方法)、JIT プロビジョニング設定、セッショントークンの有効期間、ロールのデフォルトを設定できます。プロジェクトあたりの組織数は、エンタープライズのニーズに対応できるようスケールします。Organizations API は完全な CRUD をサポートします。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/organizations/overview",
@@ -730,7 +840,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Password strength is enforced using the zxcvbn library (scores 0–4). The minimum required strength score is configurable at the project level (score 3 or 4 recommended for security-critical apps). Additionally, passwords are checked against the HaveIBeenPwned breach database at signup and login; this check can be configured to block or warn. Minimum password length is configurable (default 8 characters)."
+        "en": "Password strength is enforced using the zxcvbn library (scores 0–4). The minimum required strength score is configurable at the project level (score 3 or 4 recommended for security-critical apps). Additionally, passwords are checked against the HaveIBeenPwned breach database at signup and login; this check can be configured to block or warn. Minimum password length is configurable (default 8 characters).",
+        "es": "La fortaleza de la contraseña se aplica con la biblioteca zxcvbn (puntuaciones de 0 a 4). La puntuación mínima de fortaleza exigida es configurable a nivel de proyecto (se recomienda 3 o 4 para aplicaciones críticas en seguridad). Además, las contraseñas se comparan con la base de datos de filtraciones de HaveIBeenPwned en el registro y en el inicio de sesión; esta comprobación puede configurarse para bloquear o avisar. La longitud mínima de la contraseña es configurable (8 caracteres por defecto).",
+        "ja": "パスワード強度は zxcvbn ライブラリ (スコア 0～4) で強制されます。必要な最小強度スコアはプロジェクトレベルで設定可能です (セキュリティが重要なアプリではスコア 3 または 4 を推奨)。さらに、パスワードはサインアップ時とログイン時に HaveIBeenPwned の漏えいデータベースと照合され、このチェックはブロックまたは警告に設定できます。最小パスワード長は設定可能です (デフォルトは 8 文字)。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/passwords/strength-policy",
@@ -743,7 +855,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Stytch's primary identifier is email address, not a traditional username. The Passwords API requires a valid email address format as the user identifier. There is no separate username field in the core user schema. Developers can store a display username in user_metadata, but authentication always uses email. This means organizations requiring non-email usernames (e.g., alphanumeric handles) must implement identifier-to-email mapping at the application layer."
+        "en": "Stytch's primary identifier is email address, not a traditional username. The Passwords API requires a valid email address format as the user identifier. There is no separate username field in the core user schema. Developers can store a display username in user_metadata, but authentication always uses email. This means organizations requiring non-email usernames (e.g., alphanumeric handles) must implement identifier-to-email mapping at the application layer.",
+        "es": "El identificador principal de Stytch es la dirección de correo, no un nombre de usuario tradicional. La API Passwords requiere una dirección de correo con formato válido como identificador de usuario. No hay un campo de nombre de usuario independiente en el esquema de usuario principal. Los desarrolladores pueden almacenar un nombre de usuario para mostrar en user_metadata, pero la autenticación siempre usa el correo. Esto significa que las organizaciones que requieren nombres de usuario que no sean correos (por ejemplo, identificadores alfanuméricos) deben implementar el mapeo de identificador a correo en la capa de aplicación.",
+        "ja": "Stytch のプライマリ識別子は従来のユーザー名ではなく、メールアドレスです。Passwords API では、ユーザー識別子として有効なメールアドレス形式が必要です。コアのユーザースキーマに別個のユーザー名フィールドはありません。開発者は表示用のユーザー名を user_metadata に保存できますが、認証には常にメールアドレスが使用されます。そのため、メール以外のユーザー名 (英数字のハンドルなど) を必要とする組織は、アプリケーション層で識別子からメールアドレスへのマッピングを実装する必要があります。"
       },
       "links": ["https://stytch.com/docs/api/passwords"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -753,7 +867,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Stytch does not have a built-in no-code progressive profiling form builder. Developers implement progressive data collection by updating the user's untrusted_metadata or trusted_metadata via the Management API after each login or at dedicated profile-completion steps in the app. The API-first design means any form logic and conditional collection must be implemented in the application frontend and backend."
+        "en": "Stytch does not have a built-in no-code progressive profiling form builder. Developers implement progressive data collection by updating the user's untrusted_metadata or trusted_metadata via the Management API after each login or at dedicated profile-completion steps in the app. The API-first design means any form logic and conditional collection must be implemented in the application frontend and backend.",
+        "es": "Stytch no tiene un generador de formularios de progressive profiling no-code integrado. Los desarrolladores implementan la recopilación progresiva de datos actualizando untrusted_metadata o trusted_metadata del usuario mediante la API de gestión después de cada inicio de sesión o en pasos específicos de completado del perfil en la aplicación. El diseño API-first implica que toda la lógica de formularios y de recopilación condicional debe implementarse en el frontend y el backend de la aplicación.",
+        "ja": "Stytch には、組み込みのノーコードのプログレッシブプロファイリングフォームビルダーはありません。開発者は、ログインのたびに、またはアプリ内の専用のプロフィール完成ステップで、Management API を通じてユーザーの untrusted_metadata または trusted_metadata を更新することで、段階的なデータ収集を実装します。API ファーストの設計のため、フォームのロジックや条件付きの収集は、アプリケーションのフロントエンドとバックエンドで実装する必要があります。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/users/metadata", "https://stytch.com/docs/api/update-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -763,7 +879,9 @@
       "status": "not_supported",
       "category": "access_control",
       "description": {
-        "en": "Stytch does not offer a native attribute-based access control (ABAC) policy engine. Access control decisions based on user, resource, and environment attributes must be implemented in the application layer using Stytch's RBAC permissions as a starting point, combined with custom logic in the developer's backend."
+        "en": "Stytch does not offer a native attribute-based access control (ABAC) policy engine. Access control decisions based on user, resource, and environment attributes must be implemented in the application layer using Stytch's RBAC permissions as a starting point, combined with custom logic in the developer's backend.",
+        "es": "Stytch no ofrece un motor de políticas nativo de control de acceso basado en atributos (ABAC). Las decisiones de control de acceso basadas en atributos del usuario, del recurso y del entorno deben implementarse en la capa de aplicación tomando como punto de partida los permisos RBAC de Stytch, combinados con lógica personalizada en el backend del desarrollador.",
+        "ja": "Stytch は、ネイティブな属性ベースアクセス制御 (ABAC) のポリシーエンジンを提供していません。ユーザー、リソース、環境の属性に基づくアクセス制御の判断は、Stytch の RBAC 権限を出発点として、開発者のバックエンドのカスタムロジックと組み合わせて、アプリケーション層で実装する必要があります。"
       },
       "links": [],
       "plans": []
@@ -773,7 +891,9 @@
       "status": "not_supported",
       "category": "access_control",
       "description": {
-        "en": "Fine-grained authorization (ReBAC/Zanzibar-style object-level permissions) is not offered by Stytch. Developers requiring FGA must integrate a dedicated authorization service (e.g., Permit.io, OpenFGA, SpiceDB) alongside Stytch for identity."
+        "en": "Fine-grained authorization (ReBAC/Zanzibar-style object-level permissions) is not offered by Stytch. Developers requiring FGA must integrate a dedicated authorization service (e.g., Permit.io, OpenFGA, SpiceDB) alongside Stytch for identity.",
+        "es": "Stytch no ofrece autorización de grano fino (permisos a nivel de objeto al estilo ReBAC/Zanzibar). Los desarrolladores que necesiten FGA deben integrar un servicio de autorización dedicado (p. ej., Permit.io, OpenFGA, SpiceDB) junto con Stytch para la identidad.",
+        "ja": "きめ細かい認可 (ReBAC/Zanzibar 方式のオブジェクトレベルの権限) は、Stytch では提供されていません。FGA が必要な開発者は、ID 管理に Stytch を使用しつつ、専用の認可サービス (Permit.io、OpenFGA、SpiceDB など) を併せて統合する必要があります。"
       },
       "links": [],
       "plans": []
@@ -783,7 +903,9 @@
       "status": "supported",
       "category": "access_control",
       "description": {
-        "en": "OAuth 2.0 scopes and permissions are supported for API authorization. M2M clients can request specific scopes. B2B RBAC permissions are embedded in session tokens and exposed via the /sessions/authenticate endpoint's authorization_check parameter, which evaluates whether the authenticated user has the required resource-action permission. Custom scopes can be defined per project."
+        "en": "OAuth 2.0 scopes and permissions are supported for API authorization. M2M clients can request specific scopes. B2B RBAC permissions are embedded in session tokens and exposed via the /sessions/authenticate endpoint's authorization_check parameter, which evaluates whether the authenticated user has the required resource-action permission. Custom scopes can be defined per project.",
+        "es": "Los scopes y permisos de OAuth 2.0 son compatibles para la autorización de API. Los clientes M2M pueden solicitar scopes específicos. Los permisos RBAC de B2B se incrustan en los tokens de sesión y se exponen mediante el parámetro authorization_check del endpoint /sessions/authenticate, que evalúa si el usuario autenticado tiene el permiso de recurso-acción requerido. Pueden definirse scopes personalizados por proyecto.",
+        "ja": "API 認可には OAuth 2.0 のスコープと権限がサポートされています。M2M クライアントは特定のスコープをリクエストできます。B2B RBAC の権限はセッショントークンに埋め込まれ、/sessions/authenticate エンドポイントの authorization_check パラメーターを通じて公開されます。このパラメーターは、認証済みユーザーが必要なリソースとアクションの権限を持っているかどうかを評価します。カスタムスコープはプロジェクトごとに定義できます。"
       },
       "links": [
         "https://stytch.com/docs/api/sessions-authenticate",
@@ -796,7 +918,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch maintains SOC 2 Type II certification covering the Security trust service criterion. Annual independent audit. SOC 2 report is available under NDA to customers on Growth and Enterprise plans."
+        "en": "Stytch maintains SOC 2 Type II certification covering the Security trust service criterion. Annual independent audit. SOC 2 report is available under NDA to customers on Growth and Enterprise plans.",
+        "es": "Stytch mantiene la certificación SOC 2 Type II, que cubre el criterio de servicio de confianza de Seguridad. Auditoría independiente anual. El informe SOC 2 está disponible bajo NDA para los clientes de los planes Growth y Enterprise.",
+        "ja": "Stytch は、Security のトラストサービス基準を対象とした SOC 2 Type II 認証を維持しています。年次の独立監査を受けています。SOC 2 レポートは、Growth および Enterprise プランのお客様に NDA の下で提供されます。"
       },
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -805,7 +929,9 @@
       "status": "partial",
       "category": "compliance",
       "description": {
-        "en": "ISO 27001 certification status could not be confirmed from publicly available Stytch documentation as of mid-2025. Stytch's security page highlights SOC 2 Type II and HIPAA as primary compliance frameworks. Customers with ISO 27001 requirements should contact Stytch directly to request current certification status."
+        "en": "ISO 27001 certification status could not be confirmed from publicly available Stytch documentation as of mid-2025. Stytch's security page highlights SOC 2 Type II and HIPAA as primary compliance frameworks. Customers with ISO 27001 requirements should contact Stytch directly to request current certification status.",
+        "es": "No se pudo confirmar el estado de la certificación ISO 27001 a partir de la documentación pública de Stytch a mediados de 2025. La página de seguridad de Stytch destaca SOC 2 Type II y HIPAA como principales marcos de cumplimiento. Los clientes con requisitos de ISO 27001 deben contactar directamente con Stytch para solicitar el estado actual de la certificación.",
+        "ja": "ISO 27001 認証の状況は、2025 年半ば時点で公開されている Stytch のドキュメントからは確認できませんでした。Stytch のセキュリティページでは、主要なコンプライアンスフレームワークとして SOC 2 Type II と HIPAA が強調されています。ISO 27001 の要件があるお客様は、現在の認証状況について Stytch に直接お問い合わせください。"
       },
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -814,7 +940,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch offers a HIPAA Business Associate Agreement (BAA) for customers handling protected health information. The BAA is available on Growth and Enterprise plans. Stytch's infrastructure is designed to support HIPAA-compliant deployments. Customers must request the BAA through the Stytch team."
+        "en": "Stytch offers a HIPAA Business Associate Agreement (BAA) for customers handling protected health information. The BAA is available on Growth and Enterprise plans. Stytch's infrastructure is designed to support HIPAA-compliant deployments. Customers must request the BAA through the Stytch team.",
+        "es": "Stytch ofrece un Business Associate Agreement (BAA) de HIPAA para los clientes que manejan información de salud protegida. El BAA está disponible en los planes Growth y Enterprise. La infraestructura de Stytch está diseñada para admitir implementaciones conformes con HIPAA. Los clientes deben solicitar el BAA al equipo de Stytch.",
+        "ja": "Stytch は、保護対象保健情報を扱うお客様向けに HIPAA の事業提携契約 (BAA) を提供しています。BAA は Growth および Enterprise プランで利用できます。Stytch のインフラストラクチャは、HIPAA に準拠したデプロイをサポートするよう設計されています。お客様は Stytch のチームを通じて BAA をリクエストする必要があります。"
       },
       "plans": ["Growth", "Enterprise"]
     },
@@ -823,7 +951,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch does not specifically advertise PCI DSS compliance or offer a PCI-scoped deployment option. As a CIAM platform, Stytch does not process payment card data and is not in scope for PCI DSS in typical deployments. Organizations requiring PCI DSS-compliant authentication infrastructure should consult with Stytch to assess applicability."
+        "en": "Stytch does not specifically advertise PCI DSS compliance or offer a PCI-scoped deployment option. As a CIAM platform, Stytch does not process payment card data and is not in scope for PCI DSS in typical deployments. Organizations requiring PCI DSS-compliant authentication infrastructure should consult with Stytch to assess applicability.",
+        "es": "Stytch no anuncia específicamente el cumplimiento de PCI DSS ni ofrece una opción de implementación con alcance PCI. Como plataforma CIAM, Stytch no procesa datos de tarjetas de pago y no entra en el alcance de PCI DSS en implementaciones típicas. Las organizaciones que necesiten una infraestructura de autenticación conforme con PCI DSS deben consultar con Stytch para evaluar su aplicabilidad.",
+        "ja": "Stytch は PCI DSS への準拠を特に表明しておらず、PCI の対象範囲に限定したデプロイオプションも提供していません。CIAM プラットフォームとして、Stytch は決済カードデータを処理せず、一般的なデプロイでは PCI DSS の対象範囲外です。PCI DSS に準拠した認証インフラストラクチャが必要な組織は、適用可否を評価するために Stytch にご相談ください。"
       },
       "links": [],
       "plans": []
@@ -833,7 +963,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "CSA STAR certification is not listed among Stytch's published compliance certifications. Stytch's publicly documented compliance posture focuses on SOC 2 Type II and HIPAA."
+        "en": "CSA STAR certification is not listed among Stytch's published compliance certifications. Stytch's publicly documented compliance posture focuses on SOC 2 Type II and HIPAA.",
+        "es": "La certificación CSA STAR no figura entre las certificaciones de cumplimiento publicadas por Stytch. La postura de cumplimiento documentada públicamente por Stytch se centra en SOC 2 Type II y HIPAA.",
+        "ja": "CSA STAR 認証は、Stytch が公表しているコンプライアンス認証の一覧には記載されていません。Stytch が公に文書化しているコンプライアンスの体制は、SOC 2 Type II と HIPAA が中心です。"
       },
       "plans": []
     },
@@ -842,7 +974,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch does not hold FedRAMP authorization (Moderate or High). Stytch is a commercial SaaS platform not targeting US federal government workloads. US federal agencies requiring FedRAMP-authorized identity solutions should evaluate purpose-built government offerings."
+        "en": "Stytch does not hold FedRAMP authorization (Moderate or High). Stytch is a commercial SaaS platform not targeting US federal government workloads. US federal agencies requiring FedRAMP-authorized identity solutions should evaluate purpose-built government offerings.",
+        "es": "Stytch no cuenta con autorización FedRAMP (Moderate o High). Stytch es una plataforma SaaS comercial que no se dirige a cargas de trabajo del gobierno federal de EE. UU. Las agencias federales de EE. UU. que requieran soluciones de identidad autorizadas por FedRAMP deben evaluar ofertas gubernamentales diseñadas específicamente para ello.",
+        "ja": "Stytch は FedRAMP 認可 (Moderate または High) を取得していません。Stytch は、米国連邦政府のワークロードを対象としない商用 SaaS プラットフォームです。FedRAMP 認可済みの ID ソリューションが必要な米国連邦機関は、政府向けに特化した製品を検討してください。"
       },
       "links": [],
       "plans": []
@@ -852,7 +986,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "User data export to fulfill GDPR Article 20 (right to data portability) is supported via the Management API. The /users/{user_id} GET endpoint returns the full user profile including all metadata, linked authentication factors, and creation/update timestamps in JSON format. Developers are responsible for aggregating data from external systems if user data is stored across multiple locations."
+        "en": "User data export to fulfill GDPR Article 20 (right to data portability) is supported via the Management API. The /users/{user_id} GET endpoint returns the full user profile including all metadata, linked authentication factors, and creation/update timestamps in JSON format. Developers are responsible for aggregating data from external systems if user data is stored across multiple locations.",
+        "es": "La exportación de datos de usuario para cumplir el artículo 20 del RGPD (derecho a la portabilidad de los datos) es compatible mediante la API de gestión. El endpoint GET /users/{user_id} devuelve el perfil completo del usuario, incluidos todos los metadatos, los factores de autenticación vinculados y las marcas de tiempo de creación y actualización, en formato JSON. Los desarrolladores son responsables de agregar los datos de sistemas externos si los datos del usuario se almacenan en varias ubicaciones.",
+        "ja": "GDPR 第 20 条 (データポータビリティの権利) に対応するユーザーデータのエクスポートは、Management API でサポートされています。/users/{user_id} の GET エンドポイントは、すべてのメタデータ、リンクされた認証要素、作成・更新のタイムスタンプを含む完全なユーザープロフィールを JSON 形式で返します。ユーザーデータが複数の場所に保存されている場合、外部システムからのデータの集約は開発者の責任となります。"
       },
       "links": ["https://stytch.com/docs/api/get-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -862,7 +998,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "User deletion (right to erasure, GDPR Article 17) is supported via the DELETE /users/{user_id} endpoint. Deletion permanently removes the user profile, all linked authentication factors, and active sessions from Stytch's system. Audit log entries referencing the user's identifier may be retained for a period per Stytch's data retention policy. Developers are responsible for deleting user data in downstream systems."
+        "en": "User deletion (right to erasure, GDPR Article 17) is supported via the DELETE /users/{user_id} endpoint. Deletion permanently removes the user profile, all linked authentication factors, and active sessions from Stytch's system. Audit log entries referencing the user's identifier may be retained for a period per Stytch's data retention policy. Developers are responsible for deleting user data in downstream systems.",
+        "es": "La eliminación de usuarios (derecho de supresión, artículo 17 del RGPD) se admite mediante el endpoint DELETE /users/{user_id}. La eliminación borra de forma permanente el perfil del usuario, todos los factores de autenticación vinculados y las sesiones activas del sistema de Stytch. Las entradas del registro de auditoría que hagan referencia al identificador del usuario pueden conservarse durante un periodo conforme a la política de retención de datos de Stytch. Los desarrolladores son responsables de eliminar los datos del usuario en los sistemas posteriores.",
+        "ja": "ユーザー削除（忘れられる権利、GDPR第17条）は DELETE /users/{user_id} エンドポイントでサポートされています。削除すると、ユーザープロファイル、関連付けられたすべての認証要素、アクティブなセッションが Stytch のシステムから完全に削除されます。ユーザーの識別子を参照する監査ログのエントリは、Stytch のデータ保持ポリシーに従って一定期間保持される場合があります。下流システムのユーザーデータの削除は開発者の責任です。"
       },
       "links": ["https://stytch.com/docs/api/delete-user"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -872,7 +1010,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch does not offer built-in consent management for marketing opt-ins, terms of service acceptance, or granular data processing consent. OAuth scope consent screens are available for standard OAuth flows, but custom consent collection and management must be implemented in the application layer. User consent preferences can be stored in trusted_metadata as a workaround."
+        "en": "Stytch does not offer built-in consent management for marketing opt-ins, terms of service acceptance, or granular data processing consent. OAuth scope consent screens are available for standard OAuth flows, but custom consent collection and management must be implemented in the application layer. User consent preferences can be stored in trusted_metadata as a workaround.",
+        "es": "Stytch no ofrece gestión de consentimiento integrada para suscripciones de marketing, aceptación de términos de servicio ni consentimiento granular para el tratamiento de datos. Las pantallas de consentimiento de scopes de OAuth están disponibles para los flujos OAuth estándar, pero la recopilación y gestión de consentimiento personalizadas deben implementarse en la capa de aplicación. Las preferencias de consentimiento del usuario pueden almacenarse en trusted_metadata como solución alternativa.",
+        "ja": "Stytch は、マーケティングのオプトイン、利用規約への同意、きめ細かなデータ処理の同意に対応する組み込みの同意管理機能を提供していません。標準的な OAuth フロー向けの OAuth スコープ同意画面は利用できますが、独自の同意の収集と管理はアプリケーション層で実装する必要があります。回避策として、ユーザーの同意設定を trusted_metadata に保存できます。"
       },
       "links": [],
       "plans": []
@@ -882,7 +1022,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch's multi-tenant SaaS infrastructure is hosted in the United States (AWS us-east-1 primary). There is no self-service option to select an EU, APAC, or other regional deployment for data residency requirements. Enterprise customers with strict data residency requirements should discuss private deployment options with Stytch."
+        "en": "Stytch's multi-tenant SaaS infrastructure is hosted in the United States (AWS us-east-1 primary). There is no self-service option to select an EU, APAC, or other regional deployment for data residency requirements. Enterprise customers with strict data residency requirements should discuss private deployment options with Stytch.",
+        "es": "La infraestructura SaaS multi-tenant de Stytch está alojada en Estados Unidos (AWS us-east-1 como principal). No existe una opción de autoservicio para seleccionar un despliegue regional en la UE, APAC u otra región para cumplir requisitos de residencia de datos. Los clientes Enterprise con requisitos estrictos de residencia de datos deben consultar con Stytch las opciones de despliegue privado.",
+        "ja": "Stytch のマルチテナント SaaS インフラストラクチャーは米国（AWS us-east-1 がプライマリ）でホストされています。データレジデンシー要件に対応するために、EU、APAC などのリージョンのデプロイメントを選択するセルフサービスのオプションはありません。厳格なデータレジデンシー要件を持つエンタープライズのお客様は、プライベートデプロイメントのオプションについて Stytch に相談してください。"
       },
       "plans": []
     },
@@ -891,7 +1033,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Stytch is a SaaS-only platform with no single-tenant private cloud deployment offering available as a standard product. Enterprise customers with isolation requirements should inquire with Stytch's enterprise team about custom deployment options."
+        "en": "Stytch is a SaaS-only platform with no single-tenant private cloud deployment offering available as a standard product. Enterprise customers with isolation requirements should inquire with Stytch's enterprise team about custom deployment options.",
+        "es": "Stytch es una plataforma exclusivamente SaaS, sin una oferta de despliegue en nube privada single-tenant como producto estándar. Los clientes Enterprise con requisitos de aislamiento deben consultar al equipo enterprise de Stytch sobre opciones de despliegue personalizadas.",
+        "ja": "Stytch は SaaS 専用のプラットフォームであり、標準製品としてシングルテナントのプライベートクラウドデプロイメントは提供されていません。分離要件を持つエンタープライズのお客様は、カスタムデプロイメントのオプションについて Stytch のエンタープライズチームに問い合わせてください。"
       },
       "links": [],
       "plans": []
@@ -901,7 +1045,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Authentication event logs (login, signup, MFA, session creation/revocation, etc.) are retained and accessible via the Stytch dashboard and API. The specific retention window varies by plan. Enterprise customers can configure extended retention or stream logs to external SIEM platforms. Log events include IP address, user agent, geographic location, and authentication method."
+        "en": "Authentication event logs (login, signup, MFA, session creation/revocation, etc.) are retained and accessible via the Stytch dashboard and API. The specific retention window varies by plan. Enterprise customers can configure extended retention or stream logs to external SIEM platforms. Log events include IP address, user agent, geographic location, and authentication method.",
+        "es": "Los registros de eventos de autenticación (inicio de sesión, registro, MFA, creación/revocación de sesiones, etc.) se conservan y son accesibles mediante el panel de Stytch y la API. El periodo de retención específico varía según el plan. Los clientes Enterprise pueden configurar una retención ampliada o enviar los registros en streaming a plataformas SIEM externas. Los eventos del registro incluyen dirección IP, user agent, ubicación geográfica y método de autenticación.",
+        "ja": "認証イベントログ（ログイン、サインアップ、MFA、セッションの作成/失効など）は保持され、Stytch ダッシュボードおよび API からアクセスできます。具体的な保持期間はプランによって異なります。エンタープライズのお客様は、保持期間の延長や、ログの外部 SIEM プラットフォームへのストリーミングを設定できます。ログイベントには、IP アドレス、ユーザーエージェント、地理的位置情報、認証方法が含まれます。"
       },
       "links": ["https://stytch.com/docs/api/logs-search"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -911,7 +1057,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Audit log streaming to external platforms (Datadog, Splunk, custom SIEM via webhooks) is supported on Enterprise plans. Events are delivered in real time or near-real time. Streaming is configured via the Stytch dashboard or API. Available on Enterprise plan."
+        "en": "Audit log streaming to external platforms (Datadog, Splunk, custom SIEM via webhooks) is supported on Enterprise plans. Events are delivered in real time or near-real time. Streaming is configured via the Stytch dashboard or API. Available on Enterprise plan.",
+        "es": "El streaming de registros de auditoría a plataformas externas (Datadog, Splunk, SIEM personalizado mediante webhooks) se admite en los planes Enterprise. Los eventos se entregan en tiempo real o casi real. El streaming se configura mediante el panel de Stytch o la API. Disponible en el plan Enterprise.",
+        "ja": "外部プラットフォーム（Datadog、Splunk、Webhook 経由のカスタム SIEM）への監査ログのストリーミングは、Enterprise プランでサポートされています。イベントはリアルタイムまたはほぼリアルタイムで配信されます。ストリーミングは Stytch ダッシュボードまたは API で設定します。Enterprise プランで利用可能です。"
       },
       "tier": "enterprise",
       "plans": ["Enterprise"]
@@ -921,7 +1069,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Stytch provides a Device Intelligence dashboard showing fraud signals, bot activity, device fingerprint trends, and risky login events. There is no dedicated 'Security Center' threat monitoring product comparable to Auth0's or Okta's security event feed. Authentication analytics and Device Intelligence metrics are viewable in the Stytch dashboard. Full-featured security monitoring requires streaming logs to an external SIEM."
+        "en": "Stytch provides a Device Intelligence dashboard showing fraud signals, bot activity, device fingerprint trends, and risky login events. There is no dedicated 'Security Center' threat monitoring product comparable to Auth0's or Okta's security event feed. Authentication analytics and Device Intelligence metrics are viewable in the Stytch dashboard. Full-featured security monitoring requires streaming logs to an external SIEM.",
+        "es": "Stytch ofrece un panel de Device Intelligence que muestra señales de fraude, actividad de bots, tendencias de huellas digitales de dispositivos e inicios de sesión de riesgo. No existe un producto dedicado de monitorización de amenazas 'Security Center' comparable al feed de eventos de seguridad de Auth0 u Okta. Las analíticas de autenticación y las métricas de Device Intelligence pueden consultarse en el panel de Stytch. Una monitorización de seguridad completa requiere enviar los registros en streaming a un SIEM externo.",
+        "ja": "Stytch は、不正シグナル、ボットのアクティビティ、デバイスフィンガープリントの傾向、リスクの高いログインイベントを表示する Device Intelligence ダッシュボードを提供しています。Auth0 や Okta のセキュリティイベントフィードに相当する、専用の「Security Center」脅威監視製品はありません。認証分析と Device Intelligence のメトリクスは Stytch ダッシュボードで確認できます。フル機能のセキュリティ監視には、ログを外部 SIEM にストリーミングする必要があります。"
       },
       "links": ["https://stytch.com/docs/device-intelligence/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -931,7 +1081,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "All user data, credentials, and session data stored by Stytch are encrypted at rest using AES-256. Stytch's infrastructure is hosted on AWS with native AWS KMS-managed encryption for storage volumes and RDS instances."
+        "en": "All user data, credentials, and session data stored by Stytch are encrypted at rest using AES-256. Stytch's infrastructure is hosted on AWS with native AWS KMS-managed encryption for storage volumes and RDS instances.",
+        "es": "Todos los datos de usuario, credenciales y datos de sesión almacenados por Stytch se cifran en reposo con AES-256. La infraestructura de Stytch está alojada en AWS con cifrado nativo gestionado por AWS KMS para los volúmenes de almacenamiento y las instancias de RDS.",
+        "ja": "Stytch が保存するすべてのユーザーデータ、認証情報、セッションデータは AES-256 で保存時に暗号化されます。Stytch のインフラストラクチャーは AWS 上でホストされ、ストレージボリュームと RDS インスタンスには AWS KMS によるネイティブの暗号化が使用されています。"
       },
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -940,7 +1092,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "All API communications with Stytch require HTTPS with TLS 1.2 or higher. TLS 1.3 is supported and preferred. Stytch-issued JWTs for sessions and access tokens use RS256 (RSA-SHA256) signing. Public JWKS endpoints allow local token verification without calling back to Stytch on every request."
+        "en": "All API communications with Stytch require HTTPS with TLS 1.2 or higher. TLS 1.3 is supported and preferred. Stytch-issued JWTs for sessions and access tokens use RS256 (RSA-SHA256) signing. Public JWKS endpoints allow local token verification without calling back to Stytch on every request.",
+        "es": "Todas las comunicaciones de API con Stytch requieren HTTPS con TLS 1.2 o superior. TLS 1.3 es compatible y preferido. Los JWT emitidos por Stytch para sesiones y tokens de acceso usan firma RS256 (RSA-SHA256). Los endpoints JWKS públicos permiten la verificación local de tokens sin necesidad de consultar a Stytch en cada solicitud.",
+        "ja": "Stytch との API 通信にはすべて、TLS 1.2 以上を用いた HTTPS が必要です。TLS 1.3 もサポートされており、推奨されています。セッションおよびアクセストークン用に Stytch が発行する JWT は、RS256（RSA-SHA256）署名を使用します。公開 JWKS エンドポイントにより、リクエストのたびに Stytch へ問い合わせることなく、ローカルでトークンを検証できます。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/sessions/jwts"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -950,7 +1104,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "Stytch does not offer bring-your-own-key (BYOK) or customer-managed encryption key support. All encryption keys are managed by Stytch using AWS KMS. Organizations requiring control over their encryption keys should discuss custom enterprise arrangements with Stytch."
+        "en": "Stytch does not offer bring-your-own-key (BYOK) or customer-managed encryption key support. All encryption keys are managed by Stytch using AWS KMS. Organizations requiring control over their encryption keys should discuss custom enterprise arrangements with Stytch.",
+        "es": "Stytch no ofrece compatibilidad con claves propias (BYOK) ni con claves de cifrado gestionadas por el cliente. Todas las claves de cifrado son gestionadas por Stytch mediante AWS KMS. Las organizaciones que necesiten controlar sus claves de cifrado deben consultar con Stytch acuerdos enterprise personalizados.",
+        "ja": "Stytch は、独自キー持ち込み（BYOK）やお客様管理の暗号鍵をサポートしていません。すべての暗号鍵は、AWS KMS を使用して Stytch が管理します。暗号鍵の管理権限を必要とする組織は、カスタムのエンタープライズ契約について Stytch に相談してください。"
       },
       "links": [],
       "plans": []
@@ -960,7 +1116,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Stytch Device Intelligence includes invisible ML-based bot detection that does not require CAPTCHA challenges. The bot probability score (0.0–1.0) is returned alongside device fingerprint data in the Device Intelligence API response. Developers can gate authentication actions on this score. Bot detection analyzes behavioral signals, browser characteristics, and network patterns. First 10,000 Device Intelligence lookups are free; $0.005 per lookup thereafter."
+        "en": "Stytch Device Intelligence includes invisible ML-based bot detection that does not require CAPTCHA challenges. The bot probability score (0.0–1.0) is returned alongside device fingerprint data in the Device Intelligence API response. Developers can gate authentication actions on this score. Bot detection analyzes behavioral signals, browser characteristics, and network patterns. First 10,000 Device Intelligence lookups are free; $0.005 per lookup thereafter.",
+        "es": "Stytch Device Intelligence incluye detección de bots invisible basada en ML que no requiere desafíos CAPTCHA. La puntuación de probabilidad de bot (0.0–1.0) se devuelve junto con los datos de huella digital del dispositivo en la respuesta de la API de Device Intelligence. Los desarrolladores pueden condicionar acciones de autenticación a esta puntuación. La detección de bots analiza señales de comportamiento, características del navegador y patrones de red. Las primeras 10,000 consultas de Device Intelligence son gratuitas; después, $0.005 por consulta.",
+        "ja": "Stytch Device Intelligence には、CAPTCHA チャレンジを必要としない、目に見えない ML ベースのボット検出が含まれています。ボット確率スコア（0.0～1.0）は、Device Intelligence API のレスポンスでデバイスフィンガープリントデータとともに返されます。開発者はこのスコアに基づいて認証アクションを制御できます。ボット検出では、行動シグナル、ブラウザーの特性、ネットワークパターンを分析します。最初の 10,000 件の Device Intelligence ルックアップは無料で、それ以降は 1 件あたり $0.005 です。"
       },
       "links": ["https://stytch.com/docs/device-intelligence/overview", "https://stytch.com/pricing"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -970,7 +1128,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Brute force protection is built into all Stytch authentication endpoints. Repeated failed authentication attempts from the same IP or for the same email address trigger rate limiting and lockouts. For passwords specifically, Stytch applies progressive delays and temporary lockouts after repeated failures. Email and SMS OTP codes expire (default 10 minutes) and are single-use, inherently limiting brute force surface. Available on all plans."
+        "en": "Brute force protection is built into all Stytch authentication endpoints. Repeated failed authentication attempts from the same IP or for the same email address trigger rate limiting and lockouts. For passwords specifically, Stytch applies progressive delays and temporary lockouts after repeated failures. Email and SMS OTP codes expire (default 10 minutes) and are single-use, inherently limiting brute force surface. Available on all plans.",
+        "es": "La protección contra fuerza bruta está integrada en todos los endpoints de autenticación de Stytch. Los intentos de autenticación fallidos repetidos desde la misma IP o para la misma dirección de correo electrónico activan la limitación de velocidad y los bloqueos. En el caso de las contraseñas, Stytch aplica retardos progresivos y bloqueos temporales tras fallos repetidos. Los códigos OTP por correo electrónico y SMS caducan (10 minutos por defecto) y son de un solo uso, lo que limita de forma inherente la superficie de fuerza bruta. Disponible en todos los planes.",
+        "ja": "ブルートフォース対策は、すべての Stytch 認証エンドポイントに組み込まれています。同じ IP から、または同じメールアドレスに対して認証の失敗が繰り返されると、レート制限とロックアウトが発動します。特にパスワードについては、失敗が繰り返された後に Stytch が段階的な遅延と一時的なロックアウトを適用します。メールおよび SMS の OTP コードは有効期限があり（デフォルトは 10 分）、1 回限りで使用できるため、ブルートフォースの攻撃対象領域が本質的に制限されます。すべてのプランで利用可能です。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/passwords/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -980,7 +1140,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Stytch applies suspicious IP throttling to authentication endpoints. IPs generating abnormally high request volumes (login attempts, OTP sends, etc.) are rate limited. The Device Intelligence layer also flags IPs associated with proxies, VPNs, and known malicious infrastructure in the risk score. Developers can use the Device Intelligence IP risk signal to apply additional verification for suspicious IPs."
+        "en": "Stytch applies suspicious IP throttling to authentication endpoints. IPs generating abnormally high request volumes (login attempts, OTP sends, etc.) are rate limited. The Device Intelligence layer also flags IPs associated with proxies, VPNs, and known malicious infrastructure in the risk score. Developers can use the Device Intelligence IP risk signal to apply additional verification for suspicious IPs.",
+        "es": "Stytch aplica limitación de IP sospechosas a los endpoints de autenticación. Las IP que generan volúmenes de solicitudes anormalmente altos (intentos de inicio de sesión, envíos de OTP, etc.) se someten a limitación de velocidad. La capa de Device Intelligence también marca en la puntuación de riesgo las IP asociadas a proxies, VPN e infraestructura maliciosa conocida. Los desarrolladores pueden usar la señal de riesgo de IP de Device Intelligence para aplicar verificación adicional a las IP sospechosas.",
+        "ja": "Stytch は認証エンドポイントに対して不審な IP のスロットリングを適用します。異常に多いリクエスト（ログイン試行、OTP 送信など）を生成する IP はレート制限されます。Device Intelligence レイヤーは、プロキシ、VPN、既知の悪意あるインフラストラクチャーに関連する IP もリスクスコアでフラグ付けします。開発者は Device Intelligence の IP リスクシグナルを使用して、不審な IP に追加の検証を適用できます。"
       },
       "links": ["https://stytch.com/docs/device-intelligence/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -990,7 +1152,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Password breach detection is integrated via HaveIBeenPwned (HIBP) at password creation and reset. Uses k-anonymity hash prefix lookup (the full password is never sent to HIBP). Configurable behavior: block signup/reset if the password appears in breaches, or warn the user. Also included in the /passwords/strength_check endpoint so developers can surface breach status in real time during password entry."
+        "en": "Password breach detection is integrated via HaveIBeenPwned (HIBP) at password creation and reset. Uses k-anonymity hash prefix lookup (the full password is never sent to HIBP). Configurable behavior: block signup/reset if the password appears in breaches, or warn the user. Also included in the /passwords/strength_check endpoint so developers can surface breach status in real time during password entry.",
+        "es": "La detección de contraseñas filtradas está integrada mediante HaveIBeenPwned (HIBP) en la creación y el restablecimiento de contraseñas. Utiliza consulta por prefijo de hash con k-anonimato (la contraseña completa nunca se envía a HIBP). Comportamiento configurable: bloquear el registro o restablecimiento si la contraseña aparece en filtraciones, o advertir al usuario. También se incluye en el endpoint /passwords/strength_check para que los desarrolladores puedan mostrar el estado de filtración en tiempo real mientras se introduce la contraseña.",
+        "ja": "パスワード侵害検出は、パスワードの作成時およびリセット時に HaveIBeenPwned（HIBP）経由で統合されています。k-匿名性のハッシュプレフィックス照会を使用します（パスワード全体が HIBP に送信されることはありません）。動作は設定可能で、パスワードが侵害データに含まれている場合にサインアップ/リセットをブロックするか、ユーザーに警告するかを選べます。/passwords/strength_check エンドポイントにも含まれているため、開発者はパスワード入力中にリアルタイムで侵害状況を表示できます。"
       },
       "links": [
         "https://stytch.com/docs/api/passwords-strength-check",
@@ -1003,7 +1167,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "Stytch does not offer proactive dark web monitoring or continuous credential guard for compromised user credentials beyond the HIBP breach check at password creation/reset. Real-time breach monitoring across all users is not an offered product feature."
+        "en": "Stytch does not offer proactive dark web monitoring or continuous credential guard for compromised user credentials beyond the HIBP breach check at password creation/reset. Real-time breach monitoring across all users is not an offered product feature.",
+        "es": "Stytch no ofrece monitorización proactiva de la dark web ni protección continua de credenciales comprometidas de usuarios más allá de la comprobación de filtraciones de HIBP en la creación y el restablecimiento de contraseñas. La monitorización de filtraciones en tiempo real para todos los usuarios no es una funcionalidad ofrecida del producto.",
+        "ja": "Stytch は、パスワードの作成/リセット時の HIBP 侵害チェック以外に、漏えいしたユーザー認証情報に対するプロアクティブなダークウェブ監視や継続的なクレデンシャルガードを提供していません。全ユーザーを対象としたリアルタイムの侵害監視は、提供されている製品機能ではありません。"
       },
       "links": [],
       "plans": []
@@ -1013,7 +1179,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "IP-based access restriction is available at the Organization level in the B2B product: organizations can be configured to restrict which allowed domains and email patterns members may use. Project-level IP allowlisting for API access is available for Enterprise plans. Stytch does not currently offer geographic blocking or TLS fingerprint-based ACLs as a standard product feature."
+        "en": "IP-based access restriction is available at the Organization level in the B2B product: organizations can be configured to restrict which allowed domains and email patterns members may use. Project-level IP allowlisting for API access is available for Enterprise plans. Stytch does not currently offer geographic blocking or TLS fingerprint-based ACLs as a standard product feature.",
+        "es": "La restricción de acceso basada en IP está disponible a nivel de Organization en el producto B2B: las organizaciones pueden configurarse para restringir los dominios permitidos y los patrones de correo electrónico que pueden usar sus miembros. La lista de IP permitidas a nivel de proyecto para el acceso a la API está disponible en los planes Enterprise. Actualmente, Stytch no ofrece bloqueo geográfico ni ACL basadas en huella TLS como funcionalidad estándar del producto.",
+        "ja": "IP ベースのアクセス制限は、B2B 製品の Organization レベルで利用できます。メンバーが使用できる許可ドメインとメールパターンを制限するよう、組織を設定できます。API アクセスに対するプロジェクトレベルの IP 許可リストは Enterprise プランで利用できます。Stytch は現時点で、地理的ブロックや TLS フィンガープリントベースの ACL を標準の製品機能として提供していません。"
       },
       "links": ["https://stytch.com/docs/b2b/guides/organizations/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1023,7 +1191,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Device fingerprinting is a core Stytch product sold as Device Intelligence (formerly Stytch Device Fingerprinting). Each device lookup generates a persistent device_id and a structured verdict including: browser fingerprint signals, bot probability, IP risk level, new/known device status, and impossible travel detection. Fingerprints persist across browser sessions. First 10,000 lookups per month are free; $0.005 per lookup thereafter, billed separately from MAU."
+        "en": "Device fingerprinting is a core Stytch product sold as Device Intelligence (formerly Stytch Device Fingerprinting). Each device lookup generates a persistent device_id and a structured verdict including: browser fingerprint signals, bot probability, IP risk level, new/known device status, and impossible travel detection. Fingerprints persist across browser sessions. First 10,000 lookups per month are free; $0.005 per lookup thereafter, billed separately from MAU.",
+        "es": "La huella digital de dispositivos es un producto central de Stytch, comercializado como Device Intelligence (anteriormente Stytch Device Fingerprinting). Cada consulta de dispositivo genera un device_id persistente y un veredicto estructurado que incluye: señales de huella digital del navegador, probabilidad de bot, nivel de riesgo de la IP, estado de dispositivo nuevo/conocido y detección de viaje imposible. Las huellas digitales persisten entre sesiones del navegador. Las primeras 10,000 consultas al mes son gratuitas; después, $0.005 por consulta, facturadas por separado de los MAU.",
+        "ja": "デバイスフィンガープリントは Stytch の中核製品で、Device Intelligence（旧 Stytch Device Fingerprinting）として販売されています。デバイスのルックアップごとに、永続的な device_id と、ブラウザーフィンガープリントのシグナル、ボット確率、IP リスクレベル、新規/既知のデバイスの状態、不可能な移動の検出を含む構造化された判定結果が生成されます。フィンガープリントはブラウザーセッションをまたいで保持されます。月あたり最初の 10,000 件のルックアップは無料で、それ以降は 1 件あたり $0.005 が MAU とは別に課金されます。"
       },
       "links": ["https://stytch.com/docs/device-intelligence/overview", "https://stytch.com/pricing"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1033,7 +1203,9 @@
       "status": "supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "Each B2B Organization can be configured with its own display name, logo URL, and slug. When using Stytch's prebuilt UI (StytchB2BUI components or the Admin Portal), branding is applied per org automatically. Custom domain per org is not natively supported — all orgs share the project's custom domain with org-specific routing by slug."
+        "en": "Each B2B Organization can be configured with its own display name, logo URL, and slug. When using Stytch's prebuilt UI (StytchB2BUI components or the Admin Portal), branding is applied per org automatically. Custom domain per org is not natively supported — all orgs share the project's custom domain with org-specific routing by slug.",
+        "es": "Cada Organization B2B puede configurarse con su propio nombre visible, URL de logotipo y slug. Al usar la interfaz prediseñada de Stytch (componentes StytchB2BUI o el Admin Portal), la marca se aplica automáticamente por organización. El dominio personalizado por organización no se admite de forma nativa: todas las organizaciones comparten el dominio personalizado del proyecto, con enrutamiento específico por organización mediante el slug.",
+        "ja": "各 B2B Organization には、独自の表示名、ロゴ URL、スラッグを設定できます。Stytch の構築済み UI（StytchB2BUI コンポーネントまたは Admin Portal）を使用すると、ブランディングが組織ごとに自動的に適用されます。組織ごとのカスタムドメインはネイティブにはサポートされていません。すべての組織がプロジェクトのカスタムドメインを共有し、スラッグによって組織固有のルーティングを行います。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/organizations/overview",
@@ -1046,7 +1218,9 @@
       "status": "supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "MFA enforcement policy is configurable per Organization in the B2B product. Options include: OPTIONAL (users may opt in), REQUIRED_FOR_ALL (all members must complete MFA on every session), and REQUIRED_FOR_ADMINS (admin roles must complete MFA). MFA method allowlist (which factors are permitted) is also configurable per org. Policy enforcement happens at session creation and authentication."
+        "en": "MFA enforcement policy is configurable per Organization in the B2B product. Options include: OPTIONAL (users may opt in), REQUIRED_FOR_ALL (all members must complete MFA on every session), and REQUIRED_FOR_ADMINS (admin roles must complete MFA). MFA method allowlist (which factors are permitted) is also configurable per org. Policy enforcement happens at session creation and authentication.",
+        "es": "La política de aplicación de MFA es configurable por Organization en el producto B2B. Las opciones incluyen: OPTIONAL (los usuarios pueden activarla voluntariamente), REQUIRED_FOR_ALL (todos los miembros deben completar MFA en cada sesión) y REQUIRED_FOR_ADMINS (los roles de administrador deben completar MFA). La lista de métodos MFA permitidos (qué factores se aceptan) también es configurable por organización. La política se aplica en la creación de la sesión y en la autenticación.",
+        "ja": "MFA の適用ポリシーは、B2B 製品で Organization ごとに設定できます。オプションは、OPTIONAL（ユーザーが任意で有効化）、REQUIRED_FOR_ALL（すべてのメンバーが毎回のセッションで MFA を完了する必要あり）、REQUIRED_FOR_ADMINS（管理者ロールは MFA を完了する必要あり）です。MFA メソッドの許可リスト（許可する要素）も組織ごとに設定できます。ポリシーの適用は、セッションの作成時と認証時に行われます。"
       },
       "links": [
         "https://stytch.com/docs/b2b/guides/mfa/overview",
@@ -1059,7 +1233,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "Stytch provides a hosted login UI via StytchUI (Stytch's hosted page option). The hosted page can be configured with logo, colors, and enabled authentication methods. Custom domain is supported. The hosted UI is available as an alternative to the headless SDK approach for teams that prefer a managed UI without writing frontend authentication components."
+        "en": "Stytch provides a hosted login UI via StytchUI (Stytch's hosted page option). The hosted page can be configured with logo, colors, and enabled authentication methods. Custom domain is supported. The hosted UI is available as an alternative to the headless SDK approach for teams that prefer a managed UI without writing frontend authentication components.",
+        "es": "Stytch ofrece una interfaz de inicio de sesión alojada mediante StytchUI (la opción de página alojada de Stytch). La página alojada puede configurarse con logotipo, colores y métodos de autenticación habilitados. Se admite dominio personalizado. La interfaz alojada es una alternativa al enfoque de SDK headless para los equipos que prefieren una interfaz gestionada sin escribir componentes de autenticación de frontend.",
+        "ja": "Stytch は StytchUI（Stytch のホスト型ページオプション）を通じて、ホスト型ログイン UI を提供しています。ホスト型ページでは、ロゴ、色、有効にする認証方法を設定できます。カスタムドメインがサポートされています。ホスト型 UI は、フロントエンドの認証コンポーネントを書かずに管理された UI を使いたいチーム向けに、ヘッドレス SDK アプローチの代替として利用できます。"
       },
       "links": [
         "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
@@ -1072,7 +1248,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "Stytch's core model is headless API-first, enabling fully embedded authentication without any redirects. Prebuilt UI components (React, React Native) can be embedded directly into the app. The B2B product includes an embeddable Admin Portal for organization management. The headless approach gives full control over the authentication UX while Stytch handles the backend logic."
+        "en": "Stytch's core model is headless API-first, enabling fully embedded authentication without any redirects. Prebuilt UI components (React, React Native) can be embedded directly into the app. The B2B product includes an embeddable Admin Portal for organization management. The headless approach gives full control over the authentication UX while Stytch handles the backend logic.",
+        "es": "El modelo central de Stytch es headless y orientado a la API, lo que permite una autenticación totalmente integrada sin redirecciones. Los componentes de interfaz prediseñados (React, React Native) pueden incrustarse directamente en la aplicación. El producto B2B incluye un Admin Portal incrustable para la gestión de organizaciones. El enfoque headless ofrece control total sobre la experiencia de autenticación, mientras Stytch gestiona la lógica de backend.",
+        "ja": "Stytch の中核モデルはヘッドレスで API ファーストであり、リダイレクトなしの完全な埋め込み型認証を可能にします。構築済みの UI コンポーネント（React、React Native）をアプリに直接埋め込めます。B2B 製品には、組織管理用の埋め込み可能な Admin Portal が含まれています。ヘッドレスアプローチでは、バックエンドのロジックを Stytch が処理しつつ、認証 UX を完全に制御できます。"
       },
       "links": [
         "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
@@ -1085,7 +1263,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "Stytch's headless API approach means the authentication UX is fully controlled by the developer without Stytch branding by default when using the API directly. The prebuilt StytchUI components may include 'Powered by Stytch' branding in their default configuration; removing this branding is available as a paid add-on. Developers who build fully custom UI using the Stytch API achieve true white-label without extra cost."
+        "en": "Stytch's headless API approach means the authentication UX is fully controlled by the developer without Stytch branding by default when using the API directly. The prebuilt StytchUI components may include 'Powered by Stytch' branding in their default configuration; removing this branding is available as a paid add-on. Developers who build fully custom UI using the Stytch API achieve true white-label without extra cost.",
+        "es": "El enfoque de API headless de Stytch implica que la experiencia de autenticación la controla por completo el desarrollador, sin marca de Stytch por defecto al usar la API directamente. Los componentes StytchUI prediseñados pueden incluir la marca 'Powered by Stytch' en su configuración por defecto; eliminar esta marca está disponible como complemento de pago. Los desarrolladores que construyen una interfaz totalmente personalizada con la API de Stytch logran una marca blanca real sin coste adicional.",
+        "ja": "Stytch のヘッドレス API アプローチでは、API を直接使用する場合、デフォルトで Stytch のブランディングなしに、開発者が認証 UX を完全に制御できます。構築済みの StytchUI コンポーネントは、デフォルト設定では「Powered by Stytch」のブランディングが含まれる場合があり、このブランディングの削除は有料のアドオンとして提供されています。Stytch API を使って完全にカスタムの UI を構築する開発者は、追加費用なしで真のホワイトラベルを実現できます。"
       },
       "links": ["https://stytch.com/pricing"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1095,7 +1275,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "Stytch's frontend SDKs (JavaScript/React, React Native, iOS, Android) support internationalization (i18n) with configurable string overrides for all authentication UI text. Developers can supply locale-specific string maps. Multiple languages are supported in the prebuilt UI components. Server-side email templates also support localization via customizable template content."
+        "en": "Stytch's frontend SDKs (JavaScript/React, React Native, iOS, Android) support internationalization (i18n) with configurable string overrides for all authentication UI text. Developers can supply locale-specific string maps. Multiple languages are supported in the prebuilt UI components. Server-side email templates also support localization via customizable template content.",
+        "es": "Los SDK de frontend de Stytch (JavaScript/React, React Native, iOS, Android) admiten internacionalización (i18n) con sustitución configurable de cadenas para todo el texto de la interfaz de autenticación. Los desarrolladores pueden proporcionar mapas de cadenas específicos para cada configuración regional. Los componentes de interfaz prediseñados admiten varios idiomas. Las plantillas de correo electrónico del lado del servidor también admiten localización mediante contenido de plantilla personalizable.",
+        "ja": "Stytch のフロントエンド SDK（JavaScript/React、React Native、iOS、Android）は、すべての認証 UI テキストに対して文字列の上書きを設定できる国際化（i18n）をサポートしています。開発者はロケール固有の文字列マップを指定できます。構築済み UI コンポーネントでは複数の言語がサポートされています。サーバーサイドのメールテンプレートも、カスタマイズ可能なテンプレート内容によりローカライズに対応しています。"
       },
       "links": ["https://stytch.com/docs/sdks/javascript-sdk/ui-components"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1105,7 +1287,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "StytchUI provides prebuilt React and React Native components for login/signup flows (magic link, OTP, OAuth, passwords, passkeys). The B2B product adds a prebuilt embeddable Admin Portal (iFrame-based) for organization admins to manage SSO, SCIM, members, and MFA policies without developer effort. iOS (Swift) and Android (Kotlin) SDKs provide native UI components. All components are customizable via theme configuration."
+        "en": "StytchUI provides prebuilt React and React Native components for login/signup flows (magic link, OTP, OAuth, passwords, passkeys). The B2B product adds a prebuilt embeddable Admin Portal (iFrame-based) for organization admins to manage SSO, SCIM, members, and MFA policies without developer effort. iOS (Swift) and Android (Kotlin) SDKs provide native UI components. All components are customizable via theme configuration.",
+        "es": "StytchUI ofrece componentes prediseñados de React y React Native para los flujos de inicio de sesión y registro (magic link, OTP, OAuth, contraseñas, passkeys). El producto B2B añade un Admin Portal incrustable prediseñado (basado en iFrame) para que los administradores de la organización gestionen SSO, SCIM, miembros y políticas de MFA sin esfuerzo de desarrollo. Los SDK de iOS (Swift) y Android (Kotlin) ofrecen componentes de interfaz nativos. Todos los componentes son personalizables mediante la configuración de temas.",
+        "ja": "StytchUI は、ログイン/サインアップフロー（マジックリンク、OTP、OAuth、パスワード、パスキー）用の構築済み React および React Native コンポーネントを提供しています。B2B 製品では、組織の管理者が開発者の手を借りずに SSO、SCIM、メンバー、MFA ポリシーを管理できる、構築済みの埋め込み可能な Admin Portal（iFrame ベース）が追加されます。iOS（Swift）および Android（Kotlin）の SDK は、ネイティブ UI コンポーネントを提供します。すべてのコンポーネントは、テーマ設定でカスタマイズできます。"
       },
       "links": [
         "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
@@ -1118,7 +1302,9 @@
       "status": "supported",
       "category": "analytics",
       "description": {
-        "en": "Stytch's dashboard includes authentication analytics: daily/weekly/monthly active user counts, authentication success and failure rates by method, new signup trends, and MFA enrollment rates. The Logs API (/logs) supports querying authentication events programmatically for custom analytics pipelines. Device Intelligence adds fraud and risk signal trends to the analytics view."
+        "en": "Stytch's dashboard includes authentication analytics: daily/weekly/monthly active user counts, authentication success and failure rates by method, new signup trends, and MFA enrollment rates. The Logs API (/logs) supports querying authentication events programmatically for custom analytics pipelines. Device Intelligence adds fraud and risk signal trends to the analytics view.",
+        "es": "El panel de Stytch incluye analíticas de autenticación: recuentos de usuarios activos diarios/semanales/mensuales, tasas de éxito y fallo de autenticación por método, tendencias de nuevos registros y tasas de inscripción en MFA. La API de registros (/logs) permite consultar eventos de autenticación de forma programática para pipelines de analítica personalizados. Device Intelligence añade a la vista de analíticas las tendencias de señales de fraude y riesgo.",
+        "ja": "Stytch のダッシュボードには、認証分析が含まれています。日次/週次/月次のアクティブユーザー数、方法別の認証成功率と失敗率、新規サインアップの傾向、MFA 登録率を確認できます。Logs API（/logs）を使用すると、カスタム分析パイプライン向けに認証イベントをプログラムで照会できます。Device Intelligence により、分析ビューに不正およびリスクシグナルの傾向が加わります。"
       },
       "links": ["https://stytch.com/docs/api/logs-search"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1128,7 +1314,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Official Stytch SDKs available for: JavaScript (vanilla, React, React Native, Next.js), iOS (Swift), Android (Kotlin), Node.js, Python, Ruby, Go, Java, and .NET (C#). Separate frontend SDKs for browser/mobile and backend SDKs for server-side management. The frontend JavaScript SDK handles session token management, local JWT verification, and token refresh automatically. Stytch also provides a B2B-specific variant of each SDK."
+        "en": "Official Stytch SDKs available for: JavaScript (vanilla, React, React Native, Next.js), iOS (Swift), Android (Kotlin), Node.js, Python, Ruby, Go, Java, and .NET (C#). Separate frontend SDKs for browser/mobile and backend SDKs for server-side management. The frontend JavaScript SDK handles session token management, local JWT verification, and token refresh automatically. Stytch also provides a B2B-specific variant of each SDK.",
+        "es": "SDK oficiales de Stytch disponibles para: JavaScript (vanilla, React, React Native, Next.js), iOS (Swift), Android (Kotlin), Node.js, Python, Ruby, Go, Java y .NET (C#). SDK de frontend separados para navegador/móvil y SDK de backend para la gestión del lado del servidor. El SDK de JavaScript de frontend gestiona automáticamente la gestión de tokens de sesión, la verificación local de JWT y la renovación de tokens. Stytch también ofrece una variante específica para B2B de cada SDK.",
+        "ja": "公式の Stytch SDK は次の環境向けに提供されています。JavaScript（vanilla、React、React Native、Next.js）、iOS（Swift）、Android（Kotlin）、Node.js、Python、Ruby、Go、Java、.NET（C#）。ブラウザー/モバイル向けのフロントエンド SDK と、サーバーサイド管理向けのバックエンド SDK は別々になっています。フロントエンドの JavaScript SDK は、セッショントークンの管理、ローカルでの JWT 検証、トークンの更新を自動的に処理します。Stytch は、各 SDK の B2B 専用バリアントも提供しています。"
       },
       "links": ["https://stytch.com/docs/sdks"],
       "values": [
@@ -1153,7 +1341,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch provides a comprehensive REST Management API covering all identity resources: users, sessions, authentication factors, organizations, RBAC, SSO connections, SCIM connections, and M2M clients. API uses secret/public key pair authentication. Rate limits apply per project. All endpoints return structured JSON responses with consistent error codes."
+        "en": "Stytch provides a comprehensive REST Management API covering all identity resources: users, sessions, authentication factors, organizations, RBAC, SSO connections, SCIM connections, and M2M clients. API uses secret/public key pair authentication. Rate limits apply per project. All endpoints return structured JSON responses with consistent error codes.",
+        "es": "Stytch ofrece una API REST de gestión completa que cubre todos los recursos de identidad: usuarios, sesiones, factores de autenticación, organizaciones, RBAC, conexiones SSO, conexiones SCIM y clientes M2M. La API usa autenticación con par de claves secreta/pública. Se aplican límites de velocidad por proyecto. Todos los endpoints devuelven respuestas JSON estructuradas con códigos de error coherentes.",
+        "ja": "Stytch は、ユーザー、セッション、認証要素、組織、RBAC、SSO 接続、SCIM 接続、M2M クライアントなど、すべての ID リソースを網羅する包括的な REST Management API を提供しています。API はシークレットキーと公開キーのペアによる認証を使用します。レート制限はプロジェクトごとに適用されます。すべてのエンドポイントは、一貫したエラーコードを持つ構造化された JSON レスポンスを返します。"
       },
       "links": ["https://stytch.com/docs/api"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1163,7 +1353,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch enforces rate limits on all API endpoints. Authentication endpoints (OTP send, magic link send, authenticate) are rate-limited per user and per IP to prevent abuse. Exact rate limit thresholds vary by endpoint type and plan tier. Enterprise plans have elevated rate limits. Rate limit responses return HTTP 429 with a Retry-After header. Specific per-endpoint limits are documented in the API reference."
+        "en": "Stytch enforces rate limits on all API endpoints. Authentication endpoints (OTP send, magic link send, authenticate) are rate-limited per user and per IP to prevent abuse. Exact rate limit thresholds vary by endpoint type and plan tier. Enterprise plans have elevated rate limits. Rate limit responses return HTTP 429 with a Retry-After header. Specific per-endpoint limits are documented in the API reference.",
+        "es": "Stytch aplica límites de velocidad en todos los endpoints de la API. Los endpoints de autenticación (envío de OTP, envío de magic link, authenticate) tienen límites de velocidad por usuario y por IP para evitar abusos. Los umbrales exactos varían según el tipo de endpoint y el nivel del plan. Los planes Enterprise tienen límites de velocidad más altos. Las respuestas por límite de velocidad devuelven HTTP 429 con una cabecera Retry-After. Los límites específicos de cada endpoint están documentados en la referencia de la API.",
+        "ja": "Stytch はすべての API エンドポイントにレート制限を適用しています。認証エンドポイント（OTP 送信、マジックリンク送信、authenticate）は、悪用を防ぐためにユーザーごと、IP ごとにレート制限されています。正確なレート制限のしきい値は、エンドポイントの種類とプランのティアによって異なります。Enterprise プランでは、より高いレート制限が適用されます。レート制限に達したレスポンスは、Retry-After ヘッダー付きの HTTP 429 を返します。エンドポイントごとの具体的な制限は API リファレンスに記載されています。"
       },
       "links": ["https://stytch.com/docs/api"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1173,7 +1365,9 @@
       "status": "partial",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch is API-first and does not have a hosted extensibility runtime (no Auth0-style 'Actions' where Stytch executes your code). Extensibility is achieved via: (1) webhooks for event-driven post-authentication workflows, (2) composing Stytch API calls with custom backend logic before/after authentication, and (3) using Stytch as an OIDC/SAML provider that a downstream orchestration layer can hook into. There is no visual flow builder or sandboxed code execution environment."
+        "en": "Stytch is API-first and does not have a hosted extensibility runtime (no Auth0-style 'Actions' where Stytch executes your code). Extensibility is achieved via: (1) webhooks for event-driven post-authentication workflows, (2) composing Stytch API calls with custom backend logic before/after authentication, and (3) using Stytch as an OIDC/SAML provider that a downstream orchestration layer can hook into. There is no visual flow builder or sandboxed code execution environment.",
+        "es": "Stytch es API-first y no dispone de un entorno de ejecución de extensibilidad alojado (no hay 'Actions' al estilo de Auth0 en las que Stytch ejecute su código). La extensibilidad se logra mediante: (1) webhooks para flujos de trabajo posteriores a la autenticación basados en eventos, (2) la composición de llamadas a la API de Stytch con lógica de backend personalizada antes o después de la autenticación, y (3) el uso de Stytch como proveedor OIDC/SAML al que puede conectarse una capa de orquestación posterior. No hay un generador visual de flujos ni un entorno de ejecución de código aislado (sandbox).",
+        "ja": "Stytch は API ファーストであり、ホスト型の拡張ランタイムはありません（Stytch があなたのコードを実行する Auth0 スタイルの「Actions」はありません）。拡張性は次の方法で実現します。(1) 認証後のイベント駆動ワークフロー向けの Webhook、(2) 認証の前後に Stytch API 呼び出しとカスタムのバックエンドロジックを組み合わせる、(3) 下流のオーケストレーションレイヤーがフックできる OIDC/SAML プロバイダーとして Stytch を使用する。ビジュアルなフロービルダーや、サンドボックス化されたコード実行環境はありません。"
       },
       "links": ["https://stytch.com/docs/api/webhooks-overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1183,7 +1377,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch does not have a hosted extensibility runtime where developer code is executed (no Actions system). TypeScript is fully supported for all client and server-side Stytch SDK code that developers write and host themselves — the SDKs ship with native TypeScript types. However, the concept of 'TypeScript in Actions' (hosted extensibility scripts) is not applicable as Stytch has no such hosted execution environment."
+        "en": "Stytch does not have a hosted extensibility runtime where developer code is executed (no Actions system). TypeScript is fully supported for all client and server-side Stytch SDK code that developers write and host themselves — the SDKs ship with native TypeScript types. However, the concept of 'TypeScript in Actions' (hosted extensibility scripts) is not applicable as Stytch has no such hosted execution environment.",
+        "es": "Stytch no dispone de un entorno de ejecución de extensibilidad alojado en el que se ejecute código del desarrollador (no hay sistema de Actions). TypeScript es totalmente compatible con todo el código de SDK de Stytch de cliente y servidor que los desarrolladores escriben y alojan por sí mismos: los SDK incluyen tipos TypeScript nativos. Sin embargo, el concepto de 'TypeScript in Actions' (scripts de extensibilidad alojados) no es aplicable, ya que Stytch no tiene ese entorno de ejecución alojado.",
+        "ja": "Stytch には、開発者のコードを実行するホスト型の拡張ランタイム（Actions システム）がありません。開発者が自分で記述してホストする、クライアントおよびサーバーサイドのすべての Stytch SDK コードで TypeScript が完全にサポートされており、SDK にはネイティブの TypeScript 型が含まれています。ただし、Stytch にはそのようなホスト型の実行環境がないため、「Actions での TypeScript」（ホスト型の拡張スクリプト）という概念は該当しません。"
       },
       "links": ["https://stytch.com/docs/sdks"],
       "plans": []
@@ -1193,7 +1389,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom domains are supported for all API endpoints and hosted login pages. Setting a custom domain is required for WebAuthn/passkey relying party ID configuration (which must match the origin domain). Custom domain TLS certificates are managed by Stytch via automated certificate provisioning. Available on all plans."
+        "en": "Custom domains are supported for all API endpoints and hosted login pages. Setting a custom domain is required for WebAuthn/passkey relying party ID configuration (which must match the origin domain). Custom domain TLS certificates are managed by Stytch via automated certificate provisioning. Available on all plans.",
+        "es": "Los dominios personalizados se admiten para todos los endpoints de la API y las páginas de inicio de sesión alojadas. Configurar un dominio personalizado es obligatorio para la configuración del ID de relying party de WebAuthn/passkey (que debe coincidir con el dominio de origen). Stytch gestiona los certificados TLS del dominio personalizado mediante aprovisionamiento automatizado de certificados. Disponible en todos los planes.",
+        "ja": "カスタムドメインは、すべての API エンドポイントとホスト型ログインページでサポートされています。WebAuthn/パスキーの Relying Party ID の設定（オリジンドメインと一致する必要があります）には、カスタムドメインの設定が必須です。カスタムドメインの TLS 証明書は、自動化された証明書プロビジョニングにより Stytch が管理します。すべてのプランで利用可能です。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/custom-domain"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1203,7 +1401,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch does not offer an official deploy CLI for exporting and importing project configuration as code. Project settings (SSO connections, SCIM connections, RBAC policies) are managed via the dashboard UI or the Management API. CI/CD teams must script configuration changes using the REST API directly."
+        "en": "Stytch does not offer an official deploy CLI for exporting and importing project configuration as code. Project settings (SSO connections, SCIM connections, RBAC policies) are managed via the dashboard UI or the Management API. CI/CD teams must script configuration changes using the REST API directly.",
+        "es": "Stytch no ofrece una CLI de despliegue oficial para exportar e importar la configuración del proyecto como código. Los ajustes del proyecto (conexiones SSO, conexiones SCIM, políticas RBAC) se gestionan mediante la interfaz del panel o la API de gestión. Los equipos de CI/CD deben automatizar los cambios de configuración con scripts usando directamente la API REST.",
+        "ja": "Stytch は、プロジェクト設定をコードとしてエクスポートおよびインポートするための公式のデプロイ CLI を提供していません。プロジェクト設定（SSO 接続、SCIM 接続、RBAC ポリシー）は、ダッシュボード UI または Management API で管理します。CI/CD チームは、REST API を直接使用して設定変更をスクリプト化する必要があります。"
       },
       "links": [],
       "plans": []
@@ -1213,7 +1413,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "There is no official Stytch Terraform provider. Infrastructure-as-code management of Stytch project configuration must be done via the REST Management API, scripted with tools like Terraform's http provider or custom solutions."
+        "en": "There is no official Stytch Terraform provider. Infrastructure-as-code management of Stytch project configuration must be done via the REST Management API, scripted with tools like Terraform's http provider or custom solutions.",
+        "es": "No existe un proveedor oficial de Terraform para Stytch. La gestión de la configuración del proyecto de Stytch como infraestructura como código debe realizarse mediante la API REST de gestión, automatizada con herramientas como el proveedor http de Terraform o soluciones personalizadas.",
+        "ja": "公式の Stytch Terraform プロバイダーはありません。Stytch プロジェクト設定の Infrastructure as Code 管理は、REST Management API を使用し、Terraform の http プロバイダーなどのツールやカスタムソリューションでスクリプト化して行う必要があります。"
       },
       "links": [],
       "plans": []
@@ -1223,7 +1425,9 @@
       "status": "not_supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch does not support custom database connections (Auth0-style scripts that proxy authentication to a legacy database). The equivalent capability is Stytch's lazy migration flow via the /passwords/migrate endpoint, which calls a developer-managed webhook to verify credentials against the legacy system on first login. This achieves the same migration outcome but Stytch does not run scripts inside the platform."
+        "en": "Stytch does not support custom database connections (Auth0-style scripts that proxy authentication to a legacy database). The equivalent capability is Stytch's lazy migration flow via the /passwords/migrate endpoint, which calls a developer-managed webhook to verify credentials against the legacy system on first login. This achieves the same migration outcome but Stytch does not run scripts inside the platform.",
+        "es": "Stytch no admite conexiones de base de datos personalizadas (scripts al estilo de Auth0 que redirigen la autenticación a una base de datos heredada). La capacidad equivalente es el flujo de migración progresiva (lazy migration) de Stytch mediante el endpoint /passwords/migrate, que invoca un webhook gestionado por el desarrollador para verificar las credenciales contra el sistema heredado en el primer inicio de sesión. Esto logra el mismo resultado de migración, pero Stytch no ejecuta scripts dentro de la plataforma.",
+        "ja": "Stytch は、カスタムデータベース接続（認証をレガシーデータベースにプロキシする Auth0 スタイルのスクリプト）をサポートしていません。同等の機能は、/passwords/migrate エンドポイントによる Stytch の遅延マイグレーションフローで、初回ログイン時に開発者が管理する Webhook を呼び出し、レガシーシステムに対して認証情報を検証します。これで同じ移行結果を得られますが、Stytch はプラットフォーム内でスクリプトを実行しません。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/passwords/migration"],
       "plans": []
@@ -1233,7 +1437,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch natively supports webhooks for key authentication and lifecycle events: login, signup, MFA completion, session creation, user deletion, SSO connection events, SCIM provisioning events, and more. Webhook endpoints are registered via the Stytch dashboard. Payloads are signed with an HMAC-SHA256 signature for verification. Retry logic with exponential backoff is applied on non-2xx responses."
+        "en": "Stytch natively supports webhooks for key authentication and lifecycle events: login, signup, MFA completion, session creation, user deletion, SSO connection events, SCIM provisioning events, and more. Webhook endpoints are registered via the Stytch dashboard. Payloads are signed with an HMAC-SHA256 signature for verification. Retry logic with exponential backoff is applied on non-2xx responses.",
+        "es": "Stytch admite webhooks de forma nativa para los principales eventos de autenticación y ciclo de vida: inicio de sesión, registro, finalización de MFA, creación de sesión, eliminación de usuario, eventos de conexión SSO, eventos de aprovisionamiento SCIM y más. Los endpoints de webhook se registran mediante el panel de Stytch. Las cargas útiles se firman con una firma HMAC-SHA256 para su verificación. Se aplica lógica de reintentos con retroceso exponencial ante respuestas distintas de 2xx.",
+        "ja": "Stytch は、主要な認証およびライフサイクルイベント（ログイン、サインアップ、MFA の完了、セッションの作成、ユーザーの削除、SSO 接続イベント、SCIM プロビジョニングイベントなど）の Webhook をネイティブにサポートしています。Webhook エンドポイントは Stytch ダッシュボードで登録します。ペイロードは検証用に HMAC-SHA256 署名で署名されます。2xx 以外のレスポンスに対しては、指数バックオフ付きの再試行ロジックが適用されます。"
       },
       "links": ["https://stytch.com/docs/api/webhooks-overview"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1243,7 +1449,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch's hosted login UI and prebuilt StytchUI components support customization via a theme configuration object (logo URL, primary color, button styles, font family). The headless SDK approach allows 100% custom HTML/CSS for teams that prefer building from scratch. Email templates are separately customizable with HTML and template variables."
+        "en": "Stytch's hosted login UI and prebuilt StytchUI components support customization via a theme configuration object (logo URL, primary color, button styles, font family). The headless SDK approach allows 100% custom HTML/CSS for teams that prefer building from scratch. Email templates are separately customizable with HTML and template variables.",
+        "es": "La interfaz de inicio de sesión alojada de Stytch y los componentes StytchUI prediseñados admiten personalización mediante un objeto de configuración de tema (URL del logotipo, color primario, estilos de botones, familia de fuentes). El enfoque de SDK headless permite HTML/CSS 100% personalizado para los equipos que prefieren construirlo desde cero. Las plantillas de correo electrónico son personalizables por separado con HTML y variables de plantilla.",
+        "ja": "Stytch のホスト型ログイン UI と構築済みの StytchUI コンポーネントは、テーマ設定オブジェクト（ロゴ URL、プライマリカラー、ボタンスタイル、フォントファミリー）によるカスタマイズをサポートしています。ヘッドレス SDK アプローチでは、ゼロから構築したいチーム向けに 100% カスタムの HTML/CSS を使用できます。メールテンプレートは、HTML とテンプレート変数で個別にカスタマイズできます。"
       },
       "links": [
         "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
@@ -1256,7 +1464,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom SMTP and third-party email provider configuration is supported. Stytch can route transactional authentication emails (magic links, OTP codes, invite emails) through a configured SendGrid, Postmark, Mailgun, or custom SMTP server. Bringing a custom sender domain allows fully branded emails from a custom from-address. Available on Growth and Enterprise plans."
+        "en": "Custom SMTP and third-party email provider configuration is supported. Stytch can route transactional authentication emails (magic links, OTP codes, invite emails) through a configured SendGrid, Postmark, Mailgun, or custom SMTP server. Bringing a custom sender domain allows fully branded emails from a custom from-address. Available on Growth and Enterprise plans.",
+        "es": "Se admite la configuración de SMTP personalizado y de proveedores de correo electrónico de terceros. Stytch puede enrutar los correos transaccionales de autenticación (magic links, códigos OTP, correos de invitación) a través de un servidor SendGrid, Postmark, Mailgun o SMTP personalizado configurado. Usar un dominio de remitente propio permite correos con marca completa desde una dirección de remitente personalizada. Disponible en los planes Growth y Enterprise.",
+        "ja": "カスタム SMTP およびサードパーティのメールプロバイダーの設定がサポートされています。Stytch は、トランザクション認証メール（マジックリンク、OTP コード、招待メール）を、設定済みの SendGrid、Postmark、Mailgun、またはカスタム SMTP サーバー経由で送信できます。カスタム送信者ドメインを持ち込むことで、カスタムの From アドレスから完全にブランド化されたメールを送信できます。Growth プランと Enterprise プランで利用可能です。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/emails/custom-smtp"],
       "plans": ["Growth", "Enterprise"]
@@ -1266,7 +1476,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Stytch provides customizable HTML email templates for all authentication emails: magic links, email OTP codes, password reset, and invitations. Templates support variable substitution for user name, OTP code, and expiration time. Custom templates are configured via the Stytch dashboard. Multiple template variants per email type allow A/B testing or locale-specific content."
+        "en": "Stytch provides customizable HTML email templates for all authentication emails: magic links, email OTP codes, password reset, and invitations. Templates support variable substitution for user name, OTP code, and expiration time. Custom templates are configured via the Stytch dashboard. Multiple template variants per email type allow A/B testing or locale-specific content.",
+        "es": "Stytch ofrece plantillas de correo electrónico HTML personalizables para todos los correos de autenticación: magic links, códigos OTP por correo, restablecimiento de contraseña e invitaciones. Las plantillas admiten sustitución de variables para el nombre del usuario, el código OTP y el tiempo de caducidad. Las plantillas personalizadas se configuran mediante el panel de Stytch. Varias variantes de plantilla por tipo de correo permiten pruebas A/B o contenido específico por configuración regional.",
+        "ja": "Stytch は、マジックリンク、メール OTP コード、パスワードリセット、招待など、すべての認証メール向けにカスタマイズ可能な HTML メールテンプレートを提供しています。テンプレートでは、ユーザー名、OTP コード、有効期限の変数置換がサポートされています。カスタムテンプレートは Stytch ダッシュボードで設定します。メールの種類ごとに複数のテンプレートバリアントを用意することで、A/B テストやロケール固有のコンテンツが可能です。"
       },
       "links": ["https://stytch.com/docs/consumer/guides/emails/custom-templates"],
       "plans": ["Free", "Growth", "Enterprise"]
@@ -1276,7 +1488,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom claims can be added to Stytch session JWTs and OIDC tokens via the trusted_metadata and untrusted_metadata fields. Metadata fields present in the user profile are accessible in the token payload. Additionally, the Stytch OIDC configuration supports custom claim mapping. Stytch session JWTs include authentication factors, session timestamps, and user metadata by default."
+        "en": "Custom claims can be added to Stytch session JWTs and OIDC tokens via the trusted_metadata and untrusted_metadata fields. Metadata fields present in the user profile are accessible in the token payload. Additionally, the Stytch OIDC configuration supports custom claim mapping. Stytch session JWTs include authentication factors, session timestamps, and user metadata by default.",
+        "es": "Pueden añadirse claims personalizados a los JWT de sesión de Stytch y a los tokens OIDC mediante los campos trusted_metadata y untrusted_metadata. Los campos de metadatos presentes en el perfil del usuario son accesibles en la carga útil del token. Además, la configuración OIDC de Stytch admite el mapeo de claims personalizado. Los JWT de sesión de Stytch incluyen por defecto los factores de autenticación, las marcas de tiempo de la sesión y los metadatos del usuario.",
+        "ja": "カスタムクレームは、trusted_metadata および untrusted_metadata フィールドを介して、Stytch のセッション JWT と OIDC トークンに追加できます。ユーザープロファイルに存在するメタデータフィールドは、トークンペイロード内でアクセスできます。さらに、Stytch の OIDC 設定はカスタムクレームのマッピングをサポートしています。Stytch のセッション JWT には、デフォルトで認証要素、セッションのタイムスタンプ、ユーザーメタデータが含まれます。"
       },
       "links": [
         "https://stytch.com/docs/consumer/guides/sessions/jwts",
@@ -1289,7 +1503,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "Stytch does not offer a no-code or low-code visual flow builder for authentication journeys. Stytch is intentionally code-first and API-first. Authentication flows are composed by developers using the Stytch SDK and REST API calls in their own application code. Teams requiring a visual flow orchestration tool would need to build on top of Stytch's APIs."
+        "en": "Stytch does not offer a no-code or low-code visual flow builder for authentication journeys. Stytch is intentionally code-first and API-first. Authentication flows are composed by developers using the Stytch SDK and REST API calls in their own application code. Teams requiring a visual flow orchestration tool would need to build on top of Stytch's APIs.",
+        "es": "Stytch no ofrece un generador visual de flujos no-code o low-code para los recorridos de autenticación. Stytch es intencionadamente code-first y API-first. Los flujos de autenticación los componen los desarrolladores usando el SDK de Stytch y llamadas a la API REST en el código de su propia aplicación. Los equipos que necesiten una herramienta visual de orquestación de flujos tendrían que construirla sobre las API de Stytch.",
+        "ja": "Stytch は、認証ジャーニー向けのノーコードまたはローコードのビジュアルフロービルダーを提供していません。Stytch は意図的にコードファーストかつ API ファーストになっています。認証フローは、開発者が自分のアプリケーションコード内で Stytch SDK と REST API 呼び出しを使って構成します。ビジュアルなフローオーケストレーションツールが必要なチームは、Stytch の API の上に自分たちで構築する必要があります。"
       },
       "links": [],
       "plans": []
@@ -1299,7 +1515,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "Stytch does not offer built-in government ID verification, biometric liveness checking, or identity document proofing. Developers needing identity verification can integrate a third-party service (Persona, Onfido, Jumio, etc.) alongside Stytch, then store the verification result in trusted_metadata."
+        "en": "Stytch does not offer built-in government ID verification, biometric liveness checking, or identity document proofing. Developers needing identity verification can integrate a third-party service (Persona, Onfido, Jumio, etc.) alongside Stytch, then store the verification result in trusted_metadata.",
+        "es": "Stytch no ofrece verificación integrada de documentos de identidad oficiales, comprobación biométrica de vida (liveness) ni verificación de documentos de identidad. Los desarrolladores que necesiten verificación de identidad pueden integrar un servicio de terceros (Persona, Onfido, Jumio, etc.) junto con Stytch y almacenar el resultado de la verificación en trusted_metadata.",
+        "ja": "Stytch は、組み込みの政府発行 ID 検証、生体のライブネス検出、本人確認書類のプルーフィングを提供していません。本人確認が必要な開発者は、サードパーティのサービス（Persona、Onfido、Jumio など）を Stytch と併用して統合し、検証結果を trusted_metadata に保存できます。"
       },
       "links": [],
       "plans": []
@@ -1309,7 +1527,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "Stytch does not support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or wallet-based authentication. Stytch's identity model is centralized around email-as-identifier."
+        "en": "Stytch does not support W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or wallet-based authentication. Stytch's identity model is centralized around email-as-identifier.",
+        "es": "Stytch no admite W3C Verifiable Credentials, Decentralized Identifiers (DID) ni autenticación basada en wallets. El modelo de identidad de Stytch es centralizado y utiliza el correo electrónico como identificador.",
+        "ja": "Stytch は、W3C Verifiable Credentials、Decentralized Identifiers（DID）、ウォレットベースの認証をサポートしていません。Stytch の ID モデルは、メールを識別子とする集中型です。"
       },
       "links": [],
       "plans": []
@@ -1319,7 +1539,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "Stytch does not offer native billing or subscription management integration. Monetizing application features via the identity platform requires a separate billing solution (Stripe, Chargebee, etc.). Subscription state can be stored in Stytch trusted_metadata as a workaround for surfacing subscription tier in session tokens."
+        "en": "Stytch does not offer native billing or subscription management integration. Monetizing application features via the identity platform requires a separate billing solution (Stripe, Chargebee, etc.). Subscription state can be stored in Stytch trusted_metadata as a workaround for surfacing subscription tier in session tokens.",
+        "es": "Stytch no ofrece integración nativa de facturación ni de gestión de suscripciones. Monetizar las funcionalidades de la aplicación a través de la plataforma de identidad requiere una solución de facturación independiente (Stripe, Chargebee, etc.). El estado de la suscripción puede almacenarse en trusted_metadata de Stytch como solución alternativa para exponer el nivel de suscripción en los tokens de sesión.",
+        "ja": "Stytch は、ネイティブの課金やサブスクリプション管理の統合を提供していません。ID プラットフォームを通じてアプリケーション機能を収益化するには、別の課金ソリューション（Stripe、Chargebee など）が必要です。回避策として、サブスクリプションの状態を Stytch の trusted_metadata に保存すると、セッショントークンでサブスクリプションのティアを参照できます。"
       },
       "links": [],
       "plans": []
@@ -1329,7 +1551,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "Stytch has not released dedicated authentication support for AI agents or MCP (Model Context Protocol) servers as of mid-2025. M2M tokens (Client Credentials) are available for service-to-service auth and can be used in agentic contexts, but there is no MCP-specific auth product, token exchange for delegated agent permissions, or agent identity primitive."
+        "en": "Stytch has not released dedicated authentication support for AI agents or MCP (Model Context Protocol) servers as of mid-2025. M2M tokens (Client Credentials) are available for service-to-service auth and can be used in agentic contexts, but there is no MCP-specific auth product, token exchange for delegated agent permissions, or agent identity primitive.",
+        "es": "Stytch no ha lanzado, a mediados de 2025, compatibilidad de autenticación dedicada para agentes de IA ni para servidores MCP (Model Context Protocol). Los tokens M2M (Client Credentials) están disponibles para la autenticación entre servicios y pueden usarse en contextos de agentes, pero no existe un producto de autenticación específico para MCP, ni intercambio de tokens para permisos delegados de agentes, ni una primitiva de identidad de agente.",
+        "ja": "Stytch は、2025年半ばの時点で、AI エージェントや MCP（Model Context Protocol）サーバー向けの専用の認証サポートをリリースしていません。M2M トークン（Client Credentials）はサービス間の認証に利用でき、エージェント的なコンテキストでも使用できますが、MCP 専用の認証製品、委任されたエージェント権限のためのトークン交換、エージェントの ID プリミティブはありません。"
       },
       "links": ["https://stytch.com/docs/api/m2m-client"],
       "plans": []
@@ -1339,7 +1563,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No vendor statement on PQC TLS support found. Stytch's public API (api.stytch.com) deliberately suppresses the 'server' header and shows no CDN-identifying headers, so the fronting CDN/infra cannot be determined from the outside. Stytch's 2025 partnership with Cloudflare covers OAuth authorization for Remote MCP servers (a product feature for Stytch Connected Apps customers), not Stytch's own TLS-terminating infrastructure - this should not be read as evidence of Stytch's own edge provider."
+        "en": "No vendor statement on PQC TLS support found. Stytch's public API (api.stytch.com) deliberately suppresses the 'server' header and shows no CDN-identifying headers, so the fronting CDN/infra cannot be determined from the outside. Stytch's 2025 partnership with Cloudflare covers OAuth authorization for Remote MCP servers (a product feature for Stytch Connected Apps customers), not Stytch's own TLS-terminating infrastructure - this should not be read as evidence of Stytch's own edge provider.",
+        "es": "No se encontró ninguna declaración del proveedor sobre compatibilidad con TLS poscuántico (PQC). La API pública de Stytch (api.stytch.com) suprime deliberadamente la cabecera 'server' y no muestra cabeceras que identifiquen una CDN, por lo que no es posible determinar desde el exterior la CDN o infraestructura que actúa como frontal. La colaboración de Stytch con Cloudflare en 2025 abarca la autorización OAuth para servidores MCP remotos (una funcionalidad de producto para los clientes de Stytch Connected Apps), no la propia infraestructura de Stytch que termina TLS; no debe interpretarse como evidencia del proveedor de borde de Stytch.",
+        "ja": "PQC TLS のサポートに関するベンダーの声明は見つかりませんでした。Stytch の公開 API（api.stytch.com）は意図的に「server」ヘッダーを抑制しており、CDN を識別できるヘッダーも示さないため、前段の CDN/インフラストラクチャーを外部から特定することはできません。Stytch の 2025年の Cloudflare とのパートナーシップは、リモート MCP サーバー向けの OAuth 認可（Stytch Connected Apps のお客様向けの製品機能）を対象としており、Stytch 自身の TLS を終端するインフラストラクチャーを対象としていません。これを Stytch 自身のエッジプロバイダーの証拠と解釈すべきではありません。"
       },
       "links": [
         "https://stytch.com/blog/remote-mcp-stytch-cloudflare/",
@@ -1358,7 +1584,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public PQC roadmap, whitepaper, or trust-center statement was found for Stytch. Their security/trust docs describe SOC 2 Type II, ISO 27001, and HIPAA compliance but do not mention quantum readiness."
+        "en": "No public PQC roadmap, whitepaper, or trust-center statement was found for Stytch. Their security/trust docs describe SOC 2 Type II, ISO 27001, and HIPAA compliance but do not mention quantum readiness.",
+        "es": "No se encontró ninguna hoja de ruta pública de PQC, informe técnico ni declaración en un centro de confianza para Stytch. Su documentación de seguridad y confianza describe el cumplimiento de SOC 2 Type II, ISO 27001 y HIPAA, pero no menciona la preparación para la computación cuántica.",
+        "ja": "Stytch に関する公開された PQC ロードマップ、ホワイトペーパー、トラストセンターの声明は見つかりませんでした。セキュリティ/トラストのドキュメントには、SOC 2 Type II、ISO 27001、HIPAA への準拠が記載されていますが、量子対応への言及はありません。"
       },
       "links": ["https://stytch.com/docs/resources/security-and-trust/compliance"],
       "plans": []
@@ -1412,7 +1640,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Provided by Connected Apps, Stytch's OAuth 2.0 and OIDC provider."
+          "en": "Provided by Connected Apps, Stytch's OAuth 2.0 and OIDC provider.",
+          "es": "Proporcionado por Connected Apps, el proveedor OAuth 2.0 y OIDC de Stytch.",
+          "ja": "Stytch の OAuth 2.0 および OIDC プロバイダーである Connected Apps によって提供されます。"
         },
         "plans": ["Free", "Growth", "Enterprise"]
       },
@@ -1450,7 +1680,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "supported",
         "description": {
-          "en": "Used by Cross App Access (ID-JAG) to exchange a JWT from a trusted workforce identity provider."
+          "en": "Used by Cross App Access (ID-JAG) to exchange a JWT from a trusted workforce identity provider.",
+          "es": "Utilizado por Cross App Access (ID-JAG) para intercambiar un JWT de un proveedor de identidad de personal de confianza.",
+          "ja": "信頼されたワークフォース ID プロバイダーから JWT を交換するために、Cross App Access（ID-JAG）で使用されます。"
         },
         "plans": ["Free", "Growth", "Enterprise"]
       },

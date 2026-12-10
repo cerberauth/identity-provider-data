@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Authelia",
   "abstract": {
-    "en": "Authelia is a community-driven, open-source (Apache 2.0) 2FA and single sign-on authentication server. It is a forward-auth companion for reverse proxies (nginx, Traefik, Caddy, Envoy, HAProxy, Skipper), authenticating against a file or LDAP backend and issuing access-control decisions to protect self-hosted applications, with an optional built-in OpenID Certified OpenID Connect 1.0 Provider. There is no commercial edition or SaaS offering; the project is entirely community-maintained."
+    "en": "Authelia is a community-driven, open-source (Apache 2.0) 2FA and single sign-on authentication server. It is a forward-auth companion for reverse proxies (nginx, Traefik, Caddy, Envoy, HAProxy, Skipper), authenticating against a file or LDAP backend and issuing access-control decisions to protect self-hosted applications, with an optional built-in OpenID Certified OpenID Connect 1.0 Provider. There is no commercial edition or SaaS offering; the project is entirely community-maintained.",
+    "es": "Authelia es un servidor de autenticación 2FA y de inicio de sesión único (SSO) de código abierto (Apache 2.0) impulsado por la comunidad. Es un complemento de forward-auth para proxies inversos (nginx, Traefik, Caddy, Envoy, HAProxy, Skipper), que autentica contra un backend de archivo o LDAP y emite decisiones de control de acceso para proteger aplicaciones autoalojadas, con un proveedor OpenID Connect 1.0 certificado por OpenID integrado y opcional. No existe una edición comercial ni una oferta SaaS; el proyecto está mantenido íntegramente por la comunidad.",
+    "ja": "Autheliaは、コミュニティ主導のオープンソース（Apache 2.0）の2FAおよびシングルサインオン認証サーバーです。リバースプロキシ（nginx、Traefik、Caddy、Envoy、HAProxy、Skipper）向けのフォワード認証コンパニオンで、ファイルまたはLDAPバックエンドに対して認証し、アクセス制御の判定を返すことでセルフホストのアプリケーションを保護します。オプションで、OpenID認定のOpenID Connect 1.0 Providerを内蔵しています。商用エディションやSaaSの提供はなく、プロジェクトは完全にコミュニティによって保守されています。"
   },
   "identifier": "authelia",
   "status": "active",
@@ -58,7 +60,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (self-hosted, open source)"
+      "en": "Unlimited (self-hosted, open source)",
+      "es": "Ilimitado (autoalojado, código abierto)",
+      "ja": "無制限（セルフホスト、オープンソース）"
     },
     "pricingModel": "open-source",
     "pricingUrl": {
@@ -70,7 +74,9 @@
       {
         "name": "Open Source (self-hosted)",
         "price": {
-          "en": "Free (Apache 2.0)"
+          "en": "Free (Apache 2.0)",
+          "es": "Gratis (Apache 2.0)",
+          "ja": "無料（Apache 2.0）"
         },
         "amount": 0
       }
@@ -90,7 +96,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "First-factor authentication against a file (YAML) or LDAP backend, with Argon2id (default) or SHA512 password hashing."
+        "en": "First-factor authentication against a file (YAML) or LDAP backend, with Argon2id (default) or SHA512 password hashing.",
+        "es": "Autenticación de primer factor contra un backend de archivo (YAML) o LDAP, con hash de contraseñas Argon2id (por defecto) o SHA512.",
+        "ja": "ファイル（YAML）またはLDAPバックエンドに対する第1要素の認証。パスワードハッシュにはArgon2id（デフォルト）またはSHA512を使用します。"
       },
       "links": ["https://www.authelia.com/configuration/first-factor/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -99,7 +107,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "not_supported",
       "description": {
-        "en": "No built-in social/OAuth identity provider login; Authelia is itself an identity provider, not a relying party."
+        "en": "No built-in social/OAuth identity provider login; Authelia is itself an identity provider, not a relying party.",
+        "es": "Sin inicio de sesión integrado con proveedores de identidad sociales/OAuth; Authelia es en sí mismo un proveedor de identidad, no una parte confiable (relying party).",
+        "ja": "組み込みのソーシャル/OAuthアイデンティティプロバイダーによるログインはありません。Autheliaはそれ自体がアイデンティティプロバイダーであり、リライングパーティではありません。"
       },
       "plans": []
     },
@@ -107,7 +117,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Passwordless logins via Passkeys, supported since v4.39.0, in addition to multi-credential WebAuthn security keys."
+        "en": "Passwordless logins via Passkeys, supported since v4.39.0, in addition to multi-credential WebAuthn security keys.",
+        "es": "Inicios de sesión sin contraseña mediante Passkeys, compatibles desde la v4.39.0, además de llaves de seguridad WebAuthn con múltiples credenciales.",
+        "ja": "v4.39.0以降、複数の資格情報を登録できるWebAuthnセキュリティキーに加えて、パスキーによるパスワードレスログインをサポートしています。"
       },
       "links": ["https://www.authelia.com/overview/authentication/security-key/"],
       "sinceVersion": "v4.39.0",
@@ -117,7 +129,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "No email-OTP/magic-link passwordless first factor; password reset and identity verification use emailed links, not authentication itself."
+        "en": "No email-OTP/magic-link passwordless first factor; password reset and identity verification use emailed links, not authentication itself.",
+        "es": "Sin primer factor sin contraseña mediante OTP por correo/enlace mágico; el restablecimiento de contraseña y la verificación de identidad usan enlaces enviados por correo, no constituyen autenticación en sí.",
+        "ja": "メールOTP/マジックリンクによるパスワードレスの第1要素はありません。パスワードのリセットと本人確認にはメールで送信されるリンクを使用しますが、認証そのものには使用しません。"
       },
       "plans": []
     },
@@ -135,7 +149,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Access control supports a bypass policy for unauthenticated routing, but there is no anonymous/guest user session concept."
+        "en": "Access control supports a bypass policy for unauthenticated routing, but there is no anonymous/guest user session concept.",
+        "es": "El control de acceso admite una política bypass para el enrutamiento sin autenticar, pero no existe el concepto de sesión de usuario anónimo/invitado.",
+        "ja": "アクセス制御は、未認証のルーティング向けにbypassポリシーをサポートしますが、匿名/ゲストのユーザーセッションという概念はありません。"
       },
       "plans": []
     },
@@ -149,7 +165,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Only TOTP is supported for one-time password second factor; HOTP is not documented."
+        "en": "Only TOTP is supported for one-time password second factor; HOTP is not documented.",
+        "es": "Solo se admite TOTP como segundo factor de contraseña de un solo uso; HOTP no está documentado.",
+        "ja": "ワンタイムパスワードの第2要素としてサポートされるのはTOTPのみで、HOTPについては文書化されていません。"
       },
       "plans": []
     },
@@ -157,7 +175,9 @@
       "identifier": "u2f_mfa",
       "status": "partial",
       "description": {
-        "en": "Legacy FIDO U2F is superseded by FIDO2/WebAuthn security key support."
+        "en": "Legacy FIDO U2F is superseded by FIDO2/WebAuthn security key support.",
+        "es": "FIDO U2F heredado ha sido sustituido por la compatibilidad con llaves de seguridad FIDO2/WebAuthn.",
+        "ja": "従来のFIDO U2Fは、FIDO2/WebAuthnセキュリティキーのサポートに取って代わられています。"
       },
       "links": ["https://www.authelia.com/overview/authentication/security-key/"],
       "plans": ["Open Source (self-hosted)"]
@@ -166,7 +186,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "FIDO2/WebAuthn hardware security keys (e.g. YubiKey), with multiple credential registration since v4.38.0."
+        "en": "FIDO2/WebAuthn hardware security keys (e.g. YubiKey), with multiple credential registration since v4.38.0.",
+        "es": "Llaves de seguridad de hardware FIDO2/WebAuthn (p. ej., YubiKey), con registro de múltiples credenciales desde la v4.38.0.",
+        "ja": "FIDO2/WebAuthnハードウェアセキュリティキー（例：YubiKey）。v4.38.0以降、複数の資格情報を登録できます。"
       },
       "links": ["https://www.authelia.com/overview/authentication/security-key/"],
       "plans": ["Open Source (self-hosted)"]
@@ -190,7 +212,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "description": {
-        "en": "Duo Push mobile app second factor, via the third-party Duo API."
+        "en": "Duo Push mobile app second factor, via the third-party Duo API.",
+        "es": "Segundo factor mediante la aplicación móvil Duo Push, a través de la API de Duo de terceros.",
+        "ja": "サードパーティのDuo APIを介した、Duo Pushモバイルアプリによる第2要素。"
       },
       "links": ["https://www.authelia.com/overview/authentication/push-notification/"],
       "plans": ["Open Source (self-hosted)"]
@@ -210,7 +234,9 @@
       "identifier": "step_up_authentication",
       "status": "not_supported",
       "description": {
-        "en": "OAuth 2.0 Step-up Authentication Challenge is listed as unsupported in the OIDC support chart, though access control policies can require two_factor per route/domain."
+        "en": "OAuth 2.0 Step-up Authentication Challenge is listed as unsupported in the OIDC support chart, though access control policies can require two_factor per route/domain.",
+        "es": "OAuth 2.0 Step-up Authentication Challenge figura como no compatible en la tabla de compatibilidad de OIDC, aunque las políticas de control de acceso pueden exigir two_factor por ruta/dominio.",
+        "ja": "OAuth 2.0 Step-up Authentication Challengeは、OIDCサポート一覧で未サポートと記載されています。ただし、アクセス制御ポリシーでルート/ドメインごとにtwo_factorを要求することは可能です。"
       },
       "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
       "plans": []
@@ -219,7 +245,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Certified OpenID Connect 1.0 Provider."
+        "en": "OpenID Certified OpenID Connect 1.0 Provider.",
+        "es": "Proveedor OpenID Connect 1.0 certificado por OpenID.",
+        "ja": "OpenID認定のOpenID Connect 1.0 Provider。"
       },
       "links": ["https://www.authelia.com/overview/authorization/openid-connect-1.0/"],
       "plans": ["Open Source (self-hosted)"]
@@ -228,7 +256,9 @@
       "identifier": "saml2_protocol",
       "status": "not_supported",
       "description": {
-        "en": "SAML 2.0 Profile for OAuth 2.0 is listed as unsupported; Authelia does not implement a SAML IdP."
+        "en": "SAML 2.0 Profile for OAuth 2.0 is listed as unsupported; Authelia does not implement a SAML IdP.",
+        "es": "SAML 2.0 Profile for OAuth 2.0 figura como no compatible; Authelia no implementa un IdP SAML.",
+        "ja": "SAML 2.0 Profile for OAuth 2.0は未サポートと記載されています。AutheliaはSAML IdPを実装していません。"
       },
       "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
       "plans": []
@@ -242,7 +272,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 client_credentials grant for statically configured confidential clients."
+        "en": "OAuth 2.0 client_credentials grant for statically configured confidential clients.",
+        "es": "Grant client_credentials de OAuth 2.0 para clientes confidenciales configurados estáticamente.",
+        "ja": "静的に構成された機密クライアント向けのOAuth 2.0 client_credentials grant。"
       },
       "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/clients/"],
       "plans": ["Open Source (self-hosted)"]
@@ -251,7 +283,9 @@
       "identifier": "oidc_federation",
       "status": "not_supported",
       "description": {
-        "en": "Authelia is an OIDC Provider only; it does not act as a relying party federating to upstream OIDC IdPs."
+        "en": "Authelia is an OIDC Provider only; it does not act as a relying party federating to upstream OIDC IdPs.",
+        "es": "Authelia es solo un proveedor OIDC; no actúa como parte confiable (relying party) que federe con IdP OIDC ascendentes.",
+        "ja": "AutheliaはOIDC Providerのみであり、リライングパーティとして上流のOIDC IdPにフェデレーションすることはありません。"
       },
       "plans": []
     },
@@ -264,7 +298,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "LDAP authentication backend, with tested implementations for Active Directory, OpenLDAP, LLDAP, FreeIPA, and others."
+        "en": "LDAP authentication backend, with tested implementations for Active Directory, OpenLDAP, LLDAP, FreeIPA, and others.",
+        "es": "Backend de autenticación LDAP, con implementaciones probadas para Active Directory, OpenLDAP, LLDAP, FreeIPA y otros.",
+        "ja": "LDAP認証バックエンド。Active Directory、OpenLDAP、LLDAP、FreeIPAなどでテスト済みの実装があります。"
       },
       "links": ["https://www.authelia.com/integration/ldap/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -273,7 +309,9 @@
       "identifier": "azure_ad_integration",
       "status": "not_supported",
       "description": {
-        "en": "Not documented; LDAP integration targets Active Directory/LDAP servers directly, not Azure AD/Entra ID over OIDC/SAML federation."
+        "en": "Not documented; LDAP integration targets Active Directory/LDAP servers directly, not Azure AD/Entra ID over OIDC/SAML federation.",
+        "es": "No documentado; la integración LDAP se dirige directamente a servidores Active Directory/LDAP, no a Azure AD/Entra ID mediante federación OIDC/SAML.",
+        "ja": "文書化されていません。LDAP連携はActive Directory/LDAPサーバーを直接対象としており、OIDC/SAMLフェデレーションを介したAzure AD/Entra IDは対象外です。"
       },
       "plans": []
     },
@@ -281,7 +319,9 @@
       "identifier": "bulk_user_import",
       "status": "not_supported",
       "description": {
-        "en": "The file backend is manually edited YAML with no bulk import tool; the LDAP backend is managed externally, and no SCIM API exists (open feature request)."
+        "en": "The file backend is manually edited YAML with no bulk import tool; the LDAP backend is managed externally, and no SCIM API exists (open feature request).",
+        "es": "El backend de archivo es un YAML editado manualmente sin herramienta de importación masiva; el backend LDAP se gestiona externamente y no existe una API SCIM (solicitud de función abierta).",
+        "ja": "ファイルバックエンドは手動で編集するYAMLで、一括インポートツールはありません。LDAPバックエンドは外部で管理され、SCIM APIは存在しません（機能リクエストが未解決のまま）。"
       },
       "links": ["https://github.com/authelia/authelia/issues/7668"],
       "plans": []
@@ -290,7 +330,9 @@
       "identifier": "password_hash_import",
       "status": "unknown",
       "description": {
-        "en": "The file backend documents supported hash formats (Argon2id, SHA512) for manually provisioned entries; no dedicated legacy-hash migration tool is documented."
+        "en": "The file backend documents supported hash formats (Argon2id, SHA512) for manually provisioned entries; no dedicated legacy-hash migration tool is documented.",
+        "es": "El backend de archivo documenta los formatos de hash admitidos (Argon2id, SHA512) para entradas aprovisionadas manualmente; no se documenta ninguna herramienta dedicada de migración de hashes heredados.",
+        "ja": "ファイルバックエンドでは、手動でプロビジョニングするエントリー向けにサポートされるハッシュ形式（Argon2id、SHA512）が文書化されています。レガシーハッシュ専用の移行ツールは文書化されていません。"
       },
       "plans": []
     },
@@ -323,7 +365,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "SCIM 2.0 support is an open feature request, not implemented."
+        "en": "SCIM 2.0 support is an open feature request, not implemented.",
+        "es": "La compatibilidad con SCIM 2.0 es una solicitud de función abierta, no implementada.",
+        "ja": "SCIM 2.0のサポートは未解決の機能リクエストであり、実装されていません。"
       },
       "links": ["https://github.com/authelia/authelia/issues/7668"],
       "plans": []
@@ -342,7 +386,9 @@
       "identifier": "jit_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Users must already exist in the file or LDAP backend; Authelia does not create accounts on first login."
+        "en": "Users must already exist in the file or LDAP backend; Authelia does not create accounts on first login.",
+        "es": "Los usuarios ya deben existir en el backend de archivo o LDAP; Authelia no crea cuentas en el primer inicio de sesión.",
+        "ja": "ユーザーは、ファイルまたはLDAPバックエンドに事前に存在している必要があります。Autheliaは初回ログイン時にアカウントを作成しません。"
       },
       "plans": []
     },
@@ -355,7 +401,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Self-service password reset and WebAuthn/TOTP device registration, gated by emailed identity verification links."
+        "en": "Self-service password reset and WebAuthn/TOTP device registration, gated by emailed identity verification links.",
+        "es": "Restablecimiento de contraseña y registro de dispositivos WebAuthn/TOTP de autoservicio, protegidos mediante enlaces de verificación de identidad enviados por correo.",
+        "ja": "セルフサービスでのパスワードリセットとWebAuthn/TOTPデバイスの登録。メールで送信される本人確認リンクによって保護されます。"
       },
       "links": ["https://www.authelia.com/reference/guides/passwords/"],
       "plans": ["Open Source (self-hosted)"]
@@ -369,7 +417,9 @@
       "identifier": "user_blocking",
       "status": "partial",
       "description": {
-        "en": "Regulation (brute-force ban) temporarily bans a user/IP after repeated failed attempts; there is no persistent admin-triggered account disable in the file/LDAP backends themselves."
+        "en": "Regulation (brute-force ban) temporarily bans a user/IP after repeated failed attempts; there is no persistent admin-triggered account disable in the file/LDAP backends themselves.",
+        "es": "La regulación (bloqueo por fuerza bruta) bloquea temporalmente a un usuario/IP tras repetidos intentos fallidos; no existe una desactivación persistente de cuentas activada por el administrador en los propios backends de archivo/LDAP.",
+        "ja": "Regulation（ブルートフォースによるBAN）は、失敗した試行が繰り返された後、ユーザー/IPを一時的にBANします。ファイル/LDAPバックエンド自体には、管理者の操作による恒久的なアカウント無効化はありません。"
       },
       "links": ["https://www.authelia.com/configuration/security/regulation/"],
       "plans": ["Open Source (self-hosted)"]
@@ -378,7 +428,9 @@
       "identifier": "user_metadata",
       "status": "partial",
       "description": {
-        "en": "The file backend supports standard attributes (email, display name, groups) but no arbitrary custom user metadata schema."
+        "en": "The file backend supports standard attributes (email, display name, groups) but no arbitrary custom user metadata schema.",
+        "es": "El backend de archivo admite atributos estándar (correo electrónico, nombre para mostrar, grupos), pero no un esquema arbitrario de metadatos de usuario personalizados.",
+        "ja": "ファイルバックエンドは標準的な属性（メールアドレス、表示名、グループ）をサポートしますが、任意のカスタムユーザーメタデータのスキーマはサポートしません。"
       },
       "links": ["https://www.authelia.com/configuration/first-factor/file/"],
       "plans": ["Open Source (self-hosted)"]
@@ -397,7 +449,9 @@
       "identifier": "user_search",
       "status": "not_supported",
       "description": {
-        "en": "No admin UI or API for searching users; management is via the backing file/LDAP store directly."
+        "en": "No admin UI or API for searching users; management is via the backing file/LDAP store directly.",
+        "es": "Sin interfaz de administración ni API para buscar usuarios; la gestión se realiza directamente en el almacén de archivo/LDAP subyacente.",
+        "ja": "ユーザーを検索するための管理UIやAPIはありません。管理は、バックエンドのファイル/LDAPストアを直接操作して行います。"
       },
       "plans": []
     },
@@ -405,7 +459,9 @@
       "identifier": "rbac",
       "status": "partial",
       "description": {
-        "en": "Access control rules match on user/group subjects, domains, resources, methods and networks to assign bypass/one_factor/two_factor/deny policies; this is policy-based rather than a formal role hierarchy."
+        "en": "Access control rules match on user/group subjects, domains, resources, methods and networks to assign bypass/one_factor/two_factor/deny policies; this is policy-based rather than a formal role hierarchy.",
+        "es": "Las reglas de control de acceso coinciden con sujetos de usuario/grupo, dominios, recursos, métodos y redes para asignar políticas bypass/one_factor/two_factor/deny; esto se basa en políticas, no en una jerarquía formal de roles.",
+        "ja": "アクセス制御ルールは、ユーザー/グループのサブジェクト、ドメイン、リソース、メソッド、ネットワークに一致させて、bypass/one_factor/two_factor/denyのポリシーを割り当てます。これはポリシーベースであり、正式なロール階層ではありません。"
       },
       "links": ["https://www.authelia.com/configuration/security/access-control/"],
       "plans": ["Open Source (self-hosted)"]
@@ -414,7 +470,9 @@
       "identifier": "organizations_multitenancy",
       "status": "not_supported",
       "description": {
-        "en": "No multi-organization/tenant model; each deployment is a single instance."
+        "en": "No multi-organization/tenant model; each deployment is a single instance.",
+        "es": "Sin modelo de múltiples organizaciones/tenants; cada implementación es una única instancia.",
+        "ja": "複数組織/テナントのモデルはありません。各デプロイメントは単一のインスタンスです。"
       },
       "plans": []
     },
@@ -422,7 +480,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Standard policy (min length, character classes) or zxcvbn-based strength metering."
+        "en": "Standard policy (min length, character classes) or zxcvbn-based strength metering.",
+        "es": "Política estándar (longitud mínima, clases de caracteres) o medición de seguridad basada en zxcvbn.",
+        "ja": "標準ポリシー（最小長、文字クラス）またはzxcvbnベースの強度メーター。"
       },
       "links": ["https://www.authelia.com/configuration/security/password-policy/"],
       "plans": ["Open Source (self-hosted)"]
@@ -441,7 +501,9 @@
       "identifier": "abac",
       "status": "partial",
       "description": {
-        "en": "Access control rules can condition policies on network/subject attributes, but there is no general-purpose attribute-based policy engine beyond the built-in rule matcher."
+        "en": "Access control rules can condition policies on network/subject attributes, but there is no general-purpose attribute-based policy engine beyond the built-in rule matcher.",
+        "es": "Las reglas de control de acceso pueden condicionar las políticas según atributos de red/sujeto, pero no existe un motor de políticas basado en atributos de propósito general más allá del evaluador de reglas integrado.",
+        "ja": "アクセス制御ルールは、ネットワーク/サブジェクトの属性に基づいてポリシーを条件付けできますが、組み込みのルールマッチャー以外に、汎用の属性ベースポリシーエンジンはありません。"
       },
       "links": ["https://www.authelia.com/configuration/security/access-control/"],
       "plans": ["Open Source (self-hosted)"]
@@ -450,7 +512,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Per-domain, per-resource-path, per-method, per-network access control rules with bypass/one_factor/two_factor/deny policies."
+        "en": "Per-domain, per-resource-path, per-method, per-network access control rules with bypass/one_factor/two_factor/deny policies.",
+        "es": "Reglas de control de acceso por dominio, ruta de recurso, método y red con políticas bypass/one_factor/two_factor/deny.",
+        "ja": "ドメイン、リソースパス、メソッド、ネットワークごとのアクセス制御ルールで、bypass/one_factor/two_factor/denyのポリシーを適用します。"
       },
       "links": ["https://www.authelia.com/configuration/security/access-control/"],
       "plans": ["Open Source (self-hosted)"]
@@ -459,7 +523,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Forward-auth gate for reverse-proxied APIs, plus OAuth 2.0 scopes/audience for OIDC-protected APIs."
+        "en": "Forward-auth gate for reverse-proxied APIs, plus OAuth 2.0 scopes/audience for OIDC-protected APIs.",
+        "es": "Puerta de forward-auth para API detrás de proxies inversos, además de scopes/audience de OAuth 2.0 para API protegidas con OIDC.",
+        "ja": "リバースプロキシ経由のAPI向けのフォワード認証ゲートに加え、OIDCで保護されたAPI向けのOAuth 2.0スコープ/オーディエンス。"
       },
       "links": ["https://www.authelia.com/overview/prologue/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -498,7 +564,9 @@
       "identifier": "gdpr_data_export",
       "status": "not_supported",
       "description": {
-        "en": "No built-in data export tooling; self-hosted operators have direct access to the backing store."
+        "en": "No built-in data export tooling; self-hosted operators have direct access to the backing store.",
+        "es": "Sin herramientas integradas de exportación de datos; los operadores autoalojados tienen acceso directo al almacén subyacente.",
+        "ja": "組み込みのデータエクスポートツールはありません。セルフホストの運用者は、バックエンドのストアに直接アクセスできます。"
       },
       "plans": []
     },
@@ -506,7 +574,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "not_supported",
       "description": {
-        "en": "No built-in account deletion API; erasure is a manual operation on the file/LDAP/database backend."
+        "en": "No built-in account deletion API; erasure is a manual operation on the file/LDAP/database backend.",
+        "es": "Sin API integrada de eliminación de cuentas; el borrado es una operación manual en el backend de archivo/LDAP/base de datos.",
+        "ja": "組み込みのアカウント削除APIはありません。削除は、ファイル/LDAP/データベースのバックエンドでの手動操作になります。"
       },
       "plans": []
     },
@@ -514,7 +584,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "OpenID Connect consent screen (pre-configured or interactive) per client/scope."
+        "en": "OpenID Connect consent screen (pre-configured or interactive) per client/scope.",
+        "es": "Pantalla de consentimiento de OpenID Connect (preconfigurada o interactiva) por cliente/scope.",
+        "ja": "クライアント/スコープごとのOpenID Connect同意画面（事前設定または対話式）。"
       },
       "links": ["https://www.authelia.com/overview/authorization/openid-connect-1.0/"],
       "plans": ["Open Source (self-hosted)"]
@@ -523,7 +595,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Self-hosted in any region; no managed hosting offering exists."
+        "en": "Self-hosted in any region; no managed hosting offering exists.",
+        "es": "Autoalojado en cualquier región; no existe una oferta de alojamiento gestionado.",
+        "ja": "任意のリージョンにセルフホスト可能です。マネージドホスティングの提供はありません。"
       },
       "links": ["https://www.authelia.com/overview/prologue/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -532,7 +606,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Deployable via Docker, Kubernetes, or bare-metal binary, with SQLite/MySQL/PostgreSQL storage and Redis for HA session state."
+        "en": "Deployable via Docker, Kubernetes, or bare-metal binary, with SQLite/MySQL/PostgreSQL storage and Redis for HA session state.",
+        "es": "Desplegable mediante Docker, Kubernetes o binario en servidor físico, con almacenamiento SQLite/MySQL/PostgreSQL y Redis para el estado de sesión en alta disponibilidad.",
+        "ja": "Docker、Kubernetes、またはベアメタルのバイナリでデプロイ可能。ストレージにはSQLite/MySQL/PostgreSQL、HA構成のセッション状態にはRedisを使用します。"
       },
       "links": ["https://github.com/authelia/authelia"],
       "plans": ["Open Source (self-hosted)"]
@@ -541,7 +617,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Structured logs of authentication and authorization events; retention is operator-configured."
+        "en": "Structured logs of authentication and authorization events; retention is operator-configured.",
+        "es": "Registros estructurados de eventos de autenticación y autorización; la retención la configura el operador.",
+        "ja": "認証および認可イベントの構造化ログ。保持期間は運用者が設定します。"
       },
       "links": ["https://www.authelia.com/configuration/miscellaneous/logging/"],
       "plans": ["Open Source (self-hosted)"]
@@ -550,7 +628,9 @@
       "identifier": "audit_log_streaming",
       "status": "partial",
       "description": {
-        "en": "Logs can be written to file or stdout for collection by external log shippers/SIEM; no native streaming integration."
+        "en": "Logs can be written to file or stdout for collection by external log shippers/SIEM; no native streaming integration.",
+        "es": "Los registros pueden escribirse en archivo o stdout para su recopilación por recolectores de registros externos/SIEM; sin integración de streaming nativa.",
+        "ja": "ログはファイルまたはstdoutに書き出し、外部のログシッパー/SIEMで収集できます。ネイティブなストリーミング連携はありません。"
       },
       "links": ["https://www.authelia.com/configuration/miscellaneous/logging/"],
       "plans": ["Open Source (self-hosted)"]
@@ -564,7 +644,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "Sensitive fields (TOTP secrets, WebAuthn keys, OIDC session data) are encrypted in the storage backend using a configured HMAC/encryption secret."
+        "en": "Sensitive fields (TOTP secrets, WebAuthn keys, OIDC session data) are encrypted in the storage backend using a configured HMAC/encryption secret.",
+        "es": "Los campos sensibles (secretos TOTP, claves WebAuthn, datos de sesión OIDC) se cifran en el backend de almacenamiento mediante un secreto HMAC/de cifrado configurado.",
+        "ja": "機密フィールド（TOTPシークレット、WebAuthnキー、OIDCセッションデータ）は、設定されたHMAC/暗号化シークレットを使って、ストレージバックエンドで暗号化されます。"
       },
       "links": ["https://www.authelia.com/overview/security/measures/"],
       "plans": ["Open Source (self-hosted)"]
@@ -573,7 +655,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "TLS for the web portal and SMTP notifier, with certificate validation."
+        "en": "TLS for the web portal and SMTP notifier, with certificate validation.",
+        "es": "TLS para el portal web y el notificador SMTP, con validación de certificados.",
+        "ja": "Webポータルに対するTLSとSMTP通知機能（notifier）のTLS。証明書の検証あり。"
       },
       "links": ["https://www.authelia.com/overview/security/measures/"],
       "plans": ["Open Source (self-hosted)"]
@@ -582,7 +666,9 @@
       "identifier": "customer_managed_keys",
       "status": "supported",
       "description": {
-        "en": "Full key/secret management control via self-hosted deployment, including OIDC JWKS signing keys."
+        "en": "Full key/secret management control via self-hosted deployment, including OIDC JWKS signing keys.",
+        "es": "Control total de la gestión de claves/secretos mediante la implementación autoalojada, incluidas las claves de firma JWKS de OIDC.",
+        "ja": "OIDC JWKSの署名鍵を含め、セルフホストのデプロイメントにより鍵/シークレットを完全に管理できます。"
       },
       "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
       "plans": ["Open Source (self-hosted)"]
@@ -596,7 +682,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Regulation module bans a user after a configurable number of failed attempts within a time window, plus adaptive minimum-delay authentication timing to resist username enumeration."
+        "en": "Regulation module bans a user after a configurable number of failed attempts within a time window, plus adaptive minimum-delay authentication timing to resist username enumeration.",
+        "es": "El módulo de regulación bloquea a un usuario tras un número configurable de intentos fallidos dentro de una ventana de tiempo, además de un tiempo mínimo de retardo adaptativo en la autenticación para resistir la enumeración de nombres de usuario.",
+        "ja": "Regulationモジュールは、一定の時間枠内で設定された回数の失敗が発生するとユーザーをBANします。さらに、ユーザー名の列挙攻撃に対抗するため、適応型の最小遅延による認証タイミングを採用しています。"
       },
       "links": ["https://www.authelia.com/configuration/security/regulation/"],
       "plans": ["Open Source (self-hosted)"]
@@ -605,7 +693,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "supported",
       "description": {
-        "en": "Token-bucket rate limiters on authentication-sensitive endpoints, configurable per use case."
+        "en": "Token-bucket rate limiters on authentication-sensitive endpoints, configurable per use case.",
+        "es": "Limitadores de frecuencia de token bucket en endpoints sensibles a la autenticación, configurables según el caso de uso.",
+        "ja": "認証に関わるエンドポイントに対するトークンバケット方式のレートリミッターで、ユースケースごとに設定できます。"
       },
       "links": ["https://www.authelia.com/overview/security/measures/"],
       "plans": ["Open Source (self-hosted)"]
@@ -614,7 +704,9 @@
       "identifier": "breached_password_detection",
       "status": "not_supported",
       "description": {
-        "en": "Not documented; password policy covers strength (standard rules or zxcvbn), not breach-corpus checks."
+        "en": "Not documented; password policy covers strength (standard rules or zxcvbn), not breach-corpus checks.",
+        "es": "No documentado; la política de contraseñas cubre la seguridad (reglas estándar o zxcvbn), no comprobaciones contra corpus de filtraciones.",
+        "ja": "文書化されていません。パスワードポリシーは強度（標準ルールまたはzxcvbn）を対象としており、漏洩コーパスの照合は対象外です。"
       },
       "plans": []
     },
@@ -637,7 +729,9 @@
       "identifier": "per_org_branding",
       "status": "not_supported",
       "description": {
-        "en": "Single-instance deployment; no multi-organization branding model."
+        "en": "Single-instance deployment; no multi-organization branding model.",
+        "es": "Implementación de instancia única; sin modelo de marca para múltiples organizaciones.",
+        "ja": "単一インスタンスのデプロイメントであり、複数組織向けのブランディングモデルはありません。"
       },
       "plans": []
     },
@@ -645,7 +739,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "partial",
       "description": {
-        "en": "Second-factor requirements are set per access-control rule (domain/resource/network), not per organization."
+        "en": "Second-factor requirements are set per access-control rule (domain/resource/network), not per organization.",
+        "es": "Los requisitos del segundo factor se establecen por regla de control de acceso (dominio/recurso/red), no por organización.",
+        "ja": "第2要素の要件は、組織ごとではなく、アクセス制御ルール（ドメイン/リソース/ネットワーク）ごとに設定します。"
       },
       "links": ["https://www.authelia.com/configuration/security/access-control/"],
       "plans": ["Open Source (self-hosted)"]
@@ -660,7 +756,9 @@
       "identifier": "embedded_login",
       "status": "not_supported",
       "description": {
-        "en": "Authentication happens on Authelia's own portal; no embeddable widget/SDK-driven inline login."
+        "en": "Authentication happens on Authelia's own portal; no embeddable widget/SDK-driven inline login.",
+        "es": "La autenticación se realiza en el propio portal de Authelia; no hay widget incrustable ni inicio de sesión en línea basado en SDK.",
+        "ja": "認証はAuthelia独自のポータル上で行われます。埋め込み可能なウィジェットやSDK駆動のインラインログインはありません。"
       },
       "plans": []
     },
@@ -668,7 +766,9 @@
       "identifier": "white_label",
       "status": "partial",
       "description": {
-        "en": "Built-in light/dark/auto themes and a configurable logo; full CSS/branding overrides require disabling the default Content-Security-Policy, which the docs discourage."
+        "en": "Built-in light/dark/auto themes and a configurable logo; full CSS/branding overrides require disabling the default Content-Security-Policy, which the docs discourage.",
+        "es": "Temas claro/oscuro/automático integrados y un logotipo configurable; la personalización completa de CSS/marca requiere desactivar la Content-Security-Policy predeterminada, algo que la documentación desaconseja.",
+        "ja": "組み込みのライト/ダーク/自動テーマと設定可能なロゴ。CSSやブランディングを完全に上書きするには、デフォルトのContent-Security-Policyを無効にする必要がありますが、ドキュメントでは推奨されていません。"
       },
       "links": ["https://www.authelia.com/reference/guides/branding/"],
       "plans": ["Open Source (self-hosted)"]
@@ -677,7 +777,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "The portal UI is translated into numerous community-contributed languages."
+        "en": "The portal UI is translated into numerous community-contributed languages.",
+        "es": "La interfaz del portal está traducida a numerosos idiomas aportados por la comunidad.",
+        "ja": "ポータルUIは、コミュニティが提供する多数の言語に翻訳されています。"
       },
       "links": ["https://www.authelia.com/overview/prologue/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -691,7 +793,9 @@
       "identifier": "login_analytics",
       "status": "not_supported",
       "description": {
-        "en": "No built-in analytics dashboard; structured logs can feed external tooling."
+        "en": "No built-in analytics dashboard; structured logs can feed external tooling.",
+        "es": "Sin panel de analítica integrado; los registros estructurados pueden alimentar herramientas externas.",
+        "ja": "組み込みの分析ダッシュボードはありません。構造化ログを外部ツールに取り込むことができます。"
       },
       "plans": []
     },
@@ -699,7 +803,9 @@
       "identifier": "sdk_coverage",
       "status": "not_supported",
       "description": {
-        "en": "No official client SDKs; integration is via standard OAuth 2.0/OIDC libraries or the forward-auth proxy contract."
+        "en": "No official client SDKs; integration is via standard OAuth 2.0/OIDC libraries or the forward-auth proxy contract.",
+        "es": "Sin SDK de cliente oficiales; la integración se realiza mediante bibliotecas estándar de OAuth 2.0/OIDC o el contrato del proxy forward-auth.",
+        "ja": "公式のクライアントSDKはありません。連携は、標準的なOAuth 2.0/OIDCライブラリまたはフォワード認証プロキシの規約を通じて行います。"
       },
       "plans": []
     },
@@ -707,7 +813,9 @@
       "identifier": "management_api",
       "status": "not_supported",
       "description": {
-        "en": "No REST management API; configuration is file-based (YAML) with environment variable/secret overrides."
+        "en": "No REST management API; configuration is file-based (YAML) with environment variable/secret overrides.",
+        "es": "Sin API REST de gestión; la configuración se basa en archivos (YAML) con sobrescritura mediante variables de entorno/secretos.",
+        "ja": "REST管理APIはありません。設定はファイルベース（YAML）で、環境変数/シークレットによる上書きに対応しています。"
       },
       "plans": []
     },
@@ -715,7 +823,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "Configurable per-endpoint rate limiters for authentication-sensitive routes."
+        "en": "Configurable per-endpoint rate limiters for authentication-sensitive routes.",
+        "es": "Limitadores de frecuencia configurables por endpoint para las rutas sensibles a la autenticación.",
+        "ja": "認証に関わるルートに対して、エンドポイントごとに設定可能なレートリミッター。"
       },
       "links": ["https://www.authelia.com/overview/security/measures/"],
       "plans": ["Open Source (self-hosted)"]
@@ -724,7 +834,9 @@
       "identifier": "actions_extensibility",
       "status": "not_supported",
       "description": {
-        "en": "No scripting/custom-code extensibility hooks; behavior is driven entirely by declarative YAML configuration."
+        "en": "No scripting/custom-code extensibility hooks; behavior is driven entirely by declarative YAML configuration.",
+        "es": "Sin ganchos de extensibilidad mediante scripts o código personalizado; el comportamiento se rige íntegramente por configuración YAML declarativa.",
+        "ja": "スクリプトやカスタムコードによる拡張フックはありません。動作はすべて、宣言的なYAML設定によって決まります。"
       },
       "plans": []
     },
@@ -737,7 +849,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Self-hosted on any domain, with multi-cookie-domain support for protecting multiple root domains from one instance."
+        "en": "Self-hosted on any domain, with multi-cookie-domain support for protecting multiple root domains from one instance.",
+        "es": "Autoalojado en cualquier dominio, con compatibilidad con múltiples dominios de cookies para proteger varios dominios raíz desde una única instancia.",
+        "ja": "任意のドメインにセルフホスト可能。複数のクッキードメインに対応しており、1つのインスタンスで複数のルートドメインを保護できます。"
       },
       "links": ["https://www.authelia.com/configuration/session/introduction/"],
       "plans": ["Open Source (self-hosted)"]
@@ -746,7 +860,9 @@
       "identifier": "deploy_cli",
       "status": "supported",
       "description": {
-        "en": "authelia CLI binary and Docker/Kubernetes manifests for configuration validation and deployment; no interactive admin CLI beyond config management."
+        "en": "authelia CLI binary and Docker/Kubernetes manifests for configuration validation and deployment; no interactive admin CLI beyond config management.",
+        "es": "Binario de CLI authelia y manifiestos de Docker/Kubernetes para la validación de configuración y el despliegue; sin CLI de administración interactiva más allá de la gestión de la configuración.",
+        "ja": "設定の検証とデプロイ用のautheliaのCLIバイナリとDocker/Kubernetesマニフェスト。設定管理以外の対話型の管理CLIはありません。"
       },
       "links": ["https://github.com/authelia/authelia"],
       "plans": ["Open Source (self-hosted)"]
@@ -755,7 +871,9 @@
       "identifier": "terraform_provider",
       "status": "not_supported",
       "description": {
-        "en": "No official Authelia Terraform provider; configuration is plain YAML, which can be templated by generic Terraform file/template resources."
+        "en": "No official Authelia Terraform provider; configuration is plain YAML, which can be templated by generic Terraform file/template resources.",
+        "es": "Sin proveedor oficial de Terraform para Authelia; la configuración es YAML simple, que puede generarse con plantillas mediante recursos genéricos de archivo/plantilla de Terraform.",
+        "ja": "公式のAuthelia Terraformプロバイダーはありません。設定はプレーンなYAMLで、汎用のTerraformのファイル/テンプレートリソースでテンプレート化できます。"
       },
       "plans": []
     },
@@ -763,7 +881,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "SQLite, MySQL/MariaDB, or PostgreSQL storage backends, plus Redis/Redis Sentinel for session/cache high availability."
+        "en": "SQLite, MySQL/MariaDB, or PostgreSQL storage backends, plus Redis/Redis Sentinel for session/cache high availability.",
+        "es": "Backends de almacenamiento SQLite, MySQL/MariaDB o PostgreSQL, además de Redis/Redis Sentinel para la alta disponibilidad de sesión/caché.",
+        "ja": "SQLite、MySQL/MariaDB、またはPostgreSQLのストレージバックエンドに加え、セッション/キャッシュの高可用性のためにRedis/Redis Sentinelを利用できます。"
       },
       "links": ["https://github.com/authelia/authelia"],
       "plans": ["Open Source (self-hosted)"]
@@ -772,7 +892,9 @@
       "identifier": "native_webhooks",
       "status": "not_supported",
       "description": {
-        "en": "Notification system modernization (webhook notifier) is an open feature request, not yet implemented."
+        "en": "Notification system modernization (webhook notifier) is an open feature request, not yet implemented.",
+        "es": "La modernización del sistema de notificaciones (notificador por webhook) es una solicitud de función abierta, aún no implementada.",
+        "ja": "通知システムの近代化（Webhook notifier）は未解決の機能リクエストであり、まだ実装されていません。"
       },
       "links": ["https://github.com/authelia/authelia/issues/12333"],
       "plans": []
@@ -781,7 +903,9 @@
       "identifier": "universal_login_customization",
       "status": "partial",
       "description": {
-        "en": "Logo and theme are configurable; deeper HTML/CSS customization requires relaxing the built-in Content-Security-Policy."
+        "en": "Logo and theme are configurable; deeper HTML/CSS customization requires relaxing the built-in Content-Security-Policy.",
+        "es": "El logotipo y el tema son configurables; una personalización más profunda de HTML/CSS requiere flexibilizar la Content-Security-Policy integrada.",
+        "ja": "ロゴとテーマは設定可能です。より深いHTML/CSSのカスタマイズには、組み込みのContent-Security-Policyの緩和が必要です。"
       },
       "links": ["https://www.authelia.com/reference/guides/branding/"],
       "plans": ["Open Source (self-hosted)"]
@@ -790,7 +914,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "SMTP notifier (with a filesystem notifier for testing only)."
+        "en": "SMTP notifier (with a filesystem notifier for testing only).",
+        "es": "Notificador SMTP (con un notificador de sistema de archivos solo para pruebas).",
+        "ja": "SMTP notifier（テスト専用のファイルシステムnotifierもあります）。"
       },
       "links": ["https://www.authelia.com/configuration/notifications/smtp/"],
       "plans": ["Open Source (self-hosted)"]
@@ -799,7 +925,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "HTML and plaintext notification templates (password reset, WebAuthn/TOTP registration) are overridable per template_path."
+        "en": "HTML and plaintext notification templates (password reset, WebAuthn/TOTP registration) are overridable per template_path.",
+        "es": "Las plantillas de notificación HTML y de texto plano (restablecimiento de contraseña, registro de WebAuthn/TOTP) se pueden sobrescribir mediante template_path.",
+        "ja": "HTMLおよびプレーンテキストの通知テンプレート（パスワードリセット、WebAuthn/TOTP登録）は、template_pathごとに上書きできます。"
       },
       "links": ["https://www.authelia.com/reference/guides/notification-templates/"],
       "plans": ["Open Source (self-hosted)"]
@@ -808,7 +936,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Per-client claims_policy configuration maps custom scopes/claims onto ID tokens and userinfo responses."
+        "en": "Per-client claims_policy configuration maps custom scopes/claims onto ID tokens and userinfo responses.",
+        "es": "La configuración claims_policy por cliente asigna scopes/claims personalizados a los ID tokens y a las respuestas de userinfo.",
+        "ja": "クライアントごとのclaims_policy設定により、カスタムスコープ/クレームをIDトークンとuserinfoレスポンスにマッピングします。"
       },
       "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
       "plans": ["Open Source (self-hosted)"]
@@ -837,7 +967,9 @@
       "identifier": "agentic_identity",
       "status": "not_supported",
       "description": {
-        "en": "No documented support for AI agent/workload identity tokens beyond standard OAuth 2.0 client_credentials."
+        "en": "No documented support for AI agent/workload identity tokens beyond standard OAuth 2.0 client_credentials.",
+        "es": "Sin compatibilidad documentada con tokens de identidad de agentes de IA/cargas de trabajo más allá del client_credentials estándar de OAuth 2.0.",
+        "ja": "標準的なOAuth 2.0 client_credentials以外に、AIエージェント/ワークロードIDトークンのサポートは文書化されていません。"
       },
       "plans": []
     },
@@ -846,7 +978,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Authelia (written in Go) can terminate TLS itself in addition to the common reverse-proxy deployment, so the underlying stack is Go's crypto/tls, which supports the X25519MLKEM768 hybrid group since Go 1.24 (Feb 2025). However, the Authelia project has published no documentation, changelog entry, or statement claiming post-quantum/hybrid TLS key-exchange support, and self-hosted deployments usually rely on external reverse proxies. Without vendor evidence, status is unknown."
+        "en": "Authelia (written in Go) can terminate TLS itself in addition to the common reverse-proxy deployment, so the underlying stack is Go's crypto/tls, which supports the X25519MLKEM768 hybrid group since Go 1.24 (Feb 2025). However, the Authelia project has published no documentation, changelog entry, or statement claiming post-quantum/hybrid TLS key-exchange support, and self-hosted deployments usually rely on external reverse proxies. Without vendor evidence, status is unknown.",
+        "es": "Authelia (escrito en Go) puede terminar TLS por sí mismo además del despliegue habitual con proxy inverso, por lo que la pila subyacente es crypto/tls de Go, que admite el grupo híbrido X25519MLKEM768 desde Go 1.24 (feb. de 2025). Sin embargo, el proyecto Authelia no ha publicado documentación, entrada de registro de cambios ni declaración que afirme compatibilidad con intercambio de claves TLS poscuántico/híbrido, y los despliegues autoalojados suelen depender de proxies inversos externos. Sin pruebas del proveedor, el estado es desconocido.",
+        "ja": "Authelia（Goで記述）は、一般的なリバースプロキシによるデプロイメントに加えて、自身でTLSを終端することもできるため、基盤スタックはGoのcrypto/tlsであり、Go 1.24（2025年2月）以降、X25519MLKEM768ハイブリッドグループをサポートしています。ただし、Autheliaプロジェクトは、ポスト量子/ハイブリッドTLS鍵交換のサポートを主張するドキュメント、変更履歴のエントリー、声明を公開しておらず、セルフホストのデプロイメントは通常、外部のリバースプロキシに依存しています。ベンダーによる裏付けがないため、状況は不明です。"
       },
       "links": ["https://www.authelia.com/configuration/miscellaneous/server/"],
       "plans": []
@@ -856,7 +990,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No evidence found of ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA/Falcon support for OIDC ID token or JWT signing. Targeted GitHub searches of authelia/authelia issues/discussions for quantum-related terms returned no results."
+        "en": "No evidence found of ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA/Falcon support for OIDC ID token or JWT signing. Targeted GitHub searches of authelia/authelia issues/discussions for quantum-related terms returned no results.",
+        "es": "No se han encontrado pruebas de compatibilidad con ML-DSA/Dilithium, SLH-DSA/SPHINCS+ o FN-DSA/Falcon para la firma de ID tokens OIDC o JWT. Las búsquedas dirigidas en GitHub de issues/discusiones de authelia/authelia con términos relacionados con lo cuántico no arrojaron resultados.",
+        "ja": "OIDCのIDトークンやJWTの署名について、ML-DSA/Dilithium、SLH-DSA/SPHINCS+、FN-DSA/Falconのサポートを示す証拠は見つかりませんでした。authelia/autheliaのissueやディスカッションを、量子関連の用語で絞り込んで検索しましたが、結果は得られませんでした。"
       },
       "links": ["https://github.com/authelia/authelia"],
       "plans": []
@@ -866,7 +1002,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public roadmap, blog post, whitepaper, or GitHub discussion found describing PQC migration plans or a crypto-agility/quantum-readiness statement from the Authelia project."
+        "en": "No public roadmap, blog post, whitepaper, or GitHub discussion found describing PQC migration plans or a crypto-agility/quantum-readiness statement from the Authelia project.",
+        "es": "No se ha encontrado ninguna hoja de ruta pública, entrada de blog, libro blanco ni discusión de GitHub que describa planes de migración a PQC o una declaración de agilidad criptográfica/preparación cuántica del proyecto Authelia.",
+        "ja": "Autheliaプロジェクトから、PQC移行計画やクリプトアジリティ/量子耐性への準備状況に関する声明を記した、公開のロードマップ、ブログ記事、ホワイトペーパー、GitHubディスカッションは見つかりませんでした。"
       },
       "plans": []
     },
@@ -928,7 +1066,9 @@
         "identifier": "implicit_grant",
         "status": "partial",
         "description": {
-          "en": "OAuth 2.0 Multiple Response Types are certified (id_token, token, hybrid), but the documentation strongly recommends only the code response type, calling the others less secure."
+          "en": "OAuth 2.0 Multiple Response Types are certified (id_token, token, hybrid), but the documentation strongly recommends only the code response type, calling the others less secure.",
+          "es": "OAuth 2.0 Multiple Response Types están certificados (id_token, token, híbrido), pero la documentación recomienda encarecidamente solo el tipo de respuesta code, calificando los demás como menos seguros.",
+          "ja": "OAuth 2.0 Multiple Response Typesは認定されています（id_token、token、ハイブリッド）が、ドキュメントでは、codeレスポンスタイプのみを使用することを強く推奨しており、それ以外はセキュリティ面で劣るとしています。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/clients/"],
         "plans": ["Open Source (self-hosted)"]
@@ -937,7 +1077,9 @@
         "identifier": "pkce_extension",
         "status": "supported",
         "description": {
-          "en": "OpenID Certified for PKCE. Enforcement policy (never, public_clients_only, always) is configurable per client."
+          "en": "OpenID Certified for PKCE. Enforcement policy (never, public_clients_only, always) is configurable per client.",
+          "es": "Certificado por OpenID para PKCE. La política de aplicación (never, public_clients_only, always) es configurable por cliente.",
+          "ja": "PKCEのOpenID認定を取得しています。適用ポリシー（never、public_clients_only、always）はクライアントごとに設定できます。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
         "plans": ["Open Source (self-hosted)"]
@@ -946,7 +1088,9 @@
         "identifier": "par_extension",
         "status": "supported",
         "description": {
-          "en": "Pushed Authorization Requests can be required globally or per client via require_pushed_authorization_requests."
+          "en": "Pushed Authorization Requests can be required globally or per client via require_pushed_authorization_requests.",
+          "es": "Los Pushed Authorization Requests pueden exigirse globalmente o por cliente mediante require_pushed_authorization_requests.",
+          "ja": "Pushed Authorization Requestsは、require_pushed_authorization_requestsにより、グローバルまたはクライアントごとに必須にできます。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
         "plans": ["Open Source (self-hosted)"]
@@ -955,7 +1099,9 @@
         "identifier": "rar_extension",
         "status": "not_supported",
         "description": {
-          "en": "OAuth 2.0 Rich Authorization Requests is listed as unsupported in the OIDC support chart."
+          "en": "OAuth 2.0 Rich Authorization Requests is listed as unsupported in the OIDC support chart.",
+          "es": "OAuth 2.0 Rich Authorization Requests figura como no compatible en la tabla de compatibilidad de OIDC.",
+          "ja": "OAuth 2.0 Rich Authorization Requestsは、OIDCサポート一覧で未サポートと記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -964,7 +1110,9 @@
         "identifier": "jar_extension",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 JWT-Secured Authorization Request is listed as complete in the OIDC support chart."
+          "en": "OAuth 2.0 JWT-Secured Authorization Request is listed as complete in the OIDC support chart.",
+          "es": "OAuth 2.0 JWT-Secured Authorization Request figura como completo en la tabla de compatibilidad de OIDC.",
+          "ja": "OAuth 2.0 JWT-Secured Authorization Requestは、OIDCサポート一覧で完了と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]
@@ -979,7 +1127,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "Resource Owner Password Credentials grant is listed as unsupported in the OIDC support chart."
+          "en": "Resource Owner Password Credentials grant is listed as unsupported in the OIDC support chart.",
+          "es": "El grant Resource Owner Password Credentials figura como no compatible en la tabla de compatibilidad de OIDC.",
+          "ja": "Resource Owner Password Credentials grantは、OIDCサポート一覧で未サポートと記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -994,7 +1144,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "not_supported",
         "description": {
-          "en": "OAuth 2.0 Token Exchange is listed as unsupported in the OIDC support chart, and is on the roadmap."
+          "en": "OAuth 2.0 Token Exchange is listed as unsupported in the OIDC support chart, and is on the roadmap.",
+          "es": "OAuth 2.0 Token Exchange figura como no compatible en la tabla de compatibilidad de OIDC y está en la hoja de ruta.",
+          "ja": "OAuth 2.0 Token Exchangeは、OIDCサポート一覧で未サポートと記載されており、ロードマップに入っています。"
         },
         "links": ["https://www.authelia.com/roadmap/active/openid-connect-1.0-provider/"],
         "plans": []
@@ -1003,7 +1155,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Device Authorization Flow is listed as complete, with a configurable device_code lifespan."
+          "en": "OAuth 2.0 Device Authorization Flow is listed as complete, with a configurable device_code lifespan.",
+          "es": "OAuth 2.0 Device Authorization Flow figura como completo, con una duración configurable de device_code.",
+          "ja": "OAuth 2.0 Device Authorization Flowは完了と記載されており、device_codeの有効期間を設定できます。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1012,7 +1166,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
         "description": {
-          "en": "OpenID Connect CIBA Flow is listed as unsupported and not yet started on the roadmap."
+          "en": "OpenID Connect CIBA Flow is listed as unsupported and not yet started on the roadmap.",
+          "es": "OpenID Connect CIBA Flow figura como no compatible y aún no iniciado en la hoja de ruta.",
+          "ja": "OpenID Connect CIBA Flowは未サポートと記載されており、ロードマップ上でもまだ着手されていません。"
         },
         "links": ["https://www.authelia.com/roadmap/active/openid-connect-1.0-provider/"],
         "plans": []
@@ -1021,7 +1177,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "not_supported",
         "description": {
-          "en": "Not documented as a supported authorization grant type; JWT/private_key_jwt support is limited to client authentication."
+          "en": "Not documented as a supported authorization grant type; JWT/private_key_jwt support is limited to client authentication.",
+          "es": "No documentado como tipo de grant de autorización compatible; la compatibilidad con JWT/private_key_jwt se limita a la autenticación de clientes.",
+          "ja": "サポートされる認可グラントタイプとしては文書化されていません。JWT/private_key_jwtのサポートはクライアント認証に限られます。"
         },
         "plans": []
       },
@@ -1029,7 +1187,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "not_supported",
         "description": {
-          "en": "SAML 2.0 Profile for OAuth 2.0 is listed as unsupported in the OIDC support chart."
+          "en": "SAML 2.0 Profile for OAuth 2.0 is listed as unsupported in the OIDC support chart.",
+          "es": "SAML 2.0 Profile for OAuth 2.0 figura como no compatible en la tabla de compatibilidad de OIDC.",
+          "ja": "SAML 2.0 Profile for OAuth 2.0は、OIDCサポート一覧で未サポートと記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -1056,7 +1216,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Token Revocation is listed as complete."
+          "en": "OAuth 2.0 Token Revocation is listed as complete.",
+          "es": "OAuth 2.0 Token Revocation figura como completo.",
+          "ja": "OAuth 2.0 Token Revocationは完了と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1065,7 +1227,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Token Introspection and JWT Response for Token Introspection are both listed as complete, including stateless JWT access token introspection."
+          "en": "OAuth 2.0 Token Introspection and JWT Response for Token Introspection are both listed as complete, including stateless JWT access token introspection.",
+          "es": "OAuth 2.0 Token Introspection y JWT Response for Token Introspection figuran ambos como completos, incluida la introspección sin estado de tokens de acceso JWT.",
+          "ja": "OAuth 2.0 Token IntrospectionとJWT Response for Token Introspectionは、どちらも完了と記載されており、ステートレスなJWTアクセストークンのイントロスペクションも含まれます。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1080,7 +1244,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "OpenID Connect Discovery 1.0 is OpenID Certified; responses can optionally be signed."
+          "en": "OpenID Connect Discovery 1.0 is OpenID Certified; responses can optionally be signed.",
+          "es": "OpenID Connect Discovery 1.0 está certificado por OpenID; las respuestas pueden firmarse opcionalmente.",
+          "ja": "OpenID Connect Discovery 1.0はOpenID認定を取得しています。レスポンスには任意で署名を付与できます。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/provider/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1089,7 +1255,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Authorization Server Metadata and Issuer Identification are both listed as complete."
+          "en": "OAuth 2.0 Authorization Server Metadata and Issuer Identification are both listed as complete.",
+          "es": "OAuth 2.0 Authorization Server Metadata e Issuer Identification figuran ambos como completos.",
+          "ja": "OAuth 2.0 Authorization Server MetadataとIssuer Identificationは、どちらも完了と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1121,7 +1289,9 @@
         "identifier": "create_prompt",
         "status": "not_supported",
         "description": {
-          "en": "Authelia has no self-service user registration; OpenID Connect 1.0 User Registration is listed as unsupported."
+          "en": "Authelia has no self-service user registration; OpenID Connect 1.0 User Registration is listed as unsupported.",
+          "es": "Authelia no tiene registro de usuarios de autoservicio; OpenID Connect 1.0 User Registration figura como no compatible.",
+          "ja": "Autheliaにはセルフサービスのユーザー登録がなく、OpenID Connect 1.0 User Registrationは未サポートと記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -1130,7 +1300,9 @@
         "identifier": "none_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Default for public clients."
+          "en": "Default for public clients.",
+          "es": "Valor por defecto para clientes públicos.",
+          "ja": "パブリッククライアントのデフォルト。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/clients/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1139,7 +1311,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Default for confidential clients."
+          "en": "Default for confidential clients.",
+          "es": "Valor por defecto para clientes confidenciales.",
+          "ja": "機密クライアントのデフォルト。"
         },
         "links": ["https://www.authelia.com/configuration/identity-providers/openid-connect/clients/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1154,7 +1328,9 @@
         "identifier": "client_secret_jwt_token_endpoint_auth",
         "status": "partial",
         "description": {
-          "en": "OAuth 2.0 JWT Profile for Client Authentication is listed as partial in the support chart."
+          "en": "OAuth 2.0 JWT Profile for Client Authentication is listed as partial in the support chart.",
+          "es": "OAuth 2.0 JWT Profile for Client Authentication figura como parcial en la tabla de compatibilidad.",
+          "ja": "OAuth 2.0 JWT Profile for Client Authenticationは、サポート一覧で部分的と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1163,7 +1339,9 @@
         "identifier": "private_key_jwt_token_endpoint_auth",
         "status": "partial",
         "description": {
-          "en": "OAuth 2.0 JWT Profile for Client Authentication is listed as partial in the support chart; OAuth 2.0 Private Key JWT itself is listed as complete."
+          "en": "OAuth 2.0 JWT Profile for Client Authentication is listed as partial in the support chart; OAuth 2.0 Private Key JWT itself is listed as complete.",
+          "es": "OAuth 2.0 JWT Profile for Client Authentication figura como parcial en la tabla de compatibilidad; OAuth 2.0 Private Key JWT figura como completo.",
+          "ja": "OAuth 2.0 JWT Profile for Client Authentication はサポート表で一部対応と記載されています。OAuth 2.0 Private Key JWT 自体は完全対応と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]
@@ -1172,7 +1350,9 @@
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "not_supported",
         "description": {
-          "en": "OAuth 2.0 Mutual-TLS is listed as unsupported in the OIDC support chart."
+          "en": "OAuth 2.0 Mutual-TLS is listed as unsupported in the OIDC support chart.",
+          "es": "OAuth 2.0 Mutual-TLS figura como no compatible en la tabla de compatibilidad de OIDC.",
+          "ja": "OAuth 2.0 Mutual-TLS は OIDC サポート表で未対応と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -1181,7 +1361,9 @@
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
         "description": {
-          "en": "Clients are statically defined in configuration; OAuth 2.0 and OpenID Connect Dynamic Client Registration are both listed as unsupported and are on the roadmap."
+          "en": "Clients are statically defined in configuration; OAuth 2.0 and OpenID Connect Dynamic Client Registration are both listed as unsupported and are on the roadmap.",
+          "es": "Los clientes se definen de forma estática en la configuración; OAuth 2.0 y OpenID Connect Dynamic Client Registration figuran ambos como no compatibles y están en la hoja de ruta.",
+          "ja": "クライアントは設定ファイルで静的に定義されます。OAuth 2.0 および OpenID Connect の Dynamic Client Registration はどちらも未対応と記載されており、ロードマップに含まれています。"
         },
         "links": ["https://www.authelia.com/roadmap/active/openid-connect-1.0-provider/"],
         "plans": []
@@ -1207,7 +1389,9 @@
         "identifier": "rp_initiated_logout",
         "status": "not_supported",
         "description": {
-          "en": "OpenID Connect RP-Initiated Logout 1.0 is listed as unsupported and is on the roadmap."
+          "en": "OpenID Connect RP-Initiated Logout 1.0 is listed as unsupported and is on the roadmap.",
+          "es": "OpenID Connect RP-Initiated Logout 1.0 figura como no compatible y está en la hoja de ruta.",
+          "ja": "OpenID Connect RP-Initiated Logout 1.0 は未対応と記載されており、ロードマップに含まれています。"
         },
         "links": ["https://www.authelia.com/roadmap/active/openid-connect-1.0-provider/"],
         "plans": []
@@ -1216,7 +1400,9 @@
         "identifier": "dpop",
         "status": "not_supported",
         "description": {
-          "en": "OAuth 2.0 DPoP is listed as unsupported in the OIDC support chart."
+          "en": "OAuth 2.0 DPoP is listed as unsupported in the OIDC support chart.",
+          "es": "OAuth 2.0 DPoP figura como no compatible en la tabla de compatibilidad de OIDC.",
+          "ja": "OAuth 2.0 DPoP は OIDC サポート表で未対応と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": []
@@ -1225,7 +1411,9 @@
         "identifier": "fapi_1_0_baseline",
         "status": "not_supported",
         "description": {
-          "en": "Not listed in the OIDC support chart; only FAPI 2.0 items (partial) are documented."
+          "en": "Not listed in the OIDC support chart; only FAPI 2.0 items (partial) are documented.",
+          "es": "No figura en la tabla de compatibilidad de OIDC; solo se documentan elementos de FAPI 2.0 (parcial).",
+          "ja": "OIDC サポート表には記載がなく、FAPI 2.0 の項目(一部対応)のみが文書化されています。"
         },
         "plans": []
       },
@@ -1233,7 +1421,9 @@
         "identifier": "fapi_1_0_advanced",
         "status": "not_supported",
         "description": {
-          "en": "Not listed in the OIDC support chart; only FAPI 2.0 items (partial) are documented."
+          "en": "Not listed in the OIDC support chart; only FAPI 2.0 items (partial) are documented.",
+          "es": "No figura en la tabla de compatibilidad de OIDC; solo se documentan elementos de FAPI 2.0 (parcial).",
+          "ja": "OIDC サポート表には記載がなく、FAPI 2.0 の項目(一部対応)のみが文書化されています。"
         },
         "plans": []
       },
@@ -1253,7 +1443,9 @@
         "identifier": "jarm",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 JWT Secured Authorization Response Mode is listed as complete."
+          "en": "OAuth 2.0 JWT Secured Authorization Response Mode is listed as complete.",
+          "es": "OAuth 2.0 JWT Secured Authorization Response Mode figura como completo.",
+          "ja": "OAuth 2.0 JWT Secured Authorization Response Mode は完全対応と記載されています。"
         },
         "links": ["https://www.authelia.com/integration/openid-connect/introduction/"],
         "plans": ["Open Source (self-hosted)"]

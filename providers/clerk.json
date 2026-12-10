@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Clerk",
   "abstract": {
-    "en": "Developer-first CIAM with best-in-class prebuilt React and Next.js components. Features a generous 50K MRU free tier, built-in Stripe billing integration, and an organization-first B2B data model."
+    "en": "Developer-first CIAM with best-in-class prebuilt React and Next.js components. Features a generous 50K MRU free tier, built-in Stripe billing integration, and an organization-first B2B data model.",
+    "es": "CIAM orientado a desarrolladores con componentes prediseñados de React y Next.js de primer nivel. Ofrece un generoso nivel gratuito de 50K MRU, integración de facturación con Stripe incorporada y un modelo de datos B2B centrado en la organización.",
+    "ja": "最高水準のビルド済み React および Next.js コンポーネントを備えた、開発者ファーストの CIAM です。50K MRU の無料枠、組み込みの Stripe 課金連携、組織を中心とした B2B データモデルを特長とします。"
   },
   "identifier": "clerk",
   "status": "active",
@@ -48,7 +50,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "50,000 MRU per app (Hobby plan)"
+      "en": "50,000 MRU per app (Hobby plan)",
+      "es": "50.000 MRU por aplicación (plan Hobby)",
+      "ja": "アプリあたり 50,000 MRU(Hobby プラン)"
     },
     "freeTierMau": 50000,
     "pricingModel": "mau",
@@ -62,7 +66,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (Hobby plan: 50,000 monthly retained users, 1-day logs, no MFA or passkeys)"
+          "en": "Free (Hobby plan: 50,000 monthly retained users, 1-day logs, no MFA or passkeys)",
+          "es": "Gratis (plan Hobby: 50.000 usuarios retenidos mensuales, registros de 1 día, sin MFA ni passkeys)",
+          "ja": "無料(Hobby プラン: 月間リテンションユーザー 50,000、ログ 1 日分、MFA とパスキーなし)"
         },
         "amount": 0,
         "deployment": "saas",
@@ -75,7 +81,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "$25/month ($20/month billed annually); 50,000 MRU included, then $0.02 to $0.012 per MRU"
+          "en": "$25/month ($20/month billed annually); 50,000 MRU included, then $0.02 to $0.012 per MRU",
+          "es": "$25/mes ($20/mes facturado anualmente); 50.000 MRU incluidos, después de $0.02 a $0.012 por MRU",
+          "ja": "月額 $25(年払いの場合は月額 $20)、50,000 MRU を含み、その後は MRU あたり $0.02 から $0.012"
         },
         "amount": 25,
         "period": "month",
@@ -105,7 +113,9 @@
       {
         "name": "Business",
         "price": {
-          "en": "$300/month ($250/month billed annually); same MRU rates as Pro, SOC 2 report, 30-day logs"
+          "en": "$300/month ($250/month billed annually); same MRU rates as Pro, SOC 2 report, 30-day logs",
+          "es": "$300/mes ($250/mes facturado anualmente); mismas tarifas de MRU que Pro, informe SOC 2, registros de 30 días",
+          "ja": "月額 $300(年払いの場合は月額 $250)、MRU の料金は Pro と同じ、SOC 2 レポート、30 日分のログ"
         },
         "amount": 300,
         "period": "month",
@@ -135,7 +145,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (annual commitment, 99.99% SLA, HIPAA BAA, SIEM log sinks, premium support)"
+          "en": "Custom (annual commitment, 99.99% SLA, HIPAA BAA, SIEM log sinks, premium support)",
+          "es": "Personalizado (compromiso anual, SLA del 99,99 %, HIPAA BAA, destinos de registros SIEM, soporte premium)",
+          "ja": "カスタム(年間契約、99.99% SLA、HIPAA BAA、SIEM ログシンク、プレミアムサポート)"
         },
         "deployment": "saas"
       }
@@ -148,7 +160,9 @@
       "en": "https://clerk.com/pricing"
     },
     "scope": {
-      "en": "Enterprise plan"
+      "en": "Enterprise plan",
+      "es": "Plan Enterprise",
+      "ja": "Enterprise プラン"
     }
   },
   "supportChannels": ["email", "community"],
@@ -227,7 +241,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "20+ OAuth providers. Free plan limited to 3 social connections; Pro and above allow unlimited connections."
+        "en": "20+ OAuth providers. Free plan limited to 3 social connections; Pro and above allow unlimited connections.",
+        "es": "Más de 20 proveedores OAuth. El plan Free se limita a 3 conexiones sociales; Pro y superiores permiten conexiones ilimitadas.",
+        "ja": "20 以上の OAuth プロバイダー。Free プランではソーシャル接続は 3 つまでに制限され、Pro 以上では無制限に接続できます。"
       },
       "links": ["https://clerk.com/docs/authentication/social-connections/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -236,7 +252,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Available on Pro plan and above."
+        "en": "Available on Pro plan and above.",
+        "es": "Disponible en el plan Pro y superiores.",
+        "ja": "Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#passkeys"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -263,7 +281,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Anonymous/guest authentication is not supported. It is listed on Clerk's product roadmap."
+        "en": "Anonymous/guest authentication is not supported. It is listed on Clerk's product roadmap.",
+        "es": "La autenticación anónima o de invitado no es compatible. Figura en la hoja de ruta del producto de Clerk.",
+        "ja": "匿名/ゲスト認証はサポートされていません。Clerk の製品ロードマップに記載されています。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options"],
       "plans": []
@@ -272,7 +292,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Available on Pro plan and above."
+        "en": "Available on Pro plan and above.",
+        "es": "Disponible en el plan Pro y superiores.",
+        "ja": "Pro プラン以上で利用できます。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -283,7 +305,9 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Not supported. Clerk favors TOTP and WebAuthn/Passkeys."
+        "en": "Not supported. Clerk favors TOTP and WebAuthn/Passkeys.",
+        "es": "No es compatible. Clerk prefiere TOTP y WebAuthn/passkeys.",
+        "ja": "サポートされていません。Clerk は TOTP と WebAuthn/パスキーを優先しています。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -294,7 +318,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "Supported via WebAuthn/Passkey implementation (roaming and platform authenticators). Available on Pro plan and above."
+        "en": "Supported via WebAuthn/Passkey implementation (roaming and platform authenticators). Available on Pro plan and above.",
+        "es": "Compatible mediante la implementación de WebAuthn/passkeys (autenticadores itinerantes y de plataforma). Disponible en el plan Pro y superiores.",
+        "ja": "WebAuthn/パスキーの実装(ローミング型およびプラットフォーム型の認証器)でサポートされます。Pro プラン以上で利用できます。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -305,7 +331,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Hardware security key MFA available on Pro plan and above."
+        "en": "Hardware security key MFA available on Pro plan and above.",
+        "es": "MFA con llave de seguridad de hardware disponible en el plan Pro y superiores.",
+        "ja": "ハードウェアセキュリティキーによる MFA は Pro プラン以上で利用できます。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -321,7 +349,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS MFA available on Pro plan and above."
+        "en": "SMS MFA available on Pro plan and above.",
+        "es": "MFA por SMS disponible en el plan Pro y superiores.",
+        "ja": "SMS MFA は Pro プラン以上で利用できます。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -332,7 +362,9 @@
       "identifier": "recovery_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Backup codes for MFA recovery. Requires MFA to be enabled (Pro plan and above)."
+        "en": "Backup codes for MFA recovery. Requires MFA to be enabled (Pro plan and above).",
+        "es": "Códigos de respaldo para la recuperación de MFA. Requiere tener MFA habilitada (plan Pro y superiores).",
+        "ja": "MFA リカバリー用のバックアップコード。MFA を有効にする必要があります(Pro プラン以上)。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -359,7 +391,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "No native Cisco Duo integration. Duo can be used as a generic TOTP authenticator app but there is no dedicated Duo MFA provider."
+        "en": "No native Cisco Duo integration. Duo can be used as a generic TOTP authenticator app but there is no dedicated Duo MFA provider.",
+        "es": "No hay integración nativa con Cisco Duo. Duo se puede usar como una aplicación autenticadora TOTP genérica, pero no existe un proveedor de MFA de Duo específico.",
+        "ja": "Cisco Duo のネイティブ統合はありません。Duo を汎用の TOTP 認証アプリとして使用することはできますが、専用の Duo MFA プロバイダーはありません。"
       },
       "links": [
         "https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options#multi-factor-authentication"
@@ -370,7 +404,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Supported via Clerk's Reverification feature, which requires users to re-verify their identity before performing sensitive actions."
+        "en": "Supported via Clerk's Reverification feature, which requires users to re-verify their identity before performing sensitive actions.",
+        "es": "Compatible mediante la función Reverification de Clerk, que exige a los usuarios volver a verificar su identidad antes de realizar acciones sensibles.",
+        "ja": "Clerk の Reverification 機能でサポートされており、機密性の高い操作を実行する前にユーザーに本人確認の再実施を求めます。"
       },
       "links": ["https://clerk.com/docs/guides/reverification"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -379,7 +415,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "Clerk as OIDC identity provider. Available on Pro plan and above."
+        "en": "Clerk as OIDC identity provider. Available on Pro plan and above.",
+        "es": "Clerk como proveedor de identidad OIDC. Disponible en el plan Pro y superiores.",
+        "ja": "Clerk を OIDC ID プロバイダーとして利用できます。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/advanced-usage/clerk-idp"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -388,14 +426,18 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML SSO as identity provider and service provider. Available on Pro plan and above."
+        "en": "SAML SSO as identity provider and service provider. Available on Pro plan and above.",
+        "es": "SAML SSO como proveedor de identidad y como proveedor de servicios. Disponible en el plan Pro y superiores.",
+        "ja": "ID プロバイダーおよびサービスプロバイダーとしての SAML SSO。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/saml/overview"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Enterprise SSO connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250)",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)"
         },
         "amount": 75,
         "period": "month",
@@ -428,7 +470,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "M2M tokens are generally available (since October 2025). Supports opaque tokens and JWTs for authenticating requests between backend services."
+        "en": "M2M tokens are generally available (since October 2025). Supports opaque tokens and JWTs for authenticating requests between backend services.",
+        "es": "Los tokens M2M están disponibles de forma general (desde octubre de 2025). Admiten tokens opacos y JWT para autenticar solicitudes entre servicios de backend.",
+        "ja": "M2M トークンは一般提供されています(2025 年 10 月以降)。バックエンドサービス間のリクエストを認証するための不透明トークンと JWT に対応します。"
       },
       "links": ["https://clerk.com/docs/guides/development/machine-auth/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -437,14 +481,18 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "OIDC enterprise SSO connections per organization. Available on Pro plan and above."
+        "en": "OIDC enterprise SSO connections per organization. Available on Pro plan and above.",
+        "es": "Conexiones SSO empresariales OIDC por organización. Disponible en el plan Pro y superiores.",
+        "ja": "組織ごとの OIDC エンタープライズ SSO 接続。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/guides/configure/auth-strategies/enterprise-connections/overview"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Enterprise SSO connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250)",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)"
         },
         "amount": 75,
         "period": "month",
@@ -471,14 +519,18 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML enterprise SSO connections per organization. Available on Pro plan and above."
+        "en": "SAML enterprise SSO connections per organization. Available on Pro plan and above.",
+        "es": "Conexiones SSO empresariales SAML por organización. Disponible en el plan Pro y superiores.",
+        "ja": "組織ごとの SAML エンタープライズ SSO 接続。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/saml/overview"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Enterprise SSO connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250)",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)"
         },
         "amount": 75,
         "period": "month",
@@ -505,7 +557,9 @@
       "identifier": "active_directory_ldap",
       "status": "not_supported",
       "description": {
-        "en": "No native LDAP/Active Directory protocol support. Microsoft Entra ID is supported via SAML/OIDC enterprise connections."
+        "en": "No native LDAP/Active Directory protocol support. Microsoft Entra ID is supported via SAML/OIDC enterprise connections.",
+        "es": "No hay compatibilidad nativa con el protocolo LDAP/Active Directory. Microsoft Entra ID se admite mediante conexiones empresariales SAML/OIDC.",
+        "ja": "ネイティブの LDAP/Active Directory プロトコルには対応していません。Microsoft Entra ID は SAML/OIDC のエンタープライズ接続でサポートされます。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/overview"],
       "plans": []
@@ -514,14 +568,18 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID SSO via SAML/OIDC enterprise connections. Available on Pro plan and above."
+        "en": "Microsoft Entra ID SSO via SAML/OIDC enterprise connections. Available on Pro plan and above.",
+        "es": "SSO de Microsoft Entra ID mediante conexiones empresariales SAML/OIDC. Disponible en el plan Pro y superiores.",
+        "ja": "SAML/OIDC のエンタープライズ接続による Microsoft Entra ID SSO。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/saml/azure"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Enterprise SSO connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250)",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250)",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)"
         },
         "amount": 75,
         "period": "month",
@@ -554,7 +612,9 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "description": {
-        "en": "Import password hashes (bcrypt, Argon2, etc.). Available on Pro plan and above."
+        "en": "Import password hashes (bcrypt, Argon2, etc.). Available on Pro plan and above.",
+        "es": "Importación de hashes de contraseñas (bcrypt, Argon2, etc.). Disponible en el plan Pro y superiores.",
+        "ja": "パスワードハッシュ(bcrypt、Argon2 など)をインポートできます。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/references/backend/user/create-user"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -569,7 +629,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
       "description": {
-        "en": "Bulk update and delete are not available. Only individual user operations are supported via the Backend API. Bulk operations are on the roadmap."
+        "en": "Bulk update and delete are not available. Only individual user operations are supported via the Backend API. Bulk operations are on the roadmap.",
+        "es": "La actualización y la eliminación masivas no están disponibles. Solo se admiten operaciones individuales sobre usuarios mediante la Backend API. Las operaciones masivas figuran en la hoja de ruta.",
+        "ja": "一括更新と一括削除は利用できません。Backend API では個別のユーザー操作のみがサポートされます。一括操作はロードマップにあります。"
       },
       "links": ["https://clerk.com/docs/references/backend/user/delete-user"],
       "plans": []
@@ -578,7 +640,9 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "description": {
-        "en": "No native upsert semantics on import. User creation via createUser() does not support upsert; separate create and update calls are required."
+        "en": "No native upsert semantics on import. User creation via createUser() does not support upsert; separate create and update calls are required.",
+        "es": "No hay semántica de upsert nativa en la importación. La creación de usuarios con createUser() no admite upsert; se requieren llamadas de creación y actualización por separado.",
+        "ja": "インポート時のネイティブなアップサートはありません。createUser() によるユーザー作成はアップサートをサポートしておらず、作成と更新の呼び出しを別々に行う必要があります。"
       },
       "links": ["https://clerk.com/docs/references/backend/user/create-user"],
       "plans": []
@@ -587,7 +651,9 @@
       "identifier": "legacy_username_import",
       "status": "not_supported",
       "description": {
-        "en": "Clerk enforces username restrictions: Latin-based characters only (4-64 chars), no special characters (^$!.#+~). Legacy usernames with special characters or non-Latin scripts cannot be imported."
+        "en": "Clerk enforces username restrictions: Latin-based characters only (4-64 chars), no special characters (^$!.#+~). Legacy usernames with special characters or non-Latin scripts cannot be imported.",
+        "es": "Clerk aplica restricciones a los nombres de usuario: solo caracteres de base latina (4-64 caracteres), sin caracteres especiales (^$!.#+~). Los nombres de usuario heredados con caracteres especiales o alfabetos no latinos no se pueden importar.",
+        "ja": "Clerk はユーザー名に制限を設けています。ラテン文字のみ(4〜64 文字)で、特殊文字(^$!.#+~)は使用できません。特殊文字や非ラテン文字を含むレガシーなユーザー名はインポートできません。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/restrictions"],
       "plans": []
@@ -596,7 +662,9 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "description": {
-        "en": "Importing TOTP/MFA enrollments with user data is not supported. Users must enroll MFA after being imported."
+        "en": "Importing TOTP/MFA enrollments with user data is not supported. Users must enroll MFA after being imported.",
+        "es": "No se admite importar los registros de TOTP/MFA junto con los datos del usuario. Los usuarios deben registrar MFA después de ser importados.",
+        "ja": "ユーザーデータとともに TOTP/MFA の登録情報をインポートすることはサポートされていません。ユーザーはインポート後に MFA を登録する必要があります。"
       },
       "links": ["https://clerk.com/docs/references/backend/user/create-user"],
       "plans": []
@@ -605,13 +673,17 @@
       "identifier": "inbound_scim_provisioning",
       "status": "partial",
       "description": {
-        "en": "SCIM available as part of the B2B Auth add-on. Available on Pro plan and above."
+        "en": "SCIM available as part of the B2B Auth add-on. Available on Pro plan and above.",
+        "es": "SCIM disponible como parte del complemento B2B Auth. Disponible en el plan Pro y superiores.",
+        "ja": "SCIM は B2B Auth アドオンの一部として利用できます。Pro プラン以上で利用できます。"
       },
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Directory Sync connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250); billing starts 2027-01-01"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250); billing starts 2027-01-01",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250); la facturación comienza el 2027-01-01",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)。課金は 2027-01-01 に開始します"
         },
         "amount": 75,
         "period": "month",
@@ -638,7 +710,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "Clerk only supports inbound SCIM provisioning (IdP pushes to Clerk). Outbound provisioning (Clerk pushing changes to external apps) is not supported."
+        "en": "Clerk only supports inbound SCIM provisioning (IdP pushes to Clerk). Outbound provisioning (Clerk pushing changes to external apps) is not supported.",
+        "es": "Clerk solo admite el aprovisionamiento SCIM entrante (el IdP envía los datos a Clerk). El aprovisionamiento saliente (Clerk envía los cambios a aplicaciones externas) no es compatible.",
+        "ja": "Clerk がサポートするのはインバウンド SCIM プロビジョニング(IdP から Clerk へのプッシュ)のみです。アウトバウンドプロビジョニング(Clerk から外部アプリへの変更のプッシュ)はサポートされていません。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/directory-sync"],
       "plans": []
@@ -647,14 +721,18 @@
       "identifier": "scim_groups",
       "status": "partial",
       "description": {
-        "en": "Group/role sync via SCIM B2B Auth add-on. IdP groups are mapped to Clerk roles. Available on Pro plan and above."
+        "en": "Group/role sync via SCIM B2B Auth add-on. IdP groups are mapped to Clerk roles. Available on Pro plan and above.",
+        "es": "Sincronización de grupos/roles mediante el complemento SCIM B2B Auth. Los grupos del IdP se asignan a roles de Clerk. Disponible en el plan Pro y superiores.",
+        "ja": "SCIM B2B Auth アドオンによるグループ/ロールの同期。IdP のグループは Clerk のロールにマッピングされます。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/directory-sync"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "Directory Sync connections",
         "price": {
-          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250); billing starts 2027-01-01"
+          "en": "$75/month per extra connection (1 included; $75 for connections 2-15, $60 for 16-100, $48 for 101-250, custom above 250); billing starts 2027-01-01",
+          "es": "$75/mes por conexión adicional (1 incluida; $75 para las conexiones 2-15, $60 para 16-100, $48 para 101-250, personalizado a partir de 250); la facturación comienza el 2027-01-01",
+          "ja": "追加接続 1 件あたり月額 $75(1 件を含む。2〜15 件目は $75、16〜100 件目は $60、101〜250 件目は $48、250 件超はカスタム)。課金は 2027-01-01 に開始します"
         },
         "amount": 75,
         "period": "month",
@@ -681,7 +759,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-time provisioning via enterprise SSO connections. Requires Pro plan and above."
+        "en": "Just-in-time provisioning via enterprise SSO connections. Requires Pro plan and above.",
+        "es": "Aprovisionamiento just-in-time mediante conexiones SSO empresariales. Requiere el plan Pro y superiores.",
+        "ja": "エンタープライズ SSO 接続によるジャストインタイムプロビジョニング。Pro プラン以上が必要です。"
       },
       "links": ["https://clerk.com/docs/authentication/enterprise-connections/jit-provisioning"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -690,7 +770,9 @@
       "identifier": "lazy_migration",
       "status": "partial",
       "description": {
-        "en": "Gradual user migration supported on Pro plan and above."
+        "en": "Gradual user migration supported on Pro plan and above.",
+        "es": "Migración gradual de usuarios compatible en el plan Pro y superiores.",
+        "ja": "段階的なユーザー移行は Pro プラン以上でサポートされます。"
       },
       "links": ["https://clerk.com/docs/references/backend/overview"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -699,7 +781,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Built-in <UserProfile /> component for self-service account management."
+        "en": "Built-in <UserProfile /> component for self-service account management.",
+        "es": "Componente <UserProfile /> integrado para la gestión de la cuenta de autoservicio.",
+        "ja": "セルフサービスのアカウント管理用の組み込み <UserProfile /> コンポーネント。"
       },
       "links": ["https://clerk.com/docs/components/user/user-profile"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -714,7 +798,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "User bans and allowlists. Available on Pro plan and above."
+        "en": "User bans and allowlists. Available on Pro plan and above.",
+        "es": "Bloqueo de usuarios y listas de permitidos. Disponible en el plan Pro y superiores.",
+        "ja": "ユーザーの BAN と許可リスト。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/reference/backend/user/ban-user"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -723,7 +809,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Public and private metadata stored per user."
+        "en": "Public and private metadata stored per user.",
+        "es": "Metadatos públicos y privados almacenados por usuario.",
+        "ja": "ユーザーごとに保存されるパブリックメタデータとプライベートメタデータ。"
       },
       "links": ["https://clerk.com/docs/users/metadata"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -732,7 +820,9 @@
       "identifier": "app_metadata",
       "status": "supported",
       "description": {
-        "en": "Unsafe (server-only writable) metadata for app-managed data."
+        "en": "Unsafe (server-only writable) metadata for app-managed data.",
+        "es": "Metadatos «unsafe» (escribibles solo desde el servidor) para datos gestionados por la aplicación.",
+        "ja": "アプリが管理するデータ用の Unsafe(サーバーのみ書き込み可能)メタデータ。"
       },
       "links": ["https://clerk.com/docs/users/metadata"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -741,7 +831,9 @@
       "identifier": "metadata_size_limits",
       "status": "supported",
       "description": {
-        "en": "Metadata is limited to 8KB per user. When stored as custom session token claims, the recommended limit is 1.2KB to avoid cookie size issues."
+        "en": "Metadata is limited to 8KB per user. When stored as custom session token claims, the recommended limit is 1.2KB to avoid cookie size issues.",
+        "es": "Los metadatos se limitan a 8KB por usuario. Cuando se almacenan como claims personalizados del token de sesión, el límite recomendado es 1.2KB para evitar problemas con el tamaño de las cookies.",
+        "ja": "メタデータはユーザーあたり 8KB に制限されます。カスタムセッショントークンクレームとして保存する場合、Cookie サイズの問題を避けるため、推奨上限は 1.2KB です。"
       },
       "links": ["https://clerk.com/docs/users/metadata"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -756,14 +848,18 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Role-based permissions within organizations. Available on Pro plan and above."
+        "en": "Role-based permissions within organizations. Available on Pro plan and above.",
+        "es": "Permisos basados en roles dentro de las organizaciones. Disponible en el plan Pro y superiores.",
+        "ja": "組織内のロールベースの権限。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/organizations/roles-permissions"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "B2B Authentication Enhanced",
         "price": {
-          "en": "$100/month ($85/month annually) for custom roles and rolesets"
+          "en": "$100/month ($85/month annually) for custom roles and rolesets",
+          "es": "$100/mes ($85/mes anualmente) por roles personalizados y rolesets",
+          "ja": "カスタムロールとロールセット向けに月額 $100(年払いの場合は月額 $85)"
         },
         "amount": 100,
         "period": "month"
@@ -773,14 +869,18 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "B2B organization model with member management, roles, and invitations. Available on Pro plan and above."
+        "en": "B2B organization model with member management, roles, and invitations. Available on Pro plan and above.",
+        "es": "Modelo de organización B2B con gestión de miembros, roles e invitaciones. Disponible en el plan Pro y superiores.",
+        "ja": "メンバー管理、ロール、招待を備えた B2B 組織モデル。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/organizations/overview"],
       "plans": ["Pro", "Business", "Enterprise"],
       "addOn": {
         "name": "B2B Authentication Enhanced",
         "price": {
-          "en": "$100/month ($85/month annually) for unlimited members, verified domains and custom roles; 100 organizations included then $1 each"
+          "en": "$100/month ($85/month annually) for unlimited members, verified domains and custom roles; 100 organizations included then $1 each",
+          "es": "$100/mes ($85/mes anualmente) por miembros ilimitados, dominios verificados y roles personalizados; 100 organizaciones incluidas y luego $1 cada una",
+          "ja": "無制限のメンバー、検証済みドメイン、カスタムロール向けに月額 $100(年払いの場合は月額 $85)。100 組織を含み、以降は 1 組織あたり $1"
         },
         "amount": 100,
         "period": "month"
@@ -790,7 +890,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Custom password requirements available on Pro plan and above. Basic password validation on Free."
+        "en": "Custom password requirements available on Pro plan and above. Basic password validation on Free.",
+        "es": "Requisitos de contraseña personalizados disponibles en el plan Pro y superiores. Validación básica de contraseñas en Free.",
+        "ja": "カスタムのパスワード要件は Pro プラン以上で利用できます。Free では基本的なパスワード検証のみです。"
       },
       "links": ["https://clerk.com/docs/security/password-protection"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -799,7 +901,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Usernames must be 4-64 characters, Latin-based only. Special characters (^$!.#+~) and non-Latin scripts are not allowed to prevent Unicode spoofing attacks."
+        "en": "Usernames must be 4-64 characters, Latin-based only. Special characters (^$!.#+~) and non-Latin scripts are not allowed to prevent Unicode spoofing attacks.",
+        "es": "Los nombres de usuario deben tener entre 4 y 64 caracteres y ser solo de base latina. No se permiten caracteres especiales (^$!.#+~) ni alfabetos no latinos, para evitar ataques de suplantación con Unicode.",
+        "ja": "ユーザー名は 4〜64 文字のラテン文字のみとする必要があります。Unicode なりすまし攻撃を防ぐため、特殊文字(^$!.#+~)と非ラテン文字は使用できません。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/restrictions"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -808,7 +912,9 @@
       "identifier": "progressive_profiling",
       "status": "partial",
       "description": {
-        "en": "Customizable sign-up forms with required fields. Available on Pro plan and above."
+        "en": "Customizable sign-up forms with required fields. Available on Pro plan and above.",
+        "es": "Formularios de registro personalizables con campos obligatorios. Disponible en el plan Pro y superiores.",
+        "ja": "必須フィールドを備えた、カスタマイズ可能なサインアップフォーム。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/sign-up-sign-in-options"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -827,7 +933,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Permission-based API authorization via organization roles. Requires Pro plan and above."
+        "en": "Permission-based API authorization via organization roles. Requires Pro plan and above.",
+        "es": "Autorización de API basada en permisos mediante roles de organización. Requiere el plan Pro y superiores.",
+        "ja": "組織ロールによる権限ベースの API 認可。Pro プラン以上が必要です。"
       },
       "links": ["https://clerk.com/docs/organizations/roles-permissions"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -842,7 +950,9 @@
       "identifier": "iso_27001",
       "status": "not_supported",
       "description": {
-        "en": "Clerk has implemented an ISMS aligned with ISO/IEC 27001:2022 and its infrastructure providers (AWS, Google Cloud) are ISO 27001 certified, but Clerk itself does not hold a third-party ISO 27001 certification."
+        "en": "Clerk has implemented an ISMS aligned with ISO/IEC 27001:2022 and its infrastructure providers (AWS, Google Cloud) are ISO 27001 certified, but Clerk itself does not hold a third-party ISO 27001 certification.",
+        "es": "Clerk ha implementado un ISMS alineado con ISO/IEC 27001:2022 y sus proveedores de infraestructura (AWS, Google Cloud) cuentan con certificación ISO 27001, pero Clerk en sí no posee una certificación ISO 27001 de terceros.",
+        "ja": "Clerk は ISO/IEC 27001:2022 に準拠した ISMS を導入しており、そのインフラストラクチャプロバイダー(AWS、Google Cloud)は ISO 27001 認証を取得していますが、Clerk 自体は第三者による ISO 27001 認証を取得していません。"
       },
       "links": ["https://clerk.com/security"],
       "plans": []
@@ -851,7 +961,9 @@
       "identifier": "hipaa_baa",
       "status": "supported",
       "description": {
-        "en": "HIPAA compliance available as an option on the Business plan and above."
+        "en": "HIPAA compliance available as an option on the Business plan and above.",
+        "es": "El cumplimiento de HIPAA está disponible como opción en el plan Business y superiores.",
+        "ja": "HIPAA 準拠は Business プラン以上でオプションとして利用できます。"
       },
       "links": ["https://clerk.com/pricing"],
       "plans": ["Business", "Enterprise"]
@@ -860,7 +972,9 @@
       "identifier": "pci_dss",
       "status": "not_supported",
       "description": {
-        "en": "Clerk does not hold a PCI DSS certification or attestation of compliance."
+        "en": "Clerk does not hold a PCI DSS certification or attestation of compliance.",
+        "es": "Clerk no posee una certificación ni una atestación de cumplimiento de PCI DSS.",
+        "ja": "Clerk は PCI DSS の認証または準拠証明を取得していません。"
       },
       "links": ["https://clerk.com/security"],
       "plans": []
@@ -869,7 +983,9 @@
       "identifier": "csa_star",
       "status": "not_supported",
       "description": {
-        "en": "Clerk does not hold a CSA STAR certification."
+        "en": "Clerk does not hold a CSA STAR certification.",
+        "es": "Clerk no posee una certificación CSA STAR.",
+        "ja": "Clerk は CSA STAR 認証を取得していません。"
       },
       "links": ["https://clerk.com/security"],
       "plans": []
@@ -898,7 +1014,9 @@
       "identifier": "region_deployment",
       "status": "not_supported",
       "description": {
-        "en": "Clerk is a SaaS-only product with no data residency selection."
+        "en": "Clerk is a SaaS-only product with no data residency selection.",
+        "es": "Clerk es un producto exclusivamente SaaS, sin selección de residencia de datos.",
+        "ja": "Clerk は SaaS 専用の製品で、データレジデンシーを選択することはできません。"
       },
       "plans": []
     },
@@ -911,7 +1029,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Audit logs available on Pro plan and above."
+        "en": "Audit logs available on Pro plan and above.",
+        "es": "Registros de auditoría disponibles en el plan Pro y superiores.",
+        "ja": "監査ログは Pro プラン以上で利用できます。"
       },
       "plans": ["Pro", "Business", "Enterprise"]
     },
@@ -919,7 +1039,9 @@
       "identifier": "audit_log_streaming",
       "status": "not_supported",
       "description": {
-        "en": "Audit log streaming to external SIEM or data pipelines is not supported. Audit logs are viewable in the Clerk Dashboard only."
+        "en": "Audit log streaming to external SIEM or data pipelines is not supported. Audit logs are viewable in the Clerk Dashboard only.",
+        "es": "La transmisión de registros de auditoría a un SIEM externo o a canales de datos no es compatible. Los registros de auditoría solo se pueden consultar en el Clerk Dashboard.",
+        "ja": "外部の SIEM やデータパイプラインへの監査ログのストリーミングはサポートされていません。監査ログは Clerk Dashboard でのみ閲覧できます。"
       },
       "plans": ["Enterprise"]
     },
@@ -927,7 +1049,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Clerk Dashboard."
+        "en": "No dedicated threat monitoring or security center dashboard. Security features are distributed across the Clerk Dashboard.",
+        "es": "No hay un panel dedicado de monitorización de amenazas ni un centro de seguridad. Las funciones de seguridad están distribuidas por el Clerk Dashboard.",
+        "ja": "専用の脅威モニタリングやセキュリティセンターのダッシュボードはありません。セキュリティ機能は Clerk Dashboard 全体に分散しています。"
       },
       "links": ["https://clerk.com/docs/security/overview"],
       "plans": []
@@ -948,7 +1072,9 @@
       "identifier": "customer_managed_keys",
       "status": "not_supported",
       "description": {
-        "en": "Clerk does not support customer-managed encryption keys (BYOK). Encryption keys are managed by Clerk."
+        "en": "Clerk does not support customer-managed encryption keys (BYOK). Encryption keys are managed by Clerk.",
+        "es": "Clerk no admite claves de cifrado gestionadas por el cliente (BYOK). Las claves de cifrado las gestiona Clerk.",
+        "ja": "Clerk はカスタマーマネージド暗号鍵(BYOK)をサポートしていません。暗号鍵は Clerk が管理します。"
       },
       "links": ["https://clerk.com/security"],
       "plans": []
@@ -960,7 +1086,9 @@
       "addOn": {
         "name": "Protect",
         "price": {
-          "en": "10,000 checks free per month, then $0.002 per check"
+          "en": "10,000 checks free per month, then $0.002 per check",
+          "es": "10.000 comprobaciones gratuitas al mes, después $0.002 por comprobación",
+          "ja": "月 10,000 回のチェックまで無料、以降は 1 回あたり $0.002"
         },
         "amount": 0.002,
         "period": "month",
@@ -978,7 +1106,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated suspicious IP throttling feature. Clerk applies general rate limits per IP for the Frontend API."
+        "en": "No dedicated suspicious IP throttling feature. Clerk applies general rate limits per IP for the Frontend API.",
+        "es": "No hay una función dedicada de limitación de IP sospechosas. Clerk aplica límites de velocidad generales por IP a la Frontend API.",
+        "ja": "専用の不審な IP のスロットリング機能はありません。Clerk は Frontend API に対して IP ごとの一般的なレート制限を適用します。"
       },
       "links": ["https://clerk.com/docs/security/overview"],
       "plans": []
@@ -993,7 +1123,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "No standalone credential guard or dark web monitoring product. Compromised password detection via HaveIBeenPwned is covered under breached_password_detection."
+        "en": "No standalone credential guard or dark web monitoring product. Compromised password detection via HaveIBeenPwned is covered under breached_password_detection.",
+        "es": "No hay un producto independiente de protección de credenciales ni de monitorización de la dark web. La detección de contraseñas comprometidas mediante HaveIBeenPwned se incluye en breached_password_detection.",
+        "ja": "独立した資格情報ガードやダークウェブ監視の製品はありません。HaveIBeenPwned による漏えいパスワードの検出は breached_password_detection に含まれます。"
       },
       "links": ["https://clerk.com/docs/security/password-protection"],
       "plans": []
@@ -1002,7 +1134,9 @@
       "identifier": "tenant_acl",
       "status": "not_supported",
       "description": {
-        "en": "No IP-based access control lists. Clerk supports email/phone-based allowlists and blocklists for sign-up and sign-in restrictions."
+        "en": "No IP-based access control lists. Clerk supports email/phone-based allowlists and blocklists for sign-up and sign-in restrictions.",
+        "es": "No hay listas de control de acceso basadas en IP. Clerk admite listas de permitidos y bloqueados basadas en correo electrónico/teléfono para restringir el registro y el inicio de sesión.",
+        "ja": "IP ベースのアクセス制御リストはありません。Clerk は、サインアップとサインインの制限用に、メール/電話番号ベースの許可リストとブロックリストをサポートします。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/restrictions"],
       "plans": []
@@ -1011,7 +1145,9 @@
       "identifier": "device_fingerprinting",
       "status": "not_supported",
       "description": {
-        "en": "No user-facing device fingerprinting feature. Clerk uses device/network analysis internally for bot detection."
+        "en": "No user-facing device fingerprinting feature. Clerk uses device/network analysis internally for bot detection.",
+        "es": "No hay una función de huella digital de dispositivo visible para el usuario. Clerk utiliza internamente análisis de dispositivo y red para la detección de bots.",
+        "ja": "ユーザー向けのデバイスフィンガープリント機能はありません。Clerk はボット検出のために内部でデバイス/ネットワーク分析を使用しています。"
       },
       "links": ["https://clerk.com/docs/security/overview"],
       "plans": []
@@ -1020,7 +1156,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Per-organization logo, name, and slug. Available on Pro plan and above."
+        "en": "Per-organization logo, name, and slug. Available on Pro plan and above.",
+        "es": "Logotipo, nombre y slug por organización. Disponible en el plan Pro y superiores.",
+        "ja": "組織ごとのロゴ、名前、スラッグ。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/organizations/overview"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -1029,7 +1167,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "not_supported",
       "description": {
-        "en": "MFA can be enforced globally for the entire application but not configured independently per organization."
+        "en": "MFA can be enforced globally for the entire application but not configured independently per organization.",
+        "es": "La MFA se puede exigir de forma global para toda la aplicación, pero no se puede configurar de forma independiente por organización.",
+        "ja": "MFA はアプリケーション全体に対してグローバルに強制できますが、組織ごとに個別に設定することはできません。"
       },
       "links": ["https://clerk.com/docs/authentication/configuration/force-mfa"],
       "plans": []
@@ -1038,7 +1178,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Clerk's Account Portal provides a hosted sign-in/sign-up page."
+        "en": "Clerk's Account Portal provides a hosted sign-in/sign-up page.",
+        "es": "El Account Portal de Clerk ofrece una página alojada de inicio de sesión/registro.",
+        "ja": "Clerk の Account Portal は、ホスト型のサインイン/サインアップページを提供します。"
       },
       "links": ["https://clerk.com/docs/account-portal/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1047,7 +1189,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Best-in-class prebuilt React components: <SignIn />, <SignUp />, <UserButton />, etc."
+        "en": "Best-in-class prebuilt React components: <SignIn />, <SignUp />, <UserButton />, etc.",
+        "es": "Componentes de React prediseñados de primer nivel: <SignIn />, <SignUp />, <UserButton />, etc.",
+        "ja": "最高水準のビルド済み React コンポーネント: <SignIn />、<SignUp />、<UserButton /> など。"
       },
       "links": ["https://clerk.com/docs/components/authentication/sign-in"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1056,7 +1200,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Remove Clerk branding and use custom domain. Available on Pro plan and above."
+        "en": "Remove Clerk branding and use custom domain. Available on Pro plan and above.",
+        "es": "Elimine la marca de Clerk y use un dominio personalizado. Disponible en el plan Pro y superiores.",
+        "ja": "Clerk のブランディングを削除し、カスタムドメインを使用できます。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/customization/overview"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -1065,7 +1211,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Built-in i18n support with localizations for many languages."
+        "en": "Built-in i18n support with localizations for many languages.",
+        "es": "Compatibilidad i18n integrada con localizaciones para muchos idiomas.",
+        "ja": "多くの言語のローカライズを備えた組み込みの i18n サポート。"
       },
       "links": ["https://clerk.com/docs/customization/localization"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1074,7 +1222,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Prebuilt React, Next.js, Remix, and Expo components for all auth flows."
+        "en": "Prebuilt React, Next.js, Remix, and Expo components for all auth flows.",
+        "es": "Componentes prediseñados de React, Next.js, Remix y Expo para todos los flujos de autenticación.",
+        "ja": "すべての認証フロー向けのビルド済み React、Next.js、Remix、Expo コンポーネント。"
       },
       "links": ["https://clerk.com/docs/components/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1083,7 +1233,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "Dashboard analytics for sign-ins, sign-ups, and active users."
+        "en": "Dashboard analytics for sign-ins, sign-ups, and active users.",
+        "es": "Analíticas en el panel de inicios de sesión, registros y usuarios activos.",
+        "ja": "サインイン、サインアップ、アクティブユーザーのダッシュボード分析。"
       },
       "links": ["https://dashboard.clerk.com"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1092,7 +1244,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "SDKs for React, Next.js, Remix, Expo, React Native, and backend SDKs for Node.js, Go, Python, Ruby, and more."
+        "en": "SDKs for React, Next.js, Remix, Expo, React Native, and backend SDKs for Node.js, Go, Python, Ruby, and more.",
+        "es": "SDK para React, Next.js, Remix, Expo, React Native y SDK de backend para Node.js, Go, Python, Ruby y más.",
+        "ja": "React、Next.js、Remix、Expo、React Native 向けの SDK と、Node.js、Go、Python、Ruby などのバックエンド SDK。"
       },
       "links": ["https://clerk.com/docs/quickstarts/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1113,7 +1267,9 @@
       "identifier": "actions_extensibility",
       "status": "partial",
       "description": {
-        "en": "Webhooks and backend SDK override hooks. No server-side action pipeline."
+        "en": "Webhooks and backend SDK override hooks. No server-side action pipeline.",
+        "es": "Webhooks y hooks de sobrescritura del SDK de backend. No hay una canalización de acciones del lado del servidor.",
+        "ja": "Webhook とバックエンド SDK のオーバーライドフック。サーバーサイドのアクションパイプラインはありません。"
       },
       "links": ["https://clerk.com/docs/integrations/webhooks/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1122,7 +1278,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "description": {
-        "en": "Clerk's backend SDKs are fully TypeScript-native."
+        "en": "Clerk's backend SDKs are fully TypeScript-native.",
+        "es": "Los SDK de backend de Clerk son totalmente nativos de TypeScript.",
+        "ja": "Clerk のバックエンド SDK は完全に TypeScript ネイティブです。"
       },
       "plans": ["Free", "Pro", "Business", "Enterprise"]
     },
@@ -1130,7 +1288,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain available on Pro plan and above."
+        "en": "Custom domain available on Pro plan and above.",
+        "es": "Dominio personalizado disponible en el plan Pro y superiores.",
+        "ja": "カスタムドメインは Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/deployments/overview#custom-domain"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -1139,7 +1299,9 @@
       "identifier": "deploy_cli",
       "status": "partial",
       "description": {
-        "en": "Clerk CLI supports config pull/patch for managing instance settings as code. A dedicated 'clerk deploy' command for syncing configuration to production is in development."
+        "en": "Clerk CLI supports config pull/patch for managing instance settings as code. A dedicated 'clerk deploy' command for syncing configuration to production is in development.",
+        "es": "La CLI de Clerk admite config pull/patch para gestionar los ajustes de la instancia como código. Un comando dedicado 'clerk deploy' para sincronizar la configuración con producción está en desarrollo.",
+        "ja": "Clerk CLI は、インスタンス設定をコードとして管理するための config の pull/patch に対応しています。設定を本番環境に同期するための専用の 'clerk deploy' コマンドは開発中です。"
       },
       "links": ["https://clerk.com/docs/cli"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1165,7 +1327,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Full visual customization via the Clerk Dashboard appearance settings."
+        "en": "Full visual customization via the Clerk Dashboard appearance settings.",
+        "es": "Personalización visual completa mediante los ajustes de apariencia del Clerk Dashboard.",
+        "ja": "Clerk Dashboard の外観設定による完全なビジュアルカスタマイズ。"
       },
       "links": ["https://clerk.com/docs/customization/overview"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1174,7 +1338,9 @@
       "identifier": "custom_email_provider",
       "status": "partial",
       "description": {
-        "en": "Clerk's built-in email delivery (SendGrid) can be disabled. Custom email delivery is handled by listening to the emails.created webhook and managing dispatch yourself. No native SMTP configuration."
+        "en": "Clerk's built-in email delivery (SendGrid) can be disabled. Custom email delivery is handled by listening to the emails.created webhook and managing dispatch yourself. No native SMTP configuration.",
+        "es": "La entrega de correo integrada de Clerk (SendGrid) se puede desactivar. La entrega de correo personalizada se gestiona escuchando el webhook emails.created y administrando usted mismo el envío. No hay configuración SMTP nativa.",
+        "ja": "Clerk の組み込みメール配信(SendGrid)は無効にできます。カスタムメール配信は、emails.created Webhook を待ち受け、送信を自分で管理することで行います。ネイティブの SMTP 設定はありません。"
       },
       "links": ["https://clerk.com/docs/guides/customizing-clerk/email-sms-templates"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1189,7 +1355,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims can be added to session tokens and JWT templates via the Clerk Dashboard. Supports shortcodes for dynamic user attribute values."
+        "en": "Custom claims can be added to session tokens and JWT templates via the Clerk Dashboard. Supports shortcodes for dynamic user attribute values.",
+        "es": "Se pueden añadir claims personalizados a los tokens de sesión y a las plantillas JWT mediante el Clerk Dashboard. Admite shortcodes para valores dinámicos de atributos de usuario.",
+        "ja": "カスタムクレームは、Clerk Dashboard からセッショントークンと JWT テンプレートに追加できます。動的なユーザー属性値のためのショートコードに対応します。"
       },
       "links": ["https://clerk.com/docs/backend-requests/resources/session-tokens"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1213,7 +1381,9 @@
       "identifier": "billing_integration",
       "status": "supported",
       "description": {
-        "en": "Built-in Stripe billing with <PricingTable />, <PlanBadge />, and subscription management. Platform fee of 0.7% of revenue. Available on Pro plan and above."
+        "en": "Built-in Stripe billing with <PricingTable />, <PlanBadge />, and subscription management. Platform fee of 0.7% of revenue. Available on Pro plan and above.",
+        "es": "Facturación con Stripe integrada con <PricingTable />, <PlanBadge /> y gestión de suscripciones. Comisión de plataforma del 0,7 % de los ingresos. Disponible en el plan Pro y superiores.",
+        "ja": "<PricingTable />、<PlanBadge />、サブスクリプション管理を備えた組み込みの Stripe 課金。プラットフォーム手数料は収益の 0.7%。Pro プラン以上で利用できます。"
       },
       "links": ["https://clerk.com/docs/billing/overview"],
       "plans": ["Pro", "Business", "Enterprise"]
@@ -1222,7 +1392,9 @@
       "identifier": "agentic_identity",
       "status": "supported",
       "description": {
-        "en": "Clerk supports MCP server authentication, the @clerk/agent-toolkit for Vercel AI SDK and LangChain, and OAuth-secured MCP endpoints for AI agent identity."
+        "en": "Clerk supports MCP server authentication, the @clerk/agent-toolkit for Vercel AI SDK and LangChain, and OAuth-secured MCP endpoints for AI agent identity.",
+        "es": "Clerk admite la autenticación de servidores MCP, el @clerk/agent-toolkit para Vercel AI SDK y LangChain, y endpoints MCP protegidos con OAuth para la identidad de agentes de IA.",
+        "ja": "Clerk は、MCP サーバー認証、Vercel AI SDK と LangChain 向けの @clerk/agent-toolkit、AI エージェントの ID のための OAuth で保護された MCP エンドポイントをサポートしています。"
       },
       "links": ["https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1232,7 +1404,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No direct vendor statement on PQC TLS support found. Clerk's public API (api.clerk.com) responds with 'server: cloudflare' and Cloudflare request-tracing headers, and a Clerk engineer's 2024 blog post describes shifting Clerk's critical-path traffic onto Cloudflare Workers/KV/Durable Objects. Cloudflare enabled hybrid PQC key exchange (X25519+ML-KEM) by default for TLS 1.3 in 2023-2024, but this is infrastructure-inherited, not a Clerk-specific commitment - Cloudflare does not appear on Clerk's own published GDPR subprocessor list (which lists only AWS)."
+        "en": "No direct vendor statement on PQC TLS support found. Clerk's public API (api.clerk.com) responds with 'server: cloudflare' and Cloudflare request-tracing headers, and a Clerk engineer's 2024 blog post describes shifting Clerk's critical-path traffic onto Cloudflare Workers/KV/Durable Objects. Cloudflare enabled hybrid PQC key exchange (X25519+ML-KEM) by default for TLS 1.3 in 2023-2024, but this is infrastructure-inherited, not a Clerk-specific commitment - Cloudflare does not appear on Clerk's own published GDPR subprocessor list (which lists only AWS).",
+        "es": "No se encontró ninguna declaración directa del proveedor sobre la compatibilidad con TLS poscuántico. La API pública de Clerk (api.clerk.com) responde con 'server: cloudflare' y encabezados de rastreo de solicitudes de Cloudflare, y una entrada de blog de 2024 de un ingeniero de Clerk describe el traslado del tráfico de ruta crítica de Clerk a Cloudflare Workers/KV/Durable Objects. Cloudflare habilitó por defecto el intercambio de claves híbrido poscuántico (X25519+ML-KEM) para TLS 1.3 en 2023-2024, pero esto es heredado de la infraestructura, no un compromiso específico de Clerk: Cloudflare no aparece en la lista publicada por Clerk de subencargados del tratamiento del RGPD (que solo incluye a AWS).",
+        "ja": "PQC TLS への対応に関するベンダーの直接の声明は見つかりませんでした。Clerk の公開 API (api.clerk.com) は 'server: cloudflare' と Cloudflare のリクエストトレースヘッダーを返し、Clerk のエンジニアによる 2024 年のブログ記事には、Clerk のクリティカルパスのトラフィックを Cloudflare Workers/KV/Durable Objects に移行したことが記されています。Cloudflare は 2023〜2024 年に TLS 1.3 でハイブリッド PQC 鍵交換 (X25519+ML-KEM) をデフォルトで有効にしましたが、これはインフラストラクチャから継承されたものであり、Clerk 独自のコミットメントではありません。Cloudflare は、Clerk が公開している GDPR サブプロセッサーリスト(AWS のみ記載)には含まれていません。"
       },
       "links": ["https://thekevinwang.com/2024/05/11/on-durable-objects", "https://trust.clerk.io/gdpr/sub-processors"],
       "plans": ["Free", "Pro", "Business", "Enterprise"]
@@ -1242,7 +1416,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence Clerk supports ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA/Falcon for JWT/OIDC token signing. A Clerk-published article mentions 'quantum-resistant cryptography preparation' only as generic industry advice, not as a Clerk product capability or commitment."
+        "en": "No public evidence Clerk supports ML-DSA/Dilithium, SLH-DSA/SPHINCS+, or FN-DSA/Falcon for JWT/OIDC token signing. A Clerk-published article mentions 'quantum-resistant cryptography preparation' only as generic industry advice, not as a Clerk product capability or commitment.",
+        "es": "No hay evidencia pública de que Clerk admita ML-DSA/Dilithium, SLH-DSA/SPHINCS+ ni FN-DSA/Falcon para la firma de tokens JWT/OIDC. Un artículo publicado por Clerk menciona la 'preparación de criptografía resistente a la computación cuántica' solo como consejo genérico del sector, no como una capacidad ni un compromiso del producto Clerk.",
+        "ja": "Clerk が JWT/OIDC トークンの署名に ML-DSA/Dilithium、SLH-DSA/SPHINCS+、FN-DSA/Falcon をサポートしているという公的な証拠はありません。Clerk が公開した記事には「耐量子暗号への備え」についての言及がありますが、これは一般的な業界アドバイスとしてであり、Clerk の製品機能やコミットメントとしてではありません。"
       },
       "links": ["https://clerk.com/articles/authentication-security-in-web-applications"],
       "plans": []
@@ -1252,7 +1428,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public roadmap, whitepaper, or trust-center statement found describing a Clerk-specific plan or timeline for migrating to FIPS 203/204/205 algorithms."
+        "en": "No public roadmap, whitepaper, or trust-center statement found describing a Clerk-specific plan or timeline for migrating to FIPS 203/204/205 algorithms.",
+        "es": "No se encontró ninguna hoja de ruta pública, documento técnico ni declaración del centro de confianza que describa un plan o calendario específico de Clerk para migrar a los algoritmos FIPS 203/204/205.",
+        "ja": "FIPS 203/204/205 アルゴリズムへの移行に関する Clerk 固有の計画やスケジュールを記載した、公開ロードマップ、ホワイトペーパー、トラストセンターの声明は見つかりませんでした。"
       },
       "links": ["https://trust.clerk.io/"],
       "plans": []

@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Microsoft Entra External ID",
   "abstract": {
-    "en": "Microsoft's next-generation CIAM platform, built on Microsoft Entra external tenants. It is not a rename of Azure AD B2C, which has been closed to new customers since May 1, 2025 (B2C P2 retired in March 2026) and is supported until at least May 2030. Free up to 50,000 MAU, then $0.03 per MAU, with transaction-based add-ons for SMS and machine-to-machine tokens. FedRAMP High authorized in the public cloud, with Conditional Access and deep Microsoft ecosystem integration. Employee and workforce identity is covered by Microsoft Entra ID."
+    "en": "Microsoft's next-generation CIAM platform, built on Microsoft Entra external tenants. It is not a rename of Azure AD B2C, which has been closed to new customers since May 1, 2025 (B2C P2 retired in March 2026) and is supported until at least May 2030. Free up to 50,000 MAU, then $0.03 per MAU, with transaction-based add-ons for SMS and machine-to-machine tokens. FedRAMP High authorized in the public cloud, with Conditional Access and deep Microsoft ecosystem integration. Employee and workforce identity is covered by Microsoft Entra ID.",
+    "es": "Plataforma CIAM de nueva generación de Microsoft, basada en los tenants externos de Microsoft Entra. No es un cambio de nombre de Azure AD B2C, que está cerrado a nuevos clientes desde el 1 de mayo de 2025 (B2C P2 se retiró en marzo de 2026) y cuenta con soporte al menos hasta mayo de 2030. Gratis hasta 50.000 MAU, después $0.03 por MAU, con complementos basados en transacciones para SMS y tokens máquina a máquina. Autorizada FedRAMP High en la nube pública, con Conditional Access e integración profunda con el ecosistema de Microsoft. La identidad de empleados y de la fuerza laboral está cubierta por Microsoft Entra ID.",
+    "ja": "Microsoft Entra の外部テナント上に構築された、Microsoft の次世代 CIAM プラットフォームです。2025 年 5 月 1 日から新規顧客の受け付けを終了している Azure AD B2C（B2C P2 は 2026 年 3 月に廃止）の名称変更ではなく、B2C は少なくとも 2030 年 5 月までサポートされます。50,000 MAU まで無料で、それを超えると 1 MAU あたり $0.03 で、SMS とマシン間トークンにはトランザクションベースのアドオンがあります。パブリッククラウドで FedRAMP High の認可を受けており、Conditional Access と Microsoft エコシステムとの緊密な統合を備えています。従業員とワークフォースの ID は Microsoft Entra ID が対象です。"
   },
   "identifier": "microsoft-entra-external-id",
   "aliases": ["Entra External ID", "Azure AD for customers"],
@@ -45,7 +47,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "50,000 MAU/month"
+      "en": "50,000 MAU/month",
+      "es": "50.000 MAU/mes",
+      "ja": "50,000 MAU/月"
     },
     "freeTierMau": 50000,
     "pricingModel": "mau",
@@ -59,7 +63,9 @@
       {
         "name": "Basic",
         "price": {
-          "en": "Free up to 50,000 MAU, then $0.03/MAU"
+          "en": "Free up to 50,000 MAU, then $0.03/MAU",
+          "es": "Gratis hasta 50.000 MAU, después $0.03/MAU",
+          "ja": "50,000 MAU まで無料、それ以降は $0.03/MAU"
         },
         "amount": 0,
         "deployment": "saas",
@@ -137,7 +143,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Google, Facebook, Apple, custom OIDC/SAML providers."
+        "en": "Google, Facebook, Apple, custom OIDC/SAML providers.",
+        "es": "Google, Facebook, Apple, proveedores OIDC/SAML personalizados.",
+        "ja": "Google、Facebook、Apple、カスタム OIDC/SAML プロバイダー。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -148,7 +156,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Passkeys (in Microsoft Authenticator) are now supported for external tenant customers."
+        "en": "Passkeys (in Microsoft Authenticator) are now supported for external tenant customers.",
+        "es": "Las passkeys (en Microsoft Authenticator) ya se admiten para los clientes de tenants externos.",
+        "ja": "パスキー（Microsoft Authenticator 内）が、外部テナントの顧客向けにサポートされるようになりました。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
@@ -159,7 +169,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP passwordless sign-in."
+        "en": "Email OTP passwordless sign-in.",
+        "es": "Inicio de sesión sin contraseña con OTP por correo electrónico.",
+        "ja": "メール OTP によるパスワードレスサインイン。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -170,7 +182,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
       "description": {
-        "en": "SMS is not available as a first factor in external tenants. It is only offered for second-factor verification and password reset."
+        "en": "SMS is not available as a first factor in external tenants. It is only offered for second-factor verification and password reset.",
+        "es": "El SMS no está disponible como primer factor en los tenants externos. Solo se ofrece para la verificación del segundo factor y el restablecimiento de contraseña.",
+        "ja": "外部テナントでは、SMS は第 1 要素として利用できません。第 2 要素の検証とパスワードリセットでのみ提供されます。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -181,7 +195,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP-based magic link sign-in."
+        "en": "Email OTP-based magic link sign-in.",
+        "es": "Inicio de sesión con magic link basado en OTP por correo electrónico.",
+        "ja": "メール OTP ベースのマジックリンクサインイン。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -210,7 +226,9 @@
       "identifier": "u2f_mfa",
       "status": "supported",
       "description": {
-        "en": "FIDO2 security keys are supported."
+        "en": "FIDO2 security keys are supported.",
+        "es": "Se admiten las llaves de seguridad FIDO2.",
+        "ja": "FIDO2 セキュリティキーがサポートされています。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage"
@@ -237,7 +255,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS second-factor verification is a paid add-on billed per verification attempt, with no free tier."
+        "en": "SMS second-factor verification is a paid add-on billed per verification attempt, with no free tier.",
+        "es": "La verificación del segundo factor por SMS es un complemento de pago facturado por intento de verificación, sin nivel gratuito.",
+        "ja": "SMS による第 2 要素の検証は、検証試行ごとに課金される有料アドオンで、無料枠はありません。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
@@ -246,7 +266,9 @@
       "addOn": {
         "name": "SMS Phone Authentication",
         "price": {
-          "en": "Per verification attempt by country tier: $0.03 low cost, $0.07 mid-low, $0.15 mid-high, $0.35 high cost. No free tier."
+          "en": "Per verification attempt by country tier: $0.03 low cost, $0.07 mid-low, $0.15 mid-high, $0.35 high cost. No free tier.",
+          "es": "Por intento de verificación según el nivel de país: $0.03 coste bajo, $0.07 medio-bajo, $0.15 medio-alto, $0.35 coste alto. Sin nivel gratuito.",
+          "ja": "検証試行ごと、国のティア別: 低コスト $0.03、中低 $0.07、中高 $0.15、高コスト $0.35。無料枠なし。"
         },
         "amount": 0.03,
         "period": "month",
@@ -257,7 +279,9 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Recovery codes are not available for external tenant customers."
+        "en": "Recovery codes are not available for external tenant customers.",
+        "es": "Los códigos de recuperación no están disponibles para los clientes de tenants externos.",
+        "ja": "リカバリーコードは、外部テナントの顧客には利用できません。"
       },
       "plans": []
     },
@@ -265,7 +289,9 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "description": {
-        "en": "External tenant MFA methods are email OTP, SMS, TOTP (including Microsoft Authenticator codes) and passkeys. Push notifications are not listed."
+        "en": "External tenant MFA methods are email OTP, SMS, TOTP (including Microsoft Authenticator codes) and passkeys. Push notifications are not listed.",
+        "es": "Los métodos de MFA de los tenants externos son OTP por correo electrónico, SMS, TOTP (incluidos los códigos de Microsoft Authenticator) y passkeys. Las notificaciones push no figuran.",
+        "ja": "外部テナントの MFA 方式は、メール OTP、SMS、TOTP（Microsoft Authenticator のコードを含む）、パスキーです。プッシュ通知は記載されていません。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
@@ -276,7 +302,9 @@
       "identifier": "adaptive_mfa",
       "status": "partial",
       "description": {
-        "en": "MFA can be required through Conditional Access, but external tenants only support device platform and location conditions. Sign-in and user risk conditions are not available."
+        "en": "MFA can be required through Conditional Access, but external tenants only support device platform and location conditions. Sign-in and user risk conditions are not available.",
+        "es": "La MFA puede exigirse mediante Conditional Access, pero los tenants externos solo admiten condiciones de plataforma de dispositivo y ubicación. Las condiciones de riesgo de inicio de sesión y de usuario no están disponibles.",
+        "ja": "MFA は Conditional Access で必須にできますが、外部テナントでサポートされるのはデバイスプラットフォームと場所の条件のみです。サインインリスクとユーザーリスクの条件は利用できません。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#conditional-access"
@@ -287,7 +315,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "description": {
-        "en": "Cisco Duo is not a supported MFA method for external tenant customers."
+        "en": "Cisco Duo is not a supported MFA method for external tenant customers.",
+        "es": "Cisco Duo no es un método de MFA admitido para los clientes de tenants externos.",
+        "ja": "Cisco Duo は、外部テナントの顧客向けにサポートされている MFA 方式ではありません。"
       },
       "plans": []
     },
@@ -295,7 +325,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "MFA step-up via Conditional Access authentication context (auth context IDs c1–c99). Require MFA only for sensitive operations."
+        "en": "MFA step-up via Conditional Access authentication context (auth context IDs c1–c99). Require MFA only for sensitive operations.",
+        "es": "Step-up de MFA mediante el contexto de autenticación de Conditional Access (ID de contexto de autenticación c1–c99). Exige MFA solo para operaciones sensibles.",
+        "ja": "Conditional Access の認証コンテキスト（認証コンテキスト ID c1 から c99）による MFA ステップアップ。機密性の高い操作でのみ MFA を要求できます。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers"
@@ -318,7 +350,9 @@
       "identifier": "ws_federation_protocol",
       "status": "supported",
       "description": {
-        "en": "WS-Federation supported as an identity provider federation option. Enables federation with on-premises ADFS and WS-Fed identity providers."
+        "en": "WS-Federation supported as an identity provider federation option. Enables federation with on-premises ADFS and WS-Fed identity providers.",
+        "es": "WS-Federation se admite como opción de federación con proveedores de identidad. Permite la federación con ADFS local y proveedores de identidad WS-Fed.",
+        "ja": "WS-Federation は、ID プロバイダーのフェデレーションオプションとしてサポートされています。オンプレミスの ADFS や WS-Fed ID プロバイダーとのフェデレーションが可能です。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -329,14 +363,18 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 client credentials flow, billed as a transaction-based add-on per token with no free tier."
+        "en": "OAuth 2.0 client credentials flow, billed as a transaction-based add-on per token with no free tier.",
+        "es": "Flujo client credentials de OAuth 2.0, facturado como complemento basado en transacciones por token, sin nivel gratuito.",
+        "ja": "OAuth 2.0 クライアントクレデンシャルフローで、トークンごとのトランザクションベースのアドオンとして課金され、無料枠はありません。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/external-identities-pricing"],
       "plans": [],
       "addOn": {
         "name": "M2M Authentication",
         "price": {
-          "en": "$0.001 per token"
+          "en": "$0.001 per token",
+          "es": "$0.001 por token",
+          "ja": "1 トークンあたり $0.001"
         },
         "amount": 0.001,
         "period": "month",
@@ -363,7 +401,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "Active Directory integration via Azure AD Connect and federation."
+        "en": "Active Directory integration via Azure AD Connect and federation.",
+        "es": "Integración con Active Directory mediante Azure AD Connect y federación.",
+        "ja": "Azure AD Connect とフェデレーションによる Active Directory 統合。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity"],
       "plans": ["Basic"]
@@ -372,7 +412,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Native Microsoft Entra ID (Azure AD) integration as part of the Microsoft identity platform."
+        "en": "Native Microsoft Entra ID (Azure AD) integration as part of the Microsoft identity platform.",
+        "es": "Integración nativa con Microsoft Entra ID (Azure AD) como parte de la plataforma de identidad de Microsoft.",
+        "ja": "Microsoft ID プラットフォームの一部としての、Microsoft Entra ID（Azure AD）とのネイティブ統合。"
       },
       "plans": ["Basic"]
     },
@@ -380,7 +422,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Bulk operations via Microsoft Graph API."
+        "en": "Bulk operations via Microsoft Graph API.",
+        "es": "Operaciones masivas mediante Microsoft Graph API.",
+        "ja": "Microsoft Graph API による一括操作。"
       },
       "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
       "plans": ["Basic"]
@@ -389,7 +433,9 @@
       "identifier": "password_hash_import",
       "status": "partial",
       "description": {
-        "en": "Password hash import via Graph API bulk operations."
+        "en": "Password hash import via Graph API bulk operations.",
+        "es": "Importación de hashes de contraseña mediante las operaciones masivas de Graph API.",
+        "ja": "Graph API の一括操作によるパスワードハッシュのインポート。"
       },
       "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
       "plans": ["Basic"]
@@ -398,7 +444,9 @@
       "identifier": "bulk_user_export",
       "status": "supported",
       "description": {
-        "en": "Export users via Microsoft Graph API."
+        "en": "Export users via Microsoft Graph API.",
+        "es": "Exportación de usuarios mediante Microsoft Graph API.",
+        "ja": "Microsoft Graph API によるユーザーのエクスポート。"
       },
       "plans": ["Basic"]
     },
@@ -406,7 +454,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "Bulk updates and deletes via Microsoft Graph API."
+        "en": "Bulk updates and deletes via Microsoft Graph API.",
+        "es": "Actualizaciones y eliminaciones masivas mediante Microsoft Graph API.",
+        "ja": "Microsoft Graph API による一括更新と一括削除。"
       },
       "plans": ["Basic"]
     },
@@ -429,7 +479,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
       "description": {
-        "en": "SCIM provisioning is not available for external tenants."
+        "en": "SCIM provisioning is not available for external tenants.",
+        "es": "El aprovisionamiento SCIM no está disponible para los tenants externos.",
+        "ja": "SCIM プロビジョニングは、外部テナントでは利用できません。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/"],
       "plans": []
@@ -448,7 +500,9 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "description": {
-        "en": "Just-in-time user creation via federated identity providers."
+        "en": "Just-in-time user creation via federated identity providers.",
+        "es": "Creación de usuarios just-in-time mediante proveedores de identidad federados.",
+        "ja": "フェデレーション ID プロバイダー経由のジャストインタイムでのユーザー作成。"
       },
       "plans": ["Basic"]
     },
@@ -456,7 +510,9 @@
       "identifier": "lazy_migration",
       "status": "partial",
       "description": {
-        "en": "User migration via custom authentication extensions."
+        "en": "User migration via custom authentication extensions.",
+        "es": "Migración de usuarios mediante extensiones de autenticación personalizadas.",
+        "ja": "カスタム認証拡張によるユーザー移行。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview"],
       "plans": ["Basic"]
@@ -465,7 +521,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Self-service profile management via the My Account portal."
+        "en": "Self-service profile management via the My Account portal.",
+        "es": "Gestión del perfil en autoservicio mediante el portal My Account.",
+        "ja": "My Account ポータルによるセルフサービスのプロフィール管理。"
       },
       "links": ["https://myaccount.microsoft.com"],
       "plans": ["Basic"]
@@ -474,7 +532,9 @@
       "identifier": "account_linking",
       "status": "partial",
       "description": {
-        "en": "Identity linking between local and federated accounts."
+        "en": "Identity linking between local and federated accounts.",
+        "es": "Vinculación de identidades entre cuentas locales y federadas.",
+        "ja": "ローカルアカウントとフェデレーションアカウントの間での ID リンク。"
       },
       "plans": ["Basic"]
     },
@@ -487,7 +547,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Custom user attributes via Microsoft Graph extensionAttributes."
+        "en": "Custom user attributes via Microsoft Graph extensionAttributes.",
+        "es": "Atributos de usuario personalizados mediante extensionAttributes de Microsoft Graph.",
+        "ja": "Microsoft Graph の extensionAttributes によるカスタムユーザー属性。"
       },
       "links": ["https://learn.microsoft.com/en-us/graph/extensibility-overview"],
       "plans": ["Basic"]
@@ -506,7 +568,9 @@
       "identifier": "user_search",
       "status": "supported",
       "description": {
-        "en": "Full-featured user search via Microsoft Graph API."
+        "en": "Full-featured user search via Microsoft Graph API.",
+        "es": "Búsqueda de usuarios completa mediante Microsoft Graph API.",
+        "ja": "Microsoft Graph API による高機能なユーザー検索。"
       },
       "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
       "plans": ["Basic"]
@@ -521,7 +585,9 @@
       "identifier": "organizations_multitenancy",
       "status": "partial",
       "description": {
-        "en": "Multi-tenancy via separate external tenants. No built-in B2B organization abstraction within a tenant."
+        "en": "Multi-tenancy via separate external tenants. No built-in B2B organization abstraction within a tenant.",
+        "es": "Multitenencia mediante tenants externos independientes. No hay una abstracción de organización B2B integrada dentro de un tenant.",
+        "ja": "別々の外部テナントによるマルチテナンシー。テナント内に組み込みの B2B 組織の抽象化はありません。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/overview-customers-ciam"],
       "plans": ["Basic"]
@@ -536,7 +602,9 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "description": {
-        "en": "Username (alias) sign-in is available. Flexible regex-based validation — default accepts any string that doesn't look like an email; custom regex patterns configurable via admin center or Graph API. Username must be unique and cannot match email format."
+        "en": "Username (alias) sign-in is available. Flexible regex-based validation — default accepts any string that doesn't look like an email; custom regex patterns configurable via admin center or Graph API. Username must be unique and cannot match email format.",
+        "es": "El inicio de sesión con nombre de usuario (alias) está disponible. Validación flexible basada en expresiones regulares: por defecto acepta cualquier cadena que no parezca un correo electrónico; los patrones regex personalizados se configuran desde el centro de administración o Graph API. El nombre de usuario debe ser único y no puede coincidir con el formato de correo electrónico.",
+        "ja": "ユーザー名（エイリアス）によるサインインが利用できます。正規表現ベースの柔軟な検証があり、デフォルトではメールアドレスに見えない任意の文字列を受け付け、カスタムの正規表現パターンは管理センターまたは Graph API で設定できます。ユーザー名は一意である必要があり、メール形式と一致してはいけません。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers"
@@ -547,7 +615,9 @@
       "identifier": "progressive_profiling",
       "status": "partial",
       "description": {
-        "en": "Progressive profiling via custom user flows."
+        "en": "Progressive profiling via custom user flows.",
+        "es": "Perfilado progresivo mediante flujos de usuario personalizados.",
+        "ja": "カスタムユーザーフローによるプログレッシブプロファイリング。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-define-custom-attributes"],
       "plans": ["Basic"]
@@ -556,7 +626,9 @@
       "identifier": "abac",
       "status": "partial",
       "description": {
-        "en": "Attribute-based access control via Conditional Access policies."
+        "en": "Attribute-based access control via Conditional Access policies.",
+        "es": "Control de acceso basado en atributos mediante políticas de Conditional Access.",
+        "ja": "Conditional Access ポリシーによる属性ベースのアクセス制御。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
       "plans": ["Basic"]
@@ -603,7 +675,9 @@
       "identifier": "fedramp",
       "status": "supported",
       "description": {
-        "en": "Microsoft Azure holds FedRAMP High authorization."
+        "en": "Microsoft Azure holds FedRAMP High authorization.",
+        "es": "Microsoft Azure cuenta con la autorización FedRAMP High.",
+        "ja": "Microsoft Azure は FedRAMP High の認可を取得しています。"
       },
       "links": ["https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-fedramp"],
       "plans": ["Basic"]
@@ -623,7 +697,9 @@
       "identifier": "consent_management",
       "status": "partial",
       "description": {
-        "en": "OAuth 2.0 consent framework for app permissions."
+        "en": "OAuth 2.0 consent framework for app permissions.",
+        "es": "Marco de consentimiento de OAuth 2.0 para los permisos de las aplicaciones.",
+        "ja": "アプリの権限に対する OAuth 2.0 の同意フレームワーク。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview"],
       "plans": ["Basic"]
@@ -632,7 +708,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Data location is chosen when the external tenant is created and cannot be changed. Geographies: North America, EMEA, Asia/Pacific and Worldwide. Australia and Japan require the paid Go-Local add-on."
+        "en": "Data location is chosen when the external tenant is created and cannot be changed. Geographies: North America, EMEA, Asia/Pacific and Worldwide. Australia and Japan require the paid Go-Local add-on.",
+        "es": "La ubicación de los datos se elige al crear el tenant externo y no puede cambiarse. Geografías: Norteamérica, EMEA, Asia-Pacífico y Mundial. Australia y Japón requieren el complemento de pago Go-Local.",
+        "ja": "データの場所は外部テナントの作成時に選択し、変更できません。ジオグラフィーは、北米、EMEA、アジア太平洋、全世界です。オーストラリアと日本には、有料の Go-Local アドオンが必要です。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/data-residency"],
       "values": ["US", "EU", "MEA", "APAC", "AU", "JP"],
@@ -640,7 +718,9 @@
       "addOn": {
         "name": "Go-Local",
         "price": {
-          "en": "$0.02/MAU (Australia and Japan only)"
+          "en": "$0.02/MAU (Australia and Japan only)",
+          "es": "$0.02/MAU (solo Australia y Japón)",
+          "ja": "$0.02/MAU（オーストラリアと日本のみ）"
         },
         "amount": 0.02,
         "period": "month",
@@ -651,7 +731,9 @@
       "identifier": "private_cloud_deployment",
       "status": "not_supported",
       "description": {
-        "en": "External ID supports public clouds only. The Azure Government and China sovereign clouds are not available for external tenants."
+        "en": "External ID supports public clouds only. The Azure Government and China sovereign clouds are not available for external tenants.",
+        "es": "External ID solo admite nubes públicas. Las nubes soberanas Azure Government y China no están disponibles para los tenants externos.",
+        "ja": "External ID がサポートするのはパブリッククラウドのみです。Azure Government と China のソブリンクラウドは、外部テナントでは利用できません。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/faq-customers"],
       "plans": []
@@ -666,7 +748,9 @@
       "identifier": "audit_log_streaming",
       "status": "supported",
       "description": {
-        "en": "Stream to Azure Monitor, Azure Event Hubs, and Azure Log Analytics."
+        "en": "Stream to Azure Monitor, Azure Event Hubs, and Azure Log Analytics.",
+        "es": "Transmisión a Azure Monitor, Azure Event Hubs y Azure Log Analytics.",
+        "ja": "Azure Monitor、Azure Event Hubs、Azure Log Analytics へのストリーミング。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"],
       "plans": ["Basic"]
@@ -675,7 +759,9 @@
       "identifier": "security_center",
       "status": "not_supported",
       "description": {
-        "en": "Microsoft Entra ID Protection is not supported in external tenants. Sign-in logs and Smart Lockout are available."
+        "en": "Microsoft Entra ID Protection is not supported in external tenants. Sign-in logs and Smart Lockout are available.",
+        "es": "Microsoft Entra ID Protection no se admite en los tenants externos. Los registros de inicio de sesión y Smart Lockout están disponibles.",
+        "ja": "Microsoft Entra ID Protection は、外部テナントではサポートされていません。サインインログと Smart Lockout は利用できます。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#general-feature-comparison"
@@ -696,7 +782,9 @@
       "identifier": "customer_managed_keys",
       "status": "not_supported",
       "description": {
-        "en": "Customer-managed keys are not available for External ID external tenant data."
+        "en": "Customer-managed keys are not available for External ID external tenant data.",
+        "es": "Las claves administradas por el cliente no están disponibles para los datos de los tenants externos de External ID.",
+        "ja": "カスタマーマネージドキーは、External ID の外部テナントのデータには利用できません。"
       },
       "plans": []
     },
@@ -704,7 +792,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "Bot detection via Cloudflare WAF and Akamai WAF partner integrations. Provides DDoS protection, bot detection, and OWASP Top 10 filtering."
+        "en": "Bot detection via Cloudflare WAF and Akamai WAF partner integrations. Provides DDoS protection, bot detection, and OWASP Top 10 filtering.",
+        "es": "Detección de bots mediante las integraciones con los socios Cloudflare WAF y Akamai WAF. Ofrece protección contra DDoS, detección de bots y filtrado OWASP Top 10.",
+        "ja": "Cloudflare WAF と Akamai WAF のパートナー統合によるボット検出。DDoS 対策、ボット検出、OWASP Top 10 のフィルタリングを提供します。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-waf-integration",
@@ -716,7 +806,9 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "description": {
-        "en": "Smart Lockout protects against brute force attacks."
+        "en": "Smart Lockout protects against brute force attacks.",
+        "es": "Smart Lockout protege contra los ataques de fuerza bruta.",
+        "ja": "Smart Lockout がブルートフォース攻撃から保護します。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-mfasettings"],
       "plans": ["Basic"]
@@ -725,7 +817,9 @@
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
       "description": {
-        "en": "Location-based Conditional Access can block or challenge sign-ins. Risk-based detection (ID Protection) is not available in external tenants."
+        "en": "Location-based Conditional Access can block or challenge sign-ins. Risk-based detection (ID Protection) is not available in external tenants.",
+        "es": "El Conditional Access basado en ubicación puede bloquear o desafiar los inicios de sesión. La detección basada en riesgo (ID Protection) no está disponible en los tenants externos.",
+        "ja": "場所ベースの Conditional Access で、サインインをブロックまたはチャレンジできます。リスクベースの検出（ID Protection）は、外部テナントでは利用できません。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#conditional-access"
@@ -736,7 +830,9 @@
       "identifier": "breached_password_detection",
       "status": "partial",
       "description": {
-        "en": "Password ban list against known weak/breached passwords."
+        "en": "Password ban list against known weak/breached passwords.",
+        "es": "Lista de contraseñas prohibidas contra contraseñas débiles o filtradas conocidas.",
+        "ja": "既知の脆弱なパスワードや漏えいしたパスワードに対する、パスワード禁止リスト。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/authentication/concept-password-ban-bad"],
       "plans": ["Basic"]
@@ -745,7 +841,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "Microsoft Entra ID Protection (which includes leaked credential detection) is explicitly not available for external tenants."
+        "en": "Microsoft Entra ID Protection (which includes leaked credential detection) is explicitly not available for external tenants.",
+        "es": "Microsoft Entra ID Protection (que incluye la detección de credenciales filtradas) no está disponible de forma explícita para los tenants externos.",
+        "ja": "Microsoft Entra ID Protection（漏えいした資格情報の検出を含む）は、外部テナントでは明示的に利用できません。"
       },
       "plans": []
     },
@@ -753,7 +851,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "description": {
-        "en": "IP-based location conditions are available in Conditional Access for external tenants. WAF integration (Cloudflare, Akamai) provides additional network-level ACL. Not a native tenant ACL feature."
+        "en": "IP-based location conditions are available in Conditional Access for external tenants. WAF integration (Cloudflare, Akamai) provides additional network-level ACL. Not a native tenant ACL feature.",
+        "es": "Las condiciones de ubicación basadas en IP están disponibles en Conditional Access para los tenants externos. La integración con WAF (Cloudflare, Akamai) ofrece una ACL adicional a nivel de red. No es una función nativa de ACL de tenant.",
+        "ja": "外部テナントの Conditional Access では、IP ベースの場所条件を利用できます。WAF 統合（Cloudflare、Akamai）により、ネットワークレベルの ACL を追加できます。ネイティブのテナント ACL 機能ではありません。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"],
       "plans": ["Basic"]
@@ -762,7 +862,9 @@
       "identifier": "device_fingerprinting",
       "status": "partial",
       "description": {
-        "en": "Device compliance and registration via Microsoft Intune integration."
+        "en": "Device compliance and registration via Microsoft Intune integration.",
+        "es": "Cumplimiento y registro de dispositivos mediante la integración con Microsoft Intune.",
+        "ja": "Microsoft Intune 統合によるデバイスのコンプライアンスと登録。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device"
@@ -773,7 +875,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Per-tenant company branding with logo, background, and colors."
+        "en": "Per-tenant company branding with logo, background, and colors.",
+        "es": "Marca corporativa por tenant con logotipo, fondo y colores.",
+        "ja": "ロゴ、背景、カラーによる、テナントごとの企業ブランディング。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding"],
       "plans": ["Basic"]
@@ -782,7 +886,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Per-tenant MFA enforcement via Conditional Access policies."
+        "en": "Per-tenant MFA enforcement via Conditional Access policies.",
+        "es": "Aplicación de MFA por tenant mediante políticas de Conditional Access.",
+        "ja": "Conditional Access ポリシーによる、テナントごとの MFA の強制。"
       },
       "links": [
         "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-all-users-mfa"
@@ -799,7 +905,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "Native Authentication SDK for iOS and Android enables embedded login without redirects."
+        "en": "Native Authentication SDK for iOS and Android enables embedded login without redirects.",
+        "es": "El SDK Native Authentication para iOS y Android permite un inicio de sesión integrado sin redirecciones.",
+        "ja": "iOS と Android 向けの Native Authentication SDK により、リダイレクトなしの埋め込みログインが可能です。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-native-authentication"],
       "plans": ["Basic"]
@@ -808,7 +916,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full brand customization with custom domain and Microsoft branding removed."
+        "en": "Full brand customization with custom domain and Microsoft branding removed.",
+        "es": "Personalización completa de la marca con dominio personalizado y sin la marca de Microsoft.",
+        "ja": "カスタムドメインと Microsoft ブランディングの削除による、完全なブランドカスタマイズ。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
       "plans": ["Basic"]
@@ -817,7 +927,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Support for 40+ languages in hosted login pages."
+        "en": "Support for 40+ languages in hosted login pages.",
+        "es": "Compatibilidad con más de 40 idiomas en las páginas de inicio de sesión alojadas.",
+        "ja": "ホスト型ログインページで 40 以上の言語をサポート。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
       "plans": ["Basic"]
@@ -826,7 +938,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "MSAL SDKs and Microsoft-hosted UX components."
+        "en": "MSAL SDKs and Microsoft-hosted UX components.",
+        "es": "SDK MSAL y componentes de experiencia de usuario alojados por Microsoft.",
+        "ja": "MSAL SDK と Microsoft ホスト型の UX コンポーネント。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview"],
       "plans": ["Basic"]
@@ -835,7 +949,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "Sign-in logs and usage reports via Azure Monitor."
+        "en": "Sign-in logs and usage reports via Azure Monitor.",
+        "es": "Registros de inicio de sesión e informes de uso mediante Azure Monitor.",
+        "ja": "Azure Monitor によるサインインログと利用状況レポート。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-monitoring-health"],
       "plans": ["Basic"]
@@ -844,7 +960,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "MSAL libraries for .NET, Java, JavaScript, Python, iOS, Android, Go, and more."
+        "en": "MSAL libraries for .NET, Java, JavaScript, Python, iOS, Android, Go, and more.",
+        "es": "Bibliotecas MSAL para .NET, Java, JavaScript, Python, iOS, Android, Go y más.",
+        "ja": ".NET、Java、JavaScript、Python、iOS、Android、Go などの MSAL ライブラリ。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview"],
       "plans": ["Basic"]
@@ -853,7 +971,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Full Microsoft Graph API for identity management."
+        "en": "Full Microsoft Graph API for identity management.",
+        "es": "Microsoft Graph API completa para la gestión de identidades.",
+        "ja": "ID 管理のための完全な Microsoft Graph API。"
       },
       "links": ["https://learn.microsoft.com/en-us/graph/api/resources/users"],
       "plans": ["Basic"]
@@ -862,7 +982,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "description": {
-        "en": "Documented limits: 200 req/s per tenant, 20 req/s per IP. Token issuance varies by flow (sign-up: 6 requests, sign-in: 4). Telephony: 100 SMS per IP per 15 min, 500 per tenant per 15 min."
+        "en": "Documented limits: 200 req/s per tenant, 20 req/s per IP. Token issuance varies by flow (sign-up: 6 requests, sign-in: 4). Telephony: 100 SMS per IP per 15 min, 500 per tenant per 15 min.",
+        "es": "Límites documentados: 200 solicitudes/s por tenant, 20 solicitudes/s por IP. La emisión de tokens varía según el flujo (registro: 6 solicitudes, inicio de sesión: 4). Telefonía: 100 SMS por IP cada 15 min, 500 por tenant cada 15 min.",
+        "ja": "文書化されている上限: テナントあたり 200 リクエスト/秒、IP あたり 20 リクエスト/秒。トークン発行はフローによって異なります（サインアップ: 6 リクエスト、サインイン: 4）。テレフォニー: IP あたり 15 分間に SMS 100 件、テナントあたり 15 分間に 500 件。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/reference-service-limits"],
       "plans": ["Basic"]
@@ -871,7 +993,9 @@
       "identifier": "actions_extensibility",
       "status": "partial",
       "description": {
-        "en": "Custom authentication extensions via REST API calls at specific points in the flow."
+        "en": "Custom authentication extensions via REST API calls at specific points in the flow.",
+        "es": "Extensiones de autenticación personalizadas mediante llamadas a API REST en puntos concretos del flujo.",
+        "ja": "フロー内の特定のポイントでの REST API 呼び出しによる、カスタム認証拡張。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview"],
       "plans": ["Basic"]
@@ -880,7 +1004,9 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "description": {
-        "en": "Custom extensions are REST APIs — any language including TypeScript supported."
+        "en": "Custom extensions are REST APIs — any language including TypeScript supported.",
+        "es": "Las extensiones personalizadas son API REST: se admite cualquier lenguaje, incluido TypeScript.",
+        "ja": "カスタム拡張は REST API であるため、TypeScript を含む任意の言語がサポートされます。"
       },
       "plans": ["Basic"]
     },
@@ -894,7 +1020,9 @@
       "identifier": "deploy_cli",
       "status": "not_supported",
       "description": {
-        "en": "No dedicated deploy CLI for External ID. Configuration is managed via Microsoft Entra admin center, Azure CLI, Microsoft Graph API, or PowerShell."
+        "en": "No dedicated deploy CLI for External ID. Configuration is managed via Microsoft Entra admin center, Azure CLI, Microsoft Graph API, or PowerShell.",
+        "es": "No hay una CLI de despliegue específica para External ID. La configuración se gestiona mediante el centro de administración de Microsoft Entra, Azure CLI, Microsoft Graph API o PowerShell.",
+        "ja": "External ID には専用のデプロイ CLI はありません。設定は Microsoft Entra 管理センター、Azure CLI、Microsoft Graph API、または PowerShell で管理します。"
       },
       "plans": []
     },
@@ -902,7 +1030,9 @@
       "identifier": "terraform_provider",
       "status": "supported",
       "description": {
-        "en": "AzureRM and AzureAD Terraform providers cover Entra resources."
+        "en": "AzureRM and AzureAD Terraform providers cover Entra resources.",
+        "es": "Los proveedores de Terraform AzureRM y AzureAD cubren los recursos de Entra.",
+        "ja": "AzureRM と AzureAD の Terraform プロバイダーが Entra リソースを網羅しています。"
       },
       "links": ["https://registry.terraform.io/providers/hashicorp/azuread/latest/docs"],
       "plans": ["Basic"]
@@ -916,7 +1046,9 @@
       "identifier": "native_webhooks",
       "status": "partial",
       "description": {
-        "en": "REST API connectors in user flows fire HTTP calls at specific points in the auth flow."
+        "en": "REST API connectors in user flows fire HTTP calls at specific points in the auth flow.",
+        "es": "Los conectores de API REST en los flujos de usuario realizan llamadas HTTP en puntos concretos del flujo de autenticación.",
+        "ja": "ユーザーフロー内の REST API コネクタが、認証フローの特定のポイントで HTTP 呼び出しを実行します。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions"],
       "plans": ["Basic"]
@@ -925,7 +1057,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Fully customizable company branding for login pages."
+        "en": "Fully customizable company branding for login pages.",
+        "es": "Imagen de marca de la empresa totalmente personalizable para las páginas de inicio de sesión.",
+        "ja": "ログインページ向けに、企業ブランディングを完全にカスタマイズできます。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers"],
       "plans": ["Basic"]
@@ -934,7 +1068,9 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "description": {
-        "en": "Custom email provider via the emailOtpSend custom authentication extension event. Supports any email provider (Azure Communication Services, SendGrid, etc.)."
+        "en": "Custom email provider via the emailOtpSend custom authentication extension event. Supports any email provider (Azure Communication Services, SendGrid, etc.).",
+        "es": "Proveedor de correo personalizado mediante el evento de extensión de autenticación personalizada emailOtpSend. Admite cualquier proveedor de correo (Azure Communication Services, SendGrid, etc.).",
+        "ja": "emailOtpSend カスタム認証拡張イベントによるカスタムメールプロバイダー。あらゆるメールプロバイダー(Azure Communication Services、SendGrid など)をサポートします。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-email-otp-get-started"],
       "plans": ["Basic"]
@@ -949,7 +1085,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "Custom claims mapping via optional claims and custom authentication extensions."
+        "en": "Custom claims mapping via optional claims and custom authentication extensions.",
+        "es": "Mapeo de claims personalizados mediante claims opcionales y extensiones de autenticación personalizadas.",
+        "ja": "オプションクレームとカスタム認証拡張によるカスタムクレームマッピング。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims"],
       "plans": ["Basic"]
@@ -968,7 +1106,9 @@
       "identifier": "decentralized_identity",
       "status": "partial",
       "description": {
-        "en": "Microsoft Entra Verified ID is a separate service for W3C Verifiable Credentials."
+        "en": "Microsoft Entra Verified ID is a separate service for W3C Verifiable Credentials.",
+        "es": "Microsoft Entra Verified ID es un servicio independiente para credenciales verificables W3C.",
+        "ja": "Microsoft Entra Verified ID は、W3C Verifiable Credentials 向けの独立したサービスです。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/verified-id/decentralized-identifier-overview"],
       "plans": ["Basic"]
@@ -982,7 +1122,9 @@
       "identifier": "agentic_identity",
       "status": "partial",
       "description": {
-        "en": "Microsoft Entra Agent ID (Preview, announced Ignite 2025) provides first-class identity constructs for AI agents: OAuth 2.0 client credentials and on-behalf-of flows, lifecycle management, Conditional Access for agents, and Identity Protection."
+        "en": "Microsoft Entra Agent ID (Preview, announced Ignite 2025) provides first-class identity constructs for AI agents: OAuth 2.0 client credentials and on-behalf-of flows, lifecycle management, Conditional Access for agents, and Identity Protection.",
+        "es": "Microsoft Entra Agent ID (Preview, anunciado en Ignite 2025) ofrece construcciones de identidad de primer nivel para agentes de IA: flujos OAuth 2.0 client credentials y on-behalf-of, gestión del ciclo de vida, Conditional Access para agentes e Identity Protection.",
+        "ja": "Microsoft Entra Agent ID(プレビュー、Ignite 2025 で発表)は、AI エージェント向けの第一級の ID 構成要素を提供します。OAuth 2.0 クライアント資格情報フローおよびオンビハーフオブフロー、ライフサイクル管理、エージェント向け Conditional Access、Identity Protection が含まれます。"
       },
       "links": ["https://learn.microsoft.com/en-us/entra/agent-id/"],
       "betaStatus": "preview",
@@ -993,7 +1135,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Microsoft's August 2025 quantum-safe security blog describes hybrid PQC (ECDHE + ML-KEM/Kyber) rolling out across Azure infrastructure including Front Door TLS connections and Azure Storage endpoints. No public statement confirms Entra ID's specific authentication endpoints (login.microsoftonline.com) have hybrid PQC enabled today - the evidence is at the broader Azure platform level."
+        "en": "Microsoft's August 2025 quantum-safe security blog describes hybrid PQC (ECDHE + ML-KEM/Kyber) rolling out across Azure infrastructure including Front Door TLS connections and Azure Storage endpoints. No public statement confirms Entra ID's specific authentication endpoints (login.microsoftonline.com) have hybrid PQC enabled today - the evidence is at the broader Azure platform level.",
+        "es": "El blog de seguridad cuántica de Microsoft de agosto de 2025 describe el despliegue de PQC híbrida (ECDHE + ML-KEM/Kyber) en la infraestructura de Azure, incluidas las conexiones TLS de Front Door y los endpoints de Azure Storage. Ninguna declaración pública confirma que los endpoints de autenticación específicos de Entra ID (login.microsoftonline.com) tengan hoy PQC híbrida habilitada: la evidencia se sitúa en el nivel más amplio de la plataforma Azure.",
+        "ja": "Microsoft の 2025 年 8 月の量子安全セキュリティに関するブログでは、Front Door の TLS 接続や Azure Storage エンドポイントを含む Azure インフラ全体で、ハイブリッド PQC(ECDHE + ML-KEM/Kyber)が展開されつつあると説明されています。Entra ID 固有の認証エンドポイント(login.microsoftonline.com)で現在ハイブリッド PQC が有効になっていることを確認する公式な声明はなく、根拠はより広範な Azure プラットフォームレベルのものです。"
       },
       "links": [
         "https://www.microsoft.com/en-us/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/"
@@ -1005,7 +1149,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Entra ID issues ID tokens and SAML assertions signed with RSA (RS256); no PQC signature option is documented. Microsoft's SymCrypt library has integrated ML-KEM/ML-DSA at the platform-API level (GA on Windows/Azure), but this has not been surfaced in Entra ID token or certificate signing per public docs."
+        "en": "Entra ID issues ID tokens and SAML assertions signed with RSA (RS256); no PQC signature option is documented. Microsoft's SymCrypt library has integrated ML-KEM/ML-DSA at the platform-API level (GA on Windows/Azure), but this has not been surfaced in Entra ID token or certificate signing per public docs.",
+        "es": "Entra ID emite tokens de ID y aserciones SAML firmados con RSA (RS256); no hay documentada ninguna opción de firma PQC. La biblioteca SymCrypt de Microsoft ha integrado ML-KEM/ML-DSA a nivel de API de plataforma (GA en Windows/Azure), pero según la documentación pública esto aún no se ha incorporado a la firma de tokens ni de certificados de Entra ID.",
+        "ja": "Entra ID は RSA(RS256)で署名された ID トークンと SAML アサーションを発行します。PQC 署名オプションはドキュメント化されていません。Microsoft の SymCrypt ライブラリはプラットフォーム API レベルで ML-KEM/ML-DSA を統合済み(Windows/Azure で GA)ですが、公開ドキュメントによれば、Entra ID のトークンや証明書の署名にはまだ反映されていません。"
       },
       "links": [
         "https://techcommunity.microsoft.com/blog/microsoft-security-blog/post-quantum-cryptography-apis-now-generally-available-on-microsoft-platforms/4469093"
@@ -1017,7 +1163,9 @@
       "status": "supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Microsoft's Quantum Safe Program publicly names 'Microsoft Entra authentication, key and secret management, and signing services' as a Phase-2 'core infrastructure services' target for PQC migration, following Phase-1 SymCrypt library work (ML-KEM/ML-DSA). Microsoft targets migrating critical products/services by 2029 and full transition by 2033 - a vendor-specific, identity-naming roadmap, though it lacks Entra-specific milestone dates."
+        "en": "Microsoft's Quantum Safe Program publicly names 'Microsoft Entra authentication, key and secret management, and signing services' as a Phase-2 'core infrastructure services' target for PQC migration, following Phase-1 SymCrypt library work (ML-KEM/ML-DSA). Microsoft targets migrating critical products/services by 2029 and full transition by 2033 - a vendor-specific, identity-naming roadmap, though it lacks Entra-specific milestone dates.",
+        "es": "El Quantum Safe Program de Microsoft nombra públicamente «Microsoft Entra authentication, key and secret management, and signing services» como objetivo de «core infrastructure services» de la Fase 2 para la migración a PQC, tras el trabajo de la Fase 1 en la biblioteca SymCrypt (ML-KEM/ML-DSA). Microsoft prevé migrar los productos/servicios críticos para 2029 y completar la transición para 2033: una hoja de ruta específica del proveedor que nombra la identidad, aunque carece de fechas de hitos específicas de Entra.",
+        "ja": "Microsoft の Quantum Safe Program は、「Microsoft Entra の認証、キーとシークレットの管理、署名サービス」を、PQC 移行のフェーズ 2「コアインフラストラクチャサービス」の対象として公に挙げており、これはフェーズ 1 の SymCrypt ライブラリ作業(ML-KEM/ML-DSA)に続くものです。Microsoft は、重要な製品・サービスを 2029 年までに移行し、2033 年までに完全移行することを目標としています。これはベンダー固有で ID を明示したロードマップですが、Entra 固有のマイルストーン日付は示されていません。"
       },
       "links": [
         "https://www.microsoft.com/en-us/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/",
@@ -1094,7 +1242,9 @@
         "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth-ropc"],
         "plans": [],
         "description": {
-          "en": "Resource owner password credentials is not supported in external tenants. Mobile apps can use embedded native authentication instead."
+          "en": "Resource owner password credentials is not supported in external tenants. Mobile apps can use embedded native authentication instead.",
+          "es": "Resource owner password credentials no se admite en los tenants externos. Las aplicaciones móviles pueden usar en su lugar la autenticación nativa integrada.",
+          "ja": "リソースオーナーパスワード資格情報は、外部テナントではサポートされません。モバイルアプリでは、代わりに組み込みのネイティブ認証を使用できます。"
         }
       },
       {
@@ -1121,7 +1271,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "not_supported",
         "description": {
-          "en": "Microsoft Entra ID uses the On-Behalf-Of flow instead of the standard RFC 8693 token exchange grant type"
+          "en": "Microsoft Entra ID uses the On-Behalf-Of flow instead of the standard RFC 8693 token exchange grant type",
+          "es": "Microsoft Entra ID usa el flujo On-Behalf-Of en lugar del tipo de concesión estándar de intercambio de tokens de RFC 8693",
+          "ja": "Microsoft Entra ID は、標準の RFC 8693 トークン交換グラントタイプではなく、On-Behalf-Of フローを使用します。"
         },
         "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow"],
         "plans": []
@@ -1135,7 +1287,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "partial",
         "description": {
-          "en": "Supports exchange of SAML v1.1 tokens issued by AD FS, not SAMLv2 tokens issued by Entra ID itself"
+          "en": "Supports exchange of SAML v1.1 tokens issued by AD FS, not SAMLv2 tokens issued by Entra ID itself",
+          "es": "Admite el intercambio de tokens SAML v1.1 emitidos por AD FS, no de tokens SAMLv2 emitidos por la propia Entra ID",
+          "ja": "AD FS が発行する SAML v1.1 トークンの交換をサポートします。Entra ID 自身が発行する SAMLv2 トークンはサポートしません。"
         },
         "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/v2-saml-bearer-assertion"],
         "plans": ["Basic"]
@@ -1210,7 +1364,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "partial",
         "description": {
-          "en": "Supports through OpenID Connect Discovery"
+          "en": "Supports through OpenID Connect Discovery",
+          "es": "Compatible mediante OpenID Connect Discovery",
+          "ja": "OpenID Connect Discoveryを通じてサポートしています"
         },
         "links": [
           "https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#fetch-the-openid-configuration-document"
@@ -1307,7 +1463,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
         "description": {
-          "en": "The Microsoft identity platform doesn't revoke the previous refresh token when it's used to acquire a new one, so the rotated-out token stays valid rather than being invalidated immediately; there is no configurable short-lived overlap window."
+          "en": "The Microsoft identity platform doesn't revoke the previous refresh token when it's used to acquire a new one, so the rotated-out token stays valid rather than being invalidated immediately; there is no configurable short-lived overlap window.",
+          "es": "La plataforma de identidad de Microsoft no revoca el refresh token anterior cuando se usa para obtener uno nuevo, por lo que el token sustituido sigue siendo válido en lugar de invalidarse de inmediato; no hay una ventana de solapamiento breve configurable.",
+          "ja": "Microsoft identity platform は、新しいリフレッシュトークンを取得する際に以前のリフレッシュトークンを失効させないため、ローテーションで置き換えられたトークンはすぐに無効化されず有効なままです。構成可能な短期間の猶予ウィンドウはありません。"
         },
         "links": ["https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens"],
         "plans": ["Basic"]
@@ -1324,7 +1482,9 @@
         "identifier": "dpop",
         "status": "not_supported",
         "description": {
-          "en": "Microsoft Entra ID uses SHR-based proof of possession instead of the standard DPoP (RFC 9449)"
+          "en": "Microsoft Entra ID uses SHR-based proof of possession instead of the standard DPoP (RFC 9449)",
+          "es": "Microsoft Entra ID usa prueba de posesión basada en SHR en lugar del DPoP estándar (RFC 9449)",
+          "ja": "Microsoft Entra ID は、標準の DPoP(RFC 9449)ではなく、SHR ベースのプルーフオブポゼッションを使用します。"
         },
         "links": ["https://learn.microsoft.com/en-us/entra/msal/dotnet/advanced/proof-of-possession-tokens"],
         "plans": []

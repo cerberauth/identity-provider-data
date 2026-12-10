@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Evidian",
   "abstract": {
-    "en": "Enterprise Web Access Management (WAM) and Identity Governance and Administration (IGA) suite from France, part of the Eviden (Atos Group) cybersecurity portfolio. Flagship products include Web Access Manager (reverse-proxy Web SSO with SAML/OIDC/OAuth 2.0 federation), Identity Governance and Administration (provisioning, role management, access certification), Authentication Manager (smart card, OTP, biometric, and passwordless strong authentication for PCs), Enterprise SSO, and Orbion (cloud IDaaS). CSPN certified (French ANSSI scheme) and carries the \"Cybersecurity Made in Europe\" label. Available on-premises, in private cloud, or as SaaS via Orbion; pricing is quote-based."
+    "en": "Enterprise Web Access Management (WAM) and Identity Governance and Administration (IGA) suite from France, part of the Eviden (Atos Group) cybersecurity portfolio. Flagship products include Web Access Manager (reverse-proxy Web SSO with SAML/OIDC/OAuth 2.0 federation), Identity Governance and Administration (provisioning, role management, access certification), Authentication Manager (smart card, OTP, biometric, and passwordless strong authentication for PCs), Enterprise SSO, and Orbion (cloud IDaaS). CSPN certified (French ANSSI scheme) and carries the \"Cybersecurity Made in Europe\" label. Available on-premises, in private cloud, or as SaaS via Orbion; pricing is quote-based.",
+    "es": "Suite empresarial de Web Access Management (WAM) y de gobernanza y administración de identidades (IGA) de Francia, parte de la cartera de ciberseguridad de Eviden (Grupo Atos). Los productos principales incluyen Web Access Manager (Web SSO con proxy inverso y federación SAML/OIDC/OAuth 2.0), Identity Governance and Administration (aprovisionamiento, gestión de roles, certificación de accesos), Authentication Manager (autenticación fuerte con tarjeta inteligente, OTP, biometría y sin contraseña para PC), Enterprise SSO y Orbion (IDaaS en la nube). Certificado CSPN (esquema ANSSI francés) y con la etiqueta «Cybersecurity Made in Europe». Disponible on-premises, en nube privada o como SaaS mediante Orbion; precios bajo presupuesto.",
+    "ja": "フランス発のエンタープライズ向け Web Access Management(WAM)および Identity Governance and Administration(IGA)スイートで、Eviden(Atos Group)のサイバーセキュリティポートフォリオの一部です。主力製品は、Web Access Manager(SAML/OIDC/OAuth 2.0 フェデレーションに対応したリバースプロキシ型の Web SSO)、Identity Governance and Administration(プロビジョニング、ロール管理、アクセス認定)、Authentication Manager(PC 向けのスマートカード、OTP、生体認証、パスワードレスの強力な認証)、Enterprise SSO、Orbion(クラウド IDaaS)です。CSPN 認証(フランス ANSSI のスキーム)を取得しており、「Cybersecurity Made in Europe」ラベルを取得しています。オンプレミス、プライベートクラウド、または Orbion 経由の SaaS として利用でき、料金は個別見積もりです。"
   },
   "identifier": "evidian",
   "status": "active",
@@ -37,7 +39,9 @@
   "pricing": {
     "hasFreeTier": false,
     "freeTierLimit": {
-      "en": "Orbion (IDaaS) offers a free trial; on-premises Web Access Manager, IGA, and Authentication Manager have no free tier"
+      "en": "Orbion (IDaaS) offers a free trial; on-premises Web Access Manager, IGA, and Authentication Manager have no free tier",
+      "es": "Orbion (IDaaS) ofrece una prueba gratuita; Web Access Manager on-premises, IGA y Authentication Manager no tienen plan gratuito",
+      "ja": "Orbion(IDaaS)には無料トライアルがあります。オンプレミスの Web Access Manager、IGA、Authentication Manager に無料枠はありません"
     },
     "pricingModel": "custom",
     "pricingUrl": {
@@ -49,14 +53,18 @@
       {
         "name": "Web Access Manager / IGA / Authentication Manager / Enterprise SSO",
         "price": {
-          "en": "Custom (quote based on user count, servers, and modules)"
+          "en": "Custom (quote based on user count, servers, and modules)",
+          "es": "Personalizado (presupuesto según el número de usuarios, servidores y módulos)",
+          "ja": "カスタム(ユーザー数、サーバー、モジュールに応じた見積もり)"
         },
         "deployment": "self_hosted"
       },
       {
         "name": "Orbion (IDaaS)",
         "price": {
-          "en": "Custom (free trial available)"
+          "en": "Custom (free trial available)",
+          "es": "Personalizado (prueba gratuita disponible)",
+          "ja": "カスタム(無料トライアルあり)"
         },
         "deployment": "saas"
       }
@@ -68,7 +76,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Form-based authentication against LDAP, Active Directory, or ADLDS directories, with basic HTTP authentication also supported."
+        "en": "Form-based authentication against LDAP, Active Directory, or ADLDS directories, with basic HTTP authentication also supported.",
+        "es": "Autenticación basada en formularios frente a directorios LDAP, Active Directory o ADLDS, con compatibilidad también con la autenticación HTTP básica.",
+        "ja": "LDAP、Active Directory、ADLDS ディレクトリに対するフォームベース認証に対応し、基本 HTTP 認証もサポートします。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -77,7 +87,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager includes built-in social authentication for Facebook, Twitter, Google, LinkedIn, and Microsoft."
+        "en": "Web Access Manager includes built-in social authentication for Facebook, Twitter, Google, LinkedIn, and Microsoft.",
+        "es": "Web Access Manager incluye autenticación social integrada para Facebook, Twitter, Google, LinkedIn y Microsoft.",
+        "ja": "Web Access Manager には、Facebook、Twitter、Google、LinkedIn、Microsoft 向けの組み込みソーシャル認証が含まれます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -86,7 +98,9 @@
       "identifier": "passkey_authentication",
       "status": "unknown",
       "description": {
-        "en": "FIDO2/WebAuthn passkey support is not documented on Evidian's public product pages. Authentication Manager documents smart card, USB token, and biometric fingerprint methods instead."
+        "en": "FIDO2/WebAuthn passkey support is not documented on Evidian's public product pages. Authentication Manager documents smart card, USB token, and biometric fingerprint methods instead.",
+        "es": "La compatibilidad con passkeys FIDO2/WebAuthn no está documentada en las páginas públicas de producto de Evidian. Authentication Manager documenta en su lugar métodos de tarjeta inteligente, token USB y huella dactilar biométrica.",
+        "ja": "FIDO2/WebAuthn パスキーのサポートは、Evidian の公開製品ページにはドキュメント化されていません。代わりに、Authentication Manager ではスマートカード、USB トークン、生体(指紋)認証の方式がドキュメント化されています。"
       },
       "plans": []
     },
@@ -94,7 +108,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP delivery is a documented authentication method in Web Access Manager and Authentication Manager."
+        "en": "Email OTP delivery is a documented authentication method in Web Access Manager and Authentication Manager.",
+        "es": "La entrega de OTP por correo electrónico es un método de autenticación documentado en Web Access Manager y Authentication Manager.",
+        "ja": "メールによる OTP 配信は、Web Access Manager と Authentication Manager でドキュメント化されている認証方式です。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -103,7 +119,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "SMS OTP delivery and RADIUS OTP token authentication are documented as primary authentication methods."
+        "en": "SMS OTP delivery and RADIUS OTP token authentication are documented as primary authentication methods.",
+        "es": "La entrega de OTP por SMS y la autenticación con token OTP RADIUS están documentadas como métodos de autenticación principales.",
+        "ja": "SMS による OTP 配信と RADIUS OTP トークン認証が、プライマリ認証方式としてドキュメント化されています。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -112,7 +130,9 @@
       "identifier": "magic_link_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Evidian delivers one-time codes via SMS/email OTP rather than a clickable magic sign-in link."
+        "en": "Evidian delivers one-time codes via SMS/email OTP rather than a clickable magic sign-in link.",
+        "es": "Evidian entrega códigos de un solo uso mediante OTP por SMS/correo electrónico en lugar de un enlace de inicio de sesión mágico sobre el que hacer clic.",
+        "ja": "Evidian は、クリック可能なマジックサインインリンクではなく、SMS/メールの OTP でワンタイムコードを配信します。"
       },
       "plans": []
     },
@@ -120,7 +140,9 @@
       "identifier": "anonymous_authentication",
       "status": "not_supported",
       "description": {
-        "en": "Evidian's WAM and IGA products require an identified directory user; anonymous or guest session flows are not a documented feature."
+        "en": "Evidian's WAM and IGA products require an identified directory user; anonymous or guest session flows are not a documented feature.",
+        "es": "Los productos WAM e IGA de Evidian requieren un usuario de directorio identificado; los flujos de sesión anónima o de invitado no son una funcionalidad documentada.",
+        "ja": "Evidian の WAM および IGA 製品では、識別されたディレクトリユーザーが必要です。匿名またはゲストのセッションフローは、ドキュメント化された機能ではありません。"
       },
       "plans": []
     },
@@ -128,7 +150,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "OTP token authentication via RADIUS and Evidian Authentication Manager, compatible with hardware and software time-based OTP tokens."
+        "en": "OTP token authentication via RADIUS and Evidian Authentication Manager, compatible with hardware and software time-based OTP tokens.",
+        "es": "Autenticación con token OTP mediante RADIUS y Evidian Authentication Manager, compatible con tokens OTP basados en tiempo de hardware y software.",
+        "ja": "RADIUS および Evidian Authentication Manager による OTP トークン認証で、ハードウェアおよびソフトウェアの時間ベース OTP トークンに対応します。"
       },
       "links": ["https://www.evidian.com/products/authentication-manager/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -137,7 +161,9 @@
       "identifier": "hotp_mfa",
       "status": "unknown",
       "description": {
-        "en": "OTP token support is documented generically; counter-based HOTP is not distinguished from TOTP in public documentation."
+        "en": "OTP token support is documented generically; counter-based HOTP is not distinguished from TOTP in public documentation.",
+        "es": "La compatibilidad con tokens OTP se documenta de forma genérica; la documentación pública no distingue HOTP basado en contador de TOTP.",
+        "ja": "OTP トークンのサポートは汎用的にドキュメント化されています。カウンターベースの HOTP は、公開ドキュメントでは TOTP と区別されていません。"
       },
       "plans": []
     },
@@ -145,7 +171,9 @@
       "identifier": "u2f_mfa",
       "status": "unknown",
       "description": {
-        "en": "Authentication Manager documents smart cards, USB tokens, and certificates as strong-authentication factors, but standards-based FIDO U2F security key support is not explicitly documented."
+        "en": "Authentication Manager documents smart cards, USB tokens, and certificates as strong-authentication factors, but standards-based FIDO U2F security key support is not explicitly documented.",
+        "es": "Authentication Manager documenta tarjetas inteligentes, tokens USB y certificados como factores de autenticación fuerte, pero la compatibilidad con llaves de seguridad FIDO U2F basada en estándares no está documentada explícitamente.",
+        "ja": "Authentication Manager では、スマートカード、USB トークン、証明書が強力な認証要素としてドキュメント化されていますが、標準ベースの FIDO U2F セキュリティキーのサポートは明示的にドキュメント化されていません。"
       },
       "plans": []
     },
@@ -153,7 +181,9 @@
       "identifier": "webauthn_mfa",
       "status": "unknown",
       "description": {
-        "en": "WebAuthn is not documented on Evidian's public product pages."
+        "en": "WebAuthn is not documented on Evidian's public product pages.",
+        "es": "WebAuthn no está documentado en las páginas públicas de producto de Evidian.",
+        "ja": "WebAuthn は Evidian の公開製品ページにはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -161,7 +191,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Chainable multi-step, multi-factor authentication policies allow email OTP to be used as a second factor."
+        "en": "Chainable multi-step, multi-factor authentication policies allow email OTP to be used as a second factor.",
+        "es": "Las políticas de autenticación multipaso y multifactor encadenables permiten usar el OTP por correo electrónico como segundo factor.",
+        "ja": "連鎖可能なマルチステップの多要素認証ポリシーにより、メール OTP を第 2 要素として使用できます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -170,7 +202,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "SMS OTP can be chained as a second factor via Web Access Manager's multi-step authentication policies."
+        "en": "SMS OTP can be chained as a second factor via Web Access Manager's multi-step authentication policies.",
+        "es": "El OTP por SMS se puede encadenar como segundo factor mediante las políticas de autenticación multipaso de Web Access Manager.",
+        "ja": "Web Access Manager のマルチステップ認証ポリシーにより、SMS OTP を第 2 要素として連鎖させることができます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -179,7 +213,9 @@
       "identifier": "recovery_code_mfa",
       "status": "unknown",
       "description": {
-        "en": "Backup/recovery codes are not documented as a standalone feature. Self-service password reset uses security questions and QR codes instead."
+        "en": "Backup/recovery codes are not documented as a standalone feature. Self-service password reset uses security questions and QR codes instead.",
+        "es": "Los códigos de respaldo/recuperación no están documentados como una funcionalidad independiente. El restablecimiento de contraseña en autoservicio usa en su lugar preguntas de seguridad y códigos QR.",
+        "ja": "バックアップ/リカバリーコードは、単独の機能としてはドキュメント化されていません。セルフサービスのパスワードリセットでは、代わりにセキュリティの質問と QR コードを使用します。"
       },
       "plans": []
     },
@@ -187,7 +223,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "description": {
-        "en": "Push notification via a mobile app is a documented authentication method in Web Access Manager."
+        "en": "Push notification via a mobile app is a documented authentication method in Web Access Manager.",
+        "es": "La notificación push mediante una aplicación móvil es un método de autenticación documentado en Web Access Manager.",
+        "ja": "モバイルアプリによるプッシュ通知は、Web Access Manager でドキュメント化されている認証方式です。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -196,7 +234,9 @@
       "identifier": "adaptive_mfa",
       "status": "partial",
       "description": {
-        "en": "Access Control Zones and dynamic, attribute-based user groups allow contextual authentication policies, but a named risk-scoring or adaptive-MFA engine is not documented."
+        "en": "Access Control Zones and dynamic, attribute-based user groups allow contextual authentication policies, but a named risk-scoring or adaptive-MFA engine is not documented.",
+        "es": "Las Access Control Zones y los grupos de usuarios dinámicos basados en atributos permiten políticas de autenticación contextuales, pero no se documenta un motor con nombre de puntuación de riesgo o MFA adaptativa.",
+        "ja": "Access Control Zones と、属性に基づく動的なユーザーグループにより、コンテキストに応じた認証ポリシーを実現できますが、名前の付いたリスクスコアリングやアダプティブ MFA エンジンはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -205,7 +245,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "unknown",
       "description": {
-        "en": "No native Cisco Duo integration is documented on Evidian's public product pages."
+        "en": "No native Cisco Duo integration is documented on Evidian's public product pages.",
+        "es": "No se documenta ninguna integración nativa con Cisco Duo en las páginas públicas de producto de Evidian.",
+        "ja": "Evidian の公開製品ページには、ネイティブの Cisco Duo 統合はドキュメント化されていません。"
       },
       "plans": []
     },
@@ -213,7 +255,9 @@
       "identifier": "step_up_authentication",
       "status": "supported",
       "description": {
-        "en": "Chainable multi-step, multi-factor authentication policies combined with per-URL Access Control Zones support step-up authentication for sensitive resources."
+        "en": "Chainable multi-step, multi-factor authentication policies combined with per-URL Access Control Zones support step-up authentication for sensitive resources.",
+        "es": "Las políticas de autenticación multipaso y multifactor encadenables, combinadas con Access Control Zones por URL, admiten la autenticación escalonada para recursos sensibles.",
+        "ja": "連鎖可能なマルチステップの多要素認証ポリシーと、URL ごとの Access Control Zones を組み合わせることで、機密リソースに対するステップアップ認証をサポートします。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -222,7 +266,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager acts as an OpenID Connect Identity Provider and can delegate authentication to external OpenID Connect providers."
+        "en": "Web Access Manager acts as an OpenID Connect Identity Provider and can delegate authentication to external OpenID Connect providers.",
+        "es": "Web Access Manager actúa como proveedor de identidad OpenID Connect y puede delegar la autenticación en proveedores OpenID Connect externos.",
+        "ja": "Web Access Manager は OpenID Connect Identity Provider として動作し、外部の OpenID Connect プロバイダーに認証を委任することもできます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -231,7 +277,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 supported both as Service Provider and Identity Provider, including inter-domain federation and IdP proxy with assertion rewriting."
+        "en": "SAML 2.0 supported both as Service Provider and Identity Provider, including inter-domain federation and IdP proxy with assertion rewriting.",
+        "es": "SAML 2.0 compatible tanto como proveedor de servicios como proveedor de identidad, incluida la federación entre dominios y el proxy de IdP con reescritura de aserciones.",
+        "ja": "SAML 2.0 を Service Provider と Identity Provider の両方でサポートし、ドメイン間フェデレーションや、アサーションの書き換えを伴う IdP プロキシにも対応します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -240,7 +288,9 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "description": {
-        "en": "WS-Federation is not among the protocols documented for Web Access Manager, which lists SAML, OpenID Connect, OAuth, and Kerberos."
+        "en": "WS-Federation is not among the protocols documented for Web Access Manager, which lists SAML, OpenID Connect, OAuth, and Kerberos.",
+        "es": "WS-Federation no figura entre los protocolos documentados para Web Access Manager, que enumera SAML, OpenID Connect, OAuth y Kerberos.",
+        "ja": "WS-Federation は、Web Access Manager でドキュメント化されているプロトコル(SAML、OpenID Connect、OAuth、Kerberos)には含まれていません。"
       },
       "plans": []
     },
@@ -248,7 +298,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "OAuth 2.0 Client Credentials grant is documented as a supported grant type on Web Access Manager's OAuth 2.0 Authorization Server."
+        "en": "OAuth 2.0 Client Credentials grant is documented as a supported grant type on Web Access Manager's OAuth 2.0 Authorization Server.",
+        "es": "La concesión de credenciales de cliente de OAuth 2.0 está documentada como tipo de concesión compatible en el servidor de autorización OAuth 2.0 de Web Access Manager.",
+        "ja": "OAuth 2.0 Client Credentials グラントは、Web Access Manager の OAuth 2.0 Authorization Server でサポートされるグラントタイプとしてドキュメント化されています。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -257,7 +309,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Authentication can be delegated to external identity providers via OpenID Connect, in addition to acting as an IdP proxy with token/protocol translation."
+        "en": "Authentication can be delegated to external identity providers via OpenID Connect, in addition to acting as an IdP proxy with token/protocol translation.",
+        "es": "La autenticación se puede delegar en proveedores de identidad externos mediante OpenID Connect, además de actuar como proxy de IdP con traducción de tokens/protocolos.",
+        "ja": "OpenID Connect を通じて外部 ID プロバイダーに認証を委任できるほか、トークン/プロトコル変換を行う IdP プロキシとしても動作します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -266,7 +320,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "SAML Inter-Domain authentication and IdP proxy with assertion rewriting enable federation with trusted SAML domains, partners, and affiliates."
+        "en": "SAML Inter-Domain authentication and IdP proxy with assertion rewriting enable federation with trusted SAML domains, partners, and affiliates.",
+        "es": "La autenticación entre dominios SAML y el proxy de IdP con reescritura de aserciones permiten la federación con dominios, socios y filiales SAML de confianza.",
+        "ja": "SAML ドメイン間認証と、アサーションの書き換えを伴う IdP プロキシにより、信頼された SAML ドメイン、パートナー、関連会社とのフェデレーションが可能です。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -275,7 +331,9 @@
       "identifier": "active_directory_ldap",
       "status": "supported",
       "description": {
-        "en": "Native support for multiple LDAP, Active Directory, and ADLDS directories as authentication sources."
+        "en": "Native support for multiple LDAP, Active Directory, and ADLDS directories as authentication sources.",
+        "es": "Compatibilidad nativa con múltiples directorios LDAP, Active Directory y ADLDS como fuentes de autenticación.",
+        "ja": "複数の LDAP、Active Directory、ADLDS ディレクトリを認証ソースとしてネイティブにサポートします。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -284,7 +342,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Microsoft Entra ID / Azure AD is reachable via standard LDAP/AD directory integration, and Evidian IGA ships a dedicated Office 365 connector for provisioning."
+        "en": "Microsoft Entra ID / Azure AD is reachable via standard LDAP/AD directory integration, and Evidian IGA ships a dedicated Office 365 connector for provisioning.",
+        "es": "Microsoft Entra ID / Azure AD es accesible mediante la integración estándar de directorios LDAP/AD, y Evidian IGA incluye un conector específico de Office 365 para el aprovisionamiento.",
+        "ja": "Microsoft Entra ID / Azure AD は標準の LDAP/AD ディレクトリ統合で利用でき、Evidian IGA にはプロビジョニング用の専用 Office 365 コネクターが付属します。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -293,7 +353,9 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "description": {
-        "en": "Evidian IGA provides standard connectors for LDAP, SQL, CSV, Active Directory, SAP, Salesforce, Google Apps, ServiceNow, and Office 365, with reconciliation processes for provisioning."
+        "en": "Evidian IGA provides standard connectors for LDAP, SQL, CSV, Active Directory, SAP, Salesforce, Google Apps, ServiceNow, and Office 365, with reconciliation processes for provisioning.",
+        "es": "Evidian IGA ofrece conectores estándar para LDAP, SQL, CSV, Active Directory, SAP, Salesforce, Google Apps, ServiceNow y Office 365, con procesos de reconciliación para el aprovisionamiento.",
+        "ja": "Evidian IGA は、LDAP、SQL、CSV、Active Directory、SAP、Salesforce、Google Apps、ServiceNow、Office 365 向けの標準コネクターと、プロビジョニング用のリコンシリエーションプロセスを提供します。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -302,7 +364,9 @@
       "identifier": "password_hash_import",
       "status": "unknown",
       "description": {
-        "en": "Password hash import is not documented on Evidian's public product pages."
+        "en": "Password hash import is not documented on Evidian's public product pages.",
+        "es": "La importación de hashes de contraseñas no está documentada en las páginas públicas de producto de Evidian.",
+        "ja": "パスワードハッシュのインポートは、Evidian の公開製品ページにはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -310,7 +374,9 @@
       "identifier": "bulk_user_export",
       "status": "partial",
       "description": {
-        "en": "IGA connectors support bidirectional reconciliation with source/target systems, but a dedicated bulk export API is not explicitly documented."
+        "en": "IGA connectors support bidirectional reconciliation with source/target systems, but a dedicated bulk export API is not explicitly documented.",
+        "es": "Los conectores de IGA admiten la reconciliación bidireccional con sistemas de origen/destino, pero no se documenta explícitamente una API dedicada de exportación masiva.",
+        "ja": "IGA コネクターはソース/ターゲットシステムとの双方向リコンシリエーションをサポートしますが、専用の一括エクスポート API は明示的にはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -319,7 +385,9 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "description": {
-        "en": "IGA provisioning workflows cover user lifecycle changes and deprovisioning across connected target applications."
+        "en": "IGA provisioning workflows cover user lifecycle changes and deprovisioning across connected target applications.",
+        "es": "Los flujos de trabajo de aprovisionamiento de IGA cubren los cambios en el ciclo de vida de los usuarios y el desaprovisionamiento en las aplicaciones de destino conectadas.",
+        "ja": "IGA のプロビジョニングワークフローは、接続されたターゲットアプリケーション全体でのユーザーライフサイクルの変更とデプロビジョニングをカバーします。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -328,7 +396,9 @@
       "identifier": "upsert_on_import",
       "status": "supported",
       "description": {
-        "en": "IGA reconciliation processes are designed to create-or-update user records from source systems."
+        "en": "IGA reconciliation processes are designed to create-or-update user records from source systems.",
+        "es": "Los procesos de reconciliación de IGA están diseñados para crear o actualizar registros de usuario desde los sistemas de origen.",
+        "ja": "IGA のリコンシリエーションプロセスは、ソースシステムからユーザーレコードを作成または更新するように設計されています。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -347,7 +417,9 @@
       "identifier": "inbound_scim_provisioning",
       "status": "unknown",
       "description": {
-        "en": "Evidian IGA's provisioning connectors (LDAP, SQL, CSV, SAP, Salesforce, ServiceNow, Office 365) are documented, but SCIM 2.0 is not explicitly referenced as a supported protocol."
+        "en": "Evidian IGA's provisioning connectors (LDAP, SQL, CSV, SAP, Salesforce, ServiceNow, Office 365) are documented, but SCIM 2.0 is not explicitly referenced as a supported protocol.",
+        "es": "Los conectores de aprovisionamiento de Evidian IGA (LDAP, SQL, CSV, SAP, Salesforce, ServiceNow, Office 365) están documentados, pero SCIM 2.0 no se menciona explícitamente como protocolo compatible.",
+        "ja": "Evidian IGA のプロビジョニングコネクター(LDAP、SQL、CSV、SAP、Salesforce、ServiceNow、Office 365)はドキュメント化されていますが、SCIM 2.0 はサポート対象プロトコルとして明示的には言及されていません。"
       },
       "plans": []
     },
@@ -355,7 +427,9 @@
       "identifier": "outbound_scim_provisioning",
       "status": "unknown",
       "description": {
-        "en": "SCIM is not explicitly documented; IGA provisioning relies on proprietary connectors rather than a confirmed SCIM client role."
+        "en": "SCIM is not explicitly documented; IGA provisioning relies on proprietary connectors rather than a confirmed SCIM client role.",
+        "es": "SCIM no está documentado explícitamente; el aprovisionamiento de IGA se basa en conectores propietarios en lugar de un rol de cliente SCIM confirmado.",
+        "ja": "SCIM は明示的にはドキュメント化されていません。IGA のプロビジョニングは、確認された SCIM クライアントロールではなく、独自のコネクターに依存しています。"
       },
       "plans": []
     },
@@ -363,7 +437,9 @@
       "identifier": "scim_groups",
       "status": "unknown",
       "description": {
-        "en": "SCIM is not explicitly documented on Evidian's public product pages."
+        "en": "SCIM is not explicitly documented on Evidian's public product pages.",
+        "es": "SCIM no está documentado explícitamente en las páginas públicas de producto de Evidian.",
+        "ja": "SCIM は Evidian の公開製品ページには明示的にドキュメント化されていません。"
       },
       "plans": []
     },
@@ -371,7 +447,9 @@
       "identifier": "jit_provisioning",
       "status": "unknown",
       "description": {
-        "en": "Not explicitly documented; IGA documentation emphasizes workflow-driven provisioning rather than just-in-time federation provisioning."
+        "en": "Not explicitly documented; IGA documentation emphasizes workflow-driven provisioning rather than just-in-time federation provisioning.",
+        "es": "No está documentado explícitamente; la documentación de IGA destaca el aprovisionamiento basado en flujos de trabajo en lugar del aprovisionamiento justo a tiempo por federación.",
+        "ja": "明示的にはドキュメント化されていません。IGA のドキュメントでは、Just-in-Time のフェデレーションプロビジョニングではなく、ワークフロー駆動のプロビジョニングが重視されています。"
       },
       "plans": []
     },
@@ -384,7 +462,9 @@
       "identifier": "self_service_profile_management",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager includes user self-enrollment, self-management, and a profile management portal; Self Service Password Reset (SSPR) covers Windows password self-service."
+        "en": "Web Access Manager includes user self-enrollment, self-management, and a profile management portal; Self Service Password Reset (SSPR) covers Windows password self-service.",
+        "es": "Web Access Manager incluye autoinscripción de usuarios, autogestión y un portal de gestión de perfiles; Self Service Password Reset (SSPR) cubre el autoservicio de contraseñas de Windows.",
+        "ja": "Web Access Manager には、ユーザーのセルフ登録、セルフ管理、プロファイル管理ポータルが含まれます。Self Service Password Reset(SSPR)は Windows パスワードのセルフサービスをカバーします。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -398,7 +478,9 @@
       "identifier": "user_blocking",
       "status": "supported",
       "description": {
-        "en": "IGA user lifecycle management covers account deactivation and deprovisioning across connected applications."
+        "en": "IGA user lifecycle management covers account deactivation and deprovisioning across connected applications.",
+        "es": "La gestión del ciclo de vida de usuarios de IGA abarca la desactivación de cuentas y el desaprovisionamiento en las aplicaciones conectadas.",
+        "ja": "IGA のユーザーライフサイクル管理は、接続されたアプリケーション全体でのアカウントの無効化とデプロビジョニングをカバーします。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -407,7 +489,9 @@
       "identifier": "user_metadata",
       "status": "supported",
       "description": {
-        "en": "Dynamic user groups based on user attributes, and a profile management portal, indicate custom user attribute storage."
+        "en": "Dynamic user groups based on user attributes, and a profile management portal, indicate custom user attribute storage.",
+        "es": "Los grupos de usuarios dinámicos basados en atributos de usuario y un portal de gestión de perfiles indican almacenamiento de atributos de usuario personalizados.",
+        "ja": "ユーザー属性に基づく動的ユーザーグループとプロファイル管理ポータルから、カスタムユーザー属性の保存に対応していると考えられます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -426,7 +510,9 @@
       "identifier": "user_search",
       "status": "unknown",
       "description": {
-        "en": "Not explicitly documented in public marketing/specification pages, though user search is expected in the administration console."
+        "en": "Not explicitly documented in public marketing/specification pages, though user search is expected in the administration console.",
+        "es": "No está documentado explícitamente en las páginas públicas de marketing/especificaciones, aunque se espera la búsqueda de usuarios en la consola de administración.",
+        "ja": "公開されているマーケティング/仕様ページには明示的にドキュメント化されていませんが、管理コンソールにユーザー検索があることが想定されます。"
       },
       "plans": []
     },
@@ -434,7 +520,9 @@
       "identifier": "rbac",
       "status": "supported",
       "description": {
-        "en": "Evidian IGA implements an extended Role-Based Access Control model incorporating organizations, contexts, and business rules."
+        "en": "Evidian IGA implements an extended Role-Based Access Control model incorporating organizations, contexts, and business rules.",
+        "es": "Evidian IGA implementa un modelo extendido de control de acceso basado en roles que incorpora organizaciones, contextos y reglas de negocio.",
+        "ja": "Evidian IGA は、組織、コンテキスト、ビジネスルールを取り入れた拡張ロールベースアクセス制御モデルを実装しています。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -443,7 +531,9 @@
       "identifier": "organizations_multitenancy",
       "status": "unknown",
       "description": {
-        "en": "Not explicitly documented; multi-tenancy for the Orbion cloud offering is not detailed publicly."
+        "en": "Not explicitly documented; multi-tenancy for the Orbion cloud offering is not detailed publicly.",
+        "es": "No está documentado explícitamente; la multitenencia de la oferta en la nube Orbion no se detalla públicamente.",
+        "ja": "明示的にはドキュメント化されていません。Orbion クラウド製品のマルチテナンシーについては、公開情報で詳細に説明されていません。"
       },
       "plans": []
     },
@@ -466,7 +556,9 @@
       "identifier": "abac",
       "status": "partial",
       "description": {
-        "en": "Dynamic user groups based on attributes and dynamic authorization evaluation provide attribute-based access control elements, though no formal named ABAC framework is documented."
+        "en": "Dynamic user groups based on attributes and dynamic authorization evaluation provide attribute-based access control elements, though no formal named ABAC framework is documented.",
+        "es": "Los grupos dinámicos de usuarios basados en atributos y la evaluación dinámica de la autorización aportan elementos de control de acceso basado en atributos, aunque no se documenta un marco ABAC formal con nombre.",
+        "ja": "属性に基づく動的ユーザーグループと動的な認可評価により、属性ベースのアクセス制御の要素を備えていますが、正式な名前付き ABAC フレームワークはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -475,7 +567,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "Access Control Zones provide per-URL, dynamically evaluated authorization policies for protected web applications."
+        "en": "Access Control Zones provide per-URL, dynamically evaluated authorization policies for protected web applications.",
+        "es": "Las Access Control Zones ofrecen políticas de autorización por URL, evaluadas dinámicamente, para las aplicaciones web protegidas.",
+        "ja": "Access Control Zones は、保護対象の Web アプリケーションに対して、URL ごとに動的に評価される認可ポリシーを提供します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -484,7 +578,9 @@
       "identifier": "api_authorization",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager includes an OAuth 2.0 Authorization Server and API Gateway with bearer token authentication for protecting backend APIs."
+        "en": "Web Access Manager includes an OAuth 2.0 Authorization Server and API Gateway with bearer token authentication for protecting backend APIs.",
+        "es": "Web Access Manager incluye un servidor de autorización OAuth 2.0 y una puerta de enlace de API con autenticación por token bearer para proteger las API de backend.",
+        "ja": "Web Access Manager には、バックエンド API を保護するための OAuth 2.0 Authorization Server と、bearer トークン認証を備えた API ゲートウェイが含まれます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -493,7 +589,9 @@
       "identifier": "soc2_type2",
       "status": "unknown",
       "description": {
-        "en": "No SOC 2 Type II certification is publicly disclosed. Evidian instead advertises CSPN certification (French ANSSI scheme)."
+        "en": "No SOC 2 Type II certification is publicly disclosed. Evidian instead advertises CSPN certification (French ANSSI scheme).",
+        "es": "No se divulga públicamente ninguna certificación SOC 2 Type II. En su lugar, Evidian anuncia la certificación CSPN (esquema ANSSI francés).",
+        "ja": "SOC 2 Type II 認証は公開されていません。代わりに Evidian は CSPN 認証(フランス ANSSI のスキーム)を掲げています。"
       },
       "links": ["https://www.evidian.com/products/enterprise-sso/"],
       "plans": []
@@ -507,7 +605,9 @@
       "identifier": "hipaa_baa",
       "status": "unknown",
       "description": {
-        "en": "A HIPAA white paper is published, but a Business Associate Agreement offering is not explicitly documented."
+        "en": "A HIPAA white paper is published, but a Business Associate Agreement offering is not explicitly documented.",
+        "es": "Se publica un libro blanco sobre HIPAA, pero no se documenta explícitamente una oferta de Business Associate Agreement.",
+        "ja": "HIPAA に関するホワイトペーパーは公開されていますが、Business Associate Agreement の提供は明示的にはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -525,7 +625,9 @@
       "identifier": "fedramp",
       "status": "not_supported",
       "description": {
-        "en": "Evidian is a France/EU-focused vendor; FedRAMP authorization is not disclosed or applicable to its published market focus."
+        "en": "Evidian is a France/EU-focused vendor; FedRAMP authorization is not disclosed or applicable to its published market focus.",
+        "es": "Evidian es un proveedor centrado en Francia/UE; la autorización FedRAMP no se divulga ni aplica a su mercado objetivo publicado.",
+        "ja": "Evidian はフランス/EU を重視するベンダーであり、FedRAMP 認可は公開されておらず、公表されている市場フォーカスには該当しません。"
       },
       "plans": []
     },
@@ -533,7 +635,9 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager and IGA include GDPR compliance assistance, with a dedicated Personal Data governance reporting area in IGA."
+        "en": "Web Access Manager and IGA include GDPR compliance assistance, with a dedicated Personal Data governance reporting area in IGA.",
+        "es": "Web Access Manager e IGA incluyen asistencia para el cumplimiento del RGPD, con un área específica de informes de gobernanza de datos personales en IGA.",
+        "ja": "Web Access Manager と IGA には GDPR 準拠の支援機能が含まれ、IGA には個人データガバナンス専用のレポート領域があります。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -542,7 +646,9 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "partial",
       "description": {
-        "en": "GDPR compliance reporting and personal-data governance workflows exist in IGA, but a dedicated right-to-erasure API/workflow is not separately documented."
+        "en": "GDPR compliance reporting and personal-data governance workflows exist in IGA, but a dedicated right-to-erasure API/workflow is not separately documented.",
+        "es": "Existen informes de cumplimiento del RGPD y flujos de trabajo de gobernanza de datos personales en IGA, pero no se documenta por separado una API/flujo dedicado de derecho de supresión.",
+        "ja": "IGA には GDPR 準拠レポートと個人データガバナンスのワークフローがありますが、専用の消去権 API/ワークフローは個別にはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -551,7 +657,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "Consent management is a documented feature of Web Access Manager, alongside GDPR compliance assistance."
+        "en": "Consent management is a documented feature of Web Access Manager, alongside GDPR compliance assistance.",
+        "es": "La gestión del consentimiento es una funcionalidad documentada de Web Access Manager, junto con la asistencia para el cumplimiento del RGPD.",
+        "ja": "同意管理は Web Access Manager でドキュメント化されている機能で、GDPR 準拠の支援機能と併せて提供されます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -560,7 +668,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "On-premises and private cloud deployment give operators full control over data residency and region; Orbion cloud regions are not detailed publicly."
+        "en": "On-premises and private cloud deployment give operators full control over data residency and region; Orbion cloud regions are not detailed publicly.",
+        "es": "El despliegue on-premises y en nube privada da a los operadores el control total sobre la residencia de los datos y la región; las regiones de la nube Orbion no se detallan públicamente.",
+        "ja": "オンプレミスおよびプライベートクラウドでのデプロイにより、運用者はデータ所在地とリージョンを完全に管理できます。Orbion クラウドのリージョンは公開情報で詳細に説明されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -569,7 +679,9 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "description": {
-        "en": "Cross-platform (Linux, Windows) on-premises deployment and private cloud protection for VMware vCloud Directory are documented."
+        "en": "Cross-platform (Linux, Windows) on-premises deployment and private cloud protection for VMware vCloud Directory are documented.",
+        "es": "Se documentan el despliegue on-premises multiplataforma (Linux, Windows) y la protección en nube privada para VMware vCloud Directory.",
+        "ja": "クロスプラットフォーム(Linux、Windows)のオンプレミスデプロイと、VMware vCloud Directory向けのプライベートクラウド保護がドキュメント化されています。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -578,7 +690,9 @@
       "identifier": "audit_log_retention",
       "status": "supported",
       "description": {
-        "en": "Complete activity recording in W3C Extended Log File Format with configurable retention policies; IGA adds centralized audit consolidation."
+        "en": "Complete activity recording in W3C Extended Log File Format with configurable retention policies; IGA adds centralized audit consolidation.",
+        "es": "Registro completo de la actividad en formato W3C Extended Log File con políticas de retención configurables; IGA añade la consolidación centralizada de auditoría.",
+        "ja": "W3C Extended Log File Format による完全なアクティビティ記録と、設定可能な保持ポリシーを備えています。IGA は一元化された監査の集約を追加します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -587,7 +701,9 @@
       "identifier": "audit_log_streaming",
       "status": "partial",
       "description": {
-        "en": "Evidian Analytics & Intelligence consolidates audit data for anomaly detection and compliance reporting; a documented SIEM streaming integration is not confirmed."
+        "en": "Evidian Analytics & Intelligence consolidates audit data for anomaly detection and compliance reporting; a documented SIEM streaming integration is not confirmed.",
+        "es": "Evidian Analytics & Intelligence consolida los datos de auditoría para la detección de anomalías y los informes de cumplimiento; no se confirma una integración documentada de streaming a SIEM.",
+        "ja": "Evidian Analytics & Intelligence は、異常検知とコンプライアンスレポートのために監査データを集約しますが、SIEM へのストリーミング統合がドキュメント化されていることは確認されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -596,7 +712,9 @@
       "identifier": "security_center",
       "status": "supported",
       "description": {
-        "en": "Evidian Analytics & Intelligence provides dashboards (application accesses, audit activity, password changes, authentication activity) for trend and risk analysis."
+        "en": "Evidian Analytics & Intelligence provides dashboards (application accesses, audit activity, password changes, authentication activity) for trend and risk analysis.",
+        "es": "Evidian Analytics & Intelligence ofrece paneles (accesos a aplicaciones, actividad de auditoría, cambios de contraseña, actividad de autenticación) para el análisis de tendencias y riesgos.",
+        "ja": "Evidian Analytics & Intelligence は、傾向とリスクの分析のためのダッシュボード(アプリケーションアクセス、監査アクティビティ、パスワード変更、認証アクティビティ)を提供します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -605,7 +723,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "AES encryption is used for sensitive configuration and authentication data."
+        "en": "AES encryption is used for sensitive configuration and authentication data.",
+        "es": "Se usa cifrado AES para la configuración sensible y los datos de autenticación.",
+        "ja": "機密性の高い構成データと認証データには AES 暗号化が使用されます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -614,7 +734,9 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "description": {
-        "en": "SSL/HTTPS and LDAPS are supported with configurable strong cipher algorithms."
+        "en": "SSL/HTTPS and LDAPS are supported with configurable strong cipher algorithms.",
+        "es": "SSL/HTTPS y LDAPS son compatibles, con algoritmos de cifrado robustos configurables.",
+        "ja": "SSL/HTTPS と LDAPS をサポートし、強力な暗号アルゴリズムを設定できます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -623,7 +745,9 @@
       "identifier": "customer_managed_keys",
       "status": "unknown",
       "description": {
-        "en": "On-premises deployment gives operators full control of key material in principle, but a documented BYOK/HSM integration is not confirmed."
+        "en": "On-premises deployment gives operators full control of key material in principle, but a documented BYOK/HSM integration is not confirmed.",
+        "es": "El despliegue on-premises da a los operadores el control total del material de claves en principio, pero no se confirma una integración documentada de BYOK/HSM.",
+        "ja": "オンプレミスデプロイでは、原則として運用者が鍵素材を完全に管理できますが、ドキュメント化された BYOK/HSM 統合は確認されていません。"
       },
       "plans": []
     },
@@ -631,7 +755,9 @@
       "identifier": "bot_detection",
       "status": "partial",
       "description": {
-        "en": "DoS protection can be configured at the reverse-proxy level, but a dedicated CAPTCHA or bot-detection feature is not documented."
+        "en": "DoS protection can be configured at the reverse-proxy level, but a dedicated CAPTCHA or bot-detection feature is not documented.",
+        "es": "La protección contra DoS se puede configurar a nivel de proxy inverso, pero no se documenta una funcionalidad dedicada de CAPTCHA o detección de bots.",
+        "ja": "リバースプロキシレベルで DoS 対策を設定できますが、専用の CAPTCHA やボット検出機能はドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -640,7 +766,9 @@
       "identifier": "brute_force_protection",
       "status": "partial",
       "description": {
-        "en": "DoS protection configuration is documented at the reverse-proxy level; a dedicated account lockout/throttling policy is not separately documented."
+        "en": "DoS protection configuration is documented at the reverse-proxy level; a dedicated account lockout/throttling policy is not separately documented.",
+        "es": "La configuración de protección contra DoS está documentada a nivel de proxy inverso; no se documenta por separado una política dedicada de bloqueo de cuentas/limitación.",
+        "ja": "DoS 対策の設定はリバースプロキシレベルでドキュメント化されていますが、専用のアカウントロックアウト/スロットリングポリシーは個別にはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -654,7 +782,9 @@
       "identifier": "breached_password_detection",
       "status": "not_supported",
       "description": {
-        "en": "No known-breach password checking (e.g. Have I Been Pwned-style) is documented."
+        "en": "No known-breach password checking (e.g. Have I Been Pwned-style) is documented.",
+        "es": "No se documenta ninguna comprobación de contraseñas frente a filtraciones conocidas (p. ej., al estilo de Have I Been Pwned).",
+        "ja": "既知の漏洩パスワードのチェック(例: Have I Been Pwned 方式)はドキュメント化されていません。"
       },
       "plans": []
     },
@@ -662,7 +792,9 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "description": {
-        "en": "No dark web credential monitoring feature is documented."
+        "en": "No dark web credential monitoring feature is documented.",
+        "es": "No se documenta ninguna funcionalidad de monitorización de credenciales en la dark web.",
+        "ja": "ダークウェブでの資格情報監視機能はドキュメント化されていません。"
       },
       "plans": []
     },
@@ -670,7 +802,9 @@
       "identifier": "tenant_acl",
       "status": "partial",
       "description": {
-        "en": "Access Control Zones provide service-isolation and per-URL access policies, which can function as a coarse-grained ACL mechanism, though a dedicated IP allowlist/blocklist feature is not separately documented."
+        "en": "Access Control Zones provide service-isolation and per-URL access policies, which can function as a coarse-grained ACL mechanism, though a dedicated IP allowlist/blocklist feature is not separately documented.",
+        "es": "Las Access Control Zones ofrecen aislamiento de servicios y políticas de acceso por URL, que pueden funcionar como un mecanismo de ACL de grano grueso, aunque no se documenta por separado una funcionalidad dedicada de lista de IP permitidas/bloqueadas.",
+        "ja": "Access Control Zones はサービス分離と URL ごとのアクセスポリシーを提供し、粗粒度の ACL として機能させることができますが、専用の IP 許可リスト/拒否リスト機能は個別にはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -684,7 +818,9 @@
       "identifier": "per_org_branding",
       "status": "partial",
       "description": {
-        "en": "Login and portal templates are customizable per deployment, but distinct per-organization/per-tenant branding is not explicitly documented."
+        "en": "Login and portal templates are customizable per deployment, but distinct per-organization/per-tenant branding is not explicitly documented.",
+        "es": "Las plantillas de inicio de sesión y de portal son personalizables por despliegue, pero no se documenta explícitamente una marca distinta por organización/inquilino.",
+        "ja": "ログインおよびポータルのテンプレートはデプロイメントごとにカスタマイズできますが、組織/テナントごとの個別のブランディングは明示的にはドキュメント化されていません。"
       },
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
     },
@@ -692,7 +828,9 @@
       "identifier": "per_org_mfa_policy",
       "status": "supported",
       "description": {
-        "en": "Authentication policies, including chained multi-factor requirements, are configurable per Access Control Zone / protected application."
+        "en": "Authentication policies, including chained multi-factor requirements, are configurable per Access Control Zone / protected application.",
+        "es": "Las políticas de autenticación, incluidos los requisitos multifactor encadenados, se pueden configurar por Access Control Zone / aplicación protegida.",
+        "ja": "連鎖した多要素要件を含む認証ポリシーは、Access Control Zone/保護対象アプリケーションごとに設定できます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -701,7 +839,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Web Access Manager's reverse-proxy gateway serves a hosted login portal for protected web applications."
+        "en": "Web Access Manager's reverse-proxy gateway serves a hosted login portal for protected web applications.",
+        "es": "La puerta de enlace de proxy inverso de Web Access Manager sirve un portal de inicio de sesión alojado para las aplicaciones web protegidas.",
+        "ja": "Web Access Manager のリバースプロキシゲートウェイは、保護対象の Web アプリケーション向けにホスト型ログインポータルを提供します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -710,7 +850,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "CIAM Connect SDK (JavaScript) allows embedding authentication flows directly into custom application UIs."
+        "en": "CIAM Connect SDK (JavaScript) allows embedding authentication flows directly into custom application UIs.",
+        "es": "CIAM Connect SDK (JavaScript) permite incrustar los flujos de autenticación directamente en las interfaces de aplicaciones personalizadas.",
+        "ja": "CIAM Connect SDK(JavaScript)により、認証フローをカスタムアプリケーション UI に直接埋め込むことができます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -719,7 +861,9 @@
       "identifier": "white_label",
       "status": "partial",
       "description": {
-        "en": "Login page templates are customizable, but full white-labeling (complete removal of Evidian branding) is not explicitly documented."
+        "en": "Login page templates are customizable, but full white-labeling (complete removal of Evidian branding) is not explicitly documented.",
+        "es": "Las plantillas de la página de inicio de sesión son personalizables, pero no se documenta explícitamente la marca blanca completa (eliminación total de la marca Evidian).",
+        "ja": "ログインページのテンプレートはカスタマイズできますが、完全なホワイトラベル化(Evidian ブランディングの完全な削除)は明示的にはドキュメント化されていません。"
       },
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
     },
@@ -727,7 +871,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Form-based authentication supports customizable, multi-language login pages."
+        "en": "Form-based authentication supports customizable, multi-language login pages.",
+        "es": "La autenticación basada en formularios admite páginas de inicio de sesión personalizables y multilingües.",
+        "ja": "フォームベース認証は、カスタマイズ可能な多言語ログインページをサポートします。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -736,7 +882,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "partial",
       "description": {
-        "en": "CIAM Connect SDK (JavaScript) supports embedding authentication, but a broader library of prebuilt UI components is not documented."
+        "en": "CIAM Connect SDK (JavaScript) supports embedding authentication, but a broader library of prebuilt UI components is not documented.",
+        "es": "CIAM Connect SDK (JavaScript) permite incrustar la autenticación, pero no se documenta una biblioteca más amplia de componentes de interfaz prediseñados.",
+        "ja": "CIAM Connect SDK(JavaScript)は認証の埋め込みをサポートしますが、より幅広いビルド済み UI コンポーネントライブラリはドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -745,7 +893,9 @@
       "identifier": "login_analytics",
       "status": "supported",
       "description": {
-        "en": "Evidian Analytics & Intelligence and IGA reporting cover authentication activity dashboards, alongside optional Google Analytics integration."
+        "en": "Evidian Analytics & Intelligence and IGA reporting cover authentication activity dashboards, alongside optional Google Analytics integration.",
+        "es": "Evidian Analytics & Intelligence y los informes de IGA cubren paneles de actividad de autenticación, junto con una integración opcional con Google Analytics.",
+        "ja": "Evidian Analytics & Intelligence と IGA のレポートは認証アクティビティのダッシュボードをカバーし、オプションで Google Analytics との統合も可能です。"
       },
       "links": ["https://www.evidian.com/products/web-sso/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -754,7 +904,9 @@
       "identifier": "sdk_coverage",
       "status": "partial",
       "description": {
-        "en": "CIAM Connect SDK (JavaScript) and a custom-authentication SDK are documented; broader multi-language SDK coverage is not confirmed."
+        "en": "CIAM Connect SDK (JavaScript) and a custom-authentication SDK are documented; broader multi-language SDK coverage is not confirmed.",
+        "es": "Se documentan CIAM Connect SDK (JavaScript) y un SDK de autenticación personalizada; no se confirma una cobertura de SDK multilenguaje más amplia.",
+        "ja": "CIAM Connect SDK(JavaScript)とカスタム認証 SDK がドキュメント化されています。より幅広い多言語 SDK のカバレッジは確認されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -763,7 +915,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "RESTful Administration API is documented for Web Access Manager configuration and management."
+        "en": "RESTful Administration API is documented for Web Access Manager configuration and management.",
+        "es": "Se documenta una API de administración RESTful para la configuración y gestión de Web Access Manager.",
+        "ja": "Web Access Manager の構成と管理のための RESTful Administration API がドキュメント化されています。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -772,7 +926,9 @@
       "identifier": "authentication_api_rate_limits",
       "status": "partial",
       "description": {
-        "en": "DoS protection configuration is documented at the reverse-proxy level; explicit per-endpoint authentication API rate limit documentation is not confirmed."
+        "en": "DoS protection configuration is documented at the reverse-proxy level; explicit per-endpoint authentication API rate limit documentation is not confirmed.",
+        "es": "La configuración de protección contra DoS está documentada a nivel de proxy inverso; no se confirma documentación explícita de límites de tasa de la API de autenticación por endpoint.",
+        "ja": "DoS 対策の設定はリバースプロキシレベルでドキュメント化されています。エンドポイントごとの認証 API のレート制限に関する明確なドキュメントは確認されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -781,7 +937,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Post-Authentication and Post-Authorization hooks, plus custom authentication via SDK, provide extensibility points."
+        "en": "Post-Authentication and Post-Authorization hooks, plus custom authentication via SDK, provide extensibility points.",
+        "es": "Los hooks de Post-Authentication y Post-Authorization, además de la autenticación personalizada mediante SDK, ofrecen puntos de extensibilidad.",
+        "ja": "Post-Authentication および Post-Authorization フックと、SDK によるカスタム認証が拡張ポイントを提供します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -790,7 +948,9 @@
       "identifier": "typescript_in_actions",
       "status": "not_supported",
       "description": {
-        "en": "Extensibility is via server-side hooks and a custom-authentication SDK; a managed TypeScript/JavaScript runtime for server-side logic is not documented."
+        "en": "Extensibility is via server-side hooks and a custom-authentication SDK; a managed TypeScript/JavaScript runtime for server-side logic is not documented.",
+        "es": "La extensibilidad se realiza mediante hooks del lado del servidor y un SDK de autenticación personalizada; no se documenta un entorno de ejecución TypeScript/JavaScript gestionado para la lógica del lado del servidor.",
+        "ja": "拡張はサーバーサイドフックとカスタム認証 SDK によって行います。サーバーサイドロジック用のマネージド TypeScript/JavaScript ランタイムはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -798,7 +958,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Self-hosted reverse-proxy deployment supports multiple contact points and any custom domain, with X.509v3 wildcard certificate support."
+        "en": "Self-hosted reverse-proxy deployment supports multiple contact points and any custom domain, with X.509v3 wildcard certificate support.",
+        "es": "El despliegue autoalojado con proxy inverso admite múltiples puntos de contacto y cualquier dominio personalizado, con compatibilidad con certificados comodín X.509v3.",
+        "ja": "セルフホスト型のリバースプロキシデプロイは、複数のコンタクトポイントと任意のカスタムドメインをサポートし、X.509v3 ワイルドカード証明書にも対応します。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -807,7 +969,9 @@
       "identifier": "deploy_cli",
       "status": "partial",
       "description": {
-        "en": "The RESTful Administration API allows scripted configuration management, but a dedicated deploy CLI is not documented."
+        "en": "The RESTful Administration API allows scripted configuration management, but a dedicated deploy CLI is not documented.",
+        "es": "La API de administración RESTful permite la gestión de la configuración mediante scripts, pero no se documenta una CLI de despliegue dedicada.",
+        "ja": "RESTful Administration API によりスクリプトによる構成管理が可能ですが、専用のデプロイ CLI はドキュメント化されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification-22/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -816,7 +980,9 @@
       "identifier": "terraform_provider",
       "status": "not_supported",
       "description": {
-        "en": "No official or community Terraform provider is documented for Evidian products."
+        "en": "No official or community Terraform provider is documented for Evidian products.",
+        "es": "No se documenta ningún proveedor de Terraform oficial ni comunitario para los productos de Evidian.",
+        "ja": "Evidian 製品向けの公式またはコミュニティの Terraform プロバイダーはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -824,7 +990,9 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "description": {
-        "en": "IGA connects to LDAP, SQL, CSV, SAP, Salesforce, Google Apps, ServiceNow, and Office 365 as source/target systems; WAM supports multiple directory backends."
+        "en": "IGA connects to LDAP, SQL, CSV, SAP, Salesforce, Google Apps, ServiceNow, and Office 365 as source/target systems; WAM supports multiple directory backends.",
+        "es": "IGA se conecta a LDAP, SQL, CSV, SAP, Salesforce, Google Apps, ServiceNow y Office 365 como sistemas de origen/destino; WAM admite múltiples backends de directorio.",
+        "ja": "IGA は、LDAP、SQL、CSV、SAP、Salesforce、Google Apps、ServiceNow、Office 365 にソース/ターゲットシステムとして接続します。WAM は複数のディレクトリバックエンドをサポートします。"
       },
       "links": ["https://www.evidian.com/products/identity-governance-and-administration-iga-10/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -833,7 +1001,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "URL notification webhooks in JSON format are documented as part of Web Access Manager's API capabilities."
+        "en": "URL notification webhooks in JSON format are documented as part of Web Access Manager's API capabilities.",
+        "es": "Los webhooks de notificación por URL en formato JSON están documentados como parte de las capacidades de API de Web Access Manager.",
+        "ja": "JSON 形式の URL 通知 Webhook が、Web Access Manager の API 機能の一部としてドキュメント化されています。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -842,7 +1012,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Form detection and automatic completion, plus customizable multi-language login templates, allow login page customization."
+        "en": "Form detection and automatic completion, plus customizable multi-language login templates, allow login page customization.",
+        "es": "La detección y compleción automática de formularios, junto con plantillas de inicio de sesión multilingües personalizables, permiten personalizar la página de inicio de sesión.",
+        "ja": "フォームの検出と自動入力、およびカスタマイズ可能な多言語ログインテンプレートにより、ログインページをカスタマイズできます。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -856,7 +1028,9 @@
       "identifier": "email_templates",
       "status": "unknown",
       "description": {
-        "en": "Email OTP delivery is documented, but customizable email template management is not explicitly confirmed."
+        "en": "Email OTP delivery is documented, but customizable email template management is not explicitly confirmed.",
+        "es": "La entrega de OTP por correo electrónico está documentada, pero no se confirma explícitamente la gestión personalizable de plantillas de correo.",
+        "ja": "メール OTP 配信はドキュメント化されていますが、カスタマイズ可能なメールテンプレート管理は明示的には確認されていません。"
       },
       "plans": []
     },
@@ -864,7 +1038,9 @@
       "identifier": "custom_oidc_claims",
       "status": "partial",
       "description": {
-        "en": "HTTP header injection with user attributes is documented at the gateway level; a dedicated OIDC ID token/claims customization API is not separately confirmed."
+        "en": "HTTP header injection with user attributes is documented at the gateway level; a dedicated OIDC ID token/claims customization API is not separately confirmed.",
+        "es": "La inyección de cabeceras HTTP con atributos de usuario está documentada a nivel de puerta de enlace; no se confirma por separado una API dedicada de personalización de claims/ID token de OIDC.",
+        "ja": "ユーザー属性を使用した HTTP ヘッダー注入がゲートウェイレベルでドキュメント化されています。専用の OIDC ID トークン/クレームカスタマイズ API は個別には確認されていません。"
       },
       "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
       "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -873,7 +1049,9 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "description": {
-        "en": "Authentication and authorization policies are configured via the administration console rather than a visual no-code flow builder."
+        "en": "Authentication and authorization policies are configured via the administration console rather than a visual no-code flow builder.",
+        "es": "Las políticas de autenticación y autorización se configuran mediante la consola de administración en lugar de un constructor de flujos visual sin código.",
+        "ja": "認証・認可ポリシーは、ビジュアルなノーコードフロービルダーではなく、管理コンソールで構成します。"
       },
       "plans": []
     },
@@ -886,7 +1064,9 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "description": {
-        "en": "No support for W3C Verifiable Credentials or decentralized identity (DID) standards is documented."
+        "en": "No support for W3C Verifiable Credentials or decentralized identity (DID) standards is documented.",
+        "es": "No se documenta compatibilidad con Verifiable Credentials de W3C ni con estándares de identidad descentralizada (DID).",
+        "ja": "W3C Verifiable Credentials や分散型 ID(DID)標準のサポートはドキュメント化されていません。"
       },
       "plans": []
     },
@@ -894,7 +1074,9 @@
       "identifier": "billing_integration",
       "status": "not_supported",
       "description": {
-        "en": "No built-in billing or subscription management integration is documented."
+        "en": "No built-in billing or subscription management integration is documented.",
+        "es": "No se documenta ninguna integración integrada de facturación o gestión de suscripciones.",
+        "ja": "組み込みの課金/サブスクリプション管理の統合はドキュメント化されていません。"
       },
       "plans": []
     },
@@ -902,7 +1084,9 @@
       "identifier": "agentic_identity",
       "status": "not_supported",
       "description": {
-        "en": "No AI agent identity features are documented. Evidian's product line targets traditional workforce (B2E) and customer (B2C/CIAM) access management."
+        "en": "No AI agent identity features are documented. Evidian's product line targets traditional workforce (B2E) and customer (B2C/CIAM) access management.",
+        "es": "No se documentan funcionalidades de identidad para agentes de IA. La línea de productos de Evidian se dirige a la gestión de acceso tradicional de la plantilla (B2E) y de los clientes (B2C/CIAM).",
+        "ja": "AI エージェントの ID に関する機能はドキュメント化されていません。Evidian の製品ラインは、従来型のワークフォース(B2E)および顧客(B2C/CIAM)のアクセス管理を対象としています。"
       },
       "plans": []
     },
@@ -911,7 +1095,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public statement specific to the Evidian IAM/CIAM product regarding TLS post-quantum hybrid key exchange was found on evidian.com or in Eviden press materials."
+        "en": "No public statement specific to the Evidian IAM/CIAM product regarding TLS post-quantum hybrid key exchange was found on evidian.com or in Eviden press materials.",
+        "es": "No se encontró ninguna declaración pública específica sobre el producto IAM/CIAM de Evidian en relación con el intercambio de claves híbrido poscuántico de TLS en evidian.com ni en los materiales de prensa de Eviden.",
+        "ja": "Evidian の IAM/CIAM 製品における TLS のポスト量子ハイブリッド鍵交換に特化した公式な声明は、evidian.com にも Eviden のプレス資料にも見つかりませんでした。"
       },
       "links": ["https://www.evidian.com/"],
       "plans": []
@@ -921,7 +1107,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public documentation found showing Evidian IAM supports PQC signature algorithms (ML-DSA/Dilithium, SLH-DSA/SPHINCS+, Falcon) for SAML assertions, JWTs, or OIDC tokens."
+        "en": "No public documentation found showing Evidian IAM supports PQC signature algorithms (ML-DSA/Dilithium, SLH-DSA/SPHINCS+, Falcon) for SAML assertions, JWTs, or OIDC tokens.",
+        "es": "No se encontró documentación pública que demuestre que Evidian IAM admita algoritmos de firma PQC (ML-DSA/Dilithium, SLH-DSA/SPHINCS+, Falcon) para aserciones SAML, JWT o tokens OIDC.",
+        "ja": "Evidian IAM が、SAML アサーション、JWT、OIDC トークン向けの PQC 署名アルゴリズム(ML-DSA/Dilithium、SLH-DSA/SPHINCS+、Falcon)をサポートしていることを示す公開ドキュメントは見つかりませんでした。"
       },
       "plans": []
     },
@@ -930,7 +1118,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Parent company Eviden (Atos) runs a company-wide quantum-safe security practice (post-quantum-ready digital identity announced April 2023, PQC HSMaaS launched October 2024), but the named 'post-quantum ready' products are IDnomic PKI and Cryptovision GreenShield - not Evidian IAM/CIAM itself. No publication commits the Evidian IAM product to a PQC migration roadmap, so without product evidence status is unknown."
+        "en": "Parent company Eviden (Atos) runs a company-wide quantum-safe security practice (post-quantum-ready digital identity announced April 2023, PQC HSMaaS launched October 2024), but the named 'post-quantum ready' products are IDnomic PKI and Cryptovision GreenShield - not Evidian IAM/CIAM itself. No publication commits the Evidian IAM product to a PQC migration roadmap, so without product evidence status is unknown.",
+        "es": "La empresa matriz Eviden (Atos) mantiene una práctica de seguridad cuántica segura a nivel de toda la empresa (identidad digital preparada para la era poscuántica anunciada en abril de 2023, HSMaaS PQC lanzado en octubre de 2024), pero los productos con nombre «post-quantum ready» son IDnomic PKI y Cryptovision GreenShield, no Evidian IAM/CIAM en sí. Ninguna publicación compromete al producto Evidian IAM con una hoja de ruta de migración a PQC, por lo que, sin evidencia del producto, el estado es desconocido.",
+        "ja": "親会社の Eviden(Atos)は、全社的な耐量子セキュリティの取り組みを行っています(ポスト量子対応のデジタル ID を 2023 年 4 月に発表、PQC HSMaaS を 2024 年 10 月に開始)が、「ポスト量子対応」と名付けられた製品は IDnomic PKI と Cryptovision GreenShield であり、Evidian IAM/CIAM 自体ではありません。Evidian IAM 製品に PQC 移行ロードマップを約束した公表資料はなく、製品に関する根拠がないため、ステータスは不明です。"
       },
       "links": [
         "https://eviden.com/insights/press-releases/eviden-to-launch-first-post-quantum-ready-solutions-for-digital-identity/",
@@ -987,7 +1177,9 @@
         "identifier": "implicit_grant",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Implicit grant is documented as a supported grant type."
+          "en": "OAuth 2.0 Implicit grant is documented as a supported grant type.",
+          "es": "La concesión implícita de OAuth 2.0 está documentada como tipo de concesión compatible.",
+          "ja": "OAuth 2.0 Implicit グラントは、サポートされるグラントタイプとしてドキュメント化されています。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -996,7 +1188,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Authorization grant (authorization code flow) is documented as a supported grant type."
+          "en": "OAuth 2.0 Authorization grant (authorization code flow) is documented as a supported grant type.",
+          "es": "La concesión de autorización de OAuth 2.0 (flujo de código de autorización) está documentada como tipo de concesión compatible.",
+          "ja": "OAuth 2.0 Authorization グラント(認可コードフロー)は、サポートされるグラントタイプとしてドキュメント化されています。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -1005,7 +1199,9 @@
         "identifier": "pkce_extension",
         "status": "unknown",
         "description": {
-          "en": "PKCE (RFC 7636) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "PKCE (RFC 7636) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "PKCE (RFC 7636) no está documentado explícitamente para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "PKCE(RFC 7636)は、Evidian の OAuth 2.0 Authorization Server については明示的にはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1013,7 +1209,9 @@
         "identifier": "par_extension",
         "status": "unknown",
         "description": {
-          "en": "Pushed Authorization Requests (RFC 9126) are not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Pushed Authorization Requests (RFC 9126) are not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Las Pushed Authorization Requests (RFC 9126) no están documentadas para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Pushed Authorization Requests(RFC 9126)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1021,7 +1219,9 @@
         "identifier": "rar_extension",
         "status": "unknown",
         "description": {
-          "en": "Rich Authorization Requests (RFC 9396) are not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Rich Authorization Requests (RFC 9396) are not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Las Rich Authorization Requests (RFC 9396) no están documentadas para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Rich Authorization Requests(RFC 9396)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1029,7 +1229,9 @@
         "identifier": "jar_extension",
         "status": "unknown",
         "description": {
-          "en": "JWT Secured Authorization Requests (RFC 9101) are not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "JWT Secured Authorization Requests (RFC 9101) are not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Las JWT Secured Authorization Requests (RFC 9101) no están documentadas para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "JWT Secured Authorization Requests(RFC 9101)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1037,7 +1239,9 @@
         "identifier": "client_credentials_grant",
         "status": "supported",
         "description": {
-          "en": "OAuth 2.0 Client Credentials grant is documented as a supported grant type."
+          "en": "OAuth 2.0 Client Credentials grant is documented as a supported grant type.",
+          "es": "La concesión de credenciales de cliente de OAuth 2.0 está documentada como tipo de concesión compatible.",
+          "ja": "OAuth 2.0 Client Credentials グラントは、サポートされるグラントタイプとしてドキュメント化されています。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -1046,7 +1250,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "Resource Owner Password Credentials grant is not among the grant types documented for Web Access Manager's OAuth 2.0 Authorization Server."
+          "en": "Resource Owner Password Credentials grant is not among the grant types documented for Web Access Manager's OAuth 2.0 Authorization Server.",
+          "es": "La concesión Resource Owner Password Credentials no figura entre los tipos de concesión documentados para el servidor de autorización OAuth 2.0 de Web Access Manager.",
+          "ja": "Resource Owner Password Credentials グラントは、Web Access Manager の OAuth 2.0 Authorization Server でドキュメント化されているグラントタイプに含まれていません。"
         },
         "plans": []
       },
@@ -1059,7 +1265,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "unknown",
         "description": {
-          "en": "OAuth 2.0 Token Exchange (RFC 8693) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "OAuth 2.0 Token Exchange (RFC 8693) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "El intercambio de tokens de OAuth 2.0 (RFC 8693) no está documentado para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "OAuth 2.0 Token Exchange(RFC 8693)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1067,7 +1275,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "not_supported",
         "description": {
-          "en": "Device Authorization Grant (RFC 8628) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Device Authorization Grant (RFC 8628) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "La Device Authorization Grant (RFC 8628) no está documentada para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Device Authorization Grant(RFC 8628)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1075,7 +1285,9 @@
         "identifier": "urn:openid:params:grant-type:ciba",
         "status": "not_supported",
         "description": {
-          "en": "Client-Initiated Backchannel Authentication (CIBA) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Client-Initiated Backchannel Authentication (CIBA) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Client-Initiated Backchannel Authentication (CIBA) no está documentada para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Client-Initiated Backchannel Authentication(CIBA)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1083,7 +1295,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
         "status": "unknown",
         "description": {
-          "en": "JWT Bearer grant type (RFC 7523) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "JWT Bearer grant type (RFC 7523) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "El tipo de concesión JWT Bearer (RFC 7523) no está documentado explícitamente para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "JWT Bearer グラントタイプ(RFC 7523)は、Evidian の OAuth 2.0 Authorization Server については明示的にはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1091,7 +1305,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
         "status": "partial",
         "description": {
-          "en": "Web Access Manager documents \"SAML Token Translation\" between SAML assertions and OAuth tokens, which overlaps with SAML 2.0 Bearer grant (RFC 7522) functionality, though standard-flow conformance is not explicitly confirmed."
+          "en": "Web Access Manager documents \"SAML Token Translation\" between SAML assertions and OAuth tokens, which overlaps with SAML 2.0 Bearer grant (RFC 7522) functionality, though standard-flow conformance is not explicitly confirmed.",
+          "es": "Web Access Manager documenta la «SAML Token Translation» entre aserciones SAML y tokens OAuth, que se solapa con la funcionalidad de la concesión SAML 2.0 Bearer (RFC 7522), aunque no se confirma explícitamente la conformidad con el flujo estándar.",
+          "ja": "Web Access Manager は SAML アサーションと OAuth トークン間の「SAML Token Translation」をドキュメント化しており、SAML 2.0 Bearer グラント(RFC 7522)の機能と重なりますが、標準フローへの準拠は明示的には確認されていません。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -1100,7 +1316,9 @@
         "identifier": "authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Implied by documented OAuth 2.0 Authorization Server and OpenID Connect Identity Provider roles."
+          "en": "Implied by documented OAuth 2.0 Authorization Server and OpenID Connect Identity Provider roles.",
+          "es": "Implícito por los roles documentados de servidor de autorización OAuth 2.0 y de proveedor de identidad OpenID Connect.",
+          "ja": "ドキュメント化されている OAuth 2.0 Authorization Server および OpenID Connect Identity Provider のロールから暗黙的に示されます。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -1109,7 +1327,9 @@
         "identifier": "token_endpoint",
         "status": "supported",
         "description": {
-          "en": "Implied by documented OAuth 2.0 Authorization Server and OpenID Connect Identity Provider roles."
+          "en": "Implied by documented OAuth 2.0 Authorization Server and OpenID Connect Identity Provider roles.",
+          "es": "Implícito por los roles documentados de servidor de autorización OAuth 2.0 y de proveedor de identidad OpenID Connect.",
+          "ja": "ドキュメント化されている OAuth 2.0 Authorization Server および OpenID Connect Identity Provider のロールから暗黙的に示されます。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": ["Web Access Manager / IGA / Authentication Manager / Enterprise SSO", "Orbion (IDaaS)"]
@@ -1118,7 +1338,9 @@
         "identifier": "userinfo_endpoint",
         "status": "unknown",
         "description": {
-          "en": "Not explicitly documented, though implied by Web Access Manager's OpenID Connect Identity Provider role."
+          "en": "Not explicitly documented, though implied by Web Access Manager's OpenID Connect Identity Provider role.",
+          "es": "No está documentado explícitamente, aunque está implícito por el rol de proveedor de identidad OpenID Connect de Web Access Manager.",
+          "ja": "明示的にはドキュメント化されていませんが、Web Access Manager の OpenID Connect Identity Provider ロールから暗黙的に示されます。"
         },
         "plans": []
       },
@@ -1126,7 +1348,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "unknown",
         "description": {
-          "en": "Token revocation (RFC 7009) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Token revocation (RFC 7009) is not explicitly documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "La revocación de tokens (RFC 7009) no está documentada explícitamente para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "トークン失効(RFC 7009)は、Evidian の OAuth 2.0 Authorization Server については明示的にはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1134,7 +1358,9 @@
         "identifier": "token_introspection_endpoint",
         "status": "unknown",
         "description": {
-          "en": "Web Access Manager documents API Gateway/bearer token authentication, but standard RFC 7662 token introspection is not explicitly confirmed."
+          "en": "Web Access Manager documents API Gateway/bearer token authentication, but standard RFC 7662 token introspection is not explicitly confirmed.",
+          "es": "Web Access Manager documenta la puerta de enlace de API/autenticación por token bearer, pero no se confirma explícitamente la introspección de tokens estándar de RFC 7662.",
+          "ja": "Web Access Manager は API ゲートウェイ/bearer トークン認証をドキュメント化していますが、標準の RFC 7662 トークンイントロスペクションは明示的には確認されていません。"
         },
         "plans": []
       },
@@ -1142,7 +1368,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Device Authorization Grant is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Device Authorization Grant is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "La Device Authorization Grant no está documentada para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Device Authorization Grant は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1150,7 +1378,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "unknown",
         "description": {
-          "en": "A /.well-known/openid-configuration discovery document is not referenced in Evidian's public product documentation."
+          "en": "A /.well-known/openid-configuration discovery document is not referenced in Evidian's public product documentation.",
+          "es": "Un documento de descubrimiento /.well-known/openid-configuration no se menciona en la documentación pública de producto de Evidian.",
+          "ja": "/.well-known/openid-configuration ディスカバリードキュメントは、Evidian の公開製品ドキュメントでは言及されていません。"
         },
         "plans": []
       },
@@ -1158,7 +1388,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "unknown",
         "description": {
-          "en": "OAuth Authorization Server metadata (RFC 8414) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "OAuth Authorization Server metadata (RFC 8414) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Los metadatos del servidor de autorización de OAuth (RFC 8414) no están documentados para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "OAuth Authorization Server メタデータ(RFC 8414)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1176,7 +1408,9 @@
         "identifier": "consent_prompt",
         "status": "unknown",
         "description": {
-          "en": "Web Access Manager documents a consent management feature, but the OIDC prompt=consent parameter specifically is not confirmed."
+          "en": "Web Access Manager documents a consent management feature, but the OIDC prompt=consent parameter specifically is not confirmed.",
+          "es": "Web Access Manager documenta una funcionalidad de gestión del consentimiento, pero no se confirma específicamente el parámetro prompt=consent de OIDC.",
+          "ja": "Web Access Manager には同意管理機能がドキュメント化されていますが、OIDC の prompt=consent パラメーターについては特に確認されていません。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": []
@@ -1220,7 +1454,9 @@
         "identifier": "tls_client_auth_token_endpoint_auth",
         "status": "unknown",
         "description": {
-          "en": "Web Access Manager documents X.509v3 certificate authentication for users, but mutual TLS client authentication (RFC 8705) at the token endpoint is not explicitly confirmed."
+          "en": "Web Access Manager documents X.509v3 certificate authentication for users, but mutual TLS client authentication (RFC 8705) at the token endpoint is not explicitly confirmed.",
+          "es": "Web Access Manager documenta la autenticación con certificado X.509v3 para usuarios, pero no se confirma explícitamente la autenticación de cliente con TLS mutuo (RFC 8705) en el endpoint de token.",
+          "ja": "Web Access Manager はユーザー向けの X.509v3 証明書認証をドキュメント化していますが、トークンエンドポイントでの mutual TLS クライアント認証(RFC 8705)は明示的には確認されていません。"
         },
         "links": ["https://www.evidian.com/products/web-sso/web-access-manager-specification/"],
         "plans": []
@@ -1229,7 +1465,9 @@
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
         "description": {
-          "en": "Dynamic Client Registration (RFC 7591) is not documented. OAuth/OIDC clients are configured via the administration console."
+          "en": "Dynamic Client Registration (RFC 7591) is not documented. OAuth/OIDC clients are configured via the administration console.",
+          "es": "El registro dinámico de clientes (RFC 7591) no está documentado. Los clientes OAuth/OIDC se configuran mediante la consola de administración.",
+          "ja": "Dynamic Client Registration(RFC 7591)はドキュメント化されていません。OAuth/OIDC クライアントは管理コンソールで設定します。"
         },
         "plans": []
       },
@@ -1237,7 +1475,9 @@
         "identifier": "dynamic_client_registration_management",
         "status": "not_supported",
         "description": {
-          "en": "Dynamic Client Registration Management (RFC 7592) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Dynamic Client Registration Management (RFC 7592) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "La gestión del registro dinámico de clientes (RFC 7592) no está documentada para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Dynamic Client Registration Management(RFC 7592)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1255,7 +1495,9 @@
         "identifier": "rp_initiated_logout",
         "status": "unknown",
         "description": {
-          "en": "Web Access Manager documents Single Sign-On/logout across protected applications at the gateway level, but an OIDC end_session_endpoint conforming to RP-Initiated Logout 1.0 is not explicitly confirmed."
+          "en": "Web Access Manager documents Single Sign-On/logout across protected applications at the gateway level, but an OIDC end_session_endpoint conforming to RP-Initiated Logout 1.0 is not explicitly confirmed.",
+          "es": "Web Access Manager documenta el inicio/cierre de sesión único en las aplicaciones protegidas a nivel de puerta de enlace, pero no se confirma explícitamente un end_session_endpoint de OIDC conforme a RP-Initiated Logout 1.0.",
+          "ja": "Web Access Manager は、ゲートウェイレベルで保護対象アプリケーション全体の Single Sign-On/ログアウトをドキュメント化していますが、RP-Initiated Logout 1.0 に準拠した OIDC の end_session_endpoint は明示的には確認されていません。"
         },
         "plans": []
       },
@@ -1263,7 +1505,9 @@
         "identifier": "dpop",
         "status": "not_supported",
         "description": {
-          "en": "Demonstrating Proof of Possession (RFC 9449) is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "Demonstrating Proof of Possession (RFC 9449) is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "Demonstrating Proof of Possession (RFC 9449) no está documentado para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "Demonstrating Proof of Possession(RFC 9449)は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1271,7 +1515,9 @@
         "identifier": "fapi_1_0_baseline",
         "status": "not_supported",
         "description": {
-          "en": "No FAPI 1.0 Baseline certification or conformance is documented."
+          "en": "No FAPI 1.0 Baseline certification or conformance is documented.",
+          "es": "No se documenta ninguna certificación ni conformidad con FAPI 1.0 Baseline.",
+          "ja": "FAPI 1.0 Baseline の認証または適合性はドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1279,7 +1525,9 @@
         "identifier": "fapi_1_0_advanced",
         "status": "not_supported",
         "description": {
-          "en": "No FAPI 1.0 Advanced certification or conformance is documented."
+          "en": "No FAPI 1.0 Advanced certification or conformance is documented.",
+          "es": "No se documenta ninguna certificación ni conformidad con FAPI 1.0 Advanced.",
+          "ja": "FAPI 1.0 Advanced の認証または適合性はドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1287,7 +1535,9 @@
         "identifier": "fapi_2_0_security_profile",
         "status": "not_supported",
         "description": {
-          "en": "No FAPI 2.0 Security Profile certification or conformance is documented."
+          "en": "No FAPI 2.0 Security Profile certification or conformance is documented.",
+          "es": "No se documenta ninguna certificación ni conformidad con FAPI 2.0 Security Profile.",
+          "ja": "FAPI 2.0 Security Profile の認証または適合性はドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1295,7 +1545,9 @@
         "identifier": "fapi_2_0_message_signing",
         "status": "not_supported",
         "description": {
-          "en": "No FAPI 2.0 Message Signing support is documented."
+          "en": "No FAPI 2.0 Message Signing support is documented.",
+          "es": "No se documenta compatibilidad con FAPI 2.0 Message Signing.",
+          "ja": "FAPI 2.0 Message Signing のサポートはドキュメント化されていません。"
         },
         "plans": []
       },
@@ -1303,7 +1555,9 @@
         "identifier": "jarm",
         "status": "not_supported",
         "description": {
-          "en": "JWT Secured Authorization Response Mode is not documented for Evidian's OAuth 2.0 Authorization Server."
+          "en": "JWT Secured Authorization Response Mode is not documented for Evidian's OAuth 2.0 Authorization Server.",
+          "es": "JWT Secured Authorization Response Mode no está documentado para el servidor de autorización OAuth 2.0 de Evidian.",
+          "ja": "JWT Secured Authorization Response Mode は、Evidian の OAuth 2.0 Authorization Server についてはドキュメント化されていません。"
         },
         "plans": []
       }

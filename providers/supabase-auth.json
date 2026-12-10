@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Supabase Auth",
   "abstract": {
-    "en": "Open-source Postgres-native authentication backed by GoTrue. 50K MAU free tier, self-hostable on any infrastructure, and tightly integrated with the Supabase platform (database, storage, edge functions). Row Level Security is the authorization primitive."
+    "en": "Open-source Postgres-native authentication backed by GoTrue. 50K MAU free tier, self-hostable on any infrastructure, and tightly integrated with the Supabase platform (database, storage, edge functions). Row Level Security is the authorization primitive.",
+    "es": "Autenticación de código abierto nativa de Postgres basada en GoTrue. Nivel gratuito de 50K MAU, autoalojable en cualquier infraestructura y estrechamente integrada con la plataforma Supabase (base de datos, almacenamiento, edge functions). Row Level Security es la primitiva de autorización.",
+    "ja": "GoTrue をベースにした、オープンソースの Postgres ネイティブ認証。50K MAU の無料枠があり、あらゆるインフラストラクチャーでセルフホスト可能で、Supabase プラットフォーム（データベース、ストレージ、エッジ関数）と緊密に統合されています。認可のプリミティブは Row Level Security です。"
   },
   "identifier": "supabase-auth",
   "aliases": ["GoTrue"],
@@ -62,7 +64,9 @@
   "pricing": {
     "hasFreeTier": true,
     "freeTierLimit": {
-      "en": "Unlimited (self-hosted) / 50,000 MAU (Free plan)"
+      "en": "Unlimited (self-hosted) / 50,000 MAU (Free plan)",
+      "es": "Ilimitado (autoalojado) / 50,000 MAU (plan Free)",
+      "ja": "無制限（セルフホスト）/ 50,000 MAU（Free プラン）"
     },
     "freeTierMau": 50000,
     "pricingModel": "mau",
@@ -76,7 +80,9 @@
       {
         "name": "Open Source",
         "price": {
-          "en": "Free (self-hosted, Apache-2.0)"
+          "en": "Free (self-hosted, Apache-2.0)",
+          "es": "Gratis (autoalojado, Apache-2.0)",
+          "ja": "無料（セルフホスト、Apache-2.0）"
         },
         "amount": 0,
         "deployment": "self_hosted"
@@ -84,7 +90,9 @@
       {
         "name": "Free",
         "price": {
-          "en": "Free (50,000 MAU, projects pause after inactivity)"
+          "en": "Free (50,000 MAU, projects pause after inactivity)",
+          "es": "Gratis (50,000 MAU, los proyectos se pausan tras un periodo de inactividad)",
+          "ja": "無料（50,000 MAU、非アクティブ時にプロジェクトは一時停止）"
         },
         "amount": 0,
         "deployment": "saas",
@@ -97,7 +105,9 @@
       {
         "name": "Pro",
         "price": {
-          "en": "$25/month; 100,000 MAU included, then $0.00325 per MAU"
+          "en": "$25/month; 100,000 MAU included, then $0.00325 per MAU",
+          "es": "$25/mes; 100,000 MAU incluidos, después $0.00325 por MAU",
+          "ja": "$25/月、100,000 MAU を含み、以降は 1 MAU あたり $0.00325"
         },
         "amount": 25,
         "period": "month",
@@ -115,7 +125,9 @@
       {
         "name": "Team",
         "price": {
-          "en": "$599/month; 100,000 MAU included, then $0.00325 per MAU"
+          "en": "$599/month; 100,000 MAU included, then $0.00325 per MAU",
+          "es": "$599/mes; 100,000 MAU incluidos, después $0.00325 por MAU",
+          "ja": "$599/月、100,000 MAU を含み、以降は 1 MAU あたり $0.00325"
         },
         "amount": 599,
         "period": "month",
@@ -133,7 +145,9 @@
       {
         "name": "Enterprise",
         "price": {
-          "en": "Custom (custom MAU, advanced security, premium support)"
+          "en": "Custom (custom MAU, advanced security, premium support)",
+          "es": "Personalizado (MAU personalizados, seguridad avanzada, soporte premium)",
+          "ja": "カスタム（カスタム MAU、高度なセキュリティ、プレミアムサポート）"
         },
         "deployment": "saas"
       }
@@ -154,7 +168,9 @@
       "en": "https://supabase.com/sla"
     },
     "scope": {
-      "en": "Enterprise plan"
+      "en": "Enterprise plan",
+      "es": "Plan Enterprise",
+      "ja": "Enterprise プラン"
     }
   },
   "supportChannels": ["email", "community"],
@@ -213,7 +229,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Email and password authentication available on all plans. Supports sign-up, sign-in, password reset via email, and email confirmation flows. Passwords stored as bcrypt hashes. Email enumeration protection is configurable."
+        "en": "Email and password authentication available on all plans. Supports sign-up, sign-in, password reset via email, and email confirmation flows. Passwords stored as bcrypt hashes. Email enumeration protection is configurable.",
+        "es": "Autenticación con correo electrónico y contraseña disponible en todos los planes. Admite registro, inicio de sesión, restablecimiento de contraseña por correo electrónico y flujos de confirmación de correo. Las contraseñas se almacenan como hashes bcrypt. La protección contra la enumeración de correos electrónicos es configurable.",
+        "ja": "メールとパスワードによる認証は、すべてのプランで利用できます。サインアップ、サインイン、メールによるパスワードリセット、メール確認のフローをサポートしています。パスワードは bcrypt ハッシュとして保存されます。メール列挙攻撃の対策は設定可能です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/passwords"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -223,7 +241,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "20 built-in OAuth providers: Google, Facebook, Apple, Azure/Microsoft, Twitter/X, GitHub, GitLab, Bitbucket, Discord, Figma, Kakao, Keycloak, LinkedIn, Notion, Slack, Spotify, Twitch, WorkOS, Zoom, and Fly.io. Additional custom OAuth2/OIDC providers configurable via the dashboard."
+        "en": "20 built-in OAuth providers: Google, Facebook, Apple, Azure/Microsoft, Twitter/X, GitHub, GitLab, Bitbucket, Discord, Figma, Kakao, Keycloak, LinkedIn, Notion, Slack, Spotify, Twitch, WorkOS, Zoom, and Fly.io. Additional custom OAuth2/OIDC providers configurable via the dashboard.",
+        "es": "20 proveedores OAuth integrados: Google, Facebook, Apple, Azure/Microsoft, Twitter/X, GitHub, GitLab, Bitbucket, Discord, Figma, Kakao, Keycloak, LinkedIn, Notion, Slack, Spotify, Twitch, WorkOS, Zoom y Fly.io. Se pueden configurar proveedores OAuth2/OIDC personalizados adicionales mediante el panel.",
+        "ja": "20 種類の組み込み OAuth プロバイダー: Google、Facebook、Apple、Azure/Microsoft、Twitter/X、GitHub、GitLab、Bitbucket、Discord、Figma、Kakao、Keycloak、LinkedIn、Notion、Slack、Spotify、Twitch、WorkOS、Zoom、Fly.io。ダッシュボードから、追加のカスタム OAuth2/OIDC プロバイダーを設定できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/social-login"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -233,7 +253,9 @@
       "status": "partial",
       "category": "authentication_methods",
       "description": {
-        "en": "Passkeys (WebAuthn) are supported as an MFA factor for existing authenticated users, not as a standalone primary sign-in method. Users must first register with another method (email/password, magic link, etc.) before enrolling a passkey as a second factor."
+        "en": "Passkeys (WebAuthn) are supported as an MFA factor for existing authenticated users, not as a standalone primary sign-in method. Users must first register with another method (email/password, magic link, etc.) before enrolling a passkey as a second factor.",
+        "es": "Las passkeys (WebAuthn) se admiten como factor MFA para usuarios ya autenticados, no como método principal de inicio de sesión independiente. Los usuarios deben registrarse primero con otro método (correo electrónico/contraseña, magic link, etc.) antes de inscribir una passkey como segundo factor.",
+        "ja": "パスキー（WebAuthn）は、認証済みの既存ユーザー向けの MFA 要素としてサポートされており、単独のプライマリサインイン方法としてはサポートされていません。ユーザーは、パスキーを第 2 要素として登録する前に、まず別の方法（メール/パスワード、マジックリンクなど）で登録する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -243,7 +265,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Email OTP (6-digit one-time code) for passwordless sign-in. Rate limited to 30 OTPs per hour project-wide and 60-second window per user before a new OTP can be requested. Requires custom SMTP for production (built-in SMTP limited to 2 emails/hour)."
+        "en": "Email OTP (6-digit one-time code) for passwordless sign-in. Rate limited to 30 OTPs per hour project-wide and 60-second window per user before a new OTP can be requested. Requires custom SMTP for production (built-in SMTP limited to 2 emails/hour).",
+        "es": "OTP por correo electrónico (código de un solo uso de 6 dígitos) para inicio de sesión sin contraseña. Limitado a 30 OTP por hora en todo el proyecto y a una ventana de 60 segundos por usuario antes de poder solicitar un nuevo OTP. Requiere SMTP personalizado para producción (el SMTP integrado está limitado a 2 correos por hora).",
+        "ja": "パスワードレスサインイン用のメール OTP（6 桁のワンタイムコード）。レート制限は、プロジェクト全体で 1 時間あたり 30 件の OTP、ユーザーごとに 60 秒間隔を空けてから新しい OTP を要求できます。本番環境ではカスタム SMTP が必要です（組み込み SMTP は 1 時間あたり 2 通に制限）。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-email-passwordless"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -253,7 +277,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Phone OTP via SMS for passwordless sign-in. Supports Twilio, Messagebird, Vonage, and custom SMS hooks. SMS costs are separate from Supabase billing. Requires a configured SMS provider."
+        "en": "Phone OTP via SMS for passwordless sign-in. Supports Twilio, Messagebird, Vonage, and custom SMS hooks. SMS costs are separate from Supabase billing. Requires a configured SMS provider.",
+        "es": "OTP por teléfono mediante SMS para inicio de sesión sin contraseña. Admite Twilio, Messagebird, Vonage y hooks de SMS personalizados. Los costes de SMS se facturan por separado de Supabase. Requiere un proveedor de SMS configurado.",
+        "ja": "パスワードレスサインイン用の SMS による電話 OTP。Twilio、Messagebird、Vonage、カスタム SMS フックをサポートしています。SMS の費用は Supabase の請求とは別です。SMS プロバイダーの設定が必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/phone-login"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -263,7 +289,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Email magic link (one-time URL) for passwordless sign-in. Same rate limits as email OTP: 30 per hour project-wide, 60-second per-user cooldown. Requires custom SMTP for production use."
+        "en": "Email magic link (one-time URL) for passwordless sign-in. Same rate limits as email OTP: 30 per hour project-wide, 60-second per-user cooldown. Requires custom SMTP for production use.",
+        "es": "Magic link por correo electrónico (URL de un solo uso) para inicio de sesión sin contraseña. Mismos límites de velocidad que el OTP por correo: 30 por hora en todo el proyecto, con un tiempo de espera de 60 segundos por usuario. Requiere SMTP personalizado para uso en producción.",
+        "ja": "パスワードレスサインイン用のメールマジックリンク（ワンタイム URL）。レート制限はメール OTP と同じで、プロジェクト全体で 1 時間あたり 30 件、ユーザーごとに 60 秒のクールダウンがあります。本番環境ではカスタム SMTP が必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-email-passwordless"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -273,7 +301,9 @@
       "status": "supported",
       "category": "authentication_methods",
       "description": {
-        "en": "Anonymous sign-ins create a real user record in auth.users without credentials. Anonymous users can be converted to permanent accounts by linking an email, phone, or OAuth identity. Rate limited to 30 anonymous sign-ins per hour per IP address. Available on all plans."
+        "en": "Anonymous sign-ins create a real user record in auth.users without credentials. Anonymous users can be converted to permanent accounts by linking an email, phone, or OAuth identity. Rate limited to 30 anonymous sign-ins per hour per IP address. Available on all plans.",
+        "es": "Los inicios de sesión anónimos crean un registro de usuario real en auth.users sin credenciales. Los usuarios anónimos pueden convertirse en cuentas permanentes vinculando un correo electrónico, un teléfono o una identidad OAuth. Limitado a 30 inicios de sesión anónimos por hora por dirección IP. Disponible en todos los planes.",
+        "ja": "匿名サインインでは、認証情報なしで auth.users に実際のユーザーレコードが作成されます。匿名ユーザーは、メール、電話、または OAuth の ID を紐付けることで、恒久的なアカウントに変換できます。レート制限は、IP アドレスごとに 1 時間あたり 30 回の匿名サインインです。すべてのプランで利用可能です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-anonymous"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -283,7 +313,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "TOTP (Time-based One-Time Password) MFA via authenticator apps (Google Authenticator, Authy, etc.). Free on all plans, enabled by default on every Supabase project. 30-second code validity with one-interval clock skew tolerance. Developers are responsible for building the enrollment and challenge UI."
+        "en": "TOTP (Time-based One-Time Password) MFA via authenticator apps (Google Authenticator, Authy, etc.). Free on all plans, enabled by default on every Supabase project. 30-second code validity with one-interval clock skew tolerance. Developers are responsible for building the enrollment and challenge UI.",
+        "es": "MFA TOTP (Time-based One-Time Password) mediante aplicaciones de autenticación (Google Authenticator, Authy, etc.). Gratuito en todos los planes y habilitado por defecto en todos los proyectos de Supabase. Validez del código de 30 segundos con tolerancia de desfase de reloj de un intervalo. Los desarrolladores son responsables de crear la interfaz de inscripción y de desafío.",
+        "ja": "認証アプリ（Google Authenticator、Authy など）による TOTP（時間ベースのワンタイムパスワード）MFA。すべてのプランで無料で、すべての Supabase プロジェクトでデフォルトで有効になっています。コードの有効期間は 30 秒で、1 インターバル分の時計のずれが許容されます。登録およびチャレンジの UI の構築は開発者の責任です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa/totp"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -293,7 +325,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "Counter-based HOTP is not supported. Supabase MFA supports TOTP (time-based) and phone/passkey factors only."
+        "en": "Counter-based HOTP is not supported. Supabase MFA supports TOTP (time-based) and phone/passkey factors only.",
+        "es": "HOTP basado en contador no es compatible. El MFA de Supabase admite únicamente los factores TOTP (basado en tiempo) y teléfono/passkey.",
+        "ja": "カウンターベースの HOTP はサポートされていません。Supabase の MFA がサポートするのは、TOTP（時間ベース）と電話/パスキーの要素のみです。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -303,7 +337,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Hardware security keys (YubiKey, etc.) supported as a WebAuthn MFA factor. Implemented via the same WebAuthn/passkey MFA API. Available on all plans."
+        "en": "Hardware security keys (YubiKey, etc.) supported as a WebAuthn MFA factor. Implemented via the same WebAuthn/passkey MFA API. Available on all plans.",
+        "es": "Las llaves de seguridad de hardware (YubiKey, etc.) se admiten como factor MFA WebAuthn. Se implementan mediante la misma API de MFA WebAuthn/passkey. Disponible en todos los planes.",
+        "ja": "ハードウェアセキュリティキー（YubiKey など）は、WebAuthn MFA 要素としてサポートされています。同じ WebAuthn/パスキー MFA API で実装されています。すべてのプランで利用可能です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -313,7 +349,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "WebAuthn/passkey MFA factor (Touch ID, Face ID, Windows Hello, hardware keys). Supported as an additional factor alongside TOTP. Users enroll via the Factor API. Available on all plans."
+        "en": "WebAuthn/passkey MFA factor (Touch ID, Face ID, Windows Hello, hardware keys). Supported as an additional factor alongside TOTP. Users enroll via the Factor API. Available on all plans.",
+        "es": "Factor MFA WebAuthn/passkey (Touch ID, Face ID, Windows Hello, llaves de hardware). Compatible como factor adicional junto con TOTP. Los usuarios se inscriben mediante la Factor API. Disponible en todos los planes.",
+        "ja": "WebAuthn/パスキー MFA 要素（Touch ID、Face ID、Windows Hello、ハードウェアキー）。TOTP に加えて追加の要素としてサポートされています。ユーザーは Factor API で登録します。すべてのプランで利用可能です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -323,7 +361,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "Email OTP is available as a primary authentication method but not as a dedicated MFA second factor. Supported MFA factors are TOTP, phone (SMS), and WebAuthn/passkeys."
+        "en": "Email OTP is available as a primary authentication method but not as a dedicated MFA second factor. Supported MFA factors are TOTP, phone (SMS), and WebAuthn/passkeys.",
+        "es": "El OTP por correo electrónico está disponible como método de autenticación principal, pero no como segundo factor MFA dedicado. Los factores MFA admitidos son TOTP, teléfono (SMS) y WebAuthn/passkeys.",
+        "ja": "メール OTP はプライマリ認証方法として利用できますが、専用の MFA 第 2 要素としては利用できません。サポートされている MFA 要素は、TOTP、電話（SMS）、WebAuthn/パスキーです。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -333,14 +373,18 @@
       "status": "partial",
       "category": "mfa",
       "description": {
-        "en": "Phone/SMS MFA available as a paid add-on: $75/month for the first project, $10/month per additional project. Not included in the base Pro or Team plan subscription. Requires a configured SMS provider (Twilio, etc.)."
+        "en": "Phone/SMS MFA available as a paid add-on: $75/month for the first project, $10/month per additional project. Not included in the base Pro or Team plan subscription. Requires a configured SMS provider (Twilio, etc.).",
+        "es": "El MFA por teléfono/SMS está disponible como complemento de pago: $75/mes para el primer proyecto y $10/mes por cada proyecto adicional. No está incluido en la suscripción base del plan Pro ni Team. Requiere un proveedor de SMS configurado (Twilio, etc.).",
+        "ja": "電話/SMS MFA は有料アドオンとして利用でき、最初のプロジェクトは $75/月、追加のプロジェクトごとに $10/月です。Pro または Team プランの基本サブスクリプションには含まれていません。SMS プロバイダー（Twilio など）の設定が必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa/phone"],
       "plans": ["Open Source", "Enterprise"],
       "addOn": {
         "name": "Advanced MFA (phone)",
         "price": {
-          "en": "$75/month for the first project, $10/month per additional project"
+          "en": "$75/month for the first project, $10/month per additional project",
+          "es": "$75/mes para el primer proyecto, $10/mes por cada proyecto adicional",
+          "ja": "最初のプロジェクトは $75/月、追加のプロジェクトごとに $10/月"
         },
         "amount": 75,
         "period": "month",
@@ -362,7 +406,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "Recovery/backup codes are not supported. Supabase recommends enrolling multiple MFA factors (e.g., both TOTP and passkey) to prevent account lockout."
+        "en": "Recovery/backup codes are not supported. Supabase recommends enrolling multiple MFA factors (e.g., both TOTP and passkey) to prevent account lockout.",
+        "es": "Los códigos de recuperación/respaldo no son compatibles. Supabase recomienda inscribir varios factores MFA (por ejemplo, TOTP y passkey) para evitar el bloqueo de la cuenta.",
+        "ja": "リカバリー/バックアップコードはサポートされていません。Supabase は、アカウントのロックアウトを防ぐために、複数の MFA 要素（例: TOTP とパスキーの両方）を登録することを推奨しています。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -372,7 +418,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "Push notification MFA is not supported natively. Can be approximated by integrating an external IdP (e.g., Okta, Duo) via SAML SSO."
+        "en": "Push notification MFA is not supported natively. Can be approximated by integrating an external IdP (e.g., Okta, Duo) via SAML SSO.",
+        "es": "El MFA por notificación push no es compatible de forma nativa. Puede aproximarse integrando un IdP externo (por ejemplo, Okta, Duo) mediante SAML SSO.",
+        "ja": "プッシュ通知 MFA はネイティブにはサポートされていません。外部 IdP（Okta、Duo など）を SAML SSO で統合することで、近い機能を実現できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -382,7 +430,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "Risk-based or adaptive MFA is not supported. MFA policy is all-or-nothing (require MFA for all users or none). Can be partially implemented via the MFA Verification Attempt hook."
+        "en": "Risk-based or adaptive MFA is not supported. MFA policy is all-or-nothing (require MFA for all users or none). Can be partially implemented via the MFA Verification Attempt hook.",
+        "es": "El MFA basado en riesgo o adaptativo no es compatible. La política de MFA es de todo o nada (exigir MFA a todos los usuarios o a ninguno). Puede implementarse parcialmente mediante el hook MFA Verification Attempt.",
+        "ja": "リスクベースまたはアダプティブ MFA はサポートされていません。MFA ポリシーは全か無かです（全ユーザーに MFA を要求するか、まったく要求しないか）。MFA Verification Attempt フックにより、部分的に実装できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -392,7 +442,9 @@
       "status": "not_supported",
       "category": "mfa",
       "description": {
-        "en": "No native Cisco Duo integration. Duo can be reached indirectly by configuring Duo as a SAML IdP via Enterprise SSO (Pro+ plan)."
+        "en": "No native Cisco Duo integration. Duo can be reached indirectly by configuring Duo as a SAML IdP via Enterprise SSO (Pro+ plan).",
+        "es": "No hay integración nativa con Cisco Duo. Se puede acceder a Duo de forma indirecta configurándolo como IdP SAML mediante Enterprise SSO (plan Pro+).",
+        "ja": "ネイティブの Cisco Duo 統合はありません。Enterprise SSO（Pro+ プラン）で Duo を SAML IdP として設定することで、間接的に Duo を利用できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sso/auth-sso-saml"],
       "plans": []
@@ -402,7 +454,9 @@
       "status": "supported",
       "category": "mfa",
       "description": {
-        "en": "Step-up authentication via Authenticator Assurance Level (AAL) checks. Routes users through MFA verification when accessing sensitive resources by inspecting the `aal` claim in the session JWT. Available on all plans."
+        "en": "Step-up authentication via Authenticator Assurance Level (AAL) checks. Routes users through MFA verification when accessing sensitive resources by inspecting the `aal` claim in the session JWT. Available on all plans.",
+        "es": "Autenticación escalonada (step-up) mediante comprobaciones del Authenticator Assurance Level (AAL). Dirige a los usuarios a la verificación MFA al acceder a recursos sensibles inspeccionando el claim `aal` del JWT de sesión. Disponible en todos los planes.",
+        "ja": "Authenticator Assurance Level（AAL）チェックによるステップアップ認証。セッション JWT の `aal` クレームを検査することで、機密性の高いリソースへのアクセス時にユーザーを MFA 検証に誘導します。すべてのプランで利用可能です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa#step-up-authentication-aal"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -412,7 +466,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "Supabase Auth issues JWTs compliant with OpenID Connect. The auth server exposes JWKS endpoints for token verification. Acts as an OIDC provider for downstream services and supports OIDC-based social login."
+        "en": "Supabase Auth issues JWTs compliant with OpenID Connect. The auth server exposes JWKS endpoints for token verification. Acts as an OIDC provider for downstream services and supports OIDC-based social login.",
+        "es": "Supabase Auth emite JWT conformes con OpenID Connect. El servidor de autenticación expone endpoints JWKS para la verificación de tokens. Actúa como proveedor OIDC para servicios posteriores y admite inicio de sesión social basado en OIDC.",
+        "ja": "Supabase Auth は、OpenID Connect に準拠した JWT を発行します。認証サーバーは、トークン検証用の JWKS エンドポイントを公開しています。下流のサービスに対して OIDC プロバイダーとして機能し、OIDC ベースのソーシャルログインをサポートしています。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -422,7 +478,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "SAML 2.0 Single Sign-On available on Pro plan and above. Priced at $0.015 per SSO MAU with 50 SSO MAU included per project. Works with any SAML 2.0-compatible IdP (Google Workspace, Okta, Auth0, Microsoft Entra ID, PingIdentity, OneLogin, etc.)."
+        "en": "SAML 2.0 Single Sign-On available on Pro plan and above. Priced at $0.015 per SSO MAU with 50 SSO MAU included per project. Works with any SAML 2.0-compatible IdP (Google Workspace, Okta, Auth0, Microsoft Entra ID, PingIdentity, OneLogin, etc.).",
+        "es": "SAML 2.0 Single Sign-On disponible en el plan Pro y superiores. Precio de $0.015 por SSO MAU, con 50 SSO MAU incluidos por proyecto. Funciona con cualquier IdP compatible con SAML 2.0 (Google Workspace, Okta, Auth0, Microsoft Entra ID, PingIdentity, OneLogin, etc.).",
+        "ja": "SAML 2.0 シングルサインオンは、Pro プラン以上で利用できます。料金は SSO MAU あたり $0.015 で、プロジェクトごとに 50 SSO MAU が含まれます。SAML 2.0 互換のあらゆる IdP（Google Workspace、Okta、Auth0、Microsoft Entra ID、PingIdentity、OneLogin など）で動作します。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sso/auth-sso-saml"],
       "plans": ["Open Source", "Pro", "Team", "Enterprise"]
@@ -432,7 +490,9 @@
       "status": "not_supported",
       "category": "integration_protocols",
       "description": {
-        "en": "WS-Federation is not supported. Supabase Auth supports OIDC and SAML 2.0 as federation protocols."
+        "en": "WS-Federation is not supported. Supabase Auth supports OIDC and SAML 2.0 as federation protocols.",
+        "es": "WS-Federation no es compatible. Supabase Auth admite OIDC y SAML 2.0 como protocolos de federación.",
+        "ja": "WS-Federation はサポートされていません。Supabase Auth は、フェデレーションプロトコルとして OIDC と SAML 2.0 をサポートしています。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -442,7 +502,9 @@
       "status": "supported",
       "category": "integration_protocols",
       "description": {
-        "en": "OAuth 2.1 authorization server available for M2M and MCP (Model Context Protocol) auth flows. Service role keys provide admin-level API access for backend services. Anonymous tokens can also serve lightweight M2M patterns."
+        "en": "OAuth 2.1 authorization server available for M2M and MCP (Model Context Protocol) auth flows. Service role keys provide admin-level API access for backend services. Anonymous tokens can also serve lightweight M2M patterns.",
+        "es": "Servidor de autorización OAuth 2.1 disponible para flujos de autenticación M2M y MCP (Model Context Protocol). Las claves de service role proporcionan acceso de API con nivel de administrador para servicios de backend. Los tokens anónimos también pueden servir para patrones M2M ligeros.",
+        "ja": "M2M および MCP（Model Context Protocol）の認証フロー向けに、OAuth 2.1 認可サーバーを利用できます。サービスロールキーは、バックエンドサービスに管理者レベルの API アクセスを提供します。匿名トークンも、軽量な M2M パターンに利用できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/server-side"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -452,7 +514,9 @@
       "status": "not_supported",
       "category": "identity_federation",
       "description": {
-        "en": "Supabase Auth does not support configuring external OIDC providers as enterprise IdP connections for SSO federation. Only SAML 2.0 is supported for enterprise SSO. Custom OAuth2/OIDC providers can be added for social login but not for federated enterprise identity."
+        "en": "Supabase Auth does not support configuring external OIDC providers as enterprise IdP connections for SSO federation. Only SAML 2.0 is supported for enterprise SSO. Custom OAuth2/OIDC providers can be added for social login but not for federated enterprise identity.",
+        "es": "Supabase Auth no admite configurar proveedores OIDC externos como conexiones de IdP empresariales para la federación SSO. Solo se admite SAML 2.0 para SSO empresarial. Pueden añadirse proveedores OAuth2/OIDC personalizados para inicio de sesión social, pero no para identidad empresarial federada.",
+        "ja": "Supabase Auth は、SSO フェデレーション用のエンタープライズ IdP 接続として外部 OIDC プロバイダーを設定することをサポートしていません。エンタープライズ SSO でサポートされているのは SAML 2.0 のみです。カスタム OAuth2/OIDC プロバイダーはソーシャルログイン用に追加できますが、フェデレーテッドなエンタープライズ ID 用には追加できません。"
       },
       "links": ["https://supabase.com/docs/guides/platform/sso"],
       "plans": []
@@ -462,7 +526,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "SAML 2.0 enterprise identity federation. Supabase acts as the Service Provider (SP). Any SAML 2.0-compatible IdP is supported. Attribute mapping for user metadata configurable. Priced at $0.015/SSO MAU (50 included)."
+        "en": "SAML 2.0 enterprise identity federation. Supabase acts as the Service Provider (SP). Any SAML 2.0-compatible IdP is supported. Attribute mapping for user metadata configurable. Priced at $0.015/SSO MAU (50 included).",
+        "es": "Federación de identidad empresarial SAML 2.0. Supabase actúa como Service Provider (SP). Se admite cualquier IdP compatible con SAML 2.0. El mapeo de atributos para los metadatos de usuario es configurable. Precio de $0.015/SSO MAU (50 incluidos).",
+        "ja": "SAML 2.0 によるエンタープライズ ID フェデレーション。Supabase はサービスプロバイダー（SP）として機能します。SAML 2.0 互換のあらゆる IdP がサポートされています。ユーザーメタデータの属性マッピングを設定できます。料金は $0.015/SSO MAU（50 件を含む）です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sso/auth-sso-saml"],
       "plans": ["Open Source", "Pro", "Team", "Enterprise"]
@@ -472,7 +538,9 @@
       "status": "not_supported",
       "category": "identity_federation",
       "description": {
-        "en": "No native LDAP/Active Directory connector. AD users can federate via SAML 2.0 (e.g., Microsoft Entra ID, ADFS as SAML IdP) on Pro+ plans."
+        "en": "No native LDAP/Active Directory connector. AD users can federate via SAML 2.0 (e.g., Microsoft Entra ID, ADFS as SAML IdP) on Pro+ plans.",
+        "es": "No hay conector nativo de LDAP/Active Directory. Los usuarios de AD pueden federarse mediante SAML 2.0 (por ejemplo, Microsoft Entra ID, ADFS como IdP SAML) en los planes Pro+.",
+        "ja": "ネイティブの LDAP/Active Directory コネクターはありません。AD ユーザーは、Pro+ プランで SAML 2.0（例: Microsoft Entra ID、SAML IdP としての ADFS）を介してフェデレーションできます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sso/auth-sso-saml"],
       "plans": []
@@ -482,7 +550,9 @@
       "status": "supported",
       "category": "identity_federation",
       "description": {
-        "en": "Microsoft Entra ID (Azure AD) supported both as a social OAuth provider (Microsoft app) and as an enterprise SAML 2.0 IdP (Pro+ plans). Full attribute mapping available via the SAML SSO configuration."
+        "en": "Microsoft Entra ID (Azure AD) supported both as a social OAuth provider (Microsoft app) and as an enterprise SAML 2.0 IdP (Pro+ plans). Full attribute mapping available via the SAML SSO configuration.",
+        "es": "Microsoft Entra ID (Azure AD) es compatible tanto como proveedor OAuth social (aplicación Microsoft) como IdP SAML 2.0 empresarial (planes Pro+). Mapeo completo de atributos disponible mediante la configuración de SAML SSO.",
+        "ja": "Microsoft Entra ID（Azure AD）は、ソーシャル OAuth プロバイダー（Microsoft アプリ）としても、エンタープライズ SAML 2.0 IdP（Pro+ プラン）としてもサポートされています。SAML SSO の設定で、完全な属性マッピングを利用できます。"
       },
       "links": [
         "https://supabase.com/docs/guides/auth/social-login/auth-azure",
@@ -495,7 +565,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Bulk user import via the Admin API (createUser per user) or directly via SQL INSERT into auth.users. No native bulk import endpoint — large migrations require scripted API calls or direct database operations. Available on all plans."
+        "en": "Bulk user import via the Admin API (createUser per user) or directly via SQL INSERT into auth.users. No native bulk import endpoint — large migrations require scripted API calls or direct database operations. Available on all plans.",
+        "es": "Importación masiva de usuarios mediante la Admin API (createUser por cada usuario) o directamente mediante SQL INSERT en auth.users. No hay un endpoint nativo de importación masiva: las migraciones grandes requieren llamadas a la API automatizadas con scripts u operaciones directas en la base de datos. Disponible en todos los planes.",
+        "ja": "一括ユーザーインポートは、Admin API（ユーザーごとの createUser）または auth.users への SQL INSERT による直接操作で行えます。ネイティブの一括インポートエンドポイントはなく、大規模な移行にはスクリプト化した API 呼び出しまたはデータベースの直接操作が必要です。すべてのプランで利用可能です。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-createuser"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -505,7 +577,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Password hash import supported for bcrypt and scrypt formats via direct database operations. Limited documentation on supported hash algorithms. Firebase scrypt is specifically documented as importable. MD5, SHA, Argon2 not natively supported without custom migration scripts."
+        "en": "Password hash import supported for bcrypt and scrypt formats via direct database operations. Limited documentation on supported hash algorithms. Firebase scrypt is specifically documented as importable. MD5, SHA, Argon2 not natively supported without custom migration scripts.",
+        "es": "Importación de hashes de contraseñas compatible con los formatos bcrypt y scrypt mediante operaciones directas en la base de datos. Documentación limitada sobre los algoritmos de hash admitidos. Firebase scrypt está documentado específicamente como importable. MD5, SHA y Argon2 no son compatibles de forma nativa sin scripts de migración personalizados.",
+        "ja": "パスワードハッシュのインポートは、データベースの直接操作により bcrypt と scrypt の形式でサポートされています。サポートされるハッシュアルゴリズムに関するドキュメントは限られています。Firebase scrypt は、インポート可能であることが具体的に記載されています。MD5、SHA、Argon2 は、カスタムの移行スクリプトなしではネイティブにサポートされていません。"
       },
       "links": ["https://supabase.com/docs/guides/platform/migrating-to-supabase/auth0"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -515,7 +589,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Users can be exported by querying the auth.users and auth.identities tables via the SQL Editor (CSV export available). No dedicated REST endpoint for bulk export — requires direct database access."
+        "en": "Users can be exported by querying the auth.users and auth.identities tables via the SQL Editor (CSV export available). No dedicated REST endpoint for bulk export — requires direct database access.",
+        "es": "Los usuarios pueden exportarse consultando las tablas auth.users y auth.identities mediante el SQL Editor (exportación a CSV disponible). No hay un endpoint REST dedicado para la exportación masiva: se requiere acceso directo a la base de datos.",
+        "ja": "ユーザーは、SQL エディターで auth.users テーブルと auth.identities テーブルを照会することでエクスポートできます（CSV エクスポートが利用可能）。一括エクスポート専用の REST エンドポイントはなく、データベースへの直接アクセスが必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -525,7 +601,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Individual update and delete available via Admin API (updateUserById, deleteUser). No bulk update/delete endpoint — operations must be scripted. Direct SQL DELETE on auth.users also works for mass deletions."
+        "en": "Individual update and delete available via Admin API (updateUserById, deleteUser). No bulk update/delete endpoint — operations must be scripted. Direct SQL DELETE on auth.users also works for mass deletions.",
+        "es": "La actualización y eliminación individuales están disponibles mediante la Admin API (updateUserById, deleteUser). No hay endpoint de actualización/eliminación masiva: las operaciones deben automatizarse con scripts. Un SQL DELETE directo sobre auth.users también funciona para eliminaciones masivas.",
+        "ja": "個別の更新と削除は、Admin API（updateUserById、deleteUser）で利用できます。一括更新/削除のエンドポイントはなく、操作はスクリプト化する必要があります。auth.users への SQL DELETE の直接実行でも、大量削除が可能です。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-deleteuser"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -535,7 +613,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No native upsert-on-import functionality. Importing a user whose email already exists will fail. Handle deduplication before importing or use direct SQL with ON CONFLICT clauses."
+        "en": "No native upsert-on-import functionality. Importing a user whose email already exists will fail. Handle deduplication before importing or use direct SQL with ON CONFLICT clauses.",
+        "es": "No hay funcionalidad nativa de upsert en la importación. Importar un usuario cuyo correo electrónico ya existe fallará. Gestione la deduplicación antes de importar o use SQL directo con cláusulas ON CONFLICT.",
+        "ja": "ネイティブのインポート時アップサート機能はありません。メールがすでに存在するユーザーをインポートすると失敗します。インポート前に重複排除を行うか、ON CONFLICT 句を使った SQL を直接使用してください。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-createuser"],
       "plans": []
@@ -545,7 +625,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Supabase Auth uses email (not username) as the primary identifier. A username field can be stored in a custom public.profiles table or in raw_user_meta_data but requires application-level uniqueness enforcement. No built-in username authentication."
+        "en": "Supabase Auth uses email (not username) as the primary identifier. A username field can be stored in a custom public.profiles table or in raw_user_meta_data but requires application-level uniqueness enforcement. No built-in username authentication.",
+        "es": "Supabase Auth utiliza el correo electrónico (no el nombre de usuario) como identificador principal. Un campo de nombre de usuario puede almacenarse en una tabla personalizada public.profiles o en raw_user_meta_data, pero requiere aplicar la unicidad a nivel de aplicación. No hay autenticación por nombre de usuario integrada.",
+        "ja": "Supabase Auth は、プライマリ識別子としてユーザー名ではなくメールを使用します。ユーザー名のフィールドは、カスタムの public.profiles テーブルまたは raw_user_meta_data に保存できますが、一意性はアプリケーション層で強制する必要があります。組み込みのユーザー名認証はありません。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -555,7 +637,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "Importing pre-existing MFA enrollments (TOTP secrets, phone numbers for MFA) is not supported. Users must re-enroll in MFA after migration."
+        "en": "Importing pre-existing MFA enrollments (TOTP secrets, phone numbers for MFA) is not supported. Users must re-enroll in MFA after migration.",
+        "es": "No se admite la importación de inscripciones MFA preexistentes (secretos TOTP, números de teléfono para MFA). Los usuarios deben volver a inscribirse en MFA después de la migración.",
+        "ja": "既存の MFA 登録（TOTP シークレット、MFA 用の電話番号）のインポートはサポートされていません。ユーザーは移行後に MFA を再登録する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -565,7 +649,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No SCIM 2.0 endpoint. User lifecycle management must use the Admin REST API directly or third-party bridges. SCIM is not on the public roadmap."
+        "en": "No SCIM 2.0 endpoint. User lifecycle management must use the Admin REST API directly or third-party bridges. SCIM is not on the public roadmap.",
+        "es": "No hay endpoint SCIM 2.0. La gestión del ciclo de vida de los usuarios debe usar directamente la API REST de administración o puentes de terceros. SCIM no figura en la hoja de ruta pública.",
+        "ja": "SCIM 2.0 エンドポイントはありません。ユーザーのライフサイクル管理には、Admin REST API を直接使用するか、サードパーティのブリッジを使用する必要があります。SCIM は公開ロードマップに含まれていません。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -575,7 +661,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No outbound SCIM provisioning to downstream applications."
+        "en": "No outbound SCIM provisioning to downstream applications.",
+        "es": "No hay aprovisionamiento SCIM saliente hacia aplicaciones posteriores.",
+        "ja": "下流のアプリケーションへのアウトバウンド SCIM プロビジョニングはありません。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -585,7 +673,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No group objects or SCIM group management. Groups must be implemented via custom tables and RLS policies in the public schema."
+        "en": "No group objects or SCIM group management. Groups must be implemented via custom tables and RLS policies in the public schema.",
+        "es": "No hay objetos de grupo ni gestión de grupos SCIM. Los grupos deben implementarse mediante tablas personalizadas y políticas RLS en el esquema public.",
+        "ja": "グループオブジェクトや SCIM グループ管理はありません。グループは、public スキーマのカスタムテーブルと RLS ポリシーで実装する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -595,7 +685,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Just-in-time provisioning: users are automatically created in auth.users on first sign-in via social OAuth, magic link, or SAML SSO. The Before User Created Auth Hook can customize or block provisioning."
+        "en": "Just-in-time provisioning: users are automatically created in auth.users on first sign-in via social OAuth, magic link, or SAML SSO. The Before User Created Auth Hook can customize or block provisioning.",
+        "es": "Aprovisionamiento just-in-time: los usuarios se crean automáticamente en auth.users en el primer inicio de sesión mediante OAuth social, magic link o SAML SSO. El Auth Hook Before User Created puede personalizar o bloquear el aprovisionamiento.",
+        "ja": "ジャストインタイムプロビジョニング: ユーザーは、ソーシャル OAuth、マジックリンク、または SAML SSO による初回サインイン時に、auth.users に自動的に作成されます。Before User Created Auth Hook により、プロビジョニングをカスタマイズまたはブロックできます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-hooks"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -605,7 +697,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Lazy migration possible via the Password Verification Attempt Auth Hook, which can intercept failed local password checks and verify against a legacy system, then update the local hash on success. Requires Pro+ for Auth Hooks. No official zero-downtime migration tooling."
+        "en": "Lazy migration possible via the Password Verification Attempt Auth Hook, which can intercept failed local password checks and verify against a legacy system, then update the local hash on success. Requires Pro+ for Auth Hooks. No official zero-downtime migration tooling.",
+        "es": "La migración progresiva (lazy migration) es posible mediante el Auth Hook Password Verification Attempt, que puede interceptar las comprobaciones de contraseña locales fallidas y verificarlas contra un sistema heredado, y después actualizar el hash local si tiene éxito. Requiere Pro+ para los Auth Hooks. No hay herramientas oficiales de migración sin tiempo de inactividad.",
+        "ja": "遅延マイグレーションは Password Verification Attempt Auth Hook で可能です。このフックは、失敗したローカルのパスワードチェックをインターセプトしてレガシーシステムに対して検証し、成功した場合にローカルのハッシュを更新できます。Auth Hooks には Pro+ が必要です。公式のゼロダウンタイム移行ツールはありません。"
       },
       "links": [
         "https://supabase.com/docs/guides/auth/auth-hooks",
@@ -618,7 +712,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Users can update their own email, phone, password, and raw_user_meta_data via the client SDK. No built-in profile management UI — developers must build their own using the supabase-js SDK or @supabase/auth-ui-react components."
+        "en": "Users can update their own email, phone, password, and raw_user_meta_data via the client SDK. No built-in profile management UI — developers must build their own using the supabase-js SDK or @supabase/auth-ui-react components.",
+        "es": "Los usuarios pueden actualizar su propio correo electrónico, teléfono, contraseña y raw_user_meta_data mediante el SDK de cliente. No hay interfaz de gestión de perfil integrada: los desarrolladores deben crear la suya con el SDK supabase-js o los componentes @supabase/auth-ui-react.",
+        "ja": "ユーザーは、クライアント SDK を使って自分のメール、電話番号、パスワード、raw_user_meta_data を更新できます。組み込みのプロフィール管理 UI はなく、開発者は supabase-js SDK または @supabase/auth-ui-react コンポーネントを使って自分で構築する必要があります。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-updateuser"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -628,7 +724,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Multiple authentication providers (email, phone, OAuth) can be linked to a single user account. Anonymous users are automatically converted to permanent accounts when they link an identity. Manual linking via the linkIdentity API is supported."
+        "en": "Multiple authentication providers (email, phone, OAuth) can be linked to a single user account. Anonymous users are automatically converted to permanent accounts when they link an identity. Manual linking via the linkIdentity API is supported.",
+        "es": "Varios proveedores de autenticación (correo electrónico, teléfono, OAuth) pueden vincularse a una única cuenta de usuario. Los usuarios anónimos se convierten automáticamente en cuentas permanentes cuando vinculan una identidad. La vinculación manual mediante la API linkIdentity es compatible.",
+        "ja": "複数の認証プロバイダー（メール、電話、OAuth）を 1 つのユーザーアカウントに紐付けられます。匿名ユーザーは、ID を紐付けると自動的に恒久的なアカウントに変換されます。linkIdentity API による手動の紐付けもサポートされています。"
       },
       "links": ["https://supabase.com/docs/guides/auth/identities"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -638,7 +736,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Disable user accounts via the Admin API (updateUserById with banned_until set to a future date or '9999-12-31'). Blocked users cannot sign in. Ban can be time-limited or permanent."
+        "en": "Disable user accounts via the Admin API (updateUserById with banned_until set to a future date or '9999-12-31'). Blocked users cannot sign in. Ban can be time-limited or permanent.",
+        "es": "Desactive cuentas de usuario mediante la Admin API (updateUserById con banned_until establecido en una fecha futura o '9999-12-31'). Los usuarios bloqueados no pueden iniciar sesión. El bloqueo puede ser temporal o permanente.",
+        "ja": "ユーザーアカウントの無効化は、Admin API（banned_until に将来の日付または '9999-12-31' を設定した updateUserById）で行います。ブロックされたユーザーはサインインできません。ブロックは期間限定にも永続的にもできます。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-updateuserbyid"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -648,7 +748,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "User-editable metadata stored in raw_user_meta_data (JSONB column on auth.users). Updated via the client SDK (updateUser). No strict field schema — any JSON structure is accepted. Size is constrained by Postgres JSONB practical limits (not explicitly documented by Supabase)."
+        "en": "User-editable metadata stored in raw_user_meta_data (JSONB column on auth.users). Updated via the client SDK (updateUser). No strict field schema — any JSON structure is accepted. Size is constrained by Postgres JSONB practical limits (not explicitly documented by Supabase).",
+        "es": "Metadatos editables por el usuario almacenados en raw_user_meta_data (columna JSONB en auth.users). Se actualizan mediante el SDK de cliente (updateUser). No hay un esquema de campos estricto: se acepta cualquier estructura JSON. El tamaño está limitado por los límites prácticos de JSONB de Postgres (no documentados explícitamente por Supabase).",
+        "ja": "ユーザーが編集可能なメタデータは、raw_user_meta_data（auth.users の JSONB 列）に保存されます。クライアント SDK（updateUser）で更新します。厳密なフィールドスキーマはなく、あらゆる JSON 構造を受け入れます。サイズは Postgres JSONB の実用上の制限によって制約されます（Supabase では明示的に文書化されていません）。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -658,7 +760,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Admin-only metadata stored in raw_app_meta_data (JSONB column). Cannot be updated by the client SDK — requires the service role key or Admin API. Used for storing authorization data like roles that should not be user-editable."
+        "en": "Admin-only metadata stored in raw_app_meta_data (JSONB column). Cannot be updated by the client SDK — requires the service role key or Admin API. Used for storing authorization data like roles that should not be user-editable.",
+        "es": "Metadatos solo para administradores almacenados en raw_app_meta_data (columna JSONB). No pueden actualizarse mediante el SDK de cliente: requieren la clave service role o la Admin API. Se utilizan para almacenar datos de autorización, como roles, que no deben ser editables por el usuario.",
+        "ja": "管理者専用のメタデータは、raw_app_meta_data（JSONB 列）に保存されます。クライアント SDK では更新できず、サービスロールキーまたは Admin API が必要です。ユーザーが編集してはならないロールなどの認可データの保存に使用されます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -668,7 +772,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "No explicit documented size limits on user_metadata or app_metadata fields. Both are stored as Postgres JSONB, so practical limits depend on the database row size and Postgres TOAST limits. Claims included in JWT access tokens are limited by typical JWT size constraints (should stay under 8 KB to avoid HTTP header issues)."
+        "en": "No explicit documented size limits on user_metadata or app_metadata fields. Both are stored as Postgres JSONB, so practical limits depend on the database row size and Postgres TOAST limits. Claims included in JWT access tokens are limited by typical JWT size constraints (should stay under 8 KB to avoid HTTP header issues).",
+        "es": "No hay límites de tamaño explícitos documentados para los campos user_metadata o app_metadata. Ambos se almacenan como JSONB de Postgres, por lo que los límites prácticos dependen del tamaño de fila de la base de datos y de los límites de TOAST de Postgres. Los claims incluidos en los tokens de acceso JWT están limitados por las restricciones de tamaño habituales de los JWT (deberían mantenerse por debajo de 8 KB para evitar problemas con las cabeceras HTTP).",
+        "ja": "user_metadata または app_metadata フィールドのサイズ制限について、明示的に文書化されたものはありません。どちらも Postgres JSONB として保存されるため、実用上の制限はデータベースの行サイズと Postgres の TOAST の制限に依存します。JWT アクセストークンに含まれるクレームは、一般的な JWT サイズの制約により制限されます（HTTP ヘッダーの問題を避けるため、8 KB 未満に収めるべきです）。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -678,7 +784,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "Admin API provides listUsers with pagination (page, perPage) but no server-side search or filtering. To search by email, name, or metadata, query auth.users directly via SQL (requires service role access). No full-text search index on user fields."
+        "en": "Admin API provides listUsers with pagination (page, perPage) but no server-side search or filtering. To search by email, name, or metadata, query auth.users directly via SQL (requires service role access). No full-text search index on user fields.",
+        "es": "La Admin API ofrece listUsers con paginación (page, perPage), pero sin búsqueda ni filtrado en el servidor. Para buscar por correo electrónico, nombre o metadatos, consulte auth.users directamente mediante SQL (requiere acceso con service role). No hay índice de búsqueda de texto completo en los campos de usuario.",
+        "ja": "Admin API は、ページネーション（page、perPage）付きの listUsers を提供していますが、サーバーサイドの検索やフィルタリングはありません。メール、名前、メタデータで検索するには、auth.users を SQL で直接照会します（サービスロールのアクセスが必要）。ユーザーフィールドに対する全文検索インデックスはありません。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-listusers"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -688,7 +796,9 @@
       "status": "partial",
       "category": "user_management",
       "description": {
-        "en": "No built-in RBAC system with a roles/permissions management UI. RBAC is implemented by storing role claims in raw_app_meta_data (via admin API) and enforcing them in Postgres RLS policies or application middleware. The Custom Access Token Hook can add role claims to JWTs."
+        "en": "No built-in RBAC system with a roles/permissions management UI. RBAC is implemented by storing role claims in raw_app_meta_data (via admin API) and enforcing them in Postgres RLS policies or application middleware. The Custom Access Token Hook can add role claims to JWTs.",
+        "es": "No hay un sistema RBAC integrado con una interfaz de gestión de roles/permisos. El RBAC se implementa almacenando claims de rol en raw_app_meta_data (mediante la API de administración) y aplicándolos en políticas RLS de Postgres o en middleware de la aplicación. El Custom Access Token Hook puede añadir claims de rol a los JWT.",
+        "ja": "ロール/権限の管理 UI を備えた組み込みの RBAC システムはありません。RBAC は、ロールのクレームを raw_app_meta_data に（Admin API 経由で）保存し、Postgres RLS ポリシーまたはアプリケーションのミドルウェアで強制することで実装します。Custom Access Token Hook により、JWT にロールのクレームを追加できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/custom-claims-and-role-based-access-control-rbac"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -698,7 +808,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in organization or multi-tenancy model. Must be built manually using custom tables (organizations, memberships), RLS policies scoped by organization_id, and JWT claims. Each Supabase project is effectively a single tenant."
+        "en": "No built-in organization or multi-tenancy model. Must be built manually using custom tables (organizations, memberships), RLS policies scoped by organization_id, and JWT claims. Each Supabase project is effectively a single tenant.",
+        "es": "No hay un modelo integrado de organizaciones ni de multi-tenancy. Debe construirse manualmente con tablas personalizadas (organizations, memberships), políticas RLS acotadas por organization_id y claims JWT. Cada proyecto de Supabase es, en la práctica, un único tenant.",
+        "ja": "組み込みの組織またはマルチテナンシーのモデルはありません。カスタムテーブル（organizations、memberships）、organization_id でスコープされた RLS ポリシー、JWT クレームを使って手動で構築する必要があります。各 Supabase プロジェクトは、実質的にシングルテナントです。"
       },
       "links": ["https://supabase.com/docs/guides/auth/row-level-security"],
       "plans": []
@@ -708,7 +820,9 @@
       "status": "supported",
       "category": "user_management",
       "description": {
-        "en": "Password policy configurable in the Auth settings: minimum length, require uppercase/lowercase/numbers/special characters, and minimum password strength (using zxcvbn scoring). Leaked password protection (Have I Been Pwned integration) available on Pro+ plans."
+        "en": "Password policy configurable in the Auth settings: minimum length, require uppercase/lowercase/numbers/special characters, and minimum password strength (using zxcvbn scoring). Leaked password protection (Have I Been Pwned integration) available on Pro+ plans.",
+        "es": "Política de contraseñas configurable en los ajustes de Auth: longitud mínima, exigir mayúsculas/minúsculas/números/caracteres especiales y fortaleza mínima de contraseña (mediante puntuación zxcvbn). La protección contra contraseñas filtradas (integración con Have I Been Pwned) está disponible en los planes Pro+.",
+        "ja": "パスワードポリシーは Auth 設定で構成できます。最小長、大文字/小文字/数字/特殊文字の要求、最小パスワード強度（zxcvbn スコアリングを使用）を設定できます。漏えいパスワード保護（Have I Been Pwned 統合）は、Pro+ プランで利用できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/passwords"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -718,7 +832,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "Supabase Auth does not have a native username field with uniqueness constraints or format restrictions. The email field is the primary identifier. Username-based auth requires custom implementation (e.g., a unique username field in a public.profiles table with RLS)."
+        "en": "Supabase Auth does not have a native username field with uniqueness constraints or format restrictions. The email field is the primary identifier. Username-based auth requires custom implementation (e.g., a unique username field in a public.profiles table with RLS).",
+        "es": "Supabase Auth no tiene un campo de nombre de usuario nativo con restricciones de unicidad ni de formato. El campo de correo electrónico es el identificador principal. La autenticación basada en nombre de usuario requiere una implementación personalizada (por ejemplo, un campo de nombre de usuario único en una tabla public.profiles con RLS).",
+        "ja": "Supabase Auth には、一意性制約や形式の制限を備えたネイティブのユーザー名フィールドがありません。メールフィールドがプライマリ識別子です。ユーザー名ベースの認証には、カスタム実装が必要です（例: RLS を設定した public.profiles テーブルの一意のユーザー名フィールド）。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": []
@@ -728,7 +844,9 @@
       "status": "not_supported",
       "category": "user_management",
       "description": {
-        "en": "No built-in progressive profiling flow. Custom progressive profiling can be implemented in the application layer using auth state and the updateUser API."
+        "en": "No built-in progressive profiling flow. Custom progressive profiling can be implemented in the application layer using auth state and the updateUser API.",
+        "es": "No hay un flujo de progressive profiling integrado. Puede implementarse un progressive profiling personalizado en la capa de aplicación usando el estado de autenticación y la API updateUser.",
+        "ja": "組み込みのプログレッシブプロファイリングのフローはありません。カスタムのプログレッシブプロファイリングは、認証状態と updateUser API を使用して、アプリケーション層で実装できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -738,7 +856,9 @@
       "status": "supported",
       "category": "access_control",
       "description": {
-        "en": "Row Level Security (RLS) policies provide fine-grained attribute-based access control at the Postgres level. Policies can reference user attributes from auth.uid() and auth.jwt() to filter rows. The combination of RLS + JWT claims implements a full ABAC model for database resources."
+        "en": "Row Level Security (RLS) policies provide fine-grained attribute-based access control at the Postgres level. Policies can reference user attributes from auth.uid() and auth.jwt() to filter rows. The combination of RLS + JWT claims implements a full ABAC model for database resources.",
+        "es": "Las políticas de Row Level Security (RLS) proporcionan control de acceso basado en atributos de grano fino a nivel de Postgres. Las políticas pueden hacer referencia a atributos del usuario desde auth.uid() y auth.jwt() para filtrar filas. La combinación de RLS y claims JWT implementa un modelo ABAC completo para los recursos de base de datos.",
+        "ja": "Row Level Security（RLS）ポリシーは、Postgres レベルできめ細かな属性ベースアクセス制御を提供します。ポリシーは auth.uid() と auth.jwt() のユーザー属性を参照して行をフィルタリングできます。RLS と JWT クレームの組み合わせにより、データベースリソースに対する完全な ABAC モデルを実現できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/row-level-security"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -748,7 +868,9 @@
       "status": "partial",
       "category": "access_control",
       "description": {
-        "en": "Row-level granularity via Postgres RLS — every SELECT/INSERT/UPDATE/DELETE can be controlled per-user per-row. However, no relationship-based access control (ReBAC) graph model. Complex sharing models (e.g., 'user A can edit document B because A is in group C which has editor access') require custom join logic in RLS policies."
+        "en": "Row-level granularity via Postgres RLS — every SELECT/INSERT/UPDATE/DELETE can be controlled per-user per-row. However, no relationship-based access control (ReBAC) graph model. Complex sharing models (e.g., 'user A can edit document B because A is in group C which has editor access') require custom join logic in RLS policies.",
+        "es": "Granularidad a nivel de fila mediante RLS de Postgres: cada SELECT/INSERT/UPDATE/DELETE puede controlarse por usuario y por fila. Sin embargo, no hay un modelo de grafo de control de acceso basado en relaciones (ReBAC). Los modelos de compartición complejos (por ejemplo, 'el usuario A puede editar el documento B porque A pertenece al grupo C, que tiene acceso de editor') requieren lógica de joins personalizada en las políticas RLS.",
+        "ja": "Postgres RLS により、行レベルの粒度を実現しています。すべての SELECT/INSERT/UPDATE/DELETE を、ユーザーごと、行ごとに制御できます。ただし、リレーションシップベースのアクセス制御（ReBAC）のグラフモデルはありません。複雑な共有モデル（例:「A はグループ C に属しており、C がエディターのアクセス権を持つので、ユーザー A はドキュメント B を編集できる」）には、RLS ポリシー内にカスタムの結合ロジックが必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/row-level-security"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -758,7 +880,9 @@
       "status": "supported",
       "category": "access_control",
       "description": {
-        "en": "Supabase auto-generates a REST and GraphQL (pg_graphql) API with RLS enforcement. JWT access tokens are validated on every request. Service role bypasses RLS for admin operations. OAuth scopes via the OIDC provider."
+        "en": "Supabase auto-generates a REST and GraphQL (pg_graphql) API with RLS enforcement. JWT access tokens are validated on every request. Service role bypasses RLS for admin operations. OAuth scopes via the OIDC provider.",
+        "es": "Supabase genera automáticamente una API REST y GraphQL (pg_graphql) con aplicación de RLS. Los tokens de acceso JWT se validan en cada solicitud. El service role omite RLS para operaciones administrativas. Scopes de OAuth mediante el proveedor OIDC.",
+        "ja": "Supabase は、RLS を適用した REST および GraphQL（pg_graphql）API を自動生成します。JWT アクセストークンはすべてのリクエストで検証されます。サービスロールは、管理操作では RLS をバイパスします。OAuth スコープは OIDC プロバイダー経由で利用できます。"
       },
       "links": ["https://supabase.com/docs/guides/api"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -768,7 +892,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "SOC 2 Type 2 compliant. SOC 2 reports are available to Team and Enterprise customers via the Supabase dashboard."
+        "en": "SOC 2 Type 2 compliant. SOC 2 reports are available to Team and Enterprise customers via the Supabase dashboard.",
+        "es": "Conforme con SOC 2 Type 2. Los informes SOC 2 están disponibles para los clientes Team y Enterprise mediante el panel de Supabase.",
+        "ja": "SOC 2 Type 2 に準拠しています。SOC 2 レポートは、Team および Enterprise のお客様が Supabase ダッシュボードから入手できます。"
       },
       "links": ["https://supabase.com/security"],
       "plans": ["Team", "Enterprise"]
@@ -778,7 +904,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "ISO 27001 certified. Certificate available to Team and Enterprise customers."
+        "en": "ISO 27001 certified. Certificate available to Team and Enterprise customers.",
+        "es": "Certificado ISO 27001. El certificado está disponible para los clientes Team y Enterprise.",
+        "ja": "ISO 27001 認証を取得しています。証明書は Team および Enterprise のお客様が入手できます。"
       },
       "links": ["https://supabase.com/security"],
       "plans": ["Team", "Enterprise"]
@@ -788,7 +916,9 @@
       "status": "partial",
       "category": "compliance",
       "description": {
-        "en": "HIPAA BAA available on Team and Enterprise plans for storing Protected Health Information. Requires signing a Business Associate Agreement with Supabase. Not available on Free or Pro plans."
+        "en": "HIPAA BAA available on Team and Enterprise plans for storing Protected Health Information. Requires signing a Business Associate Agreement with Supabase. Not available on Free or Pro plans.",
+        "es": "HIPAA BAA disponible en los planes Team y Enterprise para el almacenamiento de información de salud protegida (PHI). Requiere firmar un Business Associate Agreement con Supabase. No disponible en los planes Free ni Pro.",
+        "ja": "HIPAA BAA は、保護対象保健情報を保存するために、Team および Enterprise プランで利用できます。Supabase との Business Associate Agreement の締結が必要です。Free または Pro プランでは利用できません。"
       },
       "links": ["https://supabase.com/security"],
       "plans": ["Team", "Enterprise"]
@@ -798,7 +928,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "Supabase is not PCI DSS certified. Payment processing on the Supabase platform is handled by Stripe (PCI Level 1), but Supabase itself does not claim PCI compliance for customer workloads."
+        "en": "Supabase is not PCI DSS certified. Payment processing on the Supabase platform is handled by Stripe (PCI Level 1), but Supabase itself does not claim PCI compliance for customer workloads.",
+        "es": "Supabase no cuenta con certificación PCI DSS. El procesamiento de pagos en la plataforma Supabase lo gestiona Stripe (PCI Level 1), pero Supabase en sí no declara cumplimiento de PCI para las cargas de trabajo de los clientes.",
+        "ja": "Supabase は PCI DSS 認証を取得していません。Supabase プラットフォーム上の決済処理は Stripe（PCI レベル 1）が行いますが、Supabase 自体は、お客様のワークロードに対する PCI 準拠を主張していません。"
       },
       "links": ["https://supabase.com/security"],
       "plans": []
@@ -808,7 +940,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "CSA STAR certification not mentioned in Supabase security documentation."
+        "en": "CSA STAR certification not mentioned in Supabase security documentation.",
+        "es": "La certificación CSA STAR no se menciona en la documentación de seguridad de Supabase.",
+        "ja": "Supabase のセキュリティドキュメントには、CSA STAR 認証への言及がありません。"
       },
       "links": ["https://supabase.com/security"],
       "plans": []
@@ -818,7 +952,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "FedRAMP authorization is not held by Supabase. Supabase is not suitable for US federal government workloads requiring FedRAMP."
+        "en": "FedRAMP authorization is not held by Supabase. Supabase is not suitable for US federal government workloads requiring FedRAMP.",
+        "es": "Supabase no posee la autorización FedRAMP. Supabase no es adecuado para cargas de trabajo del gobierno federal de EE. UU. que requieran FedRAMP.",
+        "ja": "Supabase は FedRAMP 認可を取得していません。Supabase は、FedRAMP を必要とする米国連邦政府のワークロードには適していません。"
       },
       "links": ["https://supabase.com/security"],
       "plans": []
@@ -828,7 +964,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "User data export possible via SQL queries on auth.users and associated tables, and via the Admin API. GDPR data portability (Article 20) supported through direct database access."
+        "en": "User data export possible via SQL queries on auth.users and associated tables, and via the Admin API. GDPR data portability (Article 20) supported through direct database access.",
+        "es": "La exportación de datos de usuario es posible mediante consultas SQL sobre auth.users y las tablas asociadas, y mediante la Admin API. La portabilidad de datos del RGPD (artículo 20) se admite mediante acceso directo a la base de datos.",
+        "ja": "ユーザーデータのエクスポートは、auth.users と関連テーブルに対する SQL クエリ、および Admin API で可能です。GDPR のデータポータビリティ（第20条）は、データベースへの直接アクセスによりサポートされます。"
       },
       "links": ["https://supabase.com/docs/guides/security/gdpr-compliance"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -838,7 +976,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "User deletion via Admin API deleteUser() removes the auth record. Application data in other tables should use ON DELETE CASCADE foreign keys to auto-delete. Developers responsible for purging data from storage buckets and other services."
+        "en": "User deletion via Admin API deleteUser() removes the auth record. Application data in other tables should use ON DELETE CASCADE foreign keys to auto-delete. Developers responsible for purging data from storage buckets and other services.",
+        "es": "La eliminación de usuarios mediante la Admin API deleteUser() elimina el registro de autenticación. Los datos de aplicación en otras tablas deberían usar claves foráneas con ON DELETE CASCADE para eliminarse automáticamente. Los desarrolladores son responsables de purgar los datos de los buckets de almacenamiento y otros servicios.",
+        "ja": "Admin API の deleteUser() によるユーザー削除では、認証レコードが削除されます。他のテーブルのアプリケーションデータは、ON DELETE CASCADE 外部キーを使用して自動削除する必要があります。ストレージバケットやその他のサービスからのデータ削除は、開発者の責任です。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-deleteuser"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -848,7 +988,9 @@
       "status": "not_supported",
       "category": "compliance",
       "description": {
-        "en": "No built-in consent management or cookie consent flows. Must be implemented at the application layer."
+        "en": "No built-in consent management or cookie consent flows. Must be implemented at the application layer.",
+        "es": "No hay gestión de consentimiento ni flujos de consentimiento de cookies integrados. Debe implementarse en la capa de aplicación.",
+        "ja": "組み込みの同意管理や Cookie 同意フローはありません。アプリケーション層で実装する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/security/gdpr-compliance"],
       "plans": []
@@ -858,7 +1000,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "17 AWS regions available: US West (N. California, Oregon), US East (N. Virginia, Ohio), Canada Central, South America (São Paulo), EU West (Ireland, London, Paris), EU Central (Frankfurt, Zurich), EU North (Stockholm), Asia Pacific (Mumbai, Singapore, Tokyo, Seoul, Sydney)."
+        "en": "17 AWS regions available: US West (N. California, Oregon), US East (N. Virginia, Ohio), Canada Central, South America (São Paulo), EU West (Ireland, London, Paris), EU Central (Frankfurt, Zurich), EU North (Stockholm), Asia Pacific (Mumbai, Singapore, Tokyo, Seoul, Sydney).",
+        "es": "17 regiones de AWS disponibles: EE. UU. Oeste (Norte de California, Oregón), EE. UU. Este (Norte de Virginia, Ohio), Canadá Central, Sudamérica (São Paulo), UE Oeste (Irlanda, Londres, París), UE Central (Fráncfort, Zúrich), UE Norte (Estocolmo), Asia Pacífico (Bombay, Singapur, Tokio, Seúl, Sídney).",
+        "ja": "17 の AWS リージョンを利用できます。米国西部（北カリフォルニア、オレゴン）、米国東部（バージニア北部、オハイオ）、カナダ中部、南米（サンパウロ）、EU 西部（アイルランド、ロンドン、パリ）、EU 中部（フランクフルト、チューリッヒ）、EU 北部（ストックホルム）、アジアパシフィック（ムンバイ、シンガポール、東京、ソウル、シドニー）。"
       },
       "links": ["https://supabase.com/docs/guides/platform/regions"],
       "values": ["US", "EU", "AP", "CA", "SA"],
@@ -869,7 +1013,9 @@
       "status": "supported",
       "category": "compliance",
       "description": {
-        "en": "Supabase Cloud runs on AWS. Self-hosted deployment is fully supported (Docker Compose or Kubernetes) on any cloud provider or on-premises. Enterprise plan includes Bring Your Own Cloud (BYO Cloud) for dedicated infrastructure managed by Supabase."
+        "en": "Supabase Cloud runs on AWS. Self-hosted deployment is fully supported (Docker Compose or Kubernetes) on any cloud provider or on-premises. Enterprise plan includes Bring Your Own Cloud (BYO Cloud) for dedicated infrastructure managed by Supabase.",
+        "es": "Supabase Cloud se ejecuta en AWS. El despliegue autoalojado es totalmente compatible (Docker Compose o Kubernetes) en cualquier proveedor de nube o en instalaciones propias (on-premises). El plan Enterprise incluye Bring Your Own Cloud (BYO Cloud) para infraestructura dedicada gestionada por Supabase.",
+        "ja": "Supabase Cloud は AWS 上で稼働します。セルフホストのデプロイメントは完全にサポートされており（Docker Compose または Kubernetes）、あらゆるクラウドプロバイダーまたはオンプレミスで利用できます。Enterprise プランには、Supabase が管理する専用インフラストラクチャー向けの Bring Your Own Cloud（BYO Cloud）が含まれます。"
       },
       "links": ["https://supabase.com/docs/guides/self-hosting"],
       "values": ["AWS", "Azure", "GCP", "Self-hosted"],
@@ -880,7 +1026,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Auth events are logged in Postgres via the GoTrue server. On managed cloud, log retention is limited. Log Drains (paid add-on: $60/drain/month + usage) available on Pro+ for streaming to external SIEM/logging services. On self-hosted, log retention is infrastructure-managed."
+        "en": "Auth events are logged in Postgres via the GoTrue server. On managed cloud, log retention is limited. Log Drains (paid add-on: $60/drain/month + usage) available on Pro+ for streaming to external SIEM/logging services. On self-hosted, log retention is infrastructure-managed.",
+        "es": "Los eventos de autenticación se registran en Postgres mediante el servidor GoTrue. En la nube gestionada, la retención de registros es limitada. Log Drains (complemento de pago: $60/drain/mes + uso) está disponible en Pro+ para enviar en streaming a servicios externos de SIEM/registro. En despliegues autoalojados, la retención de registros la gestiona la infraestructura.",
+        "ja": "認証イベントは、GoTrue サーバーにより Postgres に記録されます。マネージドクラウドでは、ログの保持は限定的です。ログドレイン（有料アドオン: $60/ドレイン/月 + 使用量）は Pro+ で利用でき、外部の SIEM/ログサービスへのストリーミングが可能です。セルフホストでは、ログの保持はインフラストラクチャーで管理されます。"
       },
       "links": ["https://supabase.com/docs/guides/platform/log-drains"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -890,7 +1038,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Log Drains available on Pro+ as a paid add-on ($60/drain/month + $0.20/million events + $0.09/GB egress). Supports streaming to BigQuery, Datadog, Elastic, HTTPS endpoints. Auth events included. Not available on Free plan."
+        "en": "Log Drains available on Pro+ as a paid add-on ($60/drain/month + $0.20/million events + $0.09/GB egress). Supports streaming to BigQuery, Datadog, Elastic, HTTPS endpoints. Auth events included. Not available on Free plan.",
+        "es": "Log Drains está disponible en Pro+ como complemento de pago ($60/drain/mes + $0.20/millón de eventos + $0.09/GB de salida). Admite streaming a BigQuery, Datadog, Elastic y endpoints HTTPS. Se incluyen los eventos de autenticación. No disponible en el plan Free.",
+        "ja": "ログドレインは、Pro+ の有料アドオンとして利用できます（$60/ドレイン/月 + $0.20/百万イベント + $0.09/GB のエグレス）。BigQuery、Datadog、Elastic、HTTPS エンドポイントへのストリーミングをサポートしています。認証イベントが含まれます。Free プランでは利用できません。"
       },
       "links": ["https://supabase.com/docs/guides/platform/log-drains"],
       "plans": ["Pro", "Team", "Enterprise"]
@@ -900,7 +1050,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No dedicated security dashboard or threat intelligence center. Auth metrics available via the Supabase dashboard (sign-ins, errors) but no real-time security alerting."
+        "en": "No dedicated security dashboard or threat intelligence center. Auth metrics available via the Supabase dashboard (sign-ins, errors) but no real-time security alerting.",
+        "es": "No hay un panel de seguridad dedicado ni un centro de inteligencia de amenazas. Las métricas de autenticación están disponibles en el panel de Supabase (inicios de sesión, errores), pero no hay alertas de seguridad en tiempo real.",
+        "ja": "専用のセキュリティダッシュボードや脅威インテリジェンスセンターはありません。認証メトリクス（サインイン、エラー）は Supabase ダッシュボードで確認できますが、リアルタイムのセキュリティアラートはありません。"
       },
       "links": ["https://supabase.com/docs/guides/platform/metrics"],
       "plans": []
@@ -910,7 +1062,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "AES-256 encryption at rest for all data and backups on Supabase Cloud. Self-hosted encryption depends on the underlying infrastructure provider."
+        "en": "AES-256 encryption at rest for all data and backups on Supabase Cloud. Self-hosted encryption depends on the underlying infrastructure provider.",
+        "es": "Cifrado AES-256 en reposo para todos los datos y copias de seguridad en Supabase Cloud. El cifrado en despliegues autoalojados depende del proveedor de infraestructura subyacente.",
+        "ja": "Supabase Cloud では、すべてのデータとバックアップが AES-256 で保存時に暗号化されます。セルフホストの暗号化は、基盤となるインフラストラクチャープロバイダーに依存します。"
       },
       "links": ["https://supabase.com/security"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -920,7 +1074,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "All connections to Supabase APIs require TLS. HTTP connections are automatically redirected to HTTPS. Database connections use SSL/TLS by default."
+        "en": "All connections to Supabase APIs require TLS. HTTP connections are automatically redirected to HTTPS. Database connections use SSL/TLS by default.",
+        "es": "Todas las conexiones a las API de Supabase requieren TLS. Las conexiones HTTP se redirigen automáticamente a HTTPS. Las conexiones a la base de datos usan SSL/TLS por defecto.",
+        "ja": "Supabase API へのすべての接続に TLS が必要です。HTTP 接続は自動的に HTTPS にリダイレクトされます。データベース接続は、デフォルトで SSL/TLS を使用します。"
       },
       "links": ["https://supabase.com/security"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -930,7 +1086,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "Customer-managed encryption keys (CMEK) are not available. Encryption keys are managed by Supabase."
+        "en": "Customer-managed encryption keys (CMEK) are not available. Encryption keys are managed by Supabase.",
+        "es": "Las claves de cifrado gestionadas por el cliente (CMEK) no están disponibles. Las claves de cifrado las gestiona Supabase.",
+        "ja": "お客様管理の暗号鍵（CMEK）は利用できません。暗号鍵は Supabase が管理します。"
       },
       "links": ["https://supabase.com/security"],
       "plans": []
@@ -940,7 +1098,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No native bot detection or CAPTCHA integration in Supabase Auth. Bot protection can be added at the application layer (e.g., Cloudflare Turnstile, hCaptcha) before calling Supabase Auth APIs."
+        "en": "No native bot detection or CAPTCHA integration in Supabase Auth. Bot protection can be added at the application layer (e.g., Cloudflare Turnstile, hCaptcha) before calling Supabase Auth APIs.",
+        "es": "Supabase Auth no tiene detección de bots nativa ni integración con CAPTCHA. La protección contra bots puede añadirse en la capa de aplicación (por ejemplo, Cloudflare Turnstile, hCaptcha) antes de llamar a las API de Supabase Auth.",
+        "ja": "Supabase Auth には、ネイティブのボット検出や CAPTCHA 統合がありません。Supabase Auth API を呼び出す前に、アプリケーション層でボット対策（例: Cloudflare Turnstile、hCaptcha）を追加できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -950,7 +1110,9 @@
       "status": "supported",
       "category": "security",
       "description": {
-        "en": "Built-in rate limiting on all auth endpoints (e.g., 360 verify requests/hour by IP, 1800 token refreshes/hour by IP). Anomalous refresh token reuse detected and triggers session revocation. Some limits are configurable via the dashboard."
+        "en": "Built-in rate limiting on all auth endpoints (e.g., 360 verify requests/hour by IP, 1800 token refreshes/hour by IP). Anomalous refresh token reuse detected and triggers session revocation. Some limits are configurable via the dashboard.",
+        "es": "Limitación de velocidad integrada en todos los endpoints de autenticación (por ejemplo, 360 solicitudes de verificación/hora por IP, 1800 renovaciones de token/hora por IP). Se detecta la reutilización anómala de refresh tokens y se activa la revocación de la sesión. Algunos límites son configurables mediante el panel.",
+        "ja": "すべての認証エンドポイントに、組み込みのレート制限があります（例: IP あたり 1 時間に 360 回の検証リクエスト、IP あたり 1 時間に 1800 回のトークン更新）。リフレッシュトークンの異常な再利用が検出され、セッションの失効がトリガーされます。一部の制限はダッシュボードで設定できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sessions", "https://supabase.com/docs/guides/auth/rate-limits"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -960,7 +1122,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Auth API rate limits are enforced per IP address (e.g., anonymous sign-ins: 30/hour per IP; OTP: 30/hour project-wide). No dedicated suspicious-IP detection or block-list management. Cloudflare DDoS mitigation applies at the infrastructure level."
+        "en": "Auth API rate limits are enforced per IP address (e.g., anonymous sign-ins: 30/hour per IP; OTP: 30/hour project-wide). No dedicated suspicious-IP detection or block-list management. Cloudflare DDoS mitigation applies at the infrastructure level.",
+        "es": "Los límites de velocidad de la API de autenticación se aplican por dirección IP (por ejemplo, inicios de sesión anónimos: 30/hora por IP; OTP: 30/hora en todo el proyecto). No hay detección dedicada de IP sospechosas ni gestión de listas de bloqueo. La mitigación DDoS de Cloudflare se aplica a nivel de infraestructura.",
+        "ja": "認証 API のレート制限は IP アドレスごとに適用されます（例: 匿名サインイン: IP あたり 30 回/時間、OTP: プロジェクト全体で 30 回/時間）。専用の不審 IP 検出やブロックリスト管理はありません。インフラストラクチャーレベルで Cloudflare の DDoS 緩和が適用されます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/rate-limits"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -970,7 +1134,9 @@
       "status": "partial",
       "category": "security",
       "description": {
-        "en": "Leaked password protection available on Pro+ plans. Checks passwords against the Have I Been Pwned database during sign-up and password changes. Not available on Free plan."
+        "en": "Leaked password protection available on Pro+ plans. Checks passwords against the Have I Been Pwned database during sign-up and password changes. Not available on Free plan.",
+        "es": "La protección contra contraseñas filtradas está disponible en los planes Pro+. Comprueba las contraseñas con la base de datos de Have I Been Pwned durante el registro y los cambios de contraseña. No disponible en el plan Free.",
+        "ja": "漏えいパスワード保護は、Pro+ プランで利用できます。サインアップ時とパスワード変更時に、Have I Been Pwned データベースに対してパスワードをチェックします。Free プランでは利用できません。"
       },
       "links": ["https://supabase.com/docs/guides/auth/passwords"],
       "plans": ["Open Source", "Pro", "Team", "Enterprise"]
@@ -980,7 +1146,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No proactive continuous monitoring for compromised credentials beyond the standard leaked password protection check at sign-up/password-change."
+        "en": "No proactive continuous monitoring for compromised credentials beyond the standard leaked password protection check at sign-up/password-change.",
+        "es": "No hay monitorización continua proactiva de credenciales comprometidas más allá de la comprobación estándar de protección contra contraseñas filtradas en el registro y en el cambio de contraseña.",
+        "ja": "サインアップ時/パスワード変更時の標準的な漏えいパスワード保護チェック以外に、侵害された認証情報に対するプロアクティブな継続的監視はありません。"
       },
       "links": ["https://supabase.com/docs/guides/auth/passwords"],
       "plans": []
@@ -990,7 +1158,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No tenant-level access control lists for restricting sign-in traffic by IP, geography, or other signals. IP filtering must be applied at the infrastructure or reverse proxy layer."
+        "en": "No tenant-level access control lists for restricting sign-in traffic by IP, geography, or other signals. IP filtering must be applied at the infrastructure or reverse proxy layer.",
+        "es": "No hay listas de control de acceso a nivel de tenant para restringir el tráfico de inicio de sesión por IP, geografía u otras señales. El filtrado por IP debe aplicarse en la capa de infraestructura o de proxy inverso.",
+        "ja": "IP、地域、その他のシグナルによってサインインのトラフィックを制限する、テナントレベルのアクセス制御リストはありません。IP フィルタリングは、インフラストラクチャーまたはリバースプロキシ層で適用する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1000,7 +1170,9 @@
       "status": "not_supported",
       "category": "security",
       "description": {
-        "en": "No native device fingerprinting. Sessions track a session_id in the JWT but do not fingerprint the device. Can be added at the application layer via third-party services."
+        "en": "No native device fingerprinting. Sessions track a session_id in the JWT but do not fingerprint the device. Can be added at the application layer via third-party services.",
+        "es": "No hay huella digital de dispositivos nativa. Las sesiones registran un session_id en el JWT, pero no toman la huella digital del dispositivo. Puede añadirse en la capa de aplicación mediante servicios de terceros.",
+        "ja": "ネイティブのデバイスフィンガープリントはありません。セッションは JWT 内の session_id を追跡しますが、デバイスのフィンガープリントは取得しません。サードパーティのサービスを使って、アプリケーション層で追加できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/sessions"],
       "plans": []
@@ -1010,7 +1182,9 @@
       "status": "not_supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "No per-organization or per-tenant branding in Supabase Auth. The auth UI theme is configured project-wide. Per-tenant branding must be fully custom-built."
+        "en": "No per-organization or per-tenant branding in Supabase Auth. The auth UI theme is configured project-wide. Per-tenant branding must be fully custom-built.",
+        "es": "No hay marca por organización ni por tenant en Supabase Auth. El tema de la interfaz de autenticación se configura a nivel de proyecto. La marca por tenant debe construirse íntegramente a medida.",
+        "ja": "Supabase Auth には、組織ごと、テナントごとのブランディングがありません。認証 UI のテーマはプロジェクト全体で設定されます。テナントごとのブランディングは、完全に自分で構築する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1020,7 +1194,9 @@
       "status": "not_supported",
       "category": "multi_tenancy",
       "description": {
-        "en": "MFA policy is configured globally per project, not per tenant or organization. Per-tenant MFA enforcement requires custom application logic."
+        "en": "MFA policy is configured globally per project, not per tenant or organization. Per-tenant MFA enforcement requires custom application logic.",
+        "es": "La política de MFA se configura de forma global por proyecto, no por tenant ni por organización. La aplicación de MFA por tenant requiere lógica de aplicación personalizada.",
+        "ja": "MFA ポリシーはプロジェクト全体で設定され、テナントや組織ごとには設定できません。テナントごとの MFA の強制には、カスタムのアプリケーションロジックが必要です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-mfa"],
       "plans": []
@@ -1030,7 +1206,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "No centrally hosted login page like Auth0 Universal Login. Auth UI must be embedded in the developer's application using the @supabase/auth-ui-react library or a custom implementation. A minimal hosted sign-in/sign-up UI is available in the Supabase dashboard for admin use only."
+        "en": "No centrally hosted login page like Auth0 Universal Login. Auth UI must be embedded in the developer's application using the @supabase/auth-ui-react library or a custom implementation. A minimal hosted sign-in/sign-up UI is available in the Supabase dashboard for admin use only.",
+        "es": "No hay una página de inicio de sesión alojada de forma centralizada como Auth0 Universal Login. La interfaz de autenticación debe incrustarse en la aplicación del desarrollador mediante la biblioteca @supabase/auth-ui-react o una implementación personalizada. En el panel de Supabase hay disponible una interfaz mínima alojada de inicio de sesión/registro, solo para uso administrativo.",
+        "ja": "Auth0 Universal Login のような、一元的にホストされるログインページはありません。認証 UI は、@supabase/auth-ui-react ライブラリまたはカスタム実装を使って、開発者のアプリケーションに埋め込む必要があります。最小限のホスト型サインイン/サインアップ UI が Supabase ダッシュボードで利用できますが、管理者専用です。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-helpers/auth-ui"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1040,7 +1218,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "Auth is designed to be embedded in the application. The supabase-js SDK handles all auth flows client-side. The @supabase/auth-ui-react library provides pre-built React components for sign-in, sign-up, and password reset flows."
+        "en": "Auth is designed to be embedded in the application. The supabase-js SDK handles all auth flows client-side. The @supabase/auth-ui-react library provides pre-built React components for sign-in, sign-up, and password reset flows.",
+        "es": "La autenticación está diseñada para integrarse en la aplicación. El SDK supabase-js gestiona todos los flujos de autenticación en el cliente. La biblioteca @supabase/auth-ui-react ofrece componentes React prediseñados para los flujos de inicio de sesión, registro y restablecimiento de contraseña.",
+        "ja": "Auth は、アプリケーションに埋め込むよう設計されています。supabase-js SDK が、すべての認証フローをクライアントサイドで処理します。@supabase/auth-ui-react ライブラリは、サインイン、サインアップ、パスワードリセットのフロー向けに、構築済みの React コンポーネントを提供しています。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-helpers/auth-ui"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1050,7 +1230,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "Full white-labeling available. Since Supabase Auth is open source (Apache 2.0), the entire auth layer can be customized. Email templates can remove Supabase branding on Pro+ plans."
+        "en": "Full white-labeling available. Since Supabase Auth is open source (Apache 2.0), the entire auth layer can be customized. Email templates can remove Supabase branding on Pro+ plans.",
+        "es": "Marca blanca completa disponible. Dado que Supabase Auth es de código abierto (Apache 2.0), toda la capa de autenticación puede personalizarse. Las plantillas de correo electrónico pueden eliminar la marca de Supabase en los planes Pro+.",
+        "ja": "完全なホワイトラベルが可能です。Supabase Auth はオープンソース（Apache 2.0）であるため、認証レイヤー全体をカスタマイズできます。Pro+ プランでは、メールテンプレートから Supabase のブランディングを削除できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1060,7 +1242,9 @@
       "status": "partial",
       "category": "branding_ux",
       "description": {
-        "en": "The @supabase/auth-ui-react library has limited built-in i18n support. Localization must be handled at the application layer. Email templates support custom text but lack a translation framework. Auth error messages from the server are English-only."
+        "en": "The @supabase/auth-ui-react library has limited built-in i18n support. Localization must be handled at the application layer. Email templates support custom text but lack a translation framework. Auth error messages from the server are English-only.",
+        "es": "La biblioteca @supabase/auth-ui-react tiene un soporte i18n integrado limitado. La localización debe gestionarse en la capa de aplicación. Las plantillas de correo electrónico admiten texto personalizado, pero carecen de un marco de traducción. Los mensajes de error de autenticación del servidor están disponibles únicamente en inglés.",
+        "ja": "@supabase/auth-ui-react ライブラリの組み込み i18n サポートは限定的です。ローカライズはアプリケーション層で処理する必要があります。メールテンプレートはカスタムテキストをサポートしていますが、翻訳フレームワークはありません。サーバーからの認証エラーメッセージは英語のみです。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-helpers/auth-ui"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1070,7 +1254,9 @@
       "status": "supported",
       "category": "branding_ux",
       "description": {
-        "en": "@supabase/auth-ui-react provides prebuilt React components for common auth flows (sign-in, sign-up, magic link, forgot password, social login buttons). Themed with appearance props. Community UI kits available for Next.js, SvelteKit, and others."
+        "en": "@supabase/auth-ui-react provides prebuilt React components for common auth flows (sign-in, sign-up, magic link, forgot password, social login buttons). Themed with appearance props. Community UI kits available for Next.js, SvelteKit, and others.",
+        "es": "@supabase/auth-ui-react ofrece componentes React prediseñados para los flujos de autenticación habituales (inicio de sesión, registro, magic link, contraseña olvidada, botones de inicio de sesión social). Se les aplica un tema mediante las props de appearance. Hay kits de interfaz de la comunidad disponibles para Next.js, SvelteKit y otros.",
+        "ja": "@supabase/auth-ui-react は、一般的な認証フロー（サインイン、サインアップ、マジックリンク、パスワードを忘れた場合、ソーシャルログインボタン）向けに、構築済みの React コンポーネントを提供しています。appearance プロパティでテーマを設定できます。Next.js、SvelteKit などのコミュニティ UI キットも利用できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-helpers/auth-ui"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1080,7 +1266,9 @@
       "status": "partial",
       "category": "analytics",
       "description": {
-        "en": "Basic auth metrics (sign-in counts, error rates) available in the Supabase dashboard. No dedicated authentication analytics dashboard. Detailed analytics require exporting logs to BigQuery or an external tool via Log Drains."
+        "en": "Basic auth metrics (sign-in counts, error rates) available in the Supabase dashboard. No dedicated authentication analytics dashboard. Detailed analytics require exporting logs to BigQuery or an external tool via Log Drains.",
+        "es": "Las métricas básicas de autenticación (recuentos de inicios de sesión, tasas de error) están disponibles en el panel de Supabase. No hay un panel de analíticas de autenticación dedicado. Las analíticas detalladas requieren exportar los registros a BigQuery o a una herramienta externa mediante Log Drains.",
+        "ja": "基本的な認証メトリクス（サインイン数、エラー率）は Supabase ダッシュボードで確認できます。専用の認証分析ダッシュボードはありません。詳細な分析には、ログドレインを介してログを BigQuery または外部ツールにエクスポートする必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/platform/metrics"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1090,7 +1278,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Official Supabase SDKs: supabase-js (JavaScript/TypeScript), supabase-dart (Flutter/Dart), supabase-swift (iOS), supabase-kt (Kotlin/Android), supabase-py (Python), supabase-csharp (.NET). Community SDKs for Go, Ruby, Rust. Auth UI React/SvelteKit. Next.js and SvelteKit SSR auth helpers."
+        "en": "Official Supabase SDKs: supabase-js (JavaScript/TypeScript), supabase-dart (Flutter/Dart), supabase-swift (iOS), supabase-kt (Kotlin/Android), supabase-py (Python), supabase-csharp (.NET). Community SDKs for Go, Ruby, Rust. Auth UI React/SvelteKit. Next.js and SvelteKit SSR auth helpers.",
+        "es": "SDK oficiales de Supabase: supabase-js (JavaScript/TypeScript), supabase-dart (Flutter/Dart), supabase-swift (iOS), supabase-kt (Kotlin/Android), supabase-py (Python), supabase-csharp (.NET). SDK de la comunidad para Go, Ruby y Rust. Auth UI para React/SvelteKit. Helpers de autenticación SSR para Next.js y SvelteKit.",
+        "ja": "公式の Supabase SDK: supabase-js（JavaScript/TypeScript）、supabase-dart（Flutter/Dart）、supabase-swift（iOS）、supabase-kt（Kotlin/Android）、supabase-py（Python）、supabase-csharp（.NET）。Go、Ruby、Rust 向けのコミュニティ SDK があります。Auth UI の React/SvelteKit、Next.js と SvelteKit の SSR 認証ヘルパーもあります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "values": [
@@ -1113,7 +1303,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Full Admin REST API for user management (CRUD), SSO configuration, and MFA management. Requires service role key (bypasses RLS). Available in all official SDKs under the auth.admin namespace. Management API also available for project-level configuration."
+        "en": "Full Admin REST API for user management (CRUD), SSO configuration, and MFA management. Requires service role key (bypasses RLS). Available in all official SDKs under the auth.admin namespace. Management API also available for project-level configuration.",
+        "es": "API REST de administración completa para la gestión de usuarios (CRUD), la configuración de SSO y la gestión de MFA. Requiere la clave service role (que omite RLS). Disponible en todos los SDK oficiales bajo el espacio de nombres auth.admin. También hay una Management API disponible para la configuración a nivel de proyecto.",
+        "ja": "ユーザー管理（CRUD）、SSO 設定、MFA 管理のための完全な Admin REST API があります。サービスロールキー（RLS をバイパス）が必要です。すべての公式 SDK の auth.admin 名前空間で利用できます。プロジェクトレベルの設定向けには、Management API も利用できます。"
       },
       "links": ["https://supabase.com/docs/reference/javascript/auth-admin-api"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1123,7 +1315,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Documented per-endpoint rate limits: signup/magic link: 2/hour with built-in SMTP (unlimited with custom SMTP); OTP: 30/hour project-wide; token refresh: 1,800/hour per IP (burst: 30); verify: 360/hour per IP (burst: 30); MFA challenge/verify: 15/hour per IP; anonymous sign-ins: 30/hour per IP. Some limits configurable via dashboard."
+        "en": "Documented per-endpoint rate limits: signup/magic link: 2/hour with built-in SMTP (unlimited with custom SMTP); OTP: 30/hour project-wide; token refresh: 1,800/hour per IP (burst: 30); verify: 360/hour per IP (burst: 30); MFA challenge/verify: 15/hour per IP; anonymous sign-ins: 30/hour per IP. Some limits configurable via dashboard.",
+        "es": "Límites de velocidad documentados por endpoint: registro/magic link: 2/hora con SMTP integrado (ilimitado con SMTP personalizado); OTP: 30/hora en todo el proyecto; renovación de token: 1,800/hora por IP (ráfaga: 30); verificación: 360/hora por IP (ráfaga: 30); desafío/verificación de MFA: 15/hora por IP; inicios de sesión anónimos: 30/hora por IP. Algunos límites son configurables mediante el panel.",
+        "ja": "エンドポイントごとに文書化されたレート制限: サインアップ/マジックリンク: 組み込み SMTP では 2 回/時間（カスタム SMTP では無制限）、OTP: プロジェクト全体で 30 回/時間、トークン更新: IP あたり 1,800 回/時間（バースト: 30）、検証: IP あたり 360 回/時間（バースト: 30）、MFA チャレンジ/検証: IP あたり 15 回/時間、匿名サインイン: IP あたり 30 回/時間。一部の制限はダッシュボードで設定できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/rate-limits"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1133,7 +1327,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Auth Hooks provide six extensibility points: Before User Created, Custom Access Token (add JWT claims), Send SMS (custom provider), Send Email (custom provider), MFA Verification Attempt (custom MFA logic), Password Verification Attempt (custom password checks / lazy migration). Hooks implemented as Postgres functions or HTTPS endpoints (Edge Functions or external). Signed payloads for security."
+        "en": "Auth Hooks provide six extensibility points: Before User Created, Custom Access Token (add JWT claims), Send SMS (custom provider), Send Email (custom provider), MFA Verification Attempt (custom MFA logic), Password Verification Attempt (custom password checks / lazy migration). Hooks implemented as Postgres functions or HTTPS endpoints (Edge Functions or external). Signed payloads for security.",
+        "es": "Los Auth Hooks ofrecen seis puntos de extensibilidad: Before User Created, Custom Access Token (añadir claims JWT), Send SMS (proveedor personalizado), Send Email (proveedor personalizado), MFA Verification Attempt (lógica de MFA personalizada), Password Verification Attempt (comprobaciones de contraseña personalizadas / lazy migration). Los hooks se implementan como funciones de Postgres o endpoints HTTPS (Edge Functions o externos). Cargas útiles firmadas por seguridad.",
+        "ja": "Auth Hooks は 6 つの拡張ポイントを提供します。Before User Created、Custom Access Token（JWT クレームの追加）、Send SMS（カスタムプロバイダー）、Send Email（カスタムプロバイダー）、MFA Verification Attempt（カスタム MFA ロジック）、Password Verification Attempt（カスタムのパスワードチェック/遅延マイグレーション）。フックは、Postgres 関数または HTTPS エンドポイント（Edge Functions または外部）として実装されます。セキュリティのためにペイロードは署名されます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-hooks"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1143,7 +1339,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Auth Hooks implemented as Edge Functions run on Deno and support TypeScript natively. Postgres function hooks are written in PL/pgSQL or PL/v8 (JavaScript/TypeScript)."
+        "en": "Auth Hooks implemented as Edge Functions run on Deno and support TypeScript natively. Postgres function hooks are written in PL/pgSQL or PL/v8 (JavaScript/TypeScript).",
+        "es": "Los Auth Hooks implementados como Edge Functions se ejecutan en Deno y admiten TypeScript de forma nativa. Los hooks de funciones de Postgres se escriben en PL/pgSQL o PL/v8 (JavaScript/TypeScript).",
+        "ja": "Edge Functions として実装された Auth Hooks は Deno 上で動作し、TypeScript をネイティブにサポートしています。Postgres 関数のフックは、PL/pgSQL または PL/v8（JavaScript/TypeScript）で記述します。"
       },
       "links": ["https://supabase.com/docs/guides/functions"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1153,13 +1351,17 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom domain available as a paid add-on ($10/month per domain per project) on paid plans. Only one custom domain per project. CNAME records only — not compatible with root domain A records. Activating/removing a custom domain requires re-configuring OAuth and SAML integrations."
+        "en": "Custom domain available as a paid add-on ($10/month per domain per project) on paid plans. Only one custom domain per project. CNAME records only — not compatible with root domain A records. Activating/removing a custom domain requires re-configuring OAuth and SAML integrations.",
+        "es": "Dominio personalizado disponible como complemento de pago ($10/mes por dominio por proyecto) en los planes de pago. Solo un dominio personalizado por proyecto. Solo registros CNAME: no es compatible con registros A de dominio raíz. Activar o eliminar un dominio personalizado requiere reconfigurar las integraciones de OAuth y SAML.",
+        "ja": "カスタムドメインは、有料プランで有料アドオンとして利用できます（プロジェクトごと、ドメインごとに $10/月）。プロジェクトごとにカスタムドメインは 1 つのみです。CNAME レコードのみで、ルートドメインの A レコードとは互換性がありません。カスタムドメインの有効化/削除には、OAuth と SAML の統合の再設定が必要です。"
       },
       "links": ["https://supabase.com/docs/guides/platform/custom-domains"],
       "plans": ["Open Source", "Enterprise"],
       "addOn": {
         "price": {
-          "en": "$10/month per custom domain, per project"
+          "en": "$10/month per custom domain, per project",
+          "es": "$10/mes por dominio personalizado, por proyecto",
+          "ja": "プロジェクトごと、カスタムドメインごとに $10/月"
         },
         "amount": 10,
         "period": "month",
@@ -1172,7 +1374,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Supabase CLI supports full project configuration as code: auth settings via config.toml, database migrations, Edge Functions deployment, and local development with supabase start. CI/CD integration via GitHub Actions."
+        "en": "Supabase CLI supports full project configuration as code: auth settings via config.toml, database migrations, Edge Functions deployment, and local development with supabase start. CI/CD integration via GitHub Actions.",
+        "es": "La CLI de Supabase admite la configuración completa del proyecto como código: ajustes de autenticación mediante config.toml, migraciones de base de datos, despliegue de Edge Functions y desarrollo local con supabase start. Integración con CI/CD mediante GitHub Actions.",
+        "ja": "Supabase CLI は、コードとしてのプロジェクト構成全体をサポートしています。config.toml による認証設定、データベースマイグレーション、Edge Functions のデプロイ、supabase start によるローカル開発が可能です。GitHub Actions による CI/CD 統合もサポートしています。"
       },
       "links": ["https://supabase.com/docs/guides/cli"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1182,7 +1386,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Official Supabase Terraform provider for managing projects, auth configuration, edge functions, and database settings. Available in the Terraform Registry."
+        "en": "Official Supabase Terraform provider for managing projects, auth configuration, edge functions, and database settings. Available in the Terraform Registry.",
+        "es": "Proveedor oficial de Terraform de Supabase para gestionar proyectos, la configuración de autenticación, edge functions y ajustes de base de datos. Disponible en el Terraform Registry.",
+        "ja": "プロジェクト、認証設定、エッジ関数、データベース設定を管理するための、公式の Supabase Terraform プロバイダーがあります。Terraform Registry で利用できます。"
       },
       "links": ["https://registry.terraform.io/providers/supabase/supabase/latest/docs"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1192,7 +1398,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Supabase Auth stores user data in a Postgres auth schema — fully accessible via SQL. Developers have direct access to the underlying Postgres database for custom queries, triggers, and integrations. The auth schema is separate from the public schema but queryable with the service role."
+        "en": "Supabase Auth stores user data in a Postgres auth schema — fully accessible via SQL. Developers have direct access to the underlying Postgres database for custom queries, triggers, and integrations. The auth schema is separate from the public schema but queryable with the service role.",
+        "es": "Supabase Auth almacena los datos de usuario en un esquema auth de Postgres, totalmente accesible mediante SQL. Los desarrolladores tienen acceso directo a la base de datos Postgres subyacente para consultas, triggers e integraciones personalizados. El esquema auth está separado del esquema public, pero se puede consultar con el service role.",
+        "ja": "Supabase Auth は、ユーザーデータを Postgres の auth スキーマに保存し、SQL から完全にアクセスできます。開発者は、カスタムクエリ、トリガー、統合のために、基盤となる Postgres データベースに直接アクセスできます。auth スキーマは public スキーマとは分離されていますが、サービスロールで照会できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/managing-user-data"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1202,7 +1410,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Auth Hooks act as synchronous webhooks at auth flow points (HTTP endpoint or Postgres function). Database webhooks via pg_net extension for async event notifications. Edge Functions can be triggered on database changes for post-auth workflows."
+        "en": "Auth Hooks act as synchronous webhooks at auth flow points (HTTP endpoint or Postgres function). Database webhooks via pg_net extension for async event notifications. Edge Functions can be triggered on database changes for post-auth workflows.",
+        "es": "Los Auth Hooks actúan como webhooks síncronos en puntos del flujo de autenticación (endpoint HTTP o función de Postgres). Webhooks de base de datos mediante la extensión pg_net para notificaciones de eventos asíncronas. Las Edge Functions pueden activarse ante cambios en la base de datos para flujos de trabajo posteriores a la autenticación.",
+        "ja": "Auth Hooks は、認証フローのポイントで同期 Webhook として機能します（HTTP エンドポイントまたは Postgres 関数）。非同期のイベント通知には、pg_net 拡張機能によるデータベース Webhook を使用します。認証後のワークフロー向けに、データベースの変更をトリガーとして Edge Functions を実行できます。"
       },
       "links": [
         "https://supabase.com/docs/guides/auth/auth-hooks",
@@ -1215,7 +1425,9 @@
       "status": "partial",
       "category": "developer_integration",
       "description": {
-        "en": "No centrally hosted login page. Auth UI customization done via the @supabase/auth-ui-react library using appearance props, custom CSS variables, and theme overrides. Email template customization (13 template types) available in the Auth settings. Full custom UI builds are the recommended approach for production."
+        "en": "No centrally hosted login page. Auth UI customization done via the @supabase/auth-ui-react library using appearance props, custom CSS variables, and theme overrides. Email template customization (13 template types) available in the Auth settings. Full custom UI builds are the recommended approach for production.",
+        "es": "No hay una página de inicio de sesión alojada de forma centralizada. La personalización de la interfaz de autenticación se realiza mediante la biblioteca @supabase/auth-ui-react usando props de appearance, variables CSS personalizadas y sustituciones de tema. La personalización de plantillas de correo electrónico (13 tipos de plantilla) está disponible en los ajustes de Auth. Las interfaces totalmente personalizadas son el enfoque recomendado para producción.",
+        "ja": "一元的にホストされるログインページはありません。認証 UI のカスタマイズは、@supabase/auth-ui-react ライブラリで、appearance プロパティ、カスタム CSS 変数、テーマの上書きを使用して行います。メールテンプレートのカスタマイズ（13 種類のテンプレート）は、Auth 設定で利用できます。本番環境では、完全にカスタムの UI を構築するアプローチが推奨されます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-helpers/auth-ui"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1225,7 +1437,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom SMTP provider configurable on all plans. Works with any SMTP-compatible service (Resend, AWS SES, Postmark, SendGrid, Brevo, ZeptoMail, etc.). Built-in SMTP is limited to 2 emails/hour with no SLA — custom SMTP is required for production. The Send Email Auth Hook enables routing via non-SMTP providers."
+        "en": "Custom SMTP provider configurable on all plans. Works with any SMTP-compatible service (Resend, AWS SES, Postmark, SendGrid, Brevo, ZeptoMail, etc.). Built-in SMTP is limited to 2 emails/hour with no SLA — custom SMTP is required for production. The Send Email Auth Hook enables routing via non-SMTP providers.",
+        "es": "Proveedor SMTP personalizado configurable en todos los planes. Funciona con cualquier servicio compatible con SMTP (Resend, AWS SES, Postmark, SendGrid, Brevo, ZeptoMail, etc.). El SMTP integrado está limitado a 2 correos/hora sin SLA; para producción es obligatorio usar un SMTP personalizado. El Send Email Auth Hook permite enrutar a través de proveedores que no usan SMTP.",
+        "ja": "カスタム SMTP プロバイダーはすべてのプランで設定できます。SMTP 互換のあらゆるサービス（Resend、AWS SES、Postmark、SendGrid、Brevo、ZeptoMail など）で動作します。組み込み SMTP は 1 時間あたり 2 通までに制限されており、SLA もありません。本番環境ではカスタム SMTP が必須です。Send Email Auth Hook を使うと、SMTP 以外のプロバイダー経由で送信できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-smtp"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1235,7 +1449,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "13 customizable email templates: 6 authentication (confirm signup, invite user, magic link/OTP, change email, reset password, reauthentication) and 7 security notifications (password changed, email changed, phone changed, sign-in method linked/removed, verification method added/removed). Templates use Go Templates syntax with variables like {{ .ConfirmationURL }} and {{ .Token }}. Configured via dashboard or config.toml."
+        "en": "13 customizable email templates: 6 authentication (confirm signup, invite user, magic link/OTP, change email, reset password, reauthentication) and 7 security notifications (password changed, email changed, phone changed, sign-in method linked/removed, verification method added/removed). Templates use Go Templates syntax with variables like {{ .ConfirmationURL }} and {{ .Token }}. Configured via dashboard or config.toml.",
+        "es": "13 plantillas de correo personalizables: 6 de autenticación (confirmar registro, invitar usuario, enlace mágico/OTP, cambiar correo, restablecer contraseña, reautenticación) y 7 notificaciones de seguridad (contraseña cambiada, correo cambiado, teléfono cambiado, método de inicio de sesión vinculado/desvinculado, método de verificación añadido/eliminado). Las plantillas usan la sintaxis de Go Templates con variables como {{ .ConfirmationURL }} y {{ .Token }}. Se configuran desde el panel o mediante config.toml.",
+        "ja": "カスタマイズ可能なメールテンプレートは 13 種類あります。認証用が 6 種類（サインアップ確認、ユーザー招待、マジックリンク/OTP、メールアドレス変更、パスワードリセット、再認証）、セキュリティ通知用が 7 種類（パスワード変更、メールアドレス変更、電話番号変更、サインイン方法の連携/解除、検証方法の追加/削除）です。テンプレートは Go Templates 構文を使用し、{{ .ConfirmationURL }} や {{ .Token }} などの変数を利用できます。ダッシュボードまたは config.toml で設定します。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-email-templates"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1245,7 +1461,9 @@
       "status": "supported",
       "category": "developer_integration",
       "description": {
-        "en": "Custom JWT claims added via the Custom Access Token Auth Hook. The hook receives the standard claims and can add, modify, or remove claims before the token is signed. Available on all plans. Hooks implemented as Postgres functions or HTTP endpoints."
+        "en": "Custom JWT claims added via the Custom Access Token Auth Hook. The hook receives the standard claims and can add, modify, or remove claims before the token is signed. Available on all plans. Hooks implemented as Postgres functions or HTTP endpoints.",
+        "es": "Claims JWT personalizados añadidos mediante el Custom Access Token Auth Hook. El hook recibe los claims estándar y puede añadir, modificar o eliminar claims antes de firmar el token. Disponible en todos los planes. Los hooks se implementan como funciones de Postgres o endpoints HTTP.",
+        "ja": "カスタム JWT クレームは Custom Access Token Auth Hook で追加します。このフックは標準クレームを受け取り、トークンに署名する前にクレームの追加、変更、削除ができます。すべてのプランで利用できます。フックは Postgres 関数または HTTP エンドポイントとして実装します。"
       },
       "links": ["https://supabase.com/docs/guides/auth/auth-hooks/custom-access-token-hook"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1255,7 +1473,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No visual/no-code authentication flow builder. Flows are configured programmatically via the supabase-js SDK and Auth Hooks."
+        "en": "No visual/no-code authentication flow builder. Flows are configured programmatically via the supabase-js SDK and Auth Hooks.",
+        "es": "No hay un constructor visual/sin código de flujos de autenticación. Los flujos se configuran de forma programática mediante el SDK supabase-js y los Auth Hooks.",
+        "ja": "ビジュアル/ノーコードの認証フロービルダーはありません。フローは supabase-js SDK と Auth Hooks を使ってプログラムで設定します。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1265,7 +1485,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No built-in identity document verification or biometric liveness proofing. Must integrate third-party services at the application layer."
+        "en": "No built-in identity document verification or biometric liveness proofing. Must integrate third-party services at the application layer.",
+        "es": "No incluye verificación de documentos de identidad ni comprobación biométrica de vida (liveness). Es necesario integrar servicios de terceros en la capa de aplicación.",
+        "ja": "組み込みの本人確認書類の検証や生体のライブネス検証はありません。アプリケーション層でサードパーティのサービスを統合する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1275,7 +1497,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No support for W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or wallet-based authentication."
+        "en": "No support for W3C Verifiable Credentials, Decentralized Identifiers (DIDs), or wallet-based authentication.",
+        "es": "No admite W3C Verifiable Credentials, Decentralized Identifiers (DIDs) ni autenticación basada en wallets.",
+        "ja": "W3C Verifiable Credentials、分散型識別子（DID）、ウォレットベースの認証はサポートされていません。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1285,7 +1509,9 @@
       "status": "not_supported",
       "category": "advanced",
       "description": {
-        "en": "No native billing or subscription management integration. Billing must be handled via third-party services (Stripe, etc.) at the application layer."
+        "en": "No native billing or subscription management integration. Billing must be handled via third-party services (Stripe, etc.) at the application layer.",
+        "es": "Sin integración nativa de facturación o gestión de suscripciones. La facturación debe gestionarse mediante servicios de terceros (Stripe, etc.) en la capa de aplicación.",
+        "ja": "課金やサブスクリプション管理のネイティブな統合はありません。課金はアプリケーション層で Stripe などのサードパーティのサービスを使って処理する必要があります。"
       },
       "links": ["https://supabase.com/docs/guides/auth"],
       "plans": []
@@ -1295,7 +1521,9 @@
       "status": "partial",
       "category": "advanced",
       "description": {
-        "en": "OAuth 2.1 authorization server supports MCP (Model Context Protocol) authentication flows for AI agent identity. No dedicated MCP auth tooling yet — implementable using the existing OAuth 2.1 client credentials and token exchange flows."
+        "en": "OAuth 2.1 authorization server supports MCP (Model Context Protocol) authentication flows for AI agent identity. No dedicated MCP auth tooling yet — implementable using the existing OAuth 2.1 client credentials and token exchange flows.",
+        "es": "El servidor de autorización OAuth 2.1 admite flujos de autenticación MCP (Model Context Protocol) para la identidad de agentes de IA. Aún no hay herramientas de autenticación MCP específicas; es posible implementarlo con los flujos existentes de OAuth 2.1 client credentials y token exchange.",
+        "ja": "OAuth 2.1 認可サーバーは、AI エージェントの ID 向けに MCP（Model Context Protocol）認証フローをサポートしています。専用の MCP 認証ツールはまだありませんが、既存の OAuth 2.1 クライアントクレデンシャルフローとトークン交換フローを使って実装できます。"
       },
       "links": ["https://supabase.com/docs/guides/auth/server-side"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1305,7 +1533,9 @@
       "status": "partial",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "Supabase's own security page states it uses 'protection at the CDN level via Cloudflare' in addition to fail2ban, confirming Cloudflare fronts at least part of Supabase's platform. Cloudflare has enabled hybrid post-quantum (X25519Kyber768/X25519MLKEM768) TLS 1.3 key exchange by default across its edge network since 2023-2024. This is infra-level, Cloudflare-driven support, not a GoTrue/Supabase Auth-specific implementation, and Supabase has made no direct statement about PQC."
+        "en": "Supabase's own security page states it uses 'protection at the CDN level via Cloudflare' in addition to fail2ban, confirming Cloudflare fronts at least part of Supabase's platform. Cloudflare has enabled hybrid post-quantum (X25519Kyber768/X25519MLKEM768) TLS 1.3 key exchange by default across its edge network since 2023-2024. This is infra-level, Cloudflare-driven support, not a GoTrue/Supabase Auth-specific implementation, and Supabase has made no direct statement about PQC.",
+        "es": "La propia página de seguridad de Supabase indica que utiliza «protección a nivel de CDN mediante Cloudflare» además de fail2ban, lo que confirma que Cloudflare está delante de al menos una parte de la plataforma de Supabase. Cloudflare habilitó por defecto el intercambio de claves TLS 1.3 híbrido poscuántico (X25519Kyber768/X25519MLKEM768) en toda su red perimetral desde 2023-2024. Se trata de un soporte a nivel de infraestructura impulsado por Cloudflare, no de una implementación específica de GoTrue/Supabase Auth, y Supabase no ha hecho ninguna declaración directa sobre PQC.",
+        "ja": "Supabase 自身のセキュリティページには、fail2ban に加えて「Cloudflare による CDN レベルでの保護」を利用していると記載されており、Supabase のプラットフォームの少なくとも一部が Cloudflare の背後にあることが確認できます。Cloudflare は 2023 年から 2024 年にかけて、ハイブリッドのポスト量子（X25519Kyber768/X25519MLKEM768）TLS 1.3 鍵交換を、エッジネットワーク全体でデフォルトで有効にしています。これはインフラレベルで Cloudflare が主導するサポートであり、GoTrue/Supabase Auth 固有の実装ではありません。また、Supabase は PQC について直接の声明を出していません。"
       },
       "links": ["https://supabase.com/security", "https://blog.cloudflare.com/post-quantum-for-all/"],
       "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
@@ -1315,7 +1545,9 @@
       "status": "not_supported",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public evidence found that Supabase Auth (GoTrue) supports ML-DSA/SLH-DSA/Falcon for JWT signing. Supabase Auth uses standard JOSE algorithms (HS256/RS256/ES256/etc.); no PQC algorithm support is documented."
+        "en": "No public evidence found that Supabase Auth (GoTrue) supports ML-DSA/SLH-DSA/Falcon for JWT signing. Supabase Auth uses standard JOSE algorithms (HS256/RS256/ES256/etc.); no PQC algorithm support is documented.",
+        "es": "No se encontraron pruebas públicas de que Supabase Auth (GoTrue) admita ML-DSA/SLH-DSA/Falcon para la firma de JWT. Supabase Auth usa algoritmos JOSE estándar (HS256/RS256/ES256/etc.); no se documenta ningún soporte de algoritmos PQC.",
+        "ja": "Supabase Auth（GoTrue）が JWT 署名に ML-DSA/SLH-DSA/Falcon をサポートしているという公的な証拠は見つかっていません。Supabase Auth は標準の JOSE アルゴリズム（HS256/RS256/ES256 など）を使用しており、PQC アルゴリズムのサポートは文書化されていません。"
       },
       "plans": []
     },
@@ -1324,7 +1556,9 @@
       "status": "unknown",
       "category": "post_quantum_cryptography",
       "description": {
-        "en": "No public roadmap, blog post, or trust-center statement found describing PQC migration plans specific to Supabase or Supabase Auth. The Supabase security page contains no mention of post-quantum or quantum-safe cryptography."
+        "en": "No public roadmap, blog post, or trust-center statement found describing PQC migration plans specific to Supabase or Supabase Auth. The Supabase security page contains no mention of post-quantum or quantum-safe cryptography.",
+        "es": "No se encontró ninguna hoja de ruta pública, entrada de blog ni declaración del centro de confianza que describa planes de migración a PQC específicos de Supabase o Supabase Auth. La página de seguridad de Supabase no menciona la criptografía poscuántica ni resistente a la computación cuántica.",
+        "ja": "Supabase または Supabase Auth 固有の PQC 移行計画を説明した公開ロードマップ、ブログ記事、トラストセンターの声明は見つかっていません。Supabase のセキュリティページには、ポスト量子暗号や量子耐性暗号についての記述がありません。"
       },
       "links": ["https://supabase.com/security"],
       "plans": []
@@ -1378,7 +1612,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Provided by the Supabase Auth OAuth 2.1 server, which is in beta."
+          "en": "Provided by the Supabase Auth OAuth 2.1 server, which is in beta.",
+          "es": "Proporcionado por el servidor OAuth 2.1 de Supabase Auth, que está en beta.",
+          "ja": "ベータ版の Supabase Auth OAuth 2.1 サーバーによって提供されます。"
         },
         "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
       },
@@ -1391,7 +1627,9 @@
         "identifier": "client_credentials_grant",
         "status": "not_supported",
         "description": {
-          "en": "The OAuth 2.1 server only issues authorization code and refresh token grants."
+          "en": "The OAuth 2.1 server only issues authorization code and refresh token grants.",
+          "es": "El servidor OAuth 2.1 solo emite concesiones de authorization code y refresh token.",
+          "ja": "OAuth 2.1 サーバーが発行するのは、認可コードグラントとリフレッシュトークングラントのみです。"
         },
         "plans": []
       },
@@ -1429,7 +1667,9 @@
         "identifier": "password_grant",
         "status": "not_supported",
         "description": {
-          "en": "Not available on the OAuth 2.1 server token endpoint. Supabase's own password sign-in is a separate API."
+          "en": "Not available on the OAuth 2.1 server token endpoint. Supabase's own password sign-in is a separate API.",
+          "es": "No disponible en el endpoint de token del servidor OAuth 2.1. El inicio de sesión con contraseña de Supabase es una API independiente.",
+          "ja": "OAuth 2.1 サーバーのトークンエンドポイントでは利用できません。Supabase 独自のパスワードサインインは別の API です。"
         },
         "plans": []
       },
@@ -1477,7 +1717,9 @@
         "identifier": "token_revocation_endpoint",
         "status": "not_supported",
         "description": {
-          "en": "Users revoke an application's access through the grants API instead."
+          "en": "Users revoke an application's access through the grants API instead.",
+          "es": "Los usuarios revocan el acceso de una aplicación mediante la API de grants.",
+          "ja": "ユーザーは、代わりに grants API を通じてアプリケーションのアクセス権を取り消します。"
         },
         "plans": []
       },
@@ -1500,7 +1742,9 @@
         "identifier": "oauth_authorization_server_metadata_endpoint",
         "status": "supported",
         "description": {
-          "en": "Served at /.well-known/oauth-authorization-server/auth/v1 when the OAuth server is enabled."
+          "en": "Served at /.well-known/oauth-authorization-server/auth/v1 when the OAuth server is enabled.",
+          "es": "Se sirve en /.well-known/oauth-authorization-server/auth/v1 cuando el servidor OAuth está habilitado.",
+          "ja": "OAuth サーバーが有効な場合、/.well-known/oauth-authorization-server/auth/v1 で提供されます。"
         },
         "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
       },
@@ -1538,7 +1782,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Default for confidential clients."
+          "en": "Default for confidential clients.",
+          "es": "Valor por defecto para clientes confidenciales.",
+          "ja": "機密クライアントのデフォルト。"
         },
         "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
       },
@@ -1571,7 +1817,9 @@
         "identifier": "dynamic_client_registration_management",
         "status": "not_supported",
         "description": {
-          "en": "Clients are managed through the admin API, not RFC 7592."
+          "en": "Clients are managed through the admin API, not RFC 7592.",
+          "es": "Los clientes se gestionan mediante la API de administración, no mediante RFC 7592.",
+          "ja": "クライアントは RFC 7592 ではなく、管理 API で管理します。"
         },
         "plans": []
       },
@@ -1579,7 +1827,9 @@
         "identifier": "refresh_token_rotation",
         "status": "supported",
         "description": {
-          "en": "Shared with Supabase Auth sessions through the refresh token rotation setting."
+          "en": "Shared with Supabase Auth sessions through the refresh token rotation setting.",
+          "es": "Compartido con las sesiones de Supabase Auth mediante el ajuste de rotación de refresh tokens.",
+          "ja": "リフレッシュトークンローテーションの設定により、Supabase Auth のセッションと共有されます。"
         },
         "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
       },
@@ -1587,7 +1837,9 @@
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
         "description": {
-          "en": "Controlled by the refresh token reuse interval setting."
+          "en": "Controlled by the refresh token reuse interval setting.",
+          "es": "Controlado por el ajuste del intervalo de reutilización del refresh token.",
+          "ja": "リフレッシュトークン再利用間隔の設定で制御されます。"
         },
         "plans": ["Open Source", "Free", "Pro", "Team", "Enterprise"]
       },

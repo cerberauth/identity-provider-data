@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "SAP CIAM",
   "abstract": {
-    "en": "SAP Customer Identity and Access Management (SAP CIAM), formerly Gigya and SAP Customer Data Cloud, is a multi-tenant SaaS customer identity platform on SAP Business Technology Platform. It covers registration and login (password, social, passwordless with FIDO passkeys, phone, email OTP, and magic links), two-factor and risk-based authentication, consent and preference management, and B2B contact and partner management. SAP CIAM can act as an OpenID Connect provider (authorization code, implicit, hybrid, client credentials, device, and token exchange flows) and relying party, and as a SAML identity provider and service provider. Sites are hosted in United States, European Union, Australian, or Chinese data centers, with global site groups for cross-region SSO. Pricing is subscription-based per block of 10,000 monthly active users, with optional enhanced security and consent add-ons."
+    "en": "SAP Customer Identity and Access Management (SAP CIAM), formerly Gigya and SAP Customer Data Cloud, is a multi-tenant SaaS customer identity platform on SAP Business Technology Platform. It covers registration and login (password, social, passwordless with FIDO passkeys, phone, email OTP, and magic links), two-factor and risk-based authentication, consent and preference management, and B2B contact and partner management. SAP CIAM can act as an OpenID Connect provider (authorization code, implicit, hybrid, client credentials, device, and token exchange flows) and relying party, and as a SAML identity provider and service provider. Sites are hosted in United States, European Union, Australian, or Chinese data centers, with global site groups for cross-region SSO. Pricing is subscription-based per block of 10,000 monthly active users, with optional enhanced security and consent add-ons.",
+    "es": "SAP Customer Identity and Access Management (SAP CIAM), anteriormente Gigya y SAP Customer Data Cloud, es una plataforma SaaS multitenant de identidad de clientes sobre SAP Business Technology Platform. Abarca el registro y el inicio de sesión (contraseña, redes sociales, sin contraseña con passkeys FIDO, teléfono, OTP por correo electrónico y enlaces mágicos), la autenticación de dos factores y basada en riesgo, la gestión de consentimientos y preferencias, y la gestión de contactos y socios B2B. SAP CIAM puede actuar como proveedor de OpenID Connect (flujos de código de autorización, implícito, híbrido, credenciales de cliente, dispositivo e intercambio de tokens) y como relying party, así como proveedor de identidad y proveedor de servicio SAML. Los sitios se alojan en centros de datos de Estados Unidos, la Unión Europea, Australia o China, con grupos de sitios globales para SSO entre regiones. Los precios son por suscripción por bloque de 10 000 usuarios activos mensuales, con complementos opcionales de seguridad mejorada y consentimiento.",
+    "ja": "SAP Customer Identity and Access Management（SAP CIAM）は、旧称 Gigya および SAP Customer Data Cloud で、SAP Business Technology Platform 上のマルチテナント SaaS 型カスタマーアイデンティティプラットフォームです。登録とログイン（パスワード、ソーシャル、FIDO パスキーによるパスワードレス、電話、メール OTP、マジックリンク）、二要素認証とリスクベース認証、同意および設定管理、B2B のコンタクトおよびパートナー管理をカバーします。SAP CIAM は、OpenID Connect プロバイダー（認可コード、インプリシット、ハイブリッド、クライアントクレデンシャル、デバイス、トークン交換の各フロー）およびリライングパーティとして、また SAML アイデンティティプロバイダーおよびサービスプロバイダーとして機能できます。サイトは米国、欧州連合、オーストラリア、中国のデータセンターにホストされ、リージョンをまたぐ SSO のためのグローバルサイトグループがあります。料金は月間アクティブユーザー 10,000 人のブロック単位のサブスクリプション制で、セキュリティ強化および同意管理のオプションアドオンがあります。"
   },
   "identifier": "sap-ciam",
   "aliases": ["SAP Customer Data Cloud", "Gigya"],
@@ -53,25 +55,33 @@
       {
         "name": "SAP Customer Identity and Access Management for B2C Core",
         "price": {
-          "en": "USD 329 per month, in blocks of 10,000 active users (3 to 60 month contract)"
+          "en": "USD 329 per month, in blocks of 10,000 active users (3 to 60 month contract)",
+          "es": "329 USD al mes, en bloques de 10 000 usuarios activos (contrato de 3 a 60 meses)",
+          "ja": "月額 USD 329、アクティブユーザー 10,000 人のブロックごと（3～60 か月契約）"
         }
       },
       {
         "name": "SAP Customer Identity and Access Management for B2C Core, enhanced option",
         "price": {
-          "en": "USD 494 per month, in blocks of 10,000 active users (requires B2C Core)"
+          "en": "USD 494 per month, in blocks of 10,000 active users (requires B2C Core)",
+          "es": "494 USD al mes, en bloques de 10 000 usuarios activos (requiere B2C Core)",
+          "ja": "月額 USD 494、アクティブユーザー 10,000 人のブロックごと（B2C Core が必要）"
         }
       },
       {
         "name": "SAP Customer Identity and Access Management for B2C Core, consent option",
         "price": {
-          "en": "USD 280 per month, in blocks of 10,000 active users (requires B2C Core)"
+          "en": "USD 280 per month, in blocks of 10,000 active users (requires B2C Core)",
+          "es": "280 USD al mes, en bloques de 10 000 usuarios activos (requiere B2C Core)",
+          "ja": "月額 USD 280、アクティブユーザー 10,000 人のブロックごと（B2C Core が必要）"
         }
       },
       {
         "name": "SAP Customer Identity and Access Management for B2B, contacts",
         "price": {
-          "en": "USD 5,456 per month, in blocks of 50,000 contacts"
+          "en": "USD 5,456 per month, in blocks of 50,000 contacts",
+          "es": "5456 USD al mes, en bloques de 50 000 contactos",
+          "ja": "月額 USD 5,456、50,000 コンタクトのブロックごと"
         }
       }
     ]
@@ -123,7 +133,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Login, registration, and password management are included in the B2C Core plan."
+        "en": "Login, registration, and password management are included in the B2C Core plan.",
+        "es": "El inicio de sesión, el registro y la gestión de contraseñas están incluidos en el plan B2C Core.",
+        "ja": "ログイン、登録、パスワード管理は B2C Core プランに含まれています。"
       },
       "links": [
         "https://www.sap.com/products/technology-platform/customer-identity.html",
@@ -140,7 +152,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Social Login lets users identify with their social networks; custom OpenID Connect and SAML providers can also be added as login buttons in screen-sets."
+        "en": "Social Login lets users identify with their social networks; custom OpenID Connect and SAML providers can also be added as login buttons in screen-sets.",
+        "es": "Social Login permite a los usuarios identificarse con sus redes sociales; también se pueden añadir proveedores personalizados de OpenID Connect y SAML como botones de inicio de sesión en los screen-sets.",
+        "ja": "ソーシャルログインにより、ユーザーはソーシャルネットワークで本人確認できます。カスタムの OpenID Connect および SAML プロバイダーも、スクリーンセットのログインボタンとして追加できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html",
@@ -157,7 +171,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "FIDO authentication is offered as a passwordless login method on mobile devices and common desktop browsers; the accounts.auth.fido.login method supports conditional mediation for discoverable credentials."
+        "en": "FIDO authentication is offered as a passwordless login method on mobile devices and common desktop browsers; the accounts.auth.fido.login method supports conditional mediation for discoverable credentials.",
+        "es": "La autenticación FIDO se ofrece como método de inicio de sesión sin contraseña en dispositivos móviles y navegadores de escritorio habituales; el método accounts.auth.fido.login admite conditional mediation para credenciales detectables.",
+        "ja": "FIDO 認証は、モバイルデバイスおよび一般的なデスクトップブラウザー向けのパスワードレスログイン方式として提供されています。accounts.auth.fido.login メソッドは、検出可能な資格情報に対する条件付きメディエーションをサポートします。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html",
@@ -175,7 +191,9 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Email OTP login sends a one-time code to the user by email; it requires email as the site login identifier."
+        "en": "Email OTP login sends a one-time code to the user by email; it requires email as the site login identifier.",
+        "es": "El inicio de sesión con OTP por correo electrónico envía un código de un solo uso al usuario por correo; requiere el correo electrónico como identificador de inicio de sesión del sitio.",
+        "ja": "メール OTP ログインは、ワンタイムコードをメールでユーザーに送信します。サイトのログイン識別子としてメールが必要です。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html",
@@ -192,7 +210,9 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "description": {
-        "en": "Phone Number Login provides passwordless authentication with a one-time code sent to the mobile phone; an SMS provider must be configured."
+        "en": "Phone Number Login provides passwordless authentication with a one-time code sent to the mobile phone; an SMS provider must be configured.",
+        "es": "Phone Number Login proporciona autenticación sin contraseña con un código de un solo uso enviado al teléfono móvil; es necesario configurar un proveedor de SMS.",
+        "ja": "電話番号ログインは、携帯電話に送信されるワンタイムコードによるパスワードレス認証を提供します。SMS プロバイダーの設定が必要です。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html",
@@ -209,7 +229,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Magic Link login emails a link that signs the user in; it is driven by the accounts.auth.magiclink.email.send and login APIs and requires a trusted landing page URL and a magic link email template."
+        "en": "Magic Link login emails a link that signs the user in; it is driven by the accounts.auth.magiclink.email.send and login APIs and requires a trusted landing page URL and a magic link email template.",
+        "es": "El inicio de sesión con Magic Link envía por correo un enlace que inicia sesión al usuario; funciona con las API accounts.auth.magiclink.email.send y login, y requiere una URL de página de destino de confianza y una plantilla de correo de enlace mágico.",
+        "ja": "マジックリンクログインは、ユーザーをサインインさせるリンクをメールで送信します。accounts.auth.magiclink.email.send および login API によって動作し、信頼できるランディングページ URL とマジックリンクのメールテンプレートが必要です。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/47006b8cd6ec4292b8fa6321a90328b7.html",
@@ -231,7 +253,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "An authenticator app can be enabled as a two-factor verification method in the console, and selected through risk-based authentication rules."
+        "en": "An authenticator app can be enabled as a two-factor verification method in the console, and selected through risk-based authentication rules.",
+        "es": "Una aplicación de autenticación se puede habilitar como método de verificación en dos pasos en la consola y seleccionarse mediante reglas de autenticación basada en riesgo.",
+        "ja": "認証アプリは、コンソールで二要素認証の検証方式として有効にでき、リスクベース認証ルールによって選択できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/0f7fe8d9e37c4c429323819b3d4d0f02.html",
@@ -253,7 +277,9 @@
       "identifier": "u2f_mfa",
       "status": "unknown",
       "description": {
-        "en": "FIDO is documented as a passwordless login method; legacy U2F as a second factor is not named explicitly."
+        "en": "FIDO is documented as a passwordless login method; legacy U2F as a second factor is not named explicitly.",
+        "es": "FIDO está documentado como método de inicio de sesión sin contraseña; el U2F heredado como segundo factor no se nombra explícitamente.",
+        "ja": "FIDO はパスワードレスログイン方式としてドキュメント化されています。第二要素としてのレガシー U2F は明示的には記載されていません。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html"
@@ -264,7 +290,9 @@
       "identifier": "webauthn_mfa",
       "status": "unknown",
       "description": {
-        "en": "FIDO authentication is documented as a passwordless method; its use as a second factor is not described."
+        "en": "FIDO authentication is documented as a passwordless method; its use as a second factor is not described.",
+        "es": "La autenticación FIDO está documentada como método sin contraseña; no se describe su uso como segundo factor.",
+        "ja": "FIDO 認証はパスワードレス方式としてドキュメント化されています。第二要素としての使用は記載されていません。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4143babf70b21014bbc5a10ce4041860.html",
@@ -276,7 +304,9 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "description": {
-        "en": "After the login and password are entered, a code is sent by email to complete two-factor authentication."
+        "en": "After the login and password are entered, a code is sent by email to complete two-factor authentication.",
+        "es": "Tras introducir el inicio de sesión y la contraseña, se envía un código por correo electrónico para completar la autenticación de dos factores.",
+        "ja": "ログイン ID とパスワードの入力後、メールでコードが送信され、二要素認証を完了します。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/d19c6ec0bdf44f21ac2822dd879a0991.html",
@@ -293,7 +323,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "After the login and password are entered, a code is sent by SMS or voice message to complete two-factor authentication; an SMS provider must be configured."
+        "en": "After the login and password are entered, a code is sent by SMS or voice message to complete two-factor authentication; an SMS provider must be configured.",
+        "es": "Tras introducir el inicio de sesión y la contraseña, se envía un código por SMS o mensaje de voz para completar la autenticación de dos factores; es necesario configurar un proveedor de SMS.",
+        "ja": "ログイン ID とパスワードの入力後、SMS または音声メッセージでコードが送信され、二要素認証を完了します。SMS プロバイダーの設定が必要です。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/d19c6ec0bdf44f21ac2822dd879a0991.html",
@@ -316,7 +348,9 @@
       "identifier": "push_notification_mfa",
       "status": "supported",
       "description": {
-        "en": "Push authentication is a verification method that requires a configured Firebase application and a push-based risk-based authentication rule set."
+        "en": "Push authentication is a verification method that requires a configured Firebase application and a push-based risk-based authentication rule set.",
+        "es": "La autenticación push es un método de verificación que requiere una aplicación de Firebase configurada y un conjunto de reglas de autenticación basada en riesgo con push.",
+        "ja": "プッシュ認証は、設定済みの Firebase アプリケーションと、プッシュベースのリスクベース認証ルールセットを必要とする検証方式です。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/0f7fe8d9e37c4c429323819b3d4d0f02.html",
@@ -333,7 +367,9 @@
       "identifier": "adaptive_mfa",
       "status": "supported",
       "description": {
-        "en": "Risk-Based Authentication rules decide which verification method (email, phone, TOTP, or push) applies to a session, and can trigger reCAPTCHA based on a risk score."
+        "en": "Risk-Based Authentication rules decide which verification method (email, phone, TOTP, or push) applies to a session, and can trigger reCAPTCHA based on a risk score.",
+        "es": "Las reglas de Risk-Based Authentication deciden qué método de verificación (correo electrónico, teléfono, TOTP o push) se aplica a una sesión, y pueden activar reCAPTCHA según una puntuación de riesgo.",
+        "ja": "リスクベース認証ルールにより、セッションに適用する検証方式（メール、電話、TOTP、プッシュ）が決まり、リスクスコアに基づいて reCAPTCHA をトリガーすることもできます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/65e7d0dd8df14405b7ff8209a2a067b0.html",
@@ -356,7 +392,9 @@
       "identifier": "step_up_authentication",
       "status": "partial",
       "description": {
-        "en": "Two-factor verification is documented for both user logins and profile updates, with the method driven by the auth level of the configured risk-based authentication rules."
+        "en": "Two-factor verification is documented for both user logins and profile updates, with the method driven by the auth level of the configured risk-based authentication rules.",
+        "es": "La verificación en dos pasos está documentada tanto para los inicios de sesión de usuarios como para las actualizaciones de perfil, con el método determinado por el nivel de autenticación de las reglas de autenticación basada en riesgo configuradas.",
+        "ja": "二要素検証は、ユーザーログインとプロファイル更新の両方についてドキュメント化されており、方式は設定済みのリスクベース認証ルールの認証レベルによって決まります。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/d19c6ec0bdf44f21ac2822dd879a0991.html",
@@ -373,7 +411,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "The platform can act as an OpenID Connect provider (authorization code, implicit, and hybrid flows) and as a relying party for third-party providers."
+        "en": "The platform can act as an OpenID Connect provider (authorization code, implicit, and hybrid flows) and as a relying party for third-party providers.",
+        "es": "La plataforma puede actuar como proveedor de OpenID Connect (flujos de código de autorización, implícito e híbrido) y como relying party para proveedores de terceros.",
+        "ja": "このプラットフォームは、OpenID Connect プロバイダー（認可コード、インプリシット、ハイブリッドの各フロー）として、またサードパーティプロバイダーに対するリライングパーティとして機能できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html",
@@ -390,7 +430,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "The web browser SSO profile is supported with HTTP POST and HTTP Redirect bindings; the platform can act as a SAML identity provider for any number of service providers, or as a SAML service provider."
+        "en": "The web browser SSO profile is supported with HTTP POST and HTTP Redirect bindings; the platform can act as a SAML identity provider for any number of service providers, or as a SAML service provider.",
+        "es": "Se admite el perfil SSO de navegador web con los bindings HTTP POST y HTTP Redirect; la plataforma puede actuar como proveedor de identidad SAML para cualquier número de proveedores de servicio, o como proveedor de servicio SAML.",
+        "ja": "Web ブラウザー SSO プロファイルが、HTTP POST および HTTP Redirect バインディングでサポートされます。このプラットフォームは、任意の数のサービスプロバイダーに対する SAML アイデンティティプロバイダーとして、または SAML サービスプロバイダーとして機能できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/7a9fc28c370646eea22811dcb7e3bad1.html",
@@ -412,7 +454,9 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "description": {
-        "en": "The OIDC provider supports the client credentials grant, and server-to-server REST calls can use OAuth 2.0 access tokens."
+        "en": "The OIDC provider supports the client credentials grant, and server-to-server REST calls can use OAuth 2.0 access tokens.",
+        "es": "El proveedor OIDC admite la concesión de credenciales de cliente, y las llamadas REST de servidor a servidor pueden usar access tokens de OAuth 2.0.",
+        "ja": "OIDC プロバイダーはクライアントクレデンシャルグラントをサポートし、サーバー間の REST 呼び出しでは OAuth 2.0 アクセストークンを使用できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html",
@@ -429,7 +473,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "The site can be configured as an OIDC relying party to authenticate users through third-party OpenID Connect providers."
+        "en": "The site can be configured as an OIDC relying party to authenticate users through third-party OpenID Connect providers.",
+        "es": "El sitio se puede configurar como relying party de OIDC para autenticar a los usuarios mediante proveedores de OpenID Connect de terceros.",
+        "ja": "サイトを OIDC リライングパーティとして設定し、サードパーティの OpenID Connect プロバイダー経由でユーザーを認証できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167afe370b21014bbc5a10ce4041860.html",
@@ -446,7 +492,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "The platform can act as a SAML service provider for external identity providers, and as a SAML identity provider for external service providers."
+        "en": "The platform can act as a SAML service provider for external identity providers, and as a SAML identity provider for external service providers.",
+        "es": "La plataforma puede actuar como proveedor de servicio SAML para proveedores de identidad externos y como proveedor de identidad SAML para proveedores de servicio externos.",
+        "ja": "このプラットフォームは、外部アイデンティティプロバイダー向けの SAML サービスプロバイダーとして、また外部サービスプロバイダー向けの SAML アイデンティティプロバイダーとして機能できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4158935f70b21014bbc5a10ce4041860.html",
@@ -538,7 +586,9 @@
       "identifier": "account_linking",
       "status": "supported",
       "description": {
-        "en": "Identities can be linked through the accounts.linkAccounts API and by adding connections for social, SAML, and OIDC identities when multiple identities are allowed by policy."
+        "en": "Identities can be linked through the accounts.linkAccounts API and by adding connections for social, SAML, and OIDC identities when multiple identities are allowed by policy.",
+        "es": "Las identidades se pueden vincular mediante la API accounts.linkAccounts y añadiendo conexiones para identidades sociales, SAML y OIDC cuando la política permite varias identidades.",
+        "ja": "アイデンティティは、accounts.linkAccounts API によって、またポリシーで複数のアイデンティティが許可されている場合はソーシャル、SAML、OIDC アイデンティティの接続を追加することでリンクできます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/2a4dabf377414d0b92a29ffba5f0970a.html",
@@ -585,7 +635,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "CIAM for B2B manages businesses, their members, and the relationships between them, with a group model that can be managed in the console."
+        "en": "CIAM for B2B manages businesses, their members, and the relationships between them, with a group model that can be managed in the console.",
+        "es": "CIAM para B2B gestiona empresas, sus miembros y las relaciones entre ellos, con un modelo de grupos que se puede gestionar en la consola.",
+        "ja": "B2B 向け CIAM は、企業、そのメンバー、およびそれらの間の関係を管理し、コンソールで管理できるグループモデルを備えています。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4d83300f0ac949828f9604a8abb44065.html",
@@ -607,7 +659,9 @@
       "identifier": "progressive_profiling",
       "status": "supported",
       "description": {
-        "en": "Progressive Profiling is documented as a Customer Identity capability for gathering first-party profile data over time."
+        "en": "Progressive Profiling is documented as a Customer Identity capability for gathering first-party profile data over time.",
+        "es": "El Progressive Profiling está documentado como una capacidad de Customer Identity para recopilar datos de perfil propios a lo largo del tiempo.",
+        "ja": "プログレッシブプロファイリングは、ファーストパーティのプロファイルデータを時間をかけて収集する Customer Identity の機能としてドキュメント化されています。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4d83300f0ac949828f9604a8abb44065.html",
@@ -629,7 +683,9 @@
       "identifier": "fine_grained_authorization",
       "status": "supported",
       "description": {
-        "en": "CIAM for B2B provides fine-grained authorization based on smart policies, combined with authentication and identity management."
+        "en": "CIAM for B2B provides fine-grained authorization based on smart policies, combined with authentication and identity management.",
+        "es": "CIAM para B2B ofrece autorización de granularidad fina basada en políticas inteligentes, combinada con la autenticación y la gestión de identidades.",
+        "ja": "B2B 向け CIAM は、認証およびアイデンティティ管理と組み合わせた、スマートポリシーに基づくきめ細かい認可を提供します。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4d83300f0ac949828f9604a8abb44065.html"
@@ -640,7 +696,9 @@
       "identifier": "api_authorization",
       "status": "partial",
       "description": {
-        "en": "Permission scopes (prefixed perm:) can be assigned per OIDC relying party to control which Customer Data Cloud API endpoints an access token may call, limited to the platform's own account APIs."
+        "en": "Permission scopes (prefixed perm:) can be assigned per OIDC relying party to control which Customer Data Cloud API endpoints an access token may call, limited to the platform's own account APIs.",
+        "es": "Se pueden asignar scopes de permisos (con el prefijo perm:) por cada relying party de OIDC para controlar qué endpoints de la API de Customer Data Cloud puede invocar un access token, limitados a las API de cuenta propias de la plataforma.",
+        "ja": "権限スコープ（接頭辞 perm:）を OIDC リライングパーティごとに割り当てることで、アクセストークンが呼び出せる Customer Data Cloud API エンドポイントを制御できます。対象はプラットフォーム自身のアカウント API に限られます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/b3d9bb8ec786494b8cb61d89d0df896c.html"
@@ -696,7 +754,9 @@
       "identifier": "consent_management",
       "status": "supported",
       "description": {
-        "en": "Customer Consent captures and versions consent and preferences, with audit-ready records; the consent option adds unlimited terms of service and privacy policies, subscription and communication preference management, and a 7-year audit vault."
+        "en": "Customer Consent captures and versions consent and preferences, with audit-ready records; the consent option adds unlimited terms of service and privacy policies, subscription and communication preference management, and a 7-year audit vault.",
+        "es": "Customer Consent captura y versiona el consentimiento y las preferencias, con registros listos para auditoría; la opción de consentimiento añade términos de servicio y políticas de privacidad ilimitados, la gestión de suscripciones y preferencias de comunicación, y un almacén de auditoría de 7 años.",
+        "ja": "Customer Consent は、同意と設定をバージョン管理付きで取得し、監査対応の記録を残します。同意オプションでは、利用規約とプライバシーポリシーを無制限に追加でき、購読およびコミュニケーション設定の管理と、7 年間の監査保管庫が利用できます。"
       },
       "links": [
         "https://www.sap.com/products/technology-platform/customer-identity.html",
@@ -708,7 +768,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Sites are created in the United States, European Union, Australia, or China data centers, with user data stored in the data center of the site; global site groups store user data by residency."
+        "en": "Sites are created in the United States, European Union, Australia, or China data centers, with user data stored in the data center of the site; global site groups store user data by residency.",
+        "es": "Los sitios se crean en los centros de datos de Estados Unidos, la Unión Europea, Australia o China, y los datos de usuario se almacenan en el centro de datos del sitio; los grupos de sitios globales almacenan los datos de usuario según la residencia.",
+        "ja": "サイトは米国、欧州連合、オーストラリア、中国のデータセンターに作成され、ユーザーデータはそのサイトのデータセンターに保存されます。グローバルサイトグループは、レジデンシーに応じてユーザーデータを保存します。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167afe370b21014bbc5a10ce4041860.html",
@@ -740,7 +802,9 @@
       "identifier": "security_center",
       "status": "supported",
       "description": {
-        "en": "The enhanced option adds a centralized security dashboard alongside AI/ML-based security and account takeover detection."
+        "en": "The enhanced option adds a centralized security dashboard alongside AI/ML-based security and account takeover detection.",
+        "es": "La opción mejorada añade un panel de seguridad centralizado junto con la detección de seguridad y de apropiación de cuentas basada en IA/ML.",
+        "ja": "拡張オプションでは、AI/ML ベースのセキュリティおよびアカウント乗っ取り検出に加えて、一元化されたセキュリティダッシュボードが利用できます。"
       },
       "links": ["https://www.sap.com/products/technology-platform/customer-identity.html"],
       "plans": ["SAP Customer Identity and Access Management for B2C Core, enhanced option"]
@@ -764,7 +828,9 @@
       "identifier": "bot_detection",
       "status": "supported",
       "description": {
-        "en": "Google reCAPTCHA v2 (invisible and checkbox), v3 as a risk-based authentication rule, and reCAPTCHA Enterprise are supported to block automated attacks."
+        "en": "Google reCAPTCHA v2 (invisible and checkbox), v3 as a risk-based authentication rule, and reCAPTCHA Enterprise are supported to block automated attacks.",
+        "es": "Se admiten Google reCAPTCHA v2 (invisible y de casilla), v3 como regla de autenticación basada en riesgo, y reCAPTCHA Enterprise para bloquear ataques automatizados.",
+        "ja": "Google reCAPTCHA v2（非表示およびチェックボックス）、リスクベース認証ルールとしての v3、reCAPTCHA Enterprise がサポートされており、自動化された攻撃をブロックします。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/72aae0dec03a4f54a9e8a493a6bdb155.html",
@@ -781,7 +847,9 @@
       "identifier": "brute_force_protection",
       "status": "partial",
       "description": {
-        "en": "A CAPTCHA challenge is required once the failed-login threshold set in the site policy is reached; broader lockout behavior is not described."
+        "en": "A CAPTCHA challenge is required once the failed-login threshold set in the site policy is reached; broader lockout behavior is not described.",
+        "es": "Se exige un desafío CAPTCHA una vez alcanzado el umbral de inicios de sesión fallidos definido en la política del sitio; no se describe un comportamiento de bloqueo más amplio.",
+        "ja": "サイトポリシーで設定したログイン失敗のしきい値に達すると CAPTCHA チャレンジが必要になります。より広範なロックアウトの動作については記載されていません。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/72aae0dec03a4f54a9e8a493a6bdb155.html"
@@ -802,7 +870,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "description": {
-        "en": "Passwords are validated against the Have I Been Pwned database to detect or block compromised passwords, enabled in the console password settings."
+        "en": "Passwords are validated against the Have I Been Pwned database to detect or block compromised passwords, enabled in the console password settings.",
+        "es": "Las contraseñas se validan con la base de datos de Have I Been Pwned para detectar o bloquear contraseñas comprometidas, y se activa en los ajustes de contraseña de la consola.",
+        "ja": "パスワードを Have I Been Pwned データベースと照合して、漏洩したパスワードを検出またはブロックします。コンソールのパスワード設定で有効にします。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/b790e3484ec54cd8991d41691026adeb.html"
@@ -843,7 +913,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted Pages provide login, registration, and device registration pages backed by screen-sets, including a central login page."
+        "en": "Hosted Pages provide login, registration, and device registration pages backed by screen-sets, including a central login page.",
+        "es": "Las Hosted Pages proporcionan páginas de inicio de sesión, registro y registro de dispositivos basadas en screen-sets, incluida una página de inicio de sesión central.",
+        "ja": "ホスト型ページ（Hosted Pages）は、スクリーンセットを基盤とするログイン、登録、デバイス登録ページを提供し、中央ログインページも含まれます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/28ffca6ba4d547268688a8b14bcc1b82.html",
@@ -860,7 +932,9 @@
       "identifier": "embedded_login",
       "status": "supported",
       "description": {
-        "en": "The Web SDK renders screen-sets inside a container on the site's own pages."
+        "en": "The Web SDK renders screen-sets inside a container on the site's own pages.",
+        "es": "El Web SDK muestra los screen-sets dentro de un contenedor en las propias páginas del sitio.",
+        "ja": "Web SDK は、サイト自身のページ内のコンテナにスクリーンセットをレンダリングします。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417fa48b70b21014bbc5a10ce4041860.html",
@@ -887,7 +961,9 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "description": {
-        "en": "Default screen-sets such as Default-RegistrationLogin are provided out of the box and can be customized in the UI Builder."
+        "en": "Default screen-sets such as Default-RegistrationLogin are provided out of the box and can be customized in the UI Builder.",
+        "es": "Se proporcionan de serie screen-sets predeterminados, como Default-RegistrationLogin, que se pueden personalizar en el UI Builder.",
+        "ja": "Default-RegistrationLogin などのデフォルトのスクリーンセットが標準で用意されており、UI Builder でカスタマイズできます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html",
@@ -909,7 +985,9 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "description": {
-        "en": "A JavaScript Web SDK and REST APIs are provided; native mobile use is also documented."
+        "en": "A JavaScript Web SDK and REST APIs are provided; native mobile use is also documented.",
+        "es": "Se proporcionan un Web SDK de JavaScript y API REST; también se documenta el uso en móviles nativos.",
+        "ja": "JavaScript Web SDK と REST API が提供されています。ネイティブモバイルでの利用についても記載があります。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417fa48b70b21014bbc5a10ce4041860.html",
@@ -926,7 +1004,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "The Accounts REST API and the FIdM OIDC REST APIs cover account management and OIDC provider and relying party configuration."
+        "en": "The Accounts REST API and the FIdM OIDC REST APIs cover account management and OIDC provider and relying party configuration.",
+        "es": "La Accounts REST API y las FIdM OIDC REST APIs cubren la gestión de cuentas y la configuración de proveedores OIDC y de relying parties.",
+        "ja": "Accounts REST API と FIdM OIDC REST API で、アカウント管理、および OIDC プロバイダーとリライングパーティの設定を行えます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/413128b070b21014bbc5a10ce4041860.html",
@@ -958,7 +1038,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "A CNAME with SSL can be set up so that login pages and redirect URIs use the customer's own domain."
+        "en": "A CNAME with SSL can be set up so that login pages and redirect URIs use the customer's own domain.",
+        "es": "Se puede configurar un CNAME con SSL para que las páginas de inicio de sesión y los URI de redirección usen el dominio propio del cliente.",
+        "ja": "SSL 付きの CNAME を設定することで、ログインページとリダイレクト URI にお客様自身のドメインを使用できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/c4cd7de1166045c3a23e9760eca93361.html",
@@ -995,7 +1077,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Login and registration screens are customized through screen-sets and hosted pages."
+        "en": "Login and registration screens are customized through screen-sets and hosted pages.",
+        "es": "Las pantallas de inicio de sesión y registro se personalizan mediante screen-sets y páginas alojadas.",
+        "ja": "ログイン画面と登録画面は、スクリーンセットとホスト型ページでカスタマイズします。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/28ffca6ba4d547268688a8b14bcc1b82.html"
@@ -1016,7 +1100,9 @@
       "identifier": "email_templates",
       "status": "supported",
       "description": {
-        "en": "Email templates, including the magic link template, and SMS templates can be configured in the console."
+        "en": "Email templates, including the magic link template, and SMS templates can be configured in the console.",
+        "es": "Las plantillas de correo electrónico, incluida la plantilla de magic link, y las plantillas de SMS se pueden configurar en la consola.",
+        "ja": "マジックリンクテンプレートを含むメールテンプレートと SMS テンプレートを、コンソールで設定できます。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/47006b8cd6ec4292b8fa6321a90328b7.html",
@@ -1033,7 +1119,9 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "description": {
-        "en": "When acting as an OIDC provider, group information from the group and relationship schemas can be mapped into the OIDC settings, and custom scopes such as perm: scopes are supported."
+        "en": "When acting as an OIDC provider, group information from the group and relationship schemas can be mapped into the OIDC settings, and custom scopes such as perm: scopes are supported.",
+        "es": "Al actuar como proveedor OIDC, la información de grupos de los esquemas de grupos y de relaciones se puede asignar a los ajustes OIDC, y se admiten scopes personalizados como los scopes perm:.",
+        "ja": "OIDC プロバイダーとして動作する場合、group スキーマおよび relationship スキーマのグループ情報を OIDC 設定にマッピングでき、perm: スコープなどのカスタムスコープもサポートされています。"
       },
       "links": [
         "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html",
@@ -1055,7 +1143,9 @@
       "identifier": "identity_proofing",
       "status": "supported",
       "description": {
-        "en": "ID verification is included in the B2C Core plan."
+        "en": "ID verification is included in the B2C Core plan.",
+        "es": "La verificación de identidad está incluida en el plan B2C Core.",
+        "ja": "ID 検証は B2C Core プランに含まれています。"
       },
       "links": ["https://www.sap.com/products/technology-platform/customer-identity.html"],
       "plans": [
@@ -1141,7 +1231,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "The OIDC provider supports the authorization code flow, along with implicit and hybrid flows using the code, token, and id_token response types."
+          "en": "The OIDC provider supports the authorization code flow, along with implicit and hybrid flows using the code, token, and id_token response types.",
+          "es": "El proveedor OIDC admite el flujo de código de autorización, junto con los flujos implícito e híbrido que usan los tipos de respuesta code, token e id_token.",
+          "ja": "OIDC プロバイダーは認可コードフローに加え、code、token、id_token のレスポンスタイプを使用するインプリシットフローとハイブリッドフローをサポートします。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html"
@@ -1157,7 +1249,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh tokens are issued (for example in the device flow) and can be used to obtain a new access token, ID token, and refresh token; they keep the permissions of the original token."
+          "en": "Refresh tokens are issued (for example in the device flow) and can be used to obtain a new access token, ID token, and refresh token; they keep the permissions of the original token.",
+          "es": "Se emiten refresh tokens (por ejemplo, en el flujo de dispositivo) y se pueden usar para obtener un nuevo access token, ID token y refresh token; conservan los permisos del token original.",
+          "ja": "リフレッシュトークンは（たとえばデバイスフローで）発行され、新しいアクセストークン、ID トークン、リフレッシュトークンの取得に使用できます。元のトークンの権限が引き継がれます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html",
@@ -1174,7 +1268,9 @@
         "identifier": "client_credentials_grant",
         "status": "supported",
         "description": {
-          "en": "Requests go to the token endpoint with grant_type, client_id, and client_secret; only an access token is returned, without refresh or ID tokens."
+          "en": "Requests go to the token endpoint with grant_type, client_id, and client_secret; only an access token is returned, without refresh or ID tokens.",
+          "es": "Las solicitudes van al endpoint de token con grant_type, client_id y client_secret; solo se devuelve un access token, sin refresh tokens ni ID tokens.",
+          "ja": "リクエストは grant_type、client_id、client_secret を指定してトークンエンドポイントに送信します。返されるのはアクセストークンのみで、リフレッシュトークンや ID トークンは返されません。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html",
@@ -1191,7 +1287,9 @@
         "identifier": "implicit_grant",
         "status": "supported",
         "description": {
-          "en": "The implicit flow is supported with the id_token and token response types."
+          "en": "The implicit flow is supported with the id_token and token response types.",
+          "es": "El flujo implícito se admite con los tipos de respuesta id_token y token.",
+          "ja": "インプリシットフローは id_token と token のレスポンスタイプでサポートされています。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html"
@@ -1207,7 +1305,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
         "status": "supported",
         "description": {
-          "en": "RFC 8693 token exchange can reduce or extend the permission scopes of an existing token, and supports an actor_token to add an act claim for single-level delegation."
+          "en": "RFC 8693 token exchange can reduce or extend the permission scopes of an existing token, and supports an actor_token to add an act claim for single-level delegation.",
+          "es": "El intercambio de tokens de RFC 8693 puede reducir o ampliar los scopes de permisos de un token existente, y admite un actor_token para añadir un claim act para delegación de un solo nivel.",
+          "ja": "RFC 8693 のトークン交換により、既存トークンの権限スコープを縮小または拡張でき、actor_token をサポートして act クレームを追加することで 1 段階の委任が可能です。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/b3d9bb8ec786494b8cb61d89d0df896c.html",
@@ -1229,7 +1329,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "The OIDC device flow (RFC 8628) is supported for all relying parties, with configurable code expiry, polling interval, and verification URI."
+          "en": "The OIDC device flow (RFC 8628) is supported for all relying parties, with configurable code expiry, polling interval, and verification URI.",
+          "es": "El flujo de dispositivo OIDC (RFC 8628) se admite para todas las relying parties, con caducidad del código, intervalo de sondeo y URI de verificación configurables.",
+          "ja": "OIDC デバイスフロー（RFC 8628）はすべてのリライングパーティでサポートされ、コードの有効期限、ポーリング間隔、検証 URI を設定できます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html"
@@ -1260,7 +1362,9 @@
         "identifier": "rp_initiated_logout",
         "status": "supported",
         "description": {
-          "en": "The provider exposes an end_session_endpoint that accepts id_token_hint and a trusted post logout redirect URI, letting the user sign out of the RP only or of the OP and all connected RPs."
+          "en": "The provider exposes an end_session_endpoint that accepts id_token_hint and a trusted post logout redirect URI, letting the user sign out of the RP only or of the OP and all connected RPs.",
+          "es": "El proveedor expone un end_session_endpoint que acepta id_token_hint y un URI de redirección posterior al cierre de sesión de confianza, lo que permite al usuario cerrar sesión solo en la RP o en el OP y en todas las RP conectadas.",
+          "ja": "プロバイダーは end_session_endpoint を公開しており、id_token_hint と信頼されたログアウト後リダイレクト URI を受け付け、ユーザーは RP のみ、または OP と接続済みのすべての RP からサインアウトできます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/1953bd89795f4e769b34ef780acb8c29.html"
@@ -1296,7 +1400,9 @@
         "identifier": "authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "The OIDC provider serves its endpoints under https://fidm.<data-center>/oidc/op/v1.0/<API key>/."
+          "en": "The OIDC provider serves its endpoints under https://fidm.<data-center>/oidc/op/v1.0/<API key>/.",
+          "es": "El proveedor OIDC sirve sus endpoints en https://fidm.<data-center>/oidc/op/v1.0/<API key>/.",
+          "ja": "OIDC プロバイダーは、そのエンドポイントを https://fidm.<data-center>/oidc/op/v1.0/<API key>/ 配下で提供します。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html",
@@ -1313,7 +1419,9 @@
         "identifier": "token_endpoint",
         "status": "supported",
         "description": {
-          "en": "The token endpoint is available at https://fidm.<data-center>/oidc/op/v1.0/<API key>/token."
+          "en": "The token endpoint is available at https://fidm.<data-center>/oidc/op/v1.0/<API key>/token.",
+          "es": "El endpoint de token está disponible en https://fidm.<data-center>/oidc/op/v1.0/<API key>/token.",
+          "ja": "トークンエンドポイントは https://fidm.<data-center>/oidc/op/v1.0/<API key>/token で利用できます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html"
@@ -1329,7 +1437,9 @@
         "identifier": "userinfo_endpoint",
         "status": "supported",
         "description": {
-          "en": "Access tokens can be used at the userinfo endpoint as specified in the OpenID Connect specification."
+          "en": "Access tokens can be used at the userinfo endpoint as specified in the OpenID Connect specification.",
+          "es": "Los access tokens se pueden usar en el endpoint userinfo según lo especificado en la especificación de OpenID Connect.",
+          "ja": "OpenID Connect 仕様に従い、userinfo エンドポイントでアクセストークンを使用できます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html"
@@ -1355,7 +1465,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "The device_authorization endpoint is listed in the OP metadata."
+          "en": "The device_authorization endpoint is listed in the OP metadata.",
+          "es": "El endpoint device_authorization figura en los metadatos del OP.",
+          "ja": "device_authorization エンドポイントは OP メタデータに記載されています。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html"
@@ -1371,7 +1483,9 @@
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
         "description": {
-          "en": "Metadata is published at the .well-known/openid-configuration URL of the provider, and can also be viewed from the console."
+          "en": "Metadata is published at the .well-known/openid-configuration URL of the provider, and can also be viewed from the console.",
+          "es": "Los metadatos se publican en la URL .well-known/openid-configuration del proveedor y también se pueden ver desde la consola.",
+          "ja": "メタデータはプロバイダーの .well-known/openid-configuration URL で公開されており、コンソールから確認することもできます。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/ad049cec269b475886a1a3fdabeba202.html",
@@ -1423,7 +1537,9 @@
         "identifier": "client_secret_basic_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "Confidential clients authenticate to the token endpoint with Basic authorization, as in the token exchange flow."
+          "en": "Confidential clients authenticate to the token endpoint with Basic authorization, as in the token exchange flow.",
+          "es": "Los clientes confidenciales se autentican en el endpoint de token con autorización Basic, como en el flujo de intercambio de tokens.",
+          "ja": "コンフィデンシャルクライアントは、トークン交換フローと同様に、Basic 認可でトークンエンドポイントに対して認証します。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/715f24d459b5456990c622066b790da5.html"
@@ -1439,7 +1555,9 @@
         "identifier": "client_secret_post_token_endpoint_auth",
         "status": "supported",
         "description": {
-          "en": "The client credentials example sends client_id and client_secret in the token request body."
+          "en": "The client credentials example sends client_id and client_secret in the token request body.",
+          "es": "El ejemplo de client credentials envía client_id y client_secret en el cuerpo de la solicitud de token.",
+          "ja": "クライアントクレデンシャルの例では、トークンリクエストの本文で client_id と client_secret を送信します。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html"
@@ -1470,7 +1588,9 @@
         "identifier": "dynamic_client_registration",
         "status": "unknown",
         "description": {
-          "en": "Relying parties are registered through the proprietary fidm.oidc.op.createRP API; RFC 7591 dynamic registration is not documented."
+          "en": "Relying parties are registered through the proprietary fidm.oidc.op.createRP API; RFC 7591 dynamic registration is not documented.",
+          "es": "Las relying parties se registran mediante la API propietaria fidm.oidc.op.createRP; no se documenta el registro dinámico de RFC 7591.",
+          "ja": "リライングパーティは独自仕様の fidm.oidc.op.createRP API で登録します。RFC 7591 の動的登録については記載されていません。"
         },
         "links": [
           "https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167d5cb70b21014bbc5a10ce4041860.html"

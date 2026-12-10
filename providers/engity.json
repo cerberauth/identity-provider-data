@@ -2,7 +2,9 @@
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Engity",
   "abstract": {
-    "en": "European cloud-based CIAM and IAM platform from Munich, Germany (Engity GmbH), built for GDPR compliance and EU data sovereignty. Supports username/password (with Argon2 hashing, strength checks, and breached password detection), username-only accounts without email, social login, passkeys, magic links, TOTP, WebAuthn/YubiKey, SMS and Duo MFA, enterprise SSO (OIDC and SAML 2.0), DeviceAuth for keyboardless devices, multi-tenancy environments, custom domains, white-label login customization, webhooks, and an IdP API with OpenAPI 3.1 specification. SaaS hosted in the EU with custom quote-based pricing."
+    "en": "European cloud-based CIAM and IAM platform from Munich, Germany (Engity GmbH), built for GDPR compliance and EU data sovereignty. Supports username/password (with Argon2 hashing, strength checks, and breached password detection), username-only accounts without email, social login, passkeys, magic links, TOTP, WebAuthn/YubiKey, SMS and Duo MFA, enterprise SSO (OIDC and SAML 2.0), DeviceAuth for keyboardless devices, multi-tenancy environments, custom domains, white-label login customization, webhooks, and an IdP API with OpenAPI 3.1 specification. SaaS hosted in the EU with custom quote-based pricing.",
+    "es": "Plataforma CIAM e IAM en la nube europea de Múnich, Alemania (Engity GmbH), diseñada para el cumplimiento del RGPD y la soberanía de datos de la UE. Admite usuario/contraseña (con hash Argon2, comprobaciones de robustez y detección de contraseñas filtradas), cuentas solo con nombre de usuario sin correo electrónico, inicio de sesión social, passkeys, magic links, TOTP, WebAuthn/YubiKey, MFA por SMS y Duo, SSO empresarial (OIDC y SAML 2.0), DeviceAuth para dispositivos sin teclado, entornos multiinquilino, dominios personalizados, personalización de inicio de sesión de marca blanca, webhooks y una API de IdP con especificación OpenAPI 3.1. SaaS alojado en la UE con precios personalizados bajo presupuesto.",
+    "ja": "ドイツのミュンヘンに拠点を置く欧州のクラウドベース CIAM/IAM プラットフォーム(Engity GmbH)。GDPR への準拠と EU のデータ主権を前提に構築されています。ユーザー名/パスワード(Argon2 ハッシュ、強度チェック、漏洩パスワード検出を含む)、メールアドレス不要のユーザー名のみのアカウント、ソーシャルログイン、パスキー、マジックリンク、TOTP、WebAuthn/YubiKey、SMS および Duo MFA、エンタープライズ SSO(OIDC および SAML 2.0)、キーボードのないデバイス向けの DeviceAuth、マルチテナンシー環境、カスタムドメイン、ホワイトラベルのログインカスタマイズ、Webhook、OpenAPI 3.1 仕様の IdP API をサポートします。EU でホストされる SaaS で、料金は個別見積もりです。"
   },
   "identifier": "engity",
   "status": "active",
@@ -49,7 +51,9 @@
       {
         "name": "Custom",
         "price": {
-          "en": "Contact sales (custom quote based on organization size and requirements)"
+          "en": "Contact sales (custom quote based on organization size and requirements)",
+          "es": "Contactar con ventas (presupuesto personalizado según el tamaño y los requisitos de la organización)",
+          "ja": "営業担当にお問い合わせください(組織の規模と要件に応じた個別見積もり)"
         },
         "deployment": "saas"
       }
@@ -65,7 +69,9 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "description": {
-        "en": "Classical username/password authentication with Argon2 password hashing, plus username-only accounts without requiring an email address."
+        "en": "Classical username/password authentication with Argon2 password hashing, plus username-only accounts without requiring an email address.",
+        "es": "Autenticación clásica con usuario y contraseña con hash de contraseñas Argon2, además de cuentas solo con nombre de usuario sin necesidad de una dirección de correo electrónico.",
+        "ja": "Argon2 パスワードハッシュによる従来型のユーザー名/パスワード認証に加え、メールアドレスを必要としないユーザー名のみのアカウントにも対応します。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -74,7 +80,9 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "description": {
-        "en": "Social login integrations (including Google, Apple, Facebook, LinkedIn, and GitHub) and custom OIDC social logins."
+        "en": "Social login integrations (including Google, Apple, Facebook, LinkedIn, and GitHub) and custom OIDC social logins.",
+        "es": "Integraciones de inicio de sesión social (incluidas Google, Apple, Facebook, LinkedIn y GitHub) e inicios de sesión sociales OIDC personalizados.",
+        "ja": "ソーシャルログイン連携(Google、Apple、Facebook、LinkedIn、GitHub など)およびカスタム OIDC ソーシャルログイン。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -83,7 +91,9 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "description": {
-        "en": "Passwordless passkey authentication with biometrics (fingerprint and facial recognition)."
+        "en": "Passwordless passkey authentication with biometrics (fingerprint and facial recognition).",
+        "es": "Autenticación sin contraseña con passkeys y biometría (huella dactilar y reconocimiento facial).",
+        "ja": "生体認証(指紋および顔認証)によるパスワードレスのパスキー認証。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -102,7 +112,9 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "description": {
-        "en": "Passwordless login using time-limited magic links sent via email."
+        "en": "Passwordless login using time-limited magic links sent via email.",
+        "es": "Inicio de sesión sin contraseña mediante magic links de duración limitada enviados por correo electrónico.",
+        "ja": "メールで送信される有効期限付きのマジックリンクを使用したパスワードレスログイン。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -116,7 +128,9 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "description": {
-        "en": "Multi-factor authentication using TOTP authenticator apps such as Google Authenticator and Microsoft Authenticator."
+        "en": "Multi-factor authentication using TOTP authenticator apps such as Google Authenticator and Microsoft Authenticator.",
+        "es": "Autenticación multifactor mediante aplicaciones de autenticación TOTP como Google Authenticator y Microsoft Authenticator.",
+        "ja": "Google Authenticator や Microsoft Authenticator などの TOTP 認証アプリを使用した多要素認証。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -135,7 +149,9 @@
       "identifier": "webauthn_mfa",
       "status": "supported",
       "description": {
-        "en": "Multi-factor authentication using WebAuthn and hardware security keys such as YubiKey."
+        "en": "Multi-factor authentication using WebAuthn and hardware security keys such as YubiKey.",
+        "es": "Autenticación multifactor mediante WebAuthn y llaves de seguridad de hardware como YubiKey.",
+        "ja": "WebAuthn と YubiKey などのハードウェアセキュリティキーを使用した多要素認証。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -149,7 +165,9 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "description": {
-        "en": "Multi-factor authentication via SMS verification."
+        "en": "Multi-factor authentication via SMS verification.",
+        "es": "Autenticación multifactor mediante verificación por SMS.",
+        "ja": "SMS 認証による多要素認証。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -173,7 +191,9 @@
       "identifier": "cisco_duo_mfa",
       "status": "supported",
       "description": {
-        "en": "Enterprise MFA integration with Duo."
+        "en": "Enterprise MFA integration with Duo.",
+        "es": "Integración de MFA empresarial con Duo.",
+        "ja": "Duo とのエンタープライズ MFA 統合。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -187,7 +207,9 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "description": {
-        "en": "OpenID Connect (OIDC) and OAuth 2.0 protocol support for authentication and authorization."
+        "en": "OpenID Connect (OIDC) and OAuth 2.0 protocol support for authentication and authorization.",
+        "es": "Compatibilidad con los protocolos OpenID Connect (OIDC) y OAuth 2.0 para autenticación y autorización.",
+        "ja": "認証と認可のための OpenID Connect(OIDC)および OAuth 2.0 プロトコルのサポート。"
       },
       "links": ["https://engity.com/en/developers"],
       "plans": ["Custom"]
@@ -196,7 +218,9 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "description": {
-        "en": "SAML 2.0 protocol support for enterprise Single Sign-On and federated identity."
+        "en": "SAML 2.0 protocol support for enterprise Single Sign-On and federated identity.",
+        "es": "Compatibilidad con el protocolo SAML 2.0 para el inicio de sesión único (SSO) empresarial y la identidad federada.",
+        "ja": "エンタープライズ Single Sign-On とフェデレーテッド ID のための SAML 2.0 プロトコルのサポート。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -215,7 +239,9 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "description": {
-        "en": "Federation with external OIDC identity providers and custom social logins."
+        "en": "Federation with external OIDC identity providers and custom social logins.",
+        "es": "Federación con proveedores de identidad OIDC externos e inicios de sesión sociales personalizados.",
+        "ja": "外部 OIDC ID プロバイダーおよびカスタムソーシャルログインとのフェデレーション。"
       },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
@@ -224,7 +250,9 @@
       "identifier": "saml_federation",
       "status": "supported",
       "description": {
-        "en": "Federation with external SAML 2.0 enterprise identity providers."
+        "en": "Federation with external SAML 2.0 enterprise identity providers.",
+        "es": "Federación con proveedores de identidad empresariales SAML 2.0 externos.",
+        "ja": "外部の SAML 2.0 エンタープライズ ID プロバイダーとのフェデレーション。"
       },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
@@ -238,7 +266,9 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "description": {
-        "en": "Enterprise SSO integration with Microsoft Entra ID (Azure AD) via SAML or OIDC."
+        "en": "Enterprise SSO integration with Microsoft Entra ID (Azure AD) via SAML or OIDC.",
+        "es": "Integración de SSO empresarial con Microsoft Entra ID (Azure AD) mediante SAML u OIDC.",
+        "ja": "SAML または OIDC による Microsoft Entra ID(Azure AD)とのエンタープライズ SSO 統合。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -347,7 +377,9 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "description": {
-        "en": "Organization top-level entity and multi-tenancy environments within a single directory layer, supporting domain-based organization identification."
+        "en": "Organization top-level entity and multi-tenancy environments within a single directory layer, supporting domain-based organization identification.",
+        "es": "Entidad de organización de nivel superior y entornos multiinquilino dentro de una única capa de directorio, con identificación de organizaciones basada en dominio.",
+        "ja": "単一のディレクトリレイヤー内で、最上位エンティティとしての組織とマルチテナンシー環境をサポートし、ドメインベースの組織識別に対応します。"
       },
       "links": ["https://engity.com/en/developers/architecture"],
       "plans": ["Custom"]
@@ -356,7 +388,9 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "description": {
-        "en": "Built-in strong password validation checks."
+        "en": "Built-in strong password validation checks.",
+        "es": "Comprobaciones integradas de validación de contraseñas seguras.",
+        "ja": "組み込みの強力なパスワード検証チェック。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -435,7 +469,9 @@
       "identifier": "region_deployment",
       "status": "supported",
       "description": {
-        "en": "Hosted in European cloud data centers for GDPR compliance and EU data sovereignty."
+        "en": "Hosted in European cloud data centers for GDPR compliance and EU data sovereignty.",
+        "es": "Alojado en centros de datos en la nube europeos para el cumplimiento del RGPD y la soberanía de datos de la UE.",
+        "ja": "GDPR への準拠と EU のデータ主権のため、欧州のクラウドデータセンターでホストされています。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -464,7 +500,9 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "description": {
-        "en": "AES-256 encryption and Argon2 password hashing."
+        "en": "AES-256 encryption and Argon2 password hashing.",
+        "es": "Cifrado AES-256 y hash de contraseñas Argon2.",
+        "ja": "AES-256 暗号化と Argon2 パスワードハッシュ。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -499,7 +537,9 @@
       "identifier": "breached_password_detection",
       "status": "supported",
       "description": {
-        "en": "Automatic verification against leaked and breached passwords."
+        "en": "Automatic verification against leaked and breached passwords.",
+        "es": "Verificación automática frente a contraseñas filtradas y comprometidas.",
+        "ja": "漏洩・流出したパスワードに対する自動検証。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -523,7 +563,9 @@
       "identifier": "per_org_branding",
       "status": "supported",
       "description": {
-        "en": "Multi-tenancy environments support custom look-and-feel, logos, and localized texts per organization or email domain."
+        "en": "Multi-tenancy environments support custom look-and-feel, logos, and localized texts per organization or email domain.",
+        "es": "Los entornos multiinquilino admiten aspecto personalizado, logotipos y textos localizados por organización o dominio de correo electrónico.",
+        "ja": "マルチテナンシー環境では、組織またはメールドメインごとにカスタムのルック&フィール、ロゴ、ローカライズされたテキストをサポートします。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -537,7 +579,9 @@
       "identifier": "hosted_login_page",
       "status": "supported",
       "description": {
-        "en": "Hosted login, registration, and sign-up user journeys."
+        "en": "Hosted login, registration, and sign-up user journeys.",
+        "es": "Recorridos de usuario de inicio de sesión, registro y alta alojados.",
+        "ja": "ホスト型のログイン、登録、サインアップのユーザージャーニー。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -551,7 +595,9 @@
       "identifier": "white_label",
       "status": "supported",
       "description": {
-        "en": "Full white-labeling with custom domains, logos, fonts, colors, and text."
+        "en": "Full white-labeling with custom domains, logos, fonts, colors, and text.",
+        "es": "Marca blanca completa con dominios, logotipos, fuentes, colores y textos personalizados.",
+        "ja": "カスタムドメイン、ロゴ、フォント、色、テキストによる完全なホワイトラベル化。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -560,7 +606,9 @@
       "identifier": "localization",
       "status": "supported",
       "description": {
-        "en": "Localized texts configurable per multi-tenancy environment and email domain."
+        "en": "Localized texts configurable per multi-tenancy environment and email domain.",
+        "es": "Textos localizados configurables por entorno multiinquilino y dominio de correo electrónico.",
+        "ja": "ローカライズされたテキストは、マルチテナンシー環境およびメールドメインごとに設定できます。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -584,7 +632,9 @@
       "identifier": "management_api",
       "status": "supported",
       "description": {
-        "en": "Engity IdP API with interactive API explorer and downloadable OpenAPI 3.1 specification."
+        "en": "Engity IdP API with interactive API explorer and downloadable OpenAPI 3.1 specification.",
+        "es": "API de IdP de Engity con explorador de API interactivo y especificación OpenAPI 3.1 descargable.",
+        "ja": "インタラクティブな API エクスプローラーとダウンロード可能な OpenAPI 3.1 仕様を備えた Engity IdP API。"
       },
       "links": ["https://engity.com/en/developers"],
       "plans": ["Custom"]
@@ -598,7 +648,9 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "description": {
-        "en": "Server-side custom hooks and common hooks to customize authentication and registration flows."
+        "en": "Server-side custom hooks and common hooks to customize authentication and registration flows.",
+        "es": "Hooks personalizados del lado del servidor y hooks comunes para personalizar los flujos de autenticación y registro.",
+        "ja": "認証・登録フローをカスタマイズするための、サーバーサイドのカスタムフックと共通フック。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -612,7 +664,9 @@
       "identifier": "custom_domain",
       "status": "supported",
       "description": {
-        "en": "Custom domain support for authentication flows instead of the default Engity subdomain."
+        "en": "Custom domain support for authentication flows instead of the default Engity subdomain.",
+        "es": "Compatibilidad con dominios personalizados para los flujos de autenticación en lugar del subdominio predeterminado de Engity.",
+        "ja": "デフォルトの Engity サブドメインの代わりに、認証フローでカスタムドメインを使用できます。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -636,7 +690,9 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "description": {
-        "en": "Webhooks for event-driven workflows and authentication flow integration."
+        "en": "Webhooks for event-driven workflows and authentication flow integration.",
+        "es": "Webhooks para flujos de trabajo basados en eventos e integración con el flujo de autenticación.",
+        "ja": "イベント駆動のワークフローと認証フロー統合のための Webhook。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -645,7 +701,9 @@
       "identifier": "universal_login_customization",
       "status": "supported",
       "description": {
-        "en": "Customizable login and registration flows with custom branding, layouts, and server-side hooks."
+        "en": "Customizable login and registration flows with custom branding, layouts, and server-side hooks.",
+        "es": "Flujos de inicio de sesión y registro personalizables con marca, diseños y hooks del lado del servidor personalizados.",
+        "ja": "カスタムブランディング、レイアウト、サーバーサイドフックによる、カスタマイズ可能なログインおよび登録フロー。"
       },
       "links": ["https://engity.com"],
       "plans": ["Custom"]
@@ -747,7 +805,9 @@
         "identifier": "authorization_code_grant",
         "status": "supported",
         "description": {
-          "en": "Standard OAuth 2.0 / OIDC Authorization Code flow."
+          "en": "Standard OAuth 2.0 / OIDC Authorization Code flow.",
+          "es": "Flujo estándar de código de autorización de OAuth 2.0 / OIDC.",
+          "ja": "標準の OAuth 2.0 / OIDC 認可コードフロー。"
         },
         "links": ["https://engity.com/en/developers"],
         "plans": ["Custom"]
@@ -756,7 +816,9 @@
         "identifier": "refresh_token_grant",
         "status": "supported",
         "description": {
-          "en": "Refresh token flow to obtain new access tokens without re-authentication."
+          "en": "Refresh token flow to obtain new access tokens without re-authentication.",
+          "es": "Flujo de refresh token para obtener nuevos tokens de acceso sin volver a autenticarse.",
+          "ja": "再認証なしで新しいアクセストークンを取得するためのリフレッシュトークンフロー。"
         },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
@@ -785,7 +847,9 @@
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
         "description": {
-          "en": "DeviceAuth (keyboardless device login) supporting OIDC Device Authorization for devices without keyboards."
+          "en": "DeviceAuth (keyboardless device login) supporting OIDC Device Authorization for devices without keyboards.",
+          "es": "DeviceAuth (inicio de sesión en dispositivos sin teclado) compatible con OIDC Device Authorization para dispositivos sin teclado.",
+          "ja": "キーボードのないデバイス向けの OIDC Device Authorization をサポートする DeviceAuth(キーボードレスデバイスのログイン)。"
         },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
@@ -861,7 +925,9 @@
         "identifier": "device_authorization_endpoint",
         "status": "supported",
         "description": {
-          "en": "Supports DeviceAuth (keyboardless device login)."
+          "en": "Supports DeviceAuth (keyboardless device login).",
+          "es": "Admite DeviceAuth (inicio de sesión en dispositivos sin teclado).",
+          "ja": "DeviceAuth(キーボードレスデバイスのログイン)をサポートします。"
         },
         "links": ["https://engity.com"],
         "plans": ["Custom"]
