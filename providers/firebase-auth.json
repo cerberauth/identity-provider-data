@@ -4,7 +4,9 @@
   "abstract": {
     "en": "Google-backed authentication service. Base auth is free with no MAU limit. Upgrading to Identity Platform adds MFA, multi-tenancy, SAML, and OIDC at $0.0015/MAU at scale. Cheapest option for high-volume applications.",
     "es": "Servicio de autenticación respaldado por Google. La autenticación básica es gratuita y sin límite de MAU. La actualización a Identity Platform añade MFA, multiinquilino, SAML y OIDC a $0.0015/MAU a escala. La opción más económica para aplicaciones de gran volumen.",
-    "ja": "Google が提供する認証サービス。基本認証は無料で MAU の上限はありません。Identity Platform にアップグレードすると、MFA、マルチテナンシー、SAML、OIDC が追加され、大規模利用時は $0.0015/MAU になります。大量トラフィックのアプリケーションにとって最も低コストな選択肢です。"
+    "ja": "Google が提供する認証サービス。基本認証は無料で MAU の上限はありません。Identity Platform にアップグレードすると、MFA、マルチテナンシー、SAML、OIDC が追加され、大規模利用時は $0.0015/MAU になります。大量トラフィックのアプリケーションにとって最も低コストな選択肢です。",
+    "de": "Von Google unterstützter Authentifizierungsdienst. Die Basis-Authentifizierung ist kostenlos und ohne MAU-Limit. Das Upgrade auf Identity Platform ergänzt MFA, Mandantenfähigkeit, SAML und OIDC zu 0,0015 $/MAU im großen Maßstab. Günstigste Option für Anwendungen mit hohem Volumen.",
+    "pt": "Serviço de autenticação apoiado pelo Google. A autenticação básica é gratuita e sem limite de MAU. A atualização para o Identity Platform adiciona MFA, multitenancy, SAML e OIDC a US$ 0,0015/MAU em escala. A opção mais barata para aplicativos de alto volume."
   },
   "identifier": "firebase-auth",
   "aliases": ["Google Identity Platform"],
@@ -57,7 +59,9 @@
     "freeTierLimit": {
       "en": "Unlimited (Spark plan)",
       "es": "Ilimitado (plan Spark)",
-      "ja": "無制限(Spark プラン)"
+      "ja": "無制限(Spark プラン)",
+      "de": "Unbegrenzt (Spark-Tarif)",
+      "pt": "Ilimitado (plano Spark)"
     },
     "pricingModel": "pay-as-you-go",
     "pricingUrl": {
@@ -72,14 +76,18 @@
         "price": {
           "en": "Free",
           "es": "Gratis",
-          "ja": "無料"
+          "ja": "無料",
+          "de": "Kostenlos",
+          "pt": "Gratuito"
         },
         "amount": 0
       },
       {
         "name": "Blaze (Identity Platform)",
         "price": {
-          "en": "$0.0015/MAU"
+          "en": "$0.0015/MAU",
+          "de": "0,0015 $/MAU",
+          "pt": "US$ 0,0015/MAU"
         }
       }
     ]
@@ -95,7 +103,9 @@
     "scope": {
       "en": "Identity Platform (Blaze plan upgrade)",
       "es": "Identity Platform (actualización al plan Blaze)",
-      "ja": "Identity Platform(Blaze プランへのアップグレード)"
+      "ja": "Identity Platform(Blaze プランへのアップグレード)",
+      "de": "Identity Platform (Upgrade auf den Blaze-Tarif)",
+      "pt": "Identity Platform (upgrade para o plano Blaze)"
     }
   },
   "lastVerified": "2026-09-21",
@@ -167,7 +177,9 @@
       "status": "supported",
       "description": {
         "en": "Google, Apple, Facebook, Twitter/X, GitHub, Microsoft, Yahoo, Game Center, Play Games.",
-        "ja": "Google、Apple、Facebook、Twitter/X、GitHub、Microsoft、Yahoo、Game Center、Play Games。"
+        "ja": "Google、Apple、Facebook、Twitter/X、GitHub、Microsoft、Yahoo、Game Center、Play Games。",
+        "de": "Google, Apple, Facebook, Twitter/X, GitHub, Microsoft, Yahoo, Game Center, Play Games.",
+        "pt": "Google, Apple, Facebook, Twitter/X, GitHub, Microsoft, Yahoo, Game Center, Play Games."
       },
       "links": ["https://firebase.google.com/docs/auth/web/google-signin"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -178,7 +190,9 @@
       "description": {
         "en": "No native passkey/WebAuthn sign-in in Firebase Auth SDKs. Third-party extensions (e.g., Corbado) or a custom OIDC provider workaround are the only options.",
         "es": "Sin inicio de sesión nativo con passkeys/WebAuthn en los SDK de Firebase Auth. Las únicas opciones son extensiones de terceros (p. ej., Corbado) o una solución alternativa con un proveedor OIDC personalizado.",
-        "ja": "Firebase Auth SDK には、ネイティブのパスキー/WebAuthn サインインはありません。サードパーティの拡張機能(例: Corbado)またはカスタム OIDC プロバイダーによる回避策のみが選択肢です。"
+        "ja": "Firebase Auth SDK には、ネイティブのパスキー/WebAuthn サインインはありません。サードパーティの拡張機能(例: Corbado)またはカスタム OIDC プロバイダーによる回避策のみが選択肢です。",
+        "de": "Kein nativer Passkey-/WebAuthn-Login in den Firebase-Auth-SDKs. Erweiterungen von Drittanbietern (z. B. Corbado) oder ein Workaround über einen benutzerdefinierten OIDC-Provider sind die einzigen Optionen.",
+        "pt": "Sem login nativo por passkey/WebAuthn nos SDKs do Firebase Auth. Extensões de terceiros (por exemplo, Corbado) ou uma solução alternativa com provedor OIDC personalizado são as únicas opções."
       },
       "links": [
         "https://firebase.uservoice.com/forums/948424-general/suggestions/46647016-support-authentication-with-passkeys"
@@ -191,7 +205,9 @@
       "description": {
         "en": "Email OTP (one-time code) as a distinct passwordless sign-in method is not supported. Email link (magic link) is the only email-based passwordless flow.",
         "es": "El OTP por correo electrónico (código de un solo uso) como método de inicio de sesión sin contraseña independiente no es compatible. El enlace por correo electrónico (magic link) es el único flujo sin contraseña basado en correo electrónico.",
-        "ja": "独立したパスワードレスのサインイン方式としてのメール OTP(ワンタイムコード)はサポートされていません。メールリンク(マジックリンク)が、メールベースで唯一のパスワードレスフローです。"
+        "ja": "独立したパスワードレスのサインイン方式としてのメール OTP(ワンタイムコード)はサポートされていません。メールリンク(マジックリンク)が、メールベースで唯一のパスワードレスフローです。",
+        "de": "Email-OTP (Einmalcode) als eigenständige passwortlose Anmeldemethode wird nicht unterstützt. Der E-Mail-Link (Magic Link) ist der einzige E-Mail-basierte passwortlose Ablauf.",
+        "pt": "O OTP por e-mail (código de uso único) como método de login sem senha independente não é compatível. O link por e-mail (magic link) é o único fluxo sem senha baseado em e-mail."
       },
       "links": ["https://firebase.google.com/docs/auth/web/email-link-auth"],
       "plans": []
@@ -202,7 +218,9 @@
       "description": {
         "en": "Phone OTP via SMS. Billed per use on the Blaze (pay-as-you-go) plan.",
         "es": "OTP por teléfono mediante SMS. Se factura por uso en el plan Blaze (pago por uso).",
-        "ja": "SMS による電話 OTP。Blaze(従量課金)プランでは利用ごとに課金されます。"
+        "ja": "SMS による電話 OTP。Blaze(従量課金)プランでは利用ごとに課金されます。",
+        "de": "Telefon-OTP per SMS. Abgerechnet nach Nutzung im Blaze-Tarif (Pay-as-you-go).",
+        "pt": "OTP por telefone via SMS. Cobrado por uso no plano Blaze (pay-as-you-go)."
       },
       "links": ["https://firebase.google.com/docs/auth/web/phone-auth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -213,7 +231,9 @@
       "description": {
         "en": "Email link (magic link) sign-in for passwordless authentication.",
         "es": "Inicio de sesión con enlace por correo electrónico (magic link) para la autenticación sin contraseña.",
-        "ja": "パスワードレス認証のためのメールリンク(マジックリンク)サインイン。"
+        "ja": "パスワードレス認証のためのメールリンク(マジックリンク)サインイン。",
+        "de": "Anmeldung per E-Mail-Link (Magic Link) für passwortlose Authentifizierung.",
+        "pt": "Login por link de e-mail (magic link) para autenticação sem senha."
       },
       "links": ["https://firebase.google.com/docs/auth/web/email-link-auth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -224,7 +244,9 @@
       "description": {
         "en": "Create anonymous user accounts that can be converted to permanent accounts on sign-up.",
         "es": "Cree cuentas de usuario anónimas que pueden convertirse en cuentas permanentes al registrarse.",
-        "ja": "サインアップ時に永続アカウントへ変換できる匿名ユーザーアカウントを作成します。"
+        "ja": "サインアップ時に永続アカウントへ変換できる匿名ユーザーアカウントを作成します。",
+        "de": "Anonyme Benutzerkonten erstellen, die bei der Registrierung in dauerhafte Konten umgewandelt werden können.",
+        "pt": "Crie contas de usuário anônimas que podem ser convertidas em contas permanentes no cadastro."
       },
       "links": ["https://firebase.google.com/docs/auth/web/anonymous-auth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -235,7 +257,9 @@
       "description": {
         "en": "TOTP MFA available via Firebase Identity Platform (requires upgrade from base Firebase Auth).",
         "es": "MFA TOTP disponible a través de Firebase Identity Platform (requiere actualizar desde Firebase Auth base).",
-        "ja": "TOTP MFA は Firebase Identity Platform で利用できます（基本の Firebase Auth からのアップグレードが必要）。"
+        "ja": "TOTP MFA は Firebase Identity Platform で利用できます（基本の Firebase Auth からのアップグレードが必要）。",
+        "de": "TOTP-MFA ist über Firebase Identity Platform verfügbar (erfordert ein Upgrade von der Basis-Firebase-Auth).",
+        "pt": "MFA por TOTP disponível pelo Firebase Identity Platform (exige upgrade a partir do Firebase Auth básico)."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/mfa"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -264,7 +288,9 @@
       "description": {
         "en": "Email verification is required for MFA, but it cannot be used as the second factor.",
         "es": "La verificación de correo electrónico es necesaria para MFA, pero no puede utilizarse como segundo factor.",
-        "ja": "MFA にはメール認証が必要ですが、第2要素としては使用できません。"
+        "ja": "MFA にはメール認証が必要ですが、第2要素としては使用できません。",
+        "de": "Die E-Mail-Verifizierung ist für MFA erforderlich, kann aber nicht als zweiter Faktor verwendet werden.",
+        "pt": "A verificação de e-mail é necessária para o MFA, mas não pode ser usada como segundo fator."
       },
       "links": ["https://firebase.google.com/docs/auth/web/multi-factor"],
       "plans": []
@@ -275,7 +301,9 @@
       "description": {
         "en": "SMS MFA via Firebase Identity Platform.",
         "es": "MFA por SMS a través de Firebase Identity Platform.",
-        "ja": "Firebase Identity Platform による SMS MFA。"
+        "ja": "Firebase Identity Platform による SMS MFA。",
+        "de": "SMS-MFA über Firebase Identity Platform.",
+        "pt": "MFA por SMS via Firebase Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/mfa"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -286,7 +314,9 @@
       "description": {
         "en": "Not supported natively. Enroll multiple factors to prevent lockout.",
         "es": "No se admite de forma nativa. Registre varios factores para evitar el bloqueo de acceso.",
-        "ja": "ネイティブではサポートされていません。ロックアウトを防ぐため、複数の要素を登録してください。"
+        "ja": "ネイティブではサポートされていません。ロックアウトを防ぐため、複数の要素を登録してください。",
+        "de": "Nicht nativ unterstützt. Registrieren Sie mehrere Faktoren, um eine Aussperrung zu verhindern.",
+        "pt": "Não compatível nativamente. Cadastre vários fatores para evitar bloqueio de acesso."
       },
       "links": ["https://firebase.google.com/docs/auth/web/multi-factor"],
       "plans": []
@@ -297,7 +327,9 @@
       "description": {
         "en": "Not supported natively. Custom implementation via Firebase Cloud Messaging required.",
         "es": "No se admite de forma nativa. Requiere una implementación personalizada mediante Firebase Cloud Messaging.",
-        "ja": "ネイティブではサポートされていません。Firebase Cloud Messaging によるカスタム実装が必要です。"
+        "ja": "ネイティブではサポートされていません。Firebase Cloud Messaging によるカスタム実装が必要です。",
+        "de": "Nicht nativ unterstützt. Erfordert eine eigene Implementierung über Firebase Cloud Messaging.",
+        "pt": "Não compatível nativamente. Exige implementação personalizada pelo Firebase Cloud Messaging."
       },
       "links": ["https://firebase.google.com/docs/auth/web/multi-factor"],
       "plans": []
@@ -308,7 +340,9 @@
       "description": {
         "en": "Not supported natively. Implement via custom Blocking Functions.",
         "es": "No se admite de forma nativa. Impleméntelo mediante Blocking Functions personalizadas.",
-        "ja": "ネイティブではサポートされていません。カスタムの Blocking Functions で実装します。"
+        "ja": "ネイティブではサポートされていません。カスタムの Blocking Functions で実装します。",
+        "de": "Nicht nativ unterstützt. Umsetzung über benutzerdefinierte Blocking Functions.",
+        "pt": "Não compatível nativamente. Implemente por Blocking Functions personalizadas."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": []
@@ -325,7 +359,9 @@
       "description": {
         "en": "Supported via reauthenticateWithCredential() and incremental MFA enrollment/verification patterns.",
         "es": "Compatible mediante reauthenticateWithCredential() y patrones de registro y verificación incremental de MFA.",
-        "ja": "reauthenticateWithCredential() と、段階的な MFA 登録・検証パターンによりサポートされます。"
+        "ja": "reauthenticateWithCredential() と、段階的な MFA 登録・検証パターンによりサポートされます。",
+        "de": "Unterstützt über reauthenticateWithCredential() und Muster für schrittweise MFA-Registrierung/-Verifizierung.",
+        "pt": "Compatível por reauthenticateWithCredential() e por padrões de cadastro/verificação de MFA incrementais."
       },
       "links": ["https://firebase.google.com/docs/auth/web/manage-users#re-authenticate_a_user"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -336,7 +372,9 @@
       "description": {
         "en": "OIDC provider support via Firebase Identity Platform.",
         "es": "Compatibilidad con proveedores OIDC a través de Firebase Identity Platform.",
-        "ja": "Firebase Identity Platform による OIDC プロバイダーのサポート。"
+        "ja": "Firebase Identity Platform による OIDC プロバイダーのサポート。",
+        "de": "OIDC-Provider-Unterstützung über Firebase Identity Platform.",
+        "pt": "Suporte a provedores OIDC via Firebase Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/oidc"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -347,7 +385,9 @@
       "description": {
         "en": "SAML provider support via Firebase Identity Platform.",
         "es": "Compatibilidad con proveedores SAML a través de Firebase Identity Platform.",
-        "ja": "Firebase Identity Platform による SAML プロバイダーのサポート。"
+        "ja": "Firebase Identity Platform による SAML プロバイダーのサポート。",
+        "de": "SAML-Provider-Unterstützung über Firebase Identity Platform.",
+        "pt": "Suporte a provedores SAML via Firebase Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/saml"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -358,7 +398,9 @@
       "description": {
         "en": "Only SAML 2.0 and OIDC are supported as federated protocols; WS-Federation is not.",
         "es": "Solo se admiten SAML 2.0 y OIDC como protocolos federados; WS-Federation no es compatible.",
-        "ja": "フェデレーションプロトコルとしてサポートされるのは SAML 2.0 と OIDC のみで、WS-Federation はサポートされません。"
+        "ja": "フェデレーションプロトコルとしてサポートされるのは SAML 2.0 と OIDC のみで、WS-Federation はサポートされません。",
+        "de": "Als Föderationsprotokolle werden nur SAML 2.0 und OIDC unterstützt; WS-Federation nicht.",
+        "pt": "Apenas SAML 2.0 e OIDC são compatíveis como protocolos federados; o WS-Federation não."
       },
       "links": ["https://docs.cloud.google.com/identity-platform/docs/product-comparison"],
       "plans": []
@@ -369,7 +411,9 @@
       "description": {
         "en": "Custom tokens signed by a Google service account can authenticate backend services to Firebase. No native OAuth 2.0 client credentials (M2M) flow.",
         "es": "Los tokens personalizados firmados por una cuenta de servicio de Google pueden autenticar servicios de backend en Firebase. No existe un flujo nativo de credenciales de cliente de OAuth 2.0 (M2M).",
-        "ja": "Google サービスアカウントで署名されたカスタムトークンにより、バックエンドサービスを Firebase に対して認証できます。ネイティブの OAuth 2.0 クライアントクレデンシャル（M2M）フローはありません。"
+        "ja": "Google サービスアカウントで署名されたカスタムトークンにより、バックエンドサービスを Firebase に対して認証できます。ネイティブの OAuth 2.0 クライアントクレデンシャル（M2M）フローはありません。",
+        "de": "Von einem Google-Service-Account signierte benutzerdefinierte Tokens können Backend-Dienste gegenüber Firebase authentifizieren. Kein nativer OAuth-2.0-Client-Credentials-Flow (M2M).",
+        "pt": "Tokens personalizados assinados por uma conta de serviço do Google podem autenticar serviços de backend no Firebase. Sem fluxo nativo de client credentials do OAuth 2.0 (M2M)."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/create-custom-tokens"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -380,7 +424,9 @@
       "description": {
         "en": "OIDC enterprise identity provider connections via Identity Platform.",
         "es": "Conexiones con proveedores de identidad empresariales OIDC a través de Identity Platform.",
-        "ja": "Identity Platform による OIDC エンタープライズ ID プロバイダー接続。"
+        "ja": "Identity Platform による OIDC エンタープライズ ID プロバイダー接続。",
+        "de": "OIDC-Enterprise-Identitätsanbieter-Verbindungen über Identity Platform.",
+        "pt": "Conexões de provedores de identidade corporativos OIDC pelo Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/oidc"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -391,7 +437,9 @@
       "description": {
         "en": "SAML enterprise identity provider connections via Identity Platform.",
         "es": "Conexiones con proveedores de identidad empresariales SAML a través de Identity Platform.",
-        "ja": "Identity Platform による SAML エンタープライズ ID プロバイダー接続。"
+        "ja": "Identity Platform による SAML エンタープライズ ID プロバイダー接続。",
+        "de": "SAML-Enterprise-Identitätsanbieter-Verbindungen über Identity Platform.",
+        "pt": "Conexões de provedores de identidade corporativos SAML pelo Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/web/saml"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -402,7 +450,9 @@
       "description": {
         "en": "No native LDAP/Active Directory connector. AD users can federate via SAML or OIDC (e.g., Azure AD as an IdP).",
         "es": "No hay un conector nativo de LDAP/Active Directory. Los usuarios de AD pueden federarse mediante SAML u OIDC (p. ej., Azure AD como IdP).",
-        "ja": "ネイティブの LDAP/Active Directory コネクターはありません。AD ユーザーは SAML または OIDC でフェデレーションできます（例: Azure AD を IdP として使用）。"
+        "ja": "ネイティブの LDAP/Active Directory コネクターはありません。AD ユーザーは SAML または OIDC でフェデレーションできます（例: Azure AD を IdP として使用）。",
+        "de": "Kein nativer LDAP-/Active-Directory-Konnektor. AD-Benutzer können über SAML oder OIDC föderieren (z. B. Azure AD als IdP).",
+        "pt": "Sem conector nativo LDAP/Active Directory. Usuários do AD podem federar por SAML ou OIDC (por exemplo, o Azure AD como IdP)."
       },
       "links": ["https://firebase.google.com/docs/auth/web/microsoft-oauth"],
       "plans": []
@@ -413,7 +463,9 @@
       "description": {
         "en": "Microsoft/Azure AD via the built-in Microsoft OAuth provider or as a generic OIDC/SAML provider via Identity Platform.",
         "es": "Microsoft/Azure AD mediante el proveedor OAuth de Microsoft integrado o como proveedor OIDC/SAML genérico a través de Identity Platform.",
-        "ja": "組み込みの Microsoft OAuth プロバイダー、または Identity Platform の汎用 OIDC/SAML プロバイダーとして Microsoft/Azure AD を利用できます。"
+        "ja": "組み込みの Microsoft OAuth プロバイダー、または Identity Platform の汎用 OIDC/SAML プロバイダーとして Microsoft/Azure AD を利用できます。",
+        "de": "Microsoft/Azure AD über den integrierten Microsoft-OAuth-Provider oder als generischer OIDC-/SAML-Provider über Identity Platform.",
+        "pt": "Microsoft/Azure AD pelo provedor OAuth da Microsoft integrado ou como provedor OIDC/SAML genérico pelo Identity Platform."
       },
       "links": ["https://firebase.google.com/docs/auth/web/microsoft-oauth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -430,7 +482,9 @@
       "description": {
         "en": "Import password hashes in bcrypt, scrypt, standard/modified PBKDF2, SHA, HMAC, and MD5.",
         "es": "Importe hashes de contraseñas en bcrypt, scrypt, PBKDF2 estándar/modificado, SHA, HMAC y MD5.",
-        "ja": "bcrypt、scrypt、標準/修正版 PBKDF2、SHA、HMAC、MD5 のパスワードハッシュをインポートできます。"
+        "ja": "bcrypt、scrypt、標準/修正版 PBKDF2、SHA、HMAC、MD5 のパスワードハッシュをインポートできます。",
+        "de": "Import von Passwort-Hashes in den Formaten bcrypt, scrypt, Standard-/modifiziertes PBKDF2, SHA, HMAC und MD5.",
+        "pt": "Importe hashes de senha em bcrypt, scrypt, PBKDF2 padrão/modificado, SHA, HMAC e MD5."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/import-users"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -447,7 +501,9 @@
       "description": {
         "en": "deleteUsers() accepts up to 1,000 UIDs per call; getUsers() accepts up to 100 identifiers. Available since Admin Node.js SDK v8.12.0.",
         "es": "deleteUsers() acepta hasta 1,000 UID por llamada; getUsers() acepta hasta 100 identificadores. Disponible desde Admin Node.js SDK v8.12.0.",
-        "ja": "deleteUsers() は1回の呼び出しで最大 1,000 件の UID、getUsers() は最大 100 件の識別子を受け付けます。Admin Node.js SDK v8.12.0 以降で利用できます。"
+        "ja": "deleteUsers() は1回の呼び出しで最大 1,000 件の UID、getUsers() は最大 100 件の識別子を受け付けます。Admin Node.js SDK v8.12.0 以降で利用できます。",
+        "de": "deleteUsers() akzeptiert bis zu 1.000 UIDs pro Aufruf; getUsers() akzeptiert bis zu 100 Bezeichner. Verfügbar seit Admin Node.js SDK v8.12.0.",
+        "pt": "deleteUsers() aceita até 1.000 UIDs por chamada; getUsers() aceita até 100 identificadores. Disponível desde o Admin Node.js SDK v8.12.0."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users#bulk_delete_users"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -458,7 +514,9 @@
       "description": {
         "en": "importUsers() does not perform upserts. It processes users without deduplication; importing an existing UID/email fails for that record. Use updateUser() individually to update existing accounts.",
         "es": "importUsers() no realiza upserts. Procesa los usuarios sin deduplicación; importar un UID/correo electrónico existente falla para ese registro. Use updateUser() individualmente para actualizar cuentas existentes.",
-        "ja": "importUsers() はアップサートを行いません。重複排除なしでユーザーを処理し、既存の UID/メールアドレスをインポートするとそのレコードは失敗します。既存アカウントの更新には updateUser() を個別に使用してください。"
+        "ja": "importUsers() はアップサートを行いません。重複排除なしでユーザーを処理し、既存の UID/メールアドレスをインポートするとそのレコードは失敗します。既存アカウントの更新には updateUser() を個別に使用してください。",
+        "de": "importUsers() führt kein Upsert durch. Es verarbeitet Benutzer ohne Deduplizierung; der Import einer bereits vorhandenen UID/E-Mail schlägt für diesen Datensatz fehl. Verwenden Sie updateUser() einzeln, um bestehende Konten zu aktualisieren.",
+        "pt": "importUsers() não faz upsert. Ele processa os usuários sem deduplicação; importar um UID/e-mail existente falha para esse registro. Use updateUser() individualmente para atualizar contas existentes."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/import-users"],
       "plans": []
@@ -469,7 +527,9 @@
       "description": {
         "en": "Firebase Authentication does not have a native username field. Display names are stored as displayName (no uniqueness or format constraints), but true username-based auth requires custom Firestore logic. importUsers() supports uid (up to 128 chars), email, and phone but not a separate username field.",
         "es": "Firebase Authentication no tiene un campo de nombre de usuario nativo. Los nombres para mostrar se almacenan como displayName (sin restricciones de unicidad ni de formato), pero una autenticación basada en nombre de usuario real requiere lógica personalizada en Firestore. importUsers() admite uid (hasta 128 caracteres), correo electrónico y teléfono, pero no un campo de nombre de usuario independiente.",
-        "ja": "Firebase Authentication にはネイティブのユーザー名フィールドがありません。表示名は displayName として保存されます（一意性や形式の制約はありません）が、真のユーザー名ベースの認証にはカスタムの Firestore ロジックが必要です。importUsers() は uid（最大 128 文字）、メールアドレス、電話番号をサポートしますが、別個のユーザー名フィールドはサポートしません。"
+        "ja": "Firebase Authentication にはネイティブのユーザー名フィールドがありません。表示名は displayName として保存されます（一意性や形式の制約はありません）が、真のユーザー名ベースの認証にはカスタムの Firestore ロジックが必要です。importUsers() は uid（最大 128 文字）、メールアドレス、電話番号をサポートしますが、別個のユーザー名フィールドはサポートしません。",
+        "de": "Firebase Authentication hat kein natives Benutzernamenfeld. Anzeigenamen werden als displayName gespeichert (ohne Eindeutigkeits- oder Formatbeschränkungen), aber eine echte benutzernamenbasierte Authentifizierung erfordert eigene Firestore-Logik. importUsers() unterstützt uid (bis zu 128 Zeichen), E-Mail und Telefon, aber kein separates Benutzernamenfeld.",
+        "pt": "O Firebase Authentication não tem um campo nativo de nome de usuário. Os nomes de exibição são armazenados como displayName (sem restrições de unicidade ou formato), mas a autenticação real por nome de usuário exige lógica personalizada no Firestore. importUsers() oferece suporte a uid (até 128 caracteres), e-mail e telefone, mas não a um campo separado de nome de usuário."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/import-users"],
       "plans": []
@@ -480,7 +540,9 @@
       "description": {
         "en": "importUsers() does not support importing pre-existing TOTP or SMS MFA enrollments. Users must re-enroll MFA after migration.",
         "es": "importUsers() no admite la importación de inscripciones MFA TOTP o SMS preexistentes. Los usuarios deben volver a inscribir MFA después de la migración.",
-        "ja": "importUsers() は既存の TOTP または SMS MFA 登録のインポートをサポートしません。ユーザーは移行後に MFA を再登録する必要があります。"
+        "ja": "importUsers() は既存の TOTP または SMS MFA 登録のインポートをサポートしません。ユーザーは移行後に MFA を再登録する必要があります。",
+        "de": "importUsers() unterstützt den Import bereits vorhandener TOTP- oder SMS-MFA-Registrierungen nicht. Benutzer müssen sich nach der Migration erneut für MFA registrieren.",
+        "pt": "importUsers() não oferece suporte à importação de cadastros de MFA TOTP ou SMS preexistentes. Os usuários precisam recadastrar o MFA após a migração."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/import-users"],
       "plans": []
@@ -491,7 +553,9 @@
       "description": {
         "en": "No native SCIM endpoint. User lifecycle management must use the Admin SDK REST API or third-party bridges.",
         "es": "No hay un endpoint SCIM nativo. La gestión del ciclo de vida de los usuarios debe usar la API REST del Admin SDK o puentes de terceros.",
-        "ja": "ネイティブの SCIM エンドポイントはありません。ユーザーのライフサイクル管理には Admin SDK の REST API またはサードパーティのブリッジを使用する必要があります。"
+        "ja": "ネイティブの SCIM エンドポイントはありません。ユーザーのライフサイクル管理には Admin SDK の REST API またはサードパーティのブリッジを使用する必要があります。",
+        "de": "Kein nativer SCIM-Endpunkt. Das Benutzer-Lifecycle-Management muss die Admin-SDK-REST-API oder Brücken von Drittanbietern nutzen.",
+        "pt": "Sem endpoint SCIM nativo. O gerenciamento do ciclo de vida dos usuários precisa usar a API REST do Admin SDK ou pontes de terceiros."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users"],
       "plans": []
@@ -502,7 +566,9 @@
       "description": {
         "en": "No outbound SCIM provisioning to downstream systems.",
         "es": "No hay aprovisionamiento SCIM saliente hacia sistemas descendentes.",
-        "ja": "下流システムへのアウトバウンド SCIM プロビジョニングはありません。"
+        "ja": "下流システムへのアウトバウンド SCIM プロビジョニングはありません。",
+        "de": "Keine ausgehende SCIM-Bereitstellung an nachgelagerte Systeme.",
+        "pt": "Sem provisionamento SCIM de saída para sistemas downstream."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users"],
       "plans": []
@@ -513,7 +579,9 @@
       "description": {
         "en": "No group/role objects via SCIM. Groups must be implemented via custom claims or Firestore.",
         "es": "No hay objetos de grupo/rol mediante SCIM. Los grupos deben implementarse mediante custom claims o Firestore.",
-        "ja": "SCIM によるグループ/ロールオブジェクトはありません。グループはカスタムクレームまたは Firestore で実装する必要があります。"
+        "ja": "SCIM によるグループ/ロールオブジェクトはありません。グループはカスタムクレームまたは Firestore で実装する必要があります。",
+        "de": "Keine Gruppen-/Rollenobjekte über SCIM. Gruppen müssen über benutzerdefinierte Claims oder Firestore umgesetzt werden.",
+        "pt": "Sem objetos de grupo/função via SCIM. Os grupos precisam ser implementados por claims personalizadas ou pelo Firestore."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": []
@@ -524,7 +592,9 @@
       "description": {
         "en": "Users are created automatically on first sign-in via social/SAML/OIDC providers. Blocking functions allow custom logic during this flow.",
         "es": "Los usuarios se crean automáticamente en el primer inicio de sesión mediante proveedores sociales/SAML/OIDC. Las blocking functions permiten lógica personalizada durante este flujo.",
-        "ja": "ソーシャル/SAML/OIDC プロバイダーでの初回サインイン時にユーザーが自動的に作成されます。Blocking Functions により、このフロー中にカスタムロジックを実行できます。"
+        "ja": "ソーシャル/SAML/OIDC プロバイダーでの初回サインイン時にユーザーが自動的に作成されます。Blocking Functions により、このフロー中にカスタムロジックを実行できます。",
+        "de": "Benutzer werden bei der ersten Anmeldung über Social-/SAML-/OIDC-Anbieter automatisch erstellt. Blocking Functions ermöglichen dabei eigene Logik.",
+        "pt": "Os usuários são criados automaticamente no primeiro login por provedores sociais/SAML/OIDC. As blocking functions permitem lógica personalizada durante esse fluxo."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -535,7 +605,9 @@
       "description": {
         "en": "Gradual migration via blocking functions that call an existing auth system.",
         "es": "Migración gradual mediante blocking functions que llaman a un sistema de autenticación existente.",
-        "ja": "既存の認証システムを呼び出す Blocking Functions による段階的な移行。"
+        "ja": "既存の認証システムを呼び出す Blocking Functions による段階的な移行。",
+        "de": "Schrittweise Migration über Blocking Functions, die ein bestehendes Authentifizierungssystem aufrufen.",
+        "pt": "Migração gradual por blocking functions que chamam um sistema de autenticação existente."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -546,7 +618,9 @@
       "description": {
         "en": "FirebaseUI provides a basic profile update flow. Custom profile management requires building your own UI.",
         "es": "FirebaseUI ofrece un flujo básico de actualización de perfil. La gestión de perfil personalizada requiere crear su propia interfaz.",
-        "ja": "FirebaseUI は基本的なプロフィール更新フローを提供します。カスタムのプロフィール管理には独自の UI を構築する必要があります。"
+        "ja": "FirebaseUI は基本的なプロフィール更新フローを提供します。カスタムのプロフィール管理には独自の UI を構築する必要があります。",
+        "de": "FirebaseUI bietet einen einfachen Ablauf zur Profilaktualisierung. Eine benutzerdefinierte Profilverwaltung erfordert eine eigene Oberfläche.",
+        "pt": "O FirebaseUI oferece um fluxo básico de atualização de perfil. O gerenciamento de perfil personalizado exige que você construa a sua própria interface."
       },
       "plans": ["Spark", "Blaze (Identity Platform)"]
     },
@@ -556,7 +630,9 @@
       "description": {
         "en": "Link multiple authentication providers to a single Firebase user account.",
         "es": "Vincule varios proveedores de autenticación a una única cuenta de usuario de Firebase.",
-        "ja": "複数の認証プロバイダーを1つの Firebase ユーザーアカウントにリンクします。"
+        "ja": "複数の認証プロバイダーを1つの Firebase ユーザーアカウントにリンクします。",
+        "de": "Verknüpfen Sie mehrere Authentifizierungsanbieter mit einem einzigen Firebase-Benutzerkonto.",
+        "pt": "Vincule vários provedores de autenticação a uma única conta de usuário do Firebase."
       },
       "links": ["https://firebase.google.com/docs/auth/web/account-linking"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -567,7 +643,9 @@
       "description": {
         "en": "Disable user accounts to prevent sign-in.",
         "es": "Deshabilite cuentas de usuario para impedir el inicio de sesión.",
-        "ja": "ユーザーアカウントを無効化してサインインを防止します。"
+        "ja": "ユーザーアカウントを無効化してサインインを防止します。",
+        "de": "Benutzerkonten deaktivieren, um die Anmeldung zu verhindern.",
+        "pt": "Desative contas de usuário para impedir o login."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -578,7 +656,9 @@
       "description": {
         "en": "Store custom data in Firebase Realtime Database, Firestore, or user custom claims.",
         "es": "Almacene datos personalizados en Firebase Realtime Database, Firestore o en custom claims del usuario.",
-        "ja": "Firebase Realtime Database、Firestore、またはユーザーのカスタムクレームにカスタムデータを保存します。"
+        "ja": "Firebase Realtime Database、Firestore、またはユーザーのカスタムクレームにカスタムデータを保存します。",
+        "de": "Speichern Sie benutzerdefinierte Daten in Firebase Realtime Database, Firestore oder in benutzerdefinierten Claims des Benutzers.",
+        "pt": "Armazene dados personalizados no Firebase Realtime Database, no Firestore ou em claims personalizadas do usuário."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -589,7 +669,9 @@
       "description": {
         "en": "Custom claims for app-managed metadata (server-controlled).",
         "es": "Custom claims para metadatos gestionados por la aplicación (controlados por el servidor).",
-        "ja": "アプリ管理メタデータ用のカスタムクレーム（サーバー制御）。"
+        "ja": "アプリ管理メタデータ用のカスタムクレーム（サーバー制御）。",
+        "de": "Benutzerdefinierte Claims für von der App verwaltete Metadaten (serverseitig kontrolliert).",
+        "pt": "Custom claims para metadados gerenciados pelo aplicativo (controlados pelo servidor)."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -600,7 +682,9 @@
       "description": {
         "en": "Custom claims limited to 1000 bytes per user.",
         "es": "Custom claims limitadas a 1000 bytes por usuario.",
-        "ja": "カスタムクレームはユーザーあたり 1000 バイトに制限されます。"
+        "ja": "カスタムクレームはユーザーあたり 1000 バイトに制限されます。",
+        "de": "Benutzerdefinierte Claims sind auf 1000 Byte pro Benutzer begrenzt.",
+        "pt": "Custom claims limitadas a 1000 bytes por usuário."
       },
       "plans": ["Spark", "Blaze (Identity Platform)"]
     },
@@ -610,7 +694,9 @@
       "description": {
         "en": "List users with pagination. Limited search capabilities via Admin SDK.",
         "es": "Liste usuarios con paginación. Capacidades de búsqueda limitadas mediante el Admin SDK.",
-        "ja": "ページネーション付きでユーザーを一覧表示します。Admin SDK による検索機能は限定的です。"
+        "ja": "ページネーション付きでユーザーを一覧表示します。Admin SDK による検索機能は限定的です。",
+        "de": "Benutzer mit Paginierung auflisten. Eingeschränkte Suchfunktionen über das Admin SDK.",
+        "pt": "Liste usuários com paginação. Recursos de busca limitados pelo Admin SDK."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users#list_all_users"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -621,7 +707,9 @@
       "description": {
         "en": "Role-based access implemented via custom claims. No built-in RBAC UI or API.",
         "es": "Acceso basado en roles implementado mediante custom claims. Sin interfaz ni API de RBAC integradas.",
-        "ja": "ロールベースのアクセス制御はカスタムクレームで実装します。組み込みの RBAC UI や API はありません。"
+        "ja": "ロールベースのアクセス制御はカスタムクレームで実装します。組み込みの RBAC UI や API はありません。",
+        "de": "Die rollenbasierte Zugriffskontrolle wird über benutzerdefinierte Claims umgesetzt. Keine integrierte RBAC-Oberfläche oder -API.",
+        "pt": "O acesso baseado em função é implementado por claims personalizadas. Sem interface ou API de RBAC integrada."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -632,7 +720,9 @@
       "description": {
         "en": "Multi-tenancy via separate Identity Platform tenants. Basic B2B model, no native organization abstraction.",
         "es": "Multi-tenancy mediante tenants independientes de Identity Platform. Modelo B2B básico, sin abstracción nativa de organización.",
-        "ja": "マルチテナンシーは個別の Identity Platform テナントで実現します。基本的な B2B モデルで、ネイティブな組織の抽象化はありません。"
+        "ja": "マルチテナンシーは個別の Identity Platform テナントで実現します。基本的な B2B モデルで、ネイティブな組織の抽象化はありません。",
+        "de": "Mandantenfähigkeit über separate Identity-Platform-Mandanten. Einfaches B2B-Modell, keine native Organisationsabstraktion.",
+        "pt": "Multitenancy por tenants separados do Identity Platform. Modelo B2B básico, sem abstração nativa de organização."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/multi-tenancy"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -643,7 +733,9 @@
       "description": {
         "en": "Password policy configuration in Firebase Console.",
         "es": "Configuración de la política de contraseñas en la consola de Firebase.",
-        "ja": "Firebase コンソールでのパスワードポリシー設定。"
+        "ja": "Firebase コンソールでのパスワードポリシー設定。",
+        "de": "Konfiguration der Passwortrichtlinie in der Firebase Console.",
+        "pt": "Configuração da política de senhas no Firebase Console."
       },
       "links": ["https://firebase.google.com/docs/auth/web/password-auth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -654,7 +746,9 @@
       "description": {
         "en": "Firebase Auth has no native username field with format restrictions. The displayName field is free-form. Custom username enforcement requires application-level logic (e.g., Firestore uniqueness checks).",
         "es": "Firebase Auth no tiene un campo de nombre de usuario nativo con restricciones de formato. El campo displayName es de formato libre. La aplicación de nombres de usuario personalizados requiere lógica a nivel de aplicación (p. ej., comprobaciones de unicidad en Firestore).",
-        "ja": "Firebase Auth には形式制限付きのネイティブなユーザー名フィールドがありません。displayName フィールドは自由形式です。カスタムのユーザー名の強制にはアプリケーションレベルのロジック（例: Firestore による一意性チェック）が必要です。"
+        "ja": "Firebase Auth には形式制限付きのネイティブなユーザー名フィールドがありません。displayName フィールドは自由形式です。カスタムのユーザー名の強制にはアプリケーションレベルのロジック（例: Firestore による一意性チェック）が必要です。",
+        "de": "Firebase Auth hat kein natives Benutzernamenfeld mit Formatbeschränkungen. Das Feld displayName ist frei. Eine eigene Durchsetzung von Benutzernamen erfordert Logik auf Anwendungsebene (z. B. Eindeutigkeitsprüfungen in Firestore).",
+        "pt": "O Firebase Auth não tem campo nativo de nome de usuário com restrições de formato. O campo displayName é livre. A aplicação de nomes de usuário personalizados exige lógica no nível do aplicativo (por exemplo, verificações de unicidade no Firestore)."
       },
       "links": ["https://firebase.google.com/docs/auth/users"],
       "plans": []
@@ -665,7 +759,9 @@
       "description": {
         "en": "No built-in progressive profiling flow. Can be implemented with custom UI and Blocking Functions.",
         "es": "No hay un flujo de perfilado progresivo integrado. Puede implementarse con una interfaz personalizada y Blocking Functions.",
-        "ja": "組み込みのプログレッシブプロファイリングフローはありません。カスタム UI と Blocking Functions で実装できます。"
+        "ja": "組み込みのプログレッシブプロファイリングフローはありません。カスタム UI と Blocking Functions で実装できます。",
+        "de": "Kein integrierter Ablauf für Progressive Profiling. Kann mit eigener Oberfläche und Blocking Functions umgesetzt werden.",
+        "pt": "Sem fluxo integrado de progressive profiling. Pode ser implementado com interface personalizada e Blocking Functions."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": []
@@ -676,7 +772,9 @@
       "description": {
         "en": "No native ABAC. Implement via Firebase Security Rules and custom claims.",
         "es": "No hay ABAC nativo. Impleméntelo mediante Firebase Security Rules y custom claims.",
-        "ja": "ネイティブの ABAC はありません。Firebase Security Rules とカスタムクレームで実装します。"
+        "ja": "ネイティブの ABAC はありません。Firebase Security Rules とカスタムクレームで実装します。",
+        "de": "Kein natives ABAC. Umsetzung über Firebase Security Rules und benutzerdefinierte Claims.",
+        "pt": "Sem ABAC nativo. Implemente por Firebase Security Rules e claims personalizadas."
       },
       "plans": []
     },
@@ -691,7 +789,9 @@
       "description": {
         "en": "Custom claims and Firebase Security Rules for API/resource authorization.",
         "es": "Custom claims y Firebase Security Rules para la autorización de API/recursos.",
-        "ja": "API/リソースの認可にカスタムクレームと Firebase Security Rules を使用します。"
+        "ja": "API/リソースの認可にカスタムクレームと Firebase Security Rules を使用します。",
+        "de": "Benutzerdefinierte Claims und Firebase Security Rules für die API-/Ressourcenautorisierung.",
+        "pt": "Claims personalizadas e Firebase Security Rules para autorização de APIs/recursos."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -714,7 +814,9 @@
       "description": {
         "en": "Google Cloud HIPAA BAA covers Firebase Identity Platform.",
         "es": "El BAA de HIPAA de Google Cloud cubre Firebase Identity Platform.",
-        "ja": "Google Cloud の HIPAA BAA は Firebase Identity Platform を対象としています。"
+        "ja": "Google Cloud の HIPAA BAA は Firebase Identity Platform を対象としています。",
+        "de": "Das Google Cloud HIPAA BAA deckt Firebase Identity Platform ab.",
+        "pt": "O HIPAA BAA do Google Cloud cobre o Firebase Identity Platform."
       },
       "links": ["https://cloud.google.com/security/compliance/hipaa"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -737,7 +839,9 @@
       "description": {
         "en": "Firebase Authentication is not FedRAMP authorized. Use GCP Identity Platform via Government Cloud.",
         "es": "Firebase Authentication no cuenta con autorización FedRAMP. Use GCP Identity Platform a través de Government Cloud.",
-        "ja": "Firebase Authentication は FedRAMP 認可を受けていません。Government Cloud 経由で GCP Identity Platform を使用してください。"
+        "ja": "Firebase Authentication は FedRAMP 認可を受けていません。Government Cloud 経由で GCP Identity Platform を使用してください。",
+        "de": "Firebase Authentication ist nicht FedRAMP-autorisiert. Verwenden Sie GCP Identity Platform über die Government Cloud.",
+        "pt": "O Firebase Authentication não é autorizado pelo FedRAMP. Use o GCP Identity Platform pela Government Cloud."
       },
       "plans": []
     },
@@ -753,7 +857,9 @@
       "description": {
         "en": "Delete auth records via Admin SDK deleteUser(). Application data in Firestore/Storage/RTDB must be deleted separately.",
         "es": "Elimine los registros de autenticación mediante deleteUser() del Admin SDK. Los datos de la aplicación en Firestore/Storage/RTDB deben eliminarse por separado.",
-        "ja": "Admin SDK の deleteUser() で認証レコードを削除します。Firestore/Storage/RTDB 内のアプリケーションデータは別途削除する必要があります。"
+        "ja": "Admin SDK の deleteUser() で認証レコードを削除します。Firestore/Storage/RTDB 内のアプリケーションデータは別途削除する必要があります。",
+        "de": "Löschen Sie Auth-Datensätze über das Admin SDK mit deleteUser(). Anwendungsdaten in Firestore/Storage/RTDB müssen separat gelöscht werden.",
+        "pt": "Exclua registros de autenticação pelo Admin SDK com deleteUser(). Os dados do aplicativo no Firestore/Storage/RTDB precisam ser excluídos separadamente."
       },
       "links": ["https://firebase.google.com/support/privacy/clear-export-data"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -764,7 +870,9 @@
       "description": {
         "en": "No built-in consent management or cookie consent flows. Must be implemented at the application layer.",
         "es": "No hay gestión de consentimiento ni flujos de consentimiento de cookies integrados. Debe implementarse en la capa de aplicación.",
-        "ja": "組み込みの同意管理や Cookie 同意フローはありません。アプリケーション層で実装する必要があります。"
+        "ja": "組み込みの同意管理や Cookie 同意フローはありません。アプリケーション層で実装する必要があります。",
+        "de": "Keine integrierte Einwilligungsverwaltung und keine Cookie-Einwilligungsabläufe. Müssen auf Anwendungsebene umgesetzt werden.",
+        "pt": "Sem gerenciamento de consentimento nem fluxos de consentimento de cookies integrados. Precisam ser implementados na camada do aplicativo."
       },
       "links": ["https://firebase.google.com/support/privacy"],
       "plans": []
@@ -775,7 +883,9 @@
       "description": {
         "en": "Firebase projects run in a selected Google Cloud region. Firestore data can be replicated multi-region.",
         "es": "Los proyectos de Firebase se ejecutan en una región de Google Cloud seleccionada. Los datos de Firestore pueden replicarse en varias regiones.",
-        "ja": "Firebase プロジェクトは選択した Google Cloud リージョンで稼働します。Firestore のデータはマルチリージョンにレプリケートできます。"
+        "ja": "Firebase プロジェクトは選択した Google Cloud リージョンで稼働します。Firestore のデータはマルチリージョンにレプリケートできます。",
+        "de": "Firebase-Projekte laufen in einer gewählten Google-Cloud-Region. Firestore-Daten können über mehrere Regionen repliziert werden.",
+        "pt": "Os projetos do Firebase rodam em uma região escolhida do Google Cloud. Os dados do Firestore podem ser replicados em várias regiões."
       },
       "links": ["https://firebase.google.com/docs/projects/locations"],
       "values": ["US", "EU", "AP"],
@@ -787,7 +897,9 @@
       "description": {
         "en": "Firebase Authentication is a fully managed Google Cloud service; self-hosted or private-cloud deployment is not supported.",
         "es": "Firebase Authentication es un servicio de Google Cloud totalmente gestionado; no se admite el despliegue autoalojado ni en nube privada.",
-        "ja": "Firebase Authentication は Google Cloud のフルマネージドサービスであり、セルフホストやプライベートクラウドでのデプロイはサポートされません。"
+        "ja": "Firebase Authentication は Google Cloud のフルマネージドサービスであり、セルフホストやプライベートクラウドでのデプロイはサポートされません。",
+        "de": "Firebase Authentication ist ein vollständig verwalteter Google-Cloud-Dienst; eine selbst gehostete oder Private-Cloud-Bereitstellung wird nicht unterstützt.",
+        "pt": "O Firebase Authentication é um serviço do Google Cloud totalmente gerenciado; a implantação auto-hospedada ou em nuvem privada não é compatível."
       },
       "links": ["https://firebase.google.com/docs/projects/locations"],
       "plans": []
@@ -798,7 +910,9 @@
       "description": {
         "en": "Firebase Auth logs via Google Cloud Audit Logs on Identity Platform.",
         "es": "Los registros de Firebase Auth se gestionan mediante Google Cloud Audit Logs en Identity Platform.",
-        "ja": "Identity Platform 上の Google Cloud Audit Logs による Firebase Auth のログ。"
+        "ja": "Identity Platform 上の Google Cloud Audit Logs による Firebase Auth のログ。",
+        "de": "Firebase-Auth-Logs über Google Cloud Audit Logs in Identity Platform.",
+        "pt": "Logs do Firebase Auth pelo Google Cloud Audit Logs no Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/audit-logging"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -809,7 +923,9 @@
       "description": {
         "en": "Logs exportable to BigQuery and Cloud Logging.",
         "es": "Los registros pueden exportarse a BigQuery y Cloud Logging.",
-        "ja": "ログは BigQuery および Cloud Logging にエクスポートできます。"
+        "ja": "ログは BigQuery および Cloud Logging にエクスポートできます。",
+        "de": "Logs können nach BigQuery und Cloud Logging exportiert werden.",
+        "pt": "Logs exportáveis para o BigQuery e o Cloud Logging."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/audit-logging"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -820,7 +936,9 @@
       "description": {
         "en": "No dedicated security dashboard or threat intelligence center. Security signals are available via Google Cloud Audit Logs and Identity Platform's reCAPTCHA integration.",
         "es": "No hay un panel de seguridad dedicado ni un centro de inteligencia de amenazas. Las señales de seguridad están disponibles mediante Google Cloud Audit Logs y la integración de reCAPTCHA de Identity Platform.",
-        "ja": "専用のセキュリティダッシュボードや脅威インテリジェンスセンターはありません。セキュリティシグナルは Google Cloud Audit Logs と Identity Platform の reCAPTCHA 連携で利用できます。"
+        "ja": "専用のセキュリティダッシュボードや脅威インテリジェンスセンターはありません。セキュリティシグナルは Google Cloud Audit Logs と Identity Platform の reCAPTCHA 連携で利用できます。",
+        "de": "Kein dediziertes Security-Dashboard und kein Threat-Intelligence-Center. Sicherheitssignale sind über Google Cloud Audit Logs und die reCAPTCHA-Integration von Identity Platform verfügbar.",
+        "pt": "Sem painel de segurança dedicado nem centro de inteligência de ameaças. Os sinais de segurança estão disponíveis pelo Google Cloud Audit Logs e pela integração com reCAPTCHA do Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/audit-logging"],
       "plans": []
@@ -841,7 +959,9 @@
       "description": {
         "en": "Customer-managed encryption keys (CMEK) available via Identity Platform on Cloud KMS.",
         "es": "Claves de cifrado gestionadas por el cliente (CMEK) disponibles a través de Identity Platform en Cloud KMS.",
-        "ja": "顧客管理の暗号鍵（CMEK）は、Cloud KMS 上の Identity Platform で利用できます。"
+        "ja": "顧客管理の暗号鍵（CMEK）は、Cloud KMS 上の Identity Platform で利用できます。",
+        "de": "Vom Kunden verwaltete Verschlüsselungsschlüssel (CMEK) sind über Identity Platform auf Cloud KMS verfügbar.",
+        "pt": "Chaves de criptografia gerenciadas pelo cliente (CMEK) disponíveis pelo Identity Platform no Cloud KMS."
       },
       "plans": ["Spark", "Blaze (Identity Platform)"]
     },
@@ -851,7 +971,9 @@
       "description": {
         "en": "Identity Platform integrates natively with reCAPTCHA Enterprise for bot detection and SMS toll-fraud protection. App Check with reCAPTCHA Enterprise/v3 can also protect all Firebase backend endpoints.",
         "es": "Identity Platform se integra de forma nativa con reCAPTCHA Enterprise para la detección de bots y la protección contra fraude de peaje en SMS. App Check con reCAPTCHA Enterprise/v3 también puede proteger todos los endpoints de backend de Firebase.",
-        "ja": "Identity Platform は、ボット検出と SMS トール詐欺対策のために reCAPTCHA Enterprise とネイティブに統合されています。reCAPTCHA Enterprise/v3 を使用した App Check で、すべての Firebase バックエンドエンドポイントを保護することもできます。"
+        "ja": "Identity Platform は、ボット検出と SMS トール詐欺対策のために reCAPTCHA Enterprise とネイティブに統合されています。reCAPTCHA Enterprise/v3 を使用した App Check で、すべての Firebase バックエンドエンドポイントを保護することもできます。",
+        "de": "Identity Platform ist nativ in reCAPTCHA Enterprise für Bot-Erkennung und SMS-Toll-Fraud-Schutz integriert. App Check mit reCAPTCHA Enterprise/v3 kann zudem alle Firebase-Backend-Endpunkte schützen.",
+        "pt": "O Identity Platform se integra nativamente ao reCAPTCHA Enterprise para detecção de bots e proteção contra toll fraud de SMS. O App Check com reCAPTCHA Enterprise/v3 também pode proteger todos os endpoints de backend do Firebase."
       },
       "links": ["https://docs.cloud.google.com/identity-platform/docs/recaptcha-enterprise"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -862,7 +984,9 @@
       "description": {
         "en": "Firebase automatically throttles sign-in attempts and returns auth/too-many-requests when thresholds are exceeded. Email enumeration protection is also available.",
         "es": "Firebase limita automáticamente los intentos de inicio de sesión y devuelve auth/too-many-requests cuando se superan los umbrales. También está disponible la protección contra la enumeración de correos electrónicos.",
-        "ja": "Firebase はサインイン試行を自動的にスロットリングし、しきい値を超えると auth/too-many-requests を返します。メール列挙攻撃対策も利用できます。"
+        "ja": "Firebase はサインイン試行を自動的にスロットリングし、しきい値を超えると auth/too-many-requests を返します。メール列挙攻撃対策も利用できます。",
+        "de": "Firebase drosselt Anmeldeversuche automatisch und liefert auth/too-many-requests, wenn Schwellenwerte überschritten werden. Ein Schutz vor E-Mail-Enumeration ist ebenfalls verfügbar.",
+        "pt": "O Firebase limita automaticamente as tentativas de login e retorna auth/too-many-requests quando os limites são excedidos. A proteção contra enumeração de e-mails também está disponível."
       },
       "links": ["https://firebase.google.com/docs/auth/limits"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -873,7 +997,9 @@
       "description": {
         "en": "No built-in suspicious-IP throttling dashboard or policy. Implement via Blocking Functions or App Check with reCAPTCHA Enterprise.",
         "es": "No hay un panel ni una política integrados de limitación de IP sospechosas. Impleméntelo mediante Blocking Functions o App Check con reCAPTCHA Enterprise.",
-        "ja": "組み込みの不審な IP のスロットリングダッシュボードやポリシーはありません。Blocking Functions、または reCAPTCHA Enterprise を使用した App Check で実装します。"
+        "ja": "組み込みの不審な IP のスロットリングダッシュボードやポリシーはありません。Blocking Functions、または reCAPTCHA Enterprise を使用した App Check で実装します。",
+        "de": "Kein integriertes Dashboard und keine Richtlinie zur Drosselung verdächtiger IPs. Umsetzung über Blocking Functions oder App Check mit reCAPTCHA Enterprise.",
+        "pt": "Sem painel nem política integrada de limitação de IPs suspeitos. Implemente por Blocking Functions ou App Check com reCAPTCHA Enterprise."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": []
@@ -884,7 +1010,9 @@
       "description": {
         "en": "No breached/compromised password detection (e.g., Have I Been Pwned integration). Must be implemented at the application layer.",
         "es": "No hay detección de contraseñas filtradas/comprometidas (p. ej., integración con Have I Been Pwned). Debe implementarse en la capa de aplicación.",
-        "ja": "漏洩/侵害されたパスワードの検出（例: Have I Been Pwned 連携）はありません。アプリケーション層で実装する必要があります。"
+        "ja": "漏洩/侵害されたパスワードの検出（例: Have I Been Pwned 連携）はありません。アプリケーション層で実装する必要があります。",
+        "de": "Keine Erkennung kompromittierter Passwörter (z. B. Integration von Have I Been Pwned). Muss auf Anwendungsebene umgesetzt werden.",
+        "pt": "Sem detecção de senhas vazadas/comprometidas (por exemplo, integração com Have I Been Pwned). Precisa ser implementada na camada do aplicativo."
       },
       "links": ["https://firebase.google.com/support/guides/security-checklist"],
       "plans": []
@@ -895,7 +1023,9 @@
       "description": {
         "en": "No credential stuffing or credential-guard feature. App Check and reCAPTCHA Enterprise can partially mitigate automated credential attacks.",
         "es": "No hay una función de protección contra credential stuffing ni credential guard. App Check y reCAPTCHA Enterprise pueden mitigar parcialmente los ataques automatizados con credenciales.",
-        "ja": "クレデンシャルスタッフィング対策やクレデンシャルガード機能はありません。App Check と reCAPTCHA Enterprise により、自動化されたクレデンシャル攻撃を部分的に軽減できます。"
+        "ja": "クレデンシャルスタッフィング対策やクレデンシャルガード機能はありません。App Check と reCAPTCHA Enterprise により、自動化されたクレデンシャル攻撃を部分的に軽減できます。",
+        "de": "Keine Funktion gegen Credential Stuffing oder Credential Guard. App Check und reCAPTCHA Enterprise können automatisierte Angriffe auf Zugangsdaten teilweise abmildern.",
+        "pt": "Sem recurso de credential stuffing nem de credential guard. O App Check e o reCAPTCHA Enterprise podem mitigar parcialmente ataques automatizados a credenciais."
       },
       "links": ["https://firebase.google.com/docs/app-check"],
       "plans": []
@@ -906,7 +1036,9 @@
       "description": {
         "en": "No tenant-level access control lists. Per-tenant isolation is achieved via Identity Platform multi-tenancy, but fine-grained tenant ACLs are not supported natively.",
         "es": "No hay listas de control de acceso a nivel de tenant. El aislamiento por tenant se logra mediante la multi-tenancy de Identity Platform, pero las ACL de tenant detalladas no se admiten de forma nativa.",
-        "ja": "テナントレベルのアクセス制御リストはありません。テナントごとの分離は Identity Platform のマルチテナンシーで実現しますが、きめ細かなテナント ACL はネイティブではサポートされません。"
+        "ja": "テナントレベルのアクセス制御リストはありません。テナントごとの分離は Identity Platform のマルチテナンシーで実現しますが、きめ細かなテナント ACL はネイティブではサポートされません。",
+        "de": "Keine Zugriffskontrolllisten auf Mandantenebene. Die Isolation pro Mandant wird über die Mandantenfähigkeit von Identity Platform erreicht, aber feingranulare Mandanten-ACLs werden nativ nicht unterstützt.",
+        "pt": "Sem listas de controle de acesso em nível de tenant. O isolamento por tenant é obtido pela multitenancy do Identity Platform, mas ACLs de tenant refinadas não são compatíveis nativamente."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/multi-tenancy"],
       "plans": []
@@ -917,7 +1049,9 @@
       "description": {
         "en": "No native device fingerprinting. reCAPTCHA Enterprise signals (via Identity Platform) provide some device-level risk assessment.",
         "es": "No hay device fingerprinting nativo. Las señales de reCAPTCHA Enterprise (a través de Identity Platform) ofrecen cierta evaluación de riesgo a nivel de dispositivo.",
-        "ja": "ネイティブのデバイスフィンガープリンティングはありません。reCAPTCHA Enterprise のシグナル（Identity Platform 経由）により、一部のデバイスレベルのリスク評価が可能です。"
+        "ja": "ネイティブのデバイスフィンガープリンティングはありません。reCAPTCHA Enterprise のシグナル（Identity Platform 経由）により、一部のデバイスレベルのリスク評価が可能です。",
+        "de": "Kein natives Geräte-Fingerprinting. Die Signale von reCAPTCHA Enterprise (über Identity Platform) bieten eine gewisse Risikobewertung auf Geräteebene.",
+        "pt": "Sem device fingerprinting nativo. Os sinais do reCAPTCHA Enterprise (pelo Identity Platform) oferecem alguma avaliação de risco em nível de dispositivo."
       },
       "links": ["https://docs.cloud.google.com/identity-platform/docs/recaptcha-enterprise"],
       "plans": []
@@ -928,7 +1062,9 @@
       "description": {
         "en": "No per-tenant/org custom branding in the hosted UI. Each Identity Platform tenant can have its own sign-in providers but shares the same FirebaseUI theme unless a fully custom UI is built per tenant.",
         "es": "No hay marca personalizada por tenant/organización en la interfaz alojada. Cada tenant de Identity Platform puede tener sus propios proveedores de inicio de sesión, pero comparte el mismo tema de FirebaseUI a menos que se cree una interfaz totalmente personalizada por tenant.",
-        "ja": "ホスト型 UI でのテナント/組織ごとのカスタムブランディングはありません。各 Identity Platform テナントは独自のサインインプロバイダーを持てますが、テナントごとに完全なカスタム UI を構築しない限り、同じ FirebaseUI テーマを共有します。"
+        "ja": "ホスト型 UI でのテナント/組織ごとのカスタムブランディングはありません。各 Identity Platform テナントは独自のサインインプロバイダーを持てますが、テナントごとに完全なカスタム UI を構築しない限り、同じ FirebaseUI テーマを共有します。",
+        "de": "Kein benutzerdefiniertes Branding pro Mandant/Organisation in der gehosteten Oberfläche. Jeder Identity-Platform-Mandant kann eigene Anmeldeanbieter haben, teilt aber dasselbe FirebaseUI-Theme, sofern nicht pro Mandant eine vollständig eigene Oberfläche gebaut wird.",
+        "pt": "Sem marca personalizada por tenant/organização na interface hospedada. Cada tenant do Identity Platform pode ter os seus próprios provedores de login, mas compartilha o mesmo tema do FirebaseUI, a menos que uma interface totalmente personalizada seja criada por tenant."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/multi-tenancy-ui"],
       "plans": []
@@ -939,7 +1075,9 @@
       "description": {
         "en": "MFA policies cannot be configured per tenant/organization in Identity Platform multi-tenancy.",
         "es": "Las políticas de MFA no pueden configurarse por tenant/organización en la multi-tenancy de Identity Platform.",
-        "ja": "Identity Platform のマルチテナンシーでは、テナント/組織ごとに MFA ポリシーを設定することはできません。"
+        "ja": "Identity Platform のマルチテナンシーでは、テナント/組織ごとに MFA ポリシーを設定することはできません。",
+        "de": "MFA-Richtlinien können in der Mandantenfähigkeit von Identity Platform nicht pro Mandant/Organisation konfiguriert werden.",
+        "pt": "As políticas de MFA não podem ser configuradas por tenant/organização na multitenancy do Identity Platform."
       },
       "links": ["https://cloud.google.com/identity-platform/docs/multi-tenancy"],
       "plans": []
@@ -950,7 +1088,9 @@
       "description": {
         "en": "FirebaseUI provides a hosted authentication flow.",
         "es": "FirebaseUI ofrece un flujo de autenticación alojado.",
-        "ja": "FirebaseUI はホスト型の認証フローを提供します。"
+        "ja": "FirebaseUI はホスト型の認証フローを提供します。",
+        "de": "FirebaseUI bietet einen gehosteten Authentifizierungsablauf.",
+        "pt": "O FirebaseUI oferece um fluxo de autenticação hospedado."
       },
       "links": ["https://firebase.google.com/docs/auth/web/firebaseui"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -961,7 +1101,9 @@
       "description": {
         "en": "Firebase Auth SDK for embedded login. FirebaseUI for ready-made components.",
         "es": "Firebase Auth SDK para inicio de sesión integrado. FirebaseUI para componentes listos para usar.",
-        "ja": "埋め込みログイン用の Firebase Auth SDK。すぐに使えるコンポーネントとして FirebaseUI。"
+        "ja": "埋め込みログイン用の Firebase Auth SDK。すぐに使えるコンポーネントとして FirebaseUI。",
+        "de": "Firebase-Auth-SDK für eingebettetes Login. FirebaseUI für vorgefertigte Komponenten.",
+        "pt": "Firebase Auth SDK para login incorporado. FirebaseUI para componentes prontos."
       },
       "links": ["https://firebase.google.com/docs/auth/web/start"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -972,7 +1114,9 @@
       "description": {
         "en": "Full custom branding with FirebaseUI or custom UI.",
         "es": "Marca totalmente personalizada con FirebaseUI o una interfaz propia.",
-        "ja": "FirebaseUI またはカスタム UI による完全なカスタムブランディング。"
+        "ja": "FirebaseUI またはカスタム UI による完全なカスタムブランディング。",
+        "de": "Vollständig individuelles Branding mit FirebaseUI oder eigener UI.",
+        "pt": "Marca totalmente personalizada com o FirebaseUI ou com uma UI própria."
       },
       "plans": ["Spark", "Blaze (Identity Platform)"]
     },
@@ -982,7 +1126,9 @@
       "description": {
         "en": "FirebaseUI supports multiple languages.",
         "es": "FirebaseUI admite varios idiomas.",
-        "ja": "FirebaseUI は複数の言語をサポートします。"
+        "ja": "FirebaseUI は複数の言語をサポートします。",
+        "de": "FirebaseUI unterstützt mehrere Sprachen.",
+        "pt": "O FirebaseUI oferece suporte a vários idiomas."
       },
       "links": ["https://github.com/firebase/firebaseui-web"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -993,7 +1139,9 @@
       "description": {
         "en": "FirebaseUI open-source components for web, iOS, and Android.",
         "es": "Componentes de código abierto de FirebaseUI para web, iOS y Android.",
-        "ja": "Web、iOS、Android 向けの FirebaseUI オープンソースコンポーネント。"
+        "ja": "Web、iOS、Android 向けの FirebaseUI オープンソースコンポーネント。",
+        "de": "Quelloffene FirebaseUI-Komponenten für Web, iOS und Android.",
+        "pt": "Componentes de código aberto do FirebaseUI para web, iOS e Android."
       },
       "links": ["https://firebase.google.com/docs/auth/web/firebaseui"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1004,7 +1152,9 @@
       "description": {
         "en": "Auth events tracked via Firebase Analytics and BigQuery export.",
         "es": "Los eventos de autenticación se registran mediante Firebase Analytics y la exportación a BigQuery.",
-        "ja": "Firebase Analytics と BigQuery エクスポートで認証イベントを追跡します。"
+        "ja": "Firebase Analytics と BigQuery エクスポートで認証イベントを追跡します。",
+        "de": "Auth-Ereignisse werden über Firebase Analytics und den BigQuery-Export erfasst.",
+        "pt": "Os eventos de autenticação são acompanhados pelo Firebase Analytics e pela exportação para o BigQuery."
       },
       "links": ["https://firebase.google.com/docs/analytics"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1015,7 +1165,9 @@
       "description": {
         "en": "Firebase SDKs for JavaScript, iOS (Swift/ObjC), Android (Kotlin/Java), Flutter, C++, Unity, and admin SDKs for Node.js, Python, Go, Java, .NET.",
         "es": "SDK de Firebase para JavaScript, iOS (Swift/ObjC), Android (Kotlin/Java), Flutter, C++ y Unity, y SDK de administración para Node.js, Python, Go, Java y .NET.",
-        "ja": "JavaScript、iOS（Swift/ObjC）、Android（Kotlin/Java）、Flutter、C++、Unity 向けの Firebase SDK と、Node.js、Python、Go、Java、.NET 向けの管理用 SDK。"
+        "ja": "JavaScript、iOS（Swift/ObjC）、Android（Kotlin/Java）、Flutter、C++、Unity 向けの Firebase SDK と、Node.js、Python、Go、Java、.NET 向けの管理用 SDK。",
+        "de": "Firebase-SDKs für JavaScript, iOS (Swift/ObjC), Android (Kotlin/Java), Flutter, C++, Unity sowie Admin-SDKs für Node.js, Python, Go, Java und .NET.",
+        "pt": "SDKs do Firebase para JavaScript, iOS (Swift/ObjC), Android (Kotlin/Java), Flutter, C++, Unity e SDKs de administração para Node.js, Python, Go, Java e .NET."
       },
       "links": ["https://firebase.google.com/docs/auth"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1026,7 +1178,9 @@
       "description": {
         "en": "Firebase Admin SDK and REST API for user management.",
         "es": "Firebase Admin SDK y API REST para la gestión de usuarios.",
-        "ja": "ユーザー管理のための Firebase Admin SDK と REST API。"
+        "ja": "ユーザー管理のための Firebase Admin SDK と REST API。",
+        "de": "Firebase Admin SDK und REST-API für die Benutzerverwaltung.",
+        "pt": "Firebase Admin SDK e API REST para gerenciamento de usuários."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/manage-users"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1037,7 +1191,9 @@
       "description": {
         "en": "Documented per-operation rate limits (e.g., account creation, sign-in). Limits can be tightened from the Google Cloud console. The auth/too-many-requests error is returned when thresholds are exceeded.",
         "es": "Límites de tasa documentados por operación (p. ej., creación de cuentas, inicio de sesión). Los límites pueden endurecerse desde la consola de Google Cloud. El error auth/too-many-requests se devuelve cuando se superan los umbrales.",
-        "ja": "操作ごとのレート制限（例: アカウント作成、サインイン）がドキュメント化されています。制限は Google Cloud コンソールから厳しくできます。しきい値を超えると auth/too-many-requests エラーが返されます。"
+        "ja": "操作ごとのレート制限（例: アカウント作成、サインイン）がドキュメント化されています。制限は Google Cloud コンソールから厳しくできます。しきい値を超えると auth/too-many-requests エラーが返されます。",
+        "de": "Dokumentierte Ratenlimits pro Vorgang (z. B. Kontoerstellung, Anmeldung). Die Limits können in der Google Cloud Console verschärft werden. Beim Überschreiten der Schwellenwerte wird der Fehler auth/too-many-requests zurückgegeben.",
+        "pt": "Limites de taxa documentados por operação (por exemplo, criação de conta, login). Os limites podem ser reduzidos pelo console do Google Cloud. O erro auth/too-many-requests é retornado quando os limites são excedidos."
       },
       "links": ["https://firebase.google.com/docs/auth/limits"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1048,7 +1204,9 @@
       "description": {
         "en": "Blocking functions (beforeCreate, beforeSignIn) for custom auth logic. Cloud Functions for post-event hooks.",
         "es": "Blocking functions (beforeCreate, beforeSignIn) para lógica de autenticación personalizada. Cloud Functions para hooks posteriores a los eventos.",
-        "ja": "カスタム認証ロジック用の Blocking Functions（beforeCreate、beforeSignIn）。イベント後のフック用の Cloud Functions。"
+        "ja": "カスタム認証ロジック用の Blocking Functions（beforeCreate、beforeSignIn）。イベント後のフック用の Cloud Functions。",
+        "de": "Blocking Functions (beforeCreate, beforeSignIn) für eigene Auth-Logik. Cloud Functions für Hooks nach Ereignissen.",
+        "pt": "Blocking functions (beforeCreate, beforeSignIn) para lógica de autenticação personalizada. Cloud Functions para hooks pós-evento."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1059,7 +1217,9 @@
       "description": {
         "en": "Cloud Functions for Firebase supports TypeScript.",
         "es": "Cloud Functions for Firebase admite TypeScript.",
-        "ja": "Cloud Functions for Firebase は TypeScript をサポートします。"
+        "ja": "Cloud Functions for Firebase は TypeScript をサポートします。",
+        "de": "Cloud Functions for Firebase unterstützt TypeScript.",
+        "pt": "O Cloud Functions for Firebase é compatível com TypeScript."
       },
       "plans": ["Spark", "Blaze (Identity Platform)"]
     },
@@ -1069,7 +1229,9 @@
       "description": {
         "en": "Custom domain via Firebase Hosting.",
         "es": "Dominio personalizado mediante Firebase Hosting.",
-        "ja": "Firebase Hosting によるカスタムドメイン。"
+        "ja": "Firebase Hosting によるカスタムドメイン。",
+        "de": "Benutzerdefinierte Domain über Firebase Hosting.",
+        "pt": "Domínio personalizado via Firebase Hosting."
       },
       "links": ["https://firebase.google.com/docs/hosting/custom-domain"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1080,7 +1242,9 @@
       "description": {
         "en": "Firebase CLI for deploying auth rules and functions.",
         "es": "Firebase CLI para desplegar reglas de autenticación y funciones.",
-        "ja": "認証ルールと関数をデプロイするための Firebase CLI。"
+        "ja": "認証ルールと関数をデプロイするための Firebase CLI。",
+        "de": "Firebase CLI zum Bereitstellen von Auth-Regeln und Funktionen.",
+        "pt": "Firebase CLI para implantar regras de autenticação e funções."
       },
       "links": ["https://firebase.google.com/docs/cli"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1091,7 +1255,9 @@
       "description": {
         "en": "Google Cloud Terraform provider covers some Firebase Identity Platform resources.",
         "es": "El proveedor de Terraform de Google Cloud cubre algunos recursos de Firebase Identity Platform.",
-        "ja": "Google Cloud Terraform プロバイダーは、一部の Firebase Identity Platform リソースを対象としています。"
+        "ja": "Google Cloud Terraform プロバイダーは、一部の Firebase Identity Platform リソースを対象としています。",
+        "de": "Der Google-Cloud-Terraform-Provider deckt einige Ressourcen der Firebase Identity Platform ab.",
+        "pt": "O provider Terraform do Google Cloud cobre alguns recursos do Firebase Identity Platform."
       },
       "links": ["https://registry.terraform.io/providers/hashicorp/google/latest/docs"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1102,7 +1268,9 @@
       "description": {
         "en": "Firebase Auth uses its own user store. Custom database connections not supported.",
         "es": "Firebase Auth usa su propio almacén de usuarios. Las conexiones de base de datos personalizadas no son compatibles.",
-        "ja": "Firebase Auth は独自のユーザーストアを使用します。カスタムデータベース接続はサポートされません。"
+        "ja": "Firebase Auth は独自のユーザーストアを使用します。カスタムデータベース接続はサポートされません。",
+        "de": "Firebase Auth verwendet einen eigenen Benutzerspeicher. Benutzerdefinierte Datenbankverbindungen werden nicht unterstützt.",
+        "pt": "O Firebase Auth usa o seu próprio repositório de usuários. Conexões de banco de dados personalizadas não são compatíveis."
       },
       "plans": []
     },
@@ -1112,7 +1280,9 @@
       "description": {
         "en": "Blocking functions and Cloud Functions Firestore triggers act as event hooks.",
         "es": "Las blocking functions y los triggers de Firestore de Cloud Functions actúan como hooks de eventos.",
-        "ja": "Blocking Functions と Cloud Functions の Firestore トリガーがイベントフックとして機能します。"
+        "ja": "Blocking Functions と Cloud Functions の Firestore トリガーがイベントフックとして機能します。",
+        "de": "Blocking Functions und Firestore-Trigger von Cloud Functions fungieren als Event-Hooks.",
+        "pt": "Blocking functions e gatilhos de Firestore do Cloud Functions funcionam como hooks de eventos."
       },
       "links": ["https://firebase.google.com/docs/auth/extend-with-blocking-functions"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1123,7 +1293,9 @@
       "description": {
         "en": "FirebaseUI is fully customizable with custom styles and strings.",
         "es": "FirebaseUI es totalmente personalizable con estilos y cadenas de texto propios.",
-        "ja": "FirebaseUI は、カスタムのスタイルと文字列で完全にカスタマイズできます。"
+        "ja": "FirebaseUI は、カスタムのスタイルと文字列で完全にカスタマイズできます。",
+        "de": "FirebaseUI ist mit eigenen Stilen und Texten vollständig anpassbar.",
+        "pt": "O FirebaseUI é totalmente personalizável com estilos e textos próprios."
       },
       "links": ["https://firebase.google.com/docs/auth/web/firebaseui"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1134,7 +1306,9 @@
       "description": {
         "en": "Firebase uses Google's email delivery. Custom SMTP not supported in base Auth; available via Action Mailer extensions.",
         "es": "Firebase usa el envío de correo de Google. No se admite SMTP personalizado en Auth base; disponible mediante las extensiones Action Mailer.",
-        "ja": "Firebase は Google のメール配信を使用します。基本の Auth ではカスタム SMTP はサポートされず、Action Mailer 拡張機能で利用できます。"
+        "ja": "Firebase は Google のメール配信を使用します。基本の Auth ではカスタム SMTP はサポートされず、Action Mailer 拡張機能で利用できます。",
+        "de": "Firebase nutzt die E-Mail-Zustellung von Google. Benutzerdefiniertes SMTP wird in der Basis-Auth nicht unterstützt; verfügbar über Action-Mailer-Erweiterungen.",
+        "pt": "O Firebase usa a entrega de e-mails do Google. SMTP personalizado não é compatível na Auth básica; disponível por extensões Action Mailer."
       },
       "plans": []
     },
@@ -1144,7 +1318,9 @@
       "description": {
         "en": "Customize email templates (sender name, address, subject, body) for password reset, email verification, and email change in the Firebase Console. Custom action URLs are also configurable.",
         "es": "Personalice las plantillas de correo electrónico (nombre del remitente, dirección, asunto, cuerpo) para restablecimiento de contraseña, verificación de correo electrónico y cambio de correo electrónico en la consola de Firebase. También se pueden configurar URL de acción personalizadas.",
-        "ja": "パスワードリセット、メール認証、メール変更のメールテンプレート（送信者名、アドレス、件名、本文）を Firebase コンソールでカスタマイズできます。カスタムのアクション URL も設定可能です。"
+        "ja": "パスワードリセット、メール認証、メール変更のメールテンプレート（送信者名、アドレス、件名、本文）を Firebase コンソールでカスタマイズできます。カスタムのアクション URL も設定可能です。",
+        "de": "Passen Sie E-Mail-Vorlagen (Absendername, Adresse, Betreff, Inhalt) für Passwort-Zurücksetzung, E-Mail-Verifizierung und E-Mail-Änderung in der Firebase Console an. Benutzerdefinierte Action-URLs sind ebenfalls konfigurierbar.",
+        "pt": "Personalize modelos de e-mail (nome do remetente, endereço, assunto, corpo) para redefinição de senha, verificação de e-mail e alteração de e-mail no Firebase Console. URLs de ação personalizadas também são configuráveis."
       },
       "links": ["https://support.google.com/firebase/answer/7000714"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1155,7 +1331,9 @@
       "description": {
         "en": "Custom claims added via Admin SDK. Limited to 1000 bytes total.",
         "es": "Custom claims añadidas mediante el Admin SDK. Limitadas a 1000 bytes en total.",
-        "ja": "Admin SDK で追加されるカスタムクレーム。合計 1000 バイトに制限されます。"
+        "ja": "Admin SDK で追加されるカスタムクレーム。合計 1000 バイトに制限されます。",
+        "de": "Benutzerdefinierte Claims werden über das Admin SDK hinzugefügt. Auf insgesamt 1000 Byte begrenzt.",
+        "pt": "Claims personalizadas adicionadas pelo Admin SDK. Limitadas a 1000 bytes no total."
       },
       "links": ["https://firebase.google.com/docs/auth/admin/custom-claims"],
       "plans": ["Spark", "Blaze (Identity Platform)"]
@@ -1166,7 +1344,9 @@
       "description": {
         "en": "No visual/no-code authentication flow builder. FirebaseUI provides pre-built components but requires code-level integration.",
         "es": "No hay un constructor visual/sin código de flujos de autenticación. FirebaseUI ofrece componentes prediseñados, pero requiere integración a nivel de código.",
-        "ja": "ビジュアル/ノーコードの認証フロービルダーはありません。FirebaseUI は構築済みのコンポーネントを提供しますが、コードレベルでの統合が必要です。"
+        "ja": "ビジュアル/ノーコードの認証フロービルダーはありません。FirebaseUI は構築済みのコンポーネントを提供しますが、コードレベルでの統合が必要です。",
+        "de": "Kein visueller/No-Code-Builder für Authentifizierungsabläufe. FirebaseUI bietet vorgefertigte Komponenten, erfordert aber eine Integration auf Code-Ebene.",
+        "pt": "Sem construtor visual/sem código de fluxos de autenticação. O FirebaseUI oferece componentes prontos, mas exige integração em nível de código."
       },
       "links": ["https://firebase.google.com/docs/auth/web/firebaseui"],
       "plans": []
@@ -1177,7 +1357,9 @@
       "description": {
         "en": "No built-in identity proofing or document verification. Must be integrated at the application layer via third-party services.",
         "es": "No hay verificación de identidad ni verificación de documentos integradas. Debe integrarse en la capa de aplicación mediante servicios de terceros.",
-        "ja": "組み込みの本人確認や書類検証はありません。サードパーティのサービスを使用して、アプリケーション層で統合する必要があります。"
+        "ja": "組み込みの本人確認や書類検証はありません。サードパーティのサービスを使用して、アプリケーション層で統合する必要があります。",
+        "de": "Keine integrierte Identitätsprüfung oder Dokumentenverifizierung. Muss auf Anwendungsebene über Dienste von Drittanbietern integriert werden.",
+        "pt": "Sem verificação de identidade nem de documentos integrada. Precisa ser integrada na camada do aplicativo por serviços de terceiros."
       },
       "links": ["https://firebase.google.com/docs/auth"],
       "plans": []
@@ -1188,7 +1370,9 @@
       "description": {
         "en": "No support for DIDs, verifiable credentials, or W3C decentralized identity standards.",
         "es": "No hay compatibilidad con DID, credenciales verificables ni estándares de identidad descentralizada del W3C.",
-        "ja": "DID、検証可能な資格情報、W3C の分散型アイデンティティ標準はサポートされていません。"
+        "ja": "DID、検証可能な資格情報、W3C の分散型アイデンティティ標準はサポートされていません。",
+        "de": "Keine Unterstützung für DIDs, Verifiable Credentials oder W3C-Standards für dezentrale Identität.",
+        "pt": "Sem suporte a DIDs, verifiable credentials nem a padrões de identidade descentralizada do W3C."
       },
       "links": ["https://firebase.google.com/docs/auth"],
       "plans": []
@@ -1199,7 +1383,9 @@
       "description": {
         "en": "No native billing or subscription management integration. Billing is handled via Google Cloud billing accounts.",
         "es": "No hay integración nativa de facturación ni de gestión de suscripciones. La facturación se gestiona mediante cuentas de facturación de Google Cloud.",
-        "ja": "ネイティブの課金やサブスクリプション管理との統合はありません。課金は Google Cloud の請求先アカウントで処理されます。"
+        "ja": "ネイティブの課金やサブスクリプション管理との統合はありません。課金は Google Cloud の請求先アカウントで処理されます。",
+        "de": "Keine native Integration für Abrechnung oder Abonnementverwaltung. Die Abrechnung erfolgt über Google-Cloud-Abrechnungskonten.",
+        "pt": "Sem integração nativa de cobrança ou gerenciamento de assinaturas. A cobrança é tratada pelas contas de faturamento do Google Cloud."
       },
       "links": ["https://firebase.google.com/pricing"],
       "plans": []
@@ -1210,7 +1396,9 @@
       "description": {
         "en": "No native OAuth 2.0 M2M/agent identity flows or MCP-spec authorization. The Firebase MCP server for developer tooling uses CLI credentials, not a standards-based agentic auth model.",
         "es": "No hay flujos nativos de identidad de agentes ni M2M de OAuth 2.0, ni autorización según la especificación MCP. El servidor MCP de Firebase para herramientas de desarrollo usa credenciales de la CLI, no un modelo de autenticación agéntica basado en estándares.",
-        "ja": "ネイティブの OAuth 2.0 M2M/エージェント ID フローや MCP 仕様の認可はありません。開発者ツール向けの Firebase MCP サーバーは CLI の認証情報を使用しており、標準ベースのエージェント認証モデルではありません。"
+        "ja": "ネイティブの OAuth 2.0 M2M/エージェント ID フローや MCP 仕様の認可はありません。開発者ツール向けの Firebase MCP サーバーは CLI の認証情報を使用しており、標準ベースのエージェント認証モデルではありません。",
+        "de": "Keine nativen OAuth-2.0-M2M-/Agentenidentitätsabläufe und keine Autorisierung nach MCP-Spezifikation. Der Firebase-MCP-Server für Entwickler-Tooling verwendet CLI-Zugangsdaten und kein standardbasiertes Modell für agentische Authentifizierung.",
+        "pt": "Sem fluxos nativos de M2M/identidade de agente do OAuth 2.0 nem autorização conforme a especificação MCP. O servidor MCP do Firebase para ferramentas de desenvolvedor usa credenciais da CLI, e não um modelo de autenticação agêntica baseado em padrões."
       },
       "links": ["https://firebase.google.com/docs/ai-assistance/mcp-server"],
       "plans": []
@@ -1222,7 +1410,9 @@
       "description": {
         "en": "Google has enabled hybrid post-quantum TLS key exchange (X25519Kyber768, later X25519MLKEM768) between Chrome and Google's server infrastructure since Chrome 116 (Aug 2023), rolled out across the Google front-end infrastructure that also terminates TLS for *.googleapis.com (which includes Firebase Auth's identitytoolkit.googleapis.com). This is a general Google-infrastructure statement, not Firebase-specific, and a 2026 Google Cloud blog post states Google is still 'currently working on migrating' some public APIs beyond default network encryption - so full coverage of Firebase Auth's endpoints isn't confirmed complete.",
         "es": "Google ha habilitado el intercambio de claves TLS poscuántico híbrido (X25519Kyber768, posteriormente X25519MLKEM768) entre Chrome y la infraestructura de servidores de Google desde Chrome 116 (ago. 2023), desplegado en la infraestructura front-end de Google que también termina TLS para *.googleapis.com (lo que incluye identitytoolkit.googleapis.com de Firebase Auth). Se trata de una declaración general sobre la infraestructura de Google, no específica de Firebase, y una entrada de 2026 del blog de Google Cloud indica que Google aún está 'currently working on migrating' algunas API públicas más allá del cifrado de red predeterminado, por lo que no se ha confirmado que la cobertura de los endpoints de Firebase Auth sea completa.",
-        "ja": "Google は、Chrome 116（2023年8月）以降、Chrome と Google のサーバーインフラストラクチャ間でハイブリッドのポスト量子 TLS 鍵交換（X25519Kyber768、のちに X25519MLKEM768）を有効にしています。これは *.googleapis.com（Firebase Auth の identitytoolkit.googleapis.com を含む）の TLS も終端する Google のフロントエンドインフラストラクチャ全体に展開されています。これは Firebase 固有ではなく Google インフラストラクチャ全般に関する記述であり、2026年の Google Cloud ブログ記事では、一部の公開 API についてデフォルトのネットワーク暗号化を超える対応への移行を「現在作業中」と述べているため、Firebase Auth のエンドポイント全体が完全に対応済みであるかは確認されていません。"
+        "ja": "Google は、Chrome 116（2023年8月）以降、Chrome と Google のサーバーインフラストラクチャ間でハイブリッドのポスト量子 TLS 鍵交換（X25519Kyber768、のちに X25519MLKEM768）を有効にしています。これは *.googleapis.com（Firebase Auth の identitytoolkit.googleapis.com を含む）の TLS も終端する Google のフロントエンドインフラストラクチャ全体に展開されています。これは Firebase 固有ではなく Google インフラストラクチャ全般に関する記述であり、2026年の Google Cloud ブログ記事では、一部の公開 API についてデフォルトのネットワーク暗号化を超える対応への移行を「現在作業中」と述べているため、Firebase Auth のエンドポイント全体が完全に対応済みであるかは確認されていません。",
+        "de": "Google hat seit Chrome 116 (Aug. 2023) den hybriden Post-Quanten-TLS-Schlüsselaustausch (X25519Kyber768, später X25519MLKEM768) zwischen Chrome und der Server-Infrastruktur von Google aktiviert, ausgerollt über die Google-Front-End-Infrastruktur, die auch TLS für *.googleapis.com terminiert (darunter identitytoolkit.googleapis.com von Firebase Auth). Das ist eine allgemeine Aussage zur Google-Infrastruktur und nicht Firebase-spezifisch, und ein Google-Cloud-Blogbeitrag von 2026 gibt an, dass Google bei einigen öffentlichen APIs über die standardmäßige Netzwerkverschlüsselung hinaus noch „an der Migration arbeitet“ – eine vollständige Abdeckung der Endpunkte von Firebase Auth ist daher nicht als abgeschlossen bestätigt.",
+        "pt": "O Google habilitou a troca de chaves TLS híbrida pós-quântica (X25519Kyber768, depois X25519MLKEM768) entre o Chrome e a infraestrutura de servidores do Google desde o Chrome 116 (ago. de 2023), implantada na infraestrutura de front-end do Google que também termina o TLS de *.googleapis.com (que inclui o identitytoolkit.googleapis.com do Firebase Auth). Esta é uma declaração geral sobre a infraestrutura do Google, e não específica do Firebase, e um post de blog do Google Cloud de 2026 afirma que o Google ainda está 'atualmente trabalhando na migração' de algumas APIs públicas além da criptografia de rede padrão - portanto a cobertura total dos endpoints do Firebase Auth não está confirmada como concluída."
       },
       "links": [
         "https://thehackernews.com/2023/08/enhancing-tls-security-google-adds.html",
@@ -1237,7 +1427,9 @@
       "description": {
         "en": "No evidence Firebase Authentication supports ML-DSA/SLH-DSA/Falcon for signing ID tokens or custom tokens; Firebase Auth ID tokens use RS256. Google Cloud KMS separately added ML-DSA/SLH-DSA signing support, but this is a distinct product not used for Firebase's own token signing.",
         "es": "No hay evidencia de que Firebase Authentication admita ML-DSA/SLH-DSA/Falcon para firmar tokens de ID o tokens personalizados; los tokens de ID de Firebase Auth usan RS256. Google Cloud KMS añadió por separado compatibilidad de firma con ML-DSA/SLH-DSA, pero es un producto distinto que no se usa para la firma de tokens de Firebase.",
-        "ja": "Firebase Authentication が ID トークンやカスタムトークンの署名に ML-DSA/SLH-DSA/Falcon をサポートしている証拠はありません。Firebase Auth の ID トークンは RS256 を使用します。Google Cloud KMS は別途 ML-DSA/SLH-DSA 署名のサポートを追加していますが、これは別のプロダクトであり、Firebase 自身のトークン署名には使用されていません。"
+        "ja": "Firebase Authentication が ID トークンやカスタムトークンの署名に ML-DSA/SLH-DSA/Falcon をサポートしている証拠はありません。Firebase Auth の ID トークンは RS256 を使用します。Google Cloud KMS は別途 ML-DSA/SLH-DSA 署名のサポートを追加していますが、これは別のプロダクトであり、Firebase 自身のトークン署名には使用されていません。",
+        "de": "Es gibt keinen Nachweis, dass Firebase Authentication ML-DSA/SLH-DSA/Falcon zum Signieren von ID-Tokens oder benutzerdefinierten Tokens unterstützt; die ID-Tokens von Firebase Auth verwenden RS256. Google Cloud KMS hat separat Unterstützung für ML-DSA/SLH-DSA-Signierung ergänzt, aber das ist ein eigenes Produkt, das nicht für die Token-Signierung von Firebase selbst genutzt wird.",
+        "pt": "Não há evidência de que o Firebase Authentication ofereça suporte a ML-DSA/SLH-DSA/Falcon para assinar ID tokens ou tokens personalizados; os ID tokens do Firebase Auth usam RS256. O Google Cloud KMS adicionou separadamente suporte à assinatura ML-DSA/SLH-DSA, mas é um produto distinto, não usado na assinatura de tokens do próprio Firebase."
       },
       "links": [
         "https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms"
@@ -1251,7 +1443,9 @@
       "description": {
         "en": "Google has published general, company-level PQC roadmap statements (PQC on internal ALTS protocol since Nov 2022, Cloud KMS PQC GA) via Google Cloud's blog, but these are Google Cloud/corporate infrastructure statements, not documents specific to Firebase Authentication or Identity Platform. No Firebase-Auth-specific PQC migration timeline was found.",
         "es": "Google ha publicado declaraciones generales de hoja de ruta de PQC a nivel de empresa (PQC en el protocolo interno ALTS desde nov. 2022, Cloud KMS PQC GA) a través del blog de Google Cloud, pero son declaraciones de infraestructura corporativa/de Google Cloud, no documentos específicos de Firebase Authentication ni de Identity Platform. No se encontró ningún calendario de migración a PQC específico de Firebase Auth.",
-        "ja": "Google は、一般的な企業レベルの PQC ロードマップに関する声明（2022年11月からの内部 ALTS プロトコルでの PQC、Cloud KMS PQC の GA など）を Google Cloud のブログで公開していますが、これらは Google Cloud/企業インフラストラクチャに関する声明であり、Firebase Authentication や Identity Platform に固有の文書ではありません。Firebase Auth 固有の PQC 移行スケジュールは見つかりませんでした。"
+        "ja": "Google は、一般的な企業レベルの PQC ロードマップに関する声明（2022年11月からの内部 ALTS プロトコルでの PQC、Cloud KMS PQC の GA など）を Google Cloud のブログで公開していますが、これらは Google Cloud/企業インフラストラクチャに関する声明であり、Firebase Authentication や Identity Platform に固有の文書ではありません。Firebase Auth 固有の PQC 移行スケジュールは見つかりませんでした。",
+        "de": "Google hat allgemeine PQC-Roadmap-Aussagen auf Unternehmensebene veröffentlicht (PQC im internen ALTS-Protokoll seit Nov. 2022, Cloud KMS PQC GA), und zwar im Blog von Google Cloud, aber das sind Aussagen zur Google-Cloud-/Unternehmensinfrastruktur und keine Dokumente speziell zu Firebase Authentication oder Identity Platform. Es wurde kein Firebase-Auth-spezifischer PQC-Migrationszeitplan gefunden.",
+        "pt": "O Google publicou declarações gerais de roteiro de PQC no nível da empresa (PQC no protocolo interno ALTS desde nov. de 2022, Cloud KMS PQC GA) pelo blog do Google Cloud, mas são declarações da infraestrutura do Google Cloud/corporativa, e não documentos específicos do Firebase Authentication ou do Identity Platform. Nenhum cronograma de migração para PQC específico do Firebase Auth foi encontrado."
       },
       "links": [
         "https://cloud.google.com/blog/products/identity-security/how-were-helping-customers-prepare-for-a-quantum-safe-future",
@@ -1310,7 +1504,9 @@
         "description": {
           "en": "Firebase Authentication acts as an OIDC relying party through Identity Platform. It is not an OpenID Provider for third-party applications.",
           "es": "Firebase Authentication actúa como parte confiable (relying party) de OIDC a través de Identity Platform. No es un proveedor OpenID para aplicaciones de terceros.",
-          "ja": "Firebase Authentication は Identity Platform を通じて OIDC のリライングパーティとして動作します。サードパーティアプリケーション向けの OpenID Provider ではありません。"
+          "ja": "Firebase Authentication は Identity Platform を通じて OIDC のリライングパーティとして動作します。サードパーティアプリケーション向けの OpenID Provider ではありません。",
+          "de": "Firebase Authentication fungiert über Identity Platform als OIDC-Relying-Party. Es ist kein OpenID Provider für Drittanbieter-Anwendungen.",
+          "pt": "O Firebase Authentication atua como relying party OIDC pelo Identity Platform. Não é um OpenID Provider para aplicativos de terceiros."
         },
         "plans": []
       },
@@ -1320,7 +1516,9 @@
         "description": {
           "en": "Refresh tokens are exchanged for new ID tokens through the Secure Token REST API, not a standard OAuth 2.0 token endpoint.",
           "es": "Los refresh tokens se intercambian por nuevos tokens de ID mediante la Secure Token REST API, no mediante un endpoint de tokens estándar de OAuth 2.0.",
-          "ja": "リフレッシュトークンは、標準の OAuth 2.0 トークンエンドポイントではなく、Secure Token REST API を通じて新しい ID トークンと交換されます。"
+          "ja": "リフレッシュトークンは、標準の OAuth 2.0 トークンエンドポイントではなく、Secure Token REST API を通じて新しい ID トークンと交換されます。",
+          "de": "Refresh-Tokens werden über die Secure Token REST API gegen neue ID-Tokens eingetauscht, nicht über einen standardmäßigen OAuth-2.0-Token-Endpunkt.",
+          "pt": "Os refresh tokens são trocados por novos ID tokens pela Secure Token REST API, e não por um endpoint de token OAuth 2.0 padrão."
         },
         "plans": ["Spark", "Blaze (Identity Platform)"]
       },
@@ -1400,7 +1598,9 @@
         "description": {
           "en": "The Secure Token REST API refreshes ID tokens. It is not a standard OAuth 2.0 token endpoint.",
           "es": "La Secure Token REST API renueva los tokens de ID. No es un endpoint de tokens estándar de OAuth 2.0.",
-          "ja": "Secure Token REST API は ID トークンを更新します。標準の OAuth 2.0 トークンエンドポイントではありません。"
+          "ja": "Secure Token REST API は ID トークンを更新します。標準の OAuth 2.0 トークンエンドポイントではありません。",
+          "de": "Die Secure Token REST API erneuert ID-Tokens. Sie ist kein standardmäßiger OAuth-2.0-Token-Endpunkt.",
+          "pt": "A Secure Token REST API renova ID tokens. Não é um endpoint de token OAuth 2.0 padrão."
         },
         "plans": ["Spark", "Blaze (Identity Platform)"]
       },
@@ -1430,7 +1630,9 @@
         "description": {
           "en": "A minimal discovery document exists at securetoken.google.com/<project-id>/.well-known/openid-configuration. It only describes ID token verification.",
           "es": "Existe un documento de discovery mínimo en securetoken.google.com/<project-id>/.well-known/openid-configuration. Solo describe la verificación de tokens de ID.",
-          "ja": "最小限のディスカバリードキュメントが securetoken.google.com/<project-id>/.well-known/openid-configuration に存在します。ID トークンの検証のみを記述しています。"
+          "ja": "最小限のディスカバリードキュメントが securetoken.google.com/<project-id>/.well-known/openid-configuration に存在します。ID トークンの検証のみを記述しています。",
+          "de": "Ein minimales Discovery-Dokument existiert unter securetoken.google.com/<project-id>/.well-known/openid-configuration. Es beschreibt nur die Verifizierung von ID-Tokens.",
+          "pt": "Existe um documento de descoberta mínimo em securetoken.google.com/<project-id>/.well-known/openid-configuration. Ele descreve apenas a verificação de ID tokens."
         },
         "plans": ["Spark", "Blaze (Identity Platform)"]
       },
