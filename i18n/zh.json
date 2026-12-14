@@ -1,0 +1,663 @@
+{
+  "iam": {
+    "categories": {
+      "authentication_methods": "认证方式",
+      "mfa": "多因素认证（MFA）",
+      "integration_protocols": "集成协议",
+      "identity_federation": "身份联合",
+      "user_management": "用户管理",
+      "access_control": "访问控制与授权",
+      "security": "安全",
+      "multi_tenancy": "多租户 / 组织",
+      "branding_ux": "品牌与用户体验",
+      "analytics": "分析与审计",
+      "compliance": "合规",
+      "developer_integration": "开发者集成",
+      "advanced": "高级功能 / 差异化能力",
+      "post_quantum_cryptography": "后量子密码学",
+      "token_formats": "令牌格式与 JWT 替代方案"
+    },
+    "features": {
+      "username_and_password_authentication": {
+        "name": "用户名和密码",
+        "description": "用户名和密码认证方式，用户使用已知的用户名和密码进行身份验证。"
+      },
+      "social_sign_in_authentication": {
+        "name": "社交登录",
+        "description": "社交登录认证方式，用户使用其社交媒体账号进行身份验证。"
+      },
+      "passkey_authentication": {
+        "name": "通行密钥（Passkey）",
+        "description": "通行密钥认证方式，用户使用其通行密钥（FIDO2/WebAuthn）进行身份验证。"
+      },
+      "email_passwordless_authentication": {
+        "name": "邮箱无密码登录",
+        "description": "邮箱无密码认证方式，用户使用发送到其邮箱地址的一次性验证码进行身份验证。"
+      },
+      "phone_passwordless_authentication": {
+        "name": "手机无密码登录",
+        "description": "手机无密码认证方式，用户使用通过短信发送到其手机号码的一次性验证码进行身份验证。"
+      },
+      "magic_link_authentication": {
+        "name": "魔法链接（Magic Link）",
+        "description": "魔法链接认证方式，用户通过点击发送到其邮箱地址的一次性链接进行身份验证。"
+      },
+      "anonymous_authentication": {
+        "name": "匿名 / 访客",
+        "description": "允许用户无需创建账号即可访问应用，并可选择稍后关联到完整账号。"
+      },
+      "totp_mfa": {
+        "name": "基于时间的一次性密码（TOTP）",
+        "description": "基于时间的一次性密码（TOTP）MFA 方式，用户使用验证器应用生成的 TOTP 验证码进行身份验证。"
+      },
+      "hotp_mfa": {
+        "name": "基于 HMAC 的一次性密码（HOTP）",
+        "description": "基于 HMAC 的一次性密码（HOTP）MFA 方式，用户使用基于计数器的一次性密码进行身份验证。"
+      },
+      "u2f_mfa": {
+        "name": "通用第二因素（U2F）",
+        "description": "通用第二因素（U2F）MFA 方式，用户使用其硬件安全密钥进行身份验证。"
+      },
+      "webauthn_mfa": {
+        "name": "WebAuthn",
+        "description": "WebAuthn MFA 方式，用户通过平台认证器和漫游认证器，使用生物识别或硬件安全密钥进行身份验证。"
+      },
+      "email_code_mfa": {
+        "name": "邮箱验证码",
+        "description": "邮箱验证码 MFA 方式，用户使用发送到其邮箱地址的一次性验证码作为第二因素进行身份验证。"
+      },
+      "phone_code_mfa": {
+        "name": "手机验证码",
+        "description": "手机验证码 MFA 方式，用户使用通过短信发送的一次性验证码作为第二因素进行身份验证。"
+      },
+      "recovery_code_mfa": {
+        "name": "恢复码",
+        "description": "恢复码 MFA 方式，用户使用注册 MFA 时生成的一次性备用码恢复对其账号的访问。"
+      },
+      "push_notification_mfa": {
+        "name": "推送通知",
+        "description": "推送通知 MFA 方式，用户通过批准发送到其移动设备的推送通知进行身份验证。"
+      },
+      "adaptive_mfa": {
+        "name": "自适应 / 基于风险的 MFA",
+        "description": "自适应 MFA 根据设备、位置和 IP 信誉等风险信号，动态要求提供额外的认证因素。"
+      },
+      "cisco_duo_mfa": {
+        "name": "Cisco Duo",
+        "description": "集成 Cisco Duo 作为多因素认证提供方。"
+      },
+      "step_up_authentication": {
+        "name": "升级认证（Step-Up）",
+        "description": "升级认证要求用户在访问敏感资源之前重新认证或完成额外的验证。"
+      },
+      "oidc_protocol": {
+        "name": "OpenID Connect（OIDC）",
+        "description": "身份提供方支持 OpenID Connect 协议，用于认证和身份联合。"
+      },
+      "saml2_protocol": {
+        "name": "SAML 2.0",
+        "description": "身份提供方支持 SAML 2.0 协议，可同时作为身份提供方和服务提供方用于企业单点登录（SSO）。"
+      },
+      "ws_federation_protocol": {
+        "name": "WS-Federation",
+        "description": "身份提供方支持 WS-Federation 协议，用于企业 SSO 联合。"
+      },
+      "machine_to_machine": {
+        "name": "机器对机器（M2M）认证",
+        "description": "OAuth 2.0 客户端凭证授权，用于服务对服务和机器对机器的认证流程。"
+      },
+      "oidc_federation": {
+        "name": "OpenID Connect（OIDC）联合",
+        "description": "支持为每个客户或每个组织配置 OIDC 身份联合连接，用于企业 SSO。"
+      },
+      "saml_federation": {
+        "name": "SAML 2.0 联合",
+        "description": "支持为每个客户或每个组织配置 SAML 2.0 身份联合连接，用于企业 SSO。"
+      },
+      "active_directory_ldap": {
+        "name": "Active Directory / LDAP",
+        "description": "与本地部署的 Active Directory 或 LDAP 目录集成，用于企业身份联合。"
+      },
+      "azure_ad_integration": {
+        "name": "Azure Active Directory（Entra ID）",
+        "description": "与 Microsoft Entra ID（前身为 Azure AD）原生集成，用于企业身份联合。"
+      },
+      "bulk_user_import": {
+        "name": "批量用户导入",
+        "description": "通过文件上传或 API 从外部来源导入大量用户。"
+      },
+      "password_hash_import": {
+        "name": "密码哈希导入（多种格式）",
+        "description": "导入带有各种格式（bcrypt、argon2、PBKDF2、scrypt、SHA、MD5 等）现有密码哈希的用户，避免强制重置密码。"
+      },
+      "bulk_user_export": {
+        "name": "批量用户导出",
+        "description": "批量导出用户数据到外部系统或用于迁移。"
+      },
+      "bulk_user_update_delete": {
+        "name": "批量用户更新 / 删除",
+        "description": "通过 API 或工具同时对多个用户执行批量更新或删除操作。"
+      },
+      "upsert_on_import": {
+        "name": "导入时更新或插入（Upsert）",
+        "description": "在批量导入操作期间更新现有用户或插入新用户。"
+      },
+      "legacy_username_import": {
+        "name": "旧版用户名导入（含不允许的字符）",
+        "description": "支持导入包含特殊字符或非标准字符的旧版用户名。"
+      },
+      "mfa_enrollment_import": {
+        "name": "MFA 注册信息导入",
+        "description": "在批量迁移期间，将现有的 MFA 注册信息（TOTP、短信、邮箱）与用户账号一并导入。"
+      },
+      "inbound_scim_provisioning": {
+        "name": "入站 SCIM 预配",
+        "description": "SCIM 2.0 入站预配允许外部身份提供方自动创建、更新和停用用户。"
+      },
+      "outbound_scim_provisioning": {
+        "name": "出站 SCIM 预配",
+        "description": "SCIM 2.0 出站预配允许身份提供方将用户变更推送到已连接的第三方应用。"
+      },
+      "scim_groups": {
+        "name": "SCIM 群组预配",
+        "description": "通过 SCIM 2.0 同步群组成员关系，实现跨已连接应用的访问控制。"
+      },
+      "jit_provisioning": {
+        "name": "即时（JIT）用户预配",
+        "description": "用户首次通过企业 SSO 登录时自动创建用户账号，无需预先预配。"
+      },
+      "lazy_migration": {
+        "name": "从旧数据库延迟 / 渐进式迁移",
+        "description": "用户首次登录时从旧身份存储迁移用户，无需强制重置密码。"
+      },
+      "self_service_profile_management": {
+        "name": "自助式个人资料管理门户",
+        "description": "内置的终端用户门户，用于管理个人资料信息、已关联账号和安全设置。"
+      },
+      "account_linking": {
+        "name": "用户账号关联",
+        "description": "将多个认证身份（社交、企业、本地）关联到同一个用户账号。"
+      },
+      "user_blocking": {
+        "name": "用户封锁 / 封禁",
+        "description": "封锁或封禁特定用户账号以阻止其认证。"
+      },
+      "user_metadata": {
+        "name": "用户元数据",
+        "description": "在用户资料中存储可由用户编辑的自定义属性。"
+      },
+      "app_metadata": {
+        "name": "应用元数据",
+        "description": "在用户资料中存储仅管理员可编辑、终端用户无法修改的自定义属性。"
+      },
+      "metadata_size_limits": {
+        "name": "元数据大小限制",
+        "description": "用户和应用元数据存储大小的可配置限制或有完善文档说明的限制。"
+      },
+      "user_search": {
+        "name": "用户搜索",
+        "description": "通过 API 或控制台按个人资料属性、元数据和其他字段搜索和筛选用户。"
+      },
+      "rbac": {
+        "name": "基于角色的访问控制（RBAC）",
+        "description": "为用户分配角色和权限，以控制对资源和 API 的访问。"
+      },
+      "organizations_multitenancy": {
+        "name": "组织（B2B 多租户）",
+        "description": "支持多租户 B2B 场景，提供组织级别的隔离、品牌定制和访问控制。"
+      },
+      "password_strength_policy": {
+        "name": "密码强度策略",
+        "description": "为用户账号配置并强制执行密码复杂度要求。"
+      },
+      "username_restrictions": {
+        "name": "用户名限制",
+        "description": "定义用户名允许的字符集、长度限制和格式规则。"
+      },
+      "progressive_profiling": {
+        "name": "渐进式资料收集 / 表单",
+        "description": "在认证流程中通过表单或条件逻辑逐步收集额外的用户信息。"
+      },
+      "abac": {
+        "name": "基于属性的访问控制（ABAC）",
+        "description": "通过策略评估，基于用户、资源和环境属性控制对资源的访问。"
+      },
+      "fine_grained_authorization": {
+        "name": "细粒度授权（FGA / ReBAC）",
+        "description": "基于关系的访问控制（ReBAC），提供类似 Google Zanzibar 的细粒度、对象级权限。"
+      },
+      "api_authorization": {
+        "name": "API 授权（作用域 / 权限）",
+        "description": "定义并强制执行 OAuth 2.0 作用域和权限，用于 API 访问控制。"
+      },
+      "soc2_type2": {
+        "name": "SOC 2 Type II 认证",
+        "description": "身份提供方持有 SOC 2 Type II 认证，涵盖安全性、可用性及相关信任服务标准。"
+      },
+      "iso_27001": {
+        "name": "ISO 27001 / 27017 / 27018 认证",
+        "description": "身份提供方持有 ISO 27001（信息安全）、27017（云安全）和 / 或 27018（云隐私）认证。"
+      },
+      "hipaa_baa": {
+        "name": "HIPAA 业务伙伴协议（BAA）",
+        "description": "身份提供方为处理受保护健康信息的客户提供 HIPAA 业务伙伴协议。"
+      },
+      "pci_dss": {
+        "name": "PCI DSS 合规",
+        "description": "身份提供方为支付处理环境提供符合 PCI DSS 的部署选项。"
+      },
+      "csa_star": {
+        "name": "CSA STAR 认证",
+        "description": "身份提供方持有云安全联盟（CSA）STAR 认证，证明其云安全实践。"
+      },
+      "fedramp": {
+        "name": "FedRAMP 授权",
+        "description": "身份提供方持有 FedRAMP 授权（Moderate 或 High），适用于美国联邦政府场景。"
+      },
+      "gdpr_data_export": {
+        "name": "GDPR：数据导出（可携带性）",
+        "description": "用户数据导出能力，满足 GDPR 第 20 条规定的数据可携带权。"
+      },
+      "gdpr_right_to_erasure": {
+        "name": "GDPR：被遗忘权（用户删除）",
+        "description": "用户删除能力，满足 GDPR 第 17 条规定的删除权。"
+      },
+      "consent_management": {
+        "name": "同意管理",
+        "description": "内置支持收集和管理用户对数据处理、服务条款和 OAuth 作用域的同意。"
+      },
+      "region_deployment": {
+        "name": "区域部署",
+        "description": "身份提供方可部署的地理区域，以满足数据驻留要求。"
+      },
+      "private_cloud_deployment": {
+        "name": "私有云部署",
+        "description": "在受支持的云提供商上进行单租户私有云部署，以增强隔离性和合规性。"
+      },
+      "audit_log_retention": {
+        "name": "审计日志保留",
+        "description": "认证和管理审计日志的可配置保留期限。"
+      },
+      "audit_log_streaming": {
+        "name": "审计日志流式传输",
+        "description": "将审计日志实时流式传输到外部 SIEM 或可观测性平台。"
+      },
+      "security_center": {
+        "name": "安全中心（威胁监控仪表板）",
+        "description": "内置仪表板，用于监控认证威胁、异常和安全事件。"
+      },
+      "encryption_at_rest": {
+        "name": "静态加密",
+        "description": "所有存储的用户数据和凭证均使用强加密算法进行静态加密。"
+      },
+      "encryption_in_transit": {
+        "name": "传输中加密",
+        "description": "所有传输中的数据均使用 TLS 1.2 或更高版本加密。"
+      },
+      "customer_managed_keys": {
+        "name": "客户管理密钥（BYOK）",
+        "description": "支持自带密钥（BYOK）加密，由客户自行管理其加密密钥。"
+      },
+      "bot_detection": {
+        "name": "机器人检测",
+        "description": "使用 CAPTCHA 或基于机器学习的检测，在认证流程中识别并质询自动化机器人活动。"
+      },
+      "brute_force_protection": {
+        "name": "暴力破解防护",
+        "description": "在失败次数达到可配置的阈值后自动阻止或限制登录尝试，以防止暴力破解攻击。"
+      },
+      "suspicious_ip_throttling": {
+        "name": "可疑 IP 限流",
+        "description": "检测并限制来自单个 IP 地址的快速或可疑的登录和注册尝试。"
+      },
+      "breached_password_detection": {
+        "name": "泄露密码检测",
+        "description": "对照已知的公开泄露数据库检查用户凭证，并对已泄露的密码进行阻止或警告。"
+      },
+      "credential_guard": {
+        "name": "凭证防护（暗网监控）",
+        "description": "主动监控暗网中与租户用户相关的泄露凭证。"
+      },
+      "tenant_acl": {
+        "name": "租户访问控制列表（IP ACL）",
+        "description": "根据 IP 地址、地理位置或 TLS 指纹限制对身份提供方的访问。"
+      },
+      "device_fingerprinting": {
+        "name": "设备指纹",
+        "description": "跟踪并评估设备特征，以检测异常登录模式并防止账号接管。"
+      },
+      "per_org_branding": {
+        "name": "按组织品牌定制",
+        "description": "为每个 B2B 组织或租户独立自定义登录页面的外观（徽标、颜色、域名）。"
+      },
+      "per_org_mfa_policy": {
+        "name": "按组织 MFA 策略",
+        "description": "按组织或租户定义并强制执行不同的 MFA 要求。"
+      },
+      "hosted_login_page": {
+        "name": "托管 / 统一登录页面",
+        "description": "由身份提供方集中托管和管理的登录页面，确保安全且一致的认证体验。"
+      },
+      "embedded_login": {
+        "name": "嵌入式 / 原生登录组件",
+        "description": "预构建的 UI 组件（React、React Native、iOS、Android），可将登录体验直接嵌入您的应用，无需重定向。"
+      },
+      "white_label": {
+        "name": "白标 / 完全移除品牌标识",
+        "description": "从登录体验中移除所有身份提供方的品牌标识，打造完全白标的产品。"
+      },
+      "localization": {
+        "name": "本地化 / i18n",
+        "description": "在登录和账号管理界面中支持多种语言和特定区域的格式。"
+      },
+      "prebuilt_ui_components": {
+        "name": "预构建 UI 组件（SDK）",
+        "description": "通过官方 SDK 分发的 UI 组件，可快速将认证流程集成到 Web 和移动应用中。"
+      },
+      "login_analytics": {
+        "name": "登录 / 认证分析仪表板",
+        "description": "内置分析功能，展示认证成功率、活跃用户、错误趋势和漏斗指标。"
+      },
+      "sdk_coverage": {
+        "name": "SDK 覆盖范围",
+        "description": "提供适用于多种编程语言和框架的官方 SDK。"
+      },
+      "management_api": {
+        "name": "管理 API",
+        "description": "全面的 REST API，用于以编程方式管理身份提供方的所有资源。"
+      },
+      "authentication_api_rate_limits": {
+        "name": "认证 API 速率限制",
+        "description": "认证 API 端点上有文档说明且可配置的速率限制。"
+      },
+      "actions_extensibility": {
+        "name": "Actions / 扩展管道",
+        "description": "事件驱动的扩展钩子，允许在认证流程的关键节点运行自定义代码。"
+      },
+      "typescript_in_actions": {
+        "name": "扩展中的 TypeScript 支持",
+        "description": "在扩展脚本、Actions 或钩子中支持 TypeScript。"
+      },
+      "custom_domain": {
+        "name": "自定义域名",
+        "description": "为身份提供方的认证端点和登录页面使用自定义域名。"
+      },
+      "deploy_cli": {
+        "name": "部署 CLI（基础设施即代码）",
+        "description": "用于导出和导入租户配置的 CLI 工具，支持基础设施即代码和 CI/CD 工作流。"
+      },
+      "terraform_provider": {
+        "name": "Terraform Provider",
+        "description": "官方 Terraform Provider，用于以代码方式管理身份提供方配置。"
+      },
+      "custom_database_connections": {
+        "name": "自定义数据库连接",
+        "description": "通过可配置的脚本连接自定义或旧版用户数据库，用于认证和用户管理。"
+      },
+      "native_webhooks": {
+        "name": "原生 Webhook 支持",
+        "description": "通过 Webhook 将实时事件通知推送到外部系统。"
+      },
+      "universal_login_customization": {
+        "name": "统一登录 / 托管登录页面自定义",
+        "description": "通过主题、模板或自定义 HTML/CSS 自定义托管登录页面的外观和风格。"
+      },
+      "custom_email_provider": {
+        "name": "自定义邮件提供方（SMTP）",
+        "description": "配置外部 SMTP 服务器或邮件提供方，用于发送与认证相关的邮件。"
+      },
+      "email_templates": {
+        "name": "邮件模板",
+        "description": "自定义事务性邮件（验证、密码重置、MFA 等）的内容和设计。"
+      },
+      "custom_oidc_claims": {
+        "name": "自定义 OIDC 声明 / 令牌扩充",
+        "description": "通过扩展钩子或配置，向访问令牌和 ID 令牌添加自定义声明。"
+      },
+      "nocode_flow_builder": {
+        "name": "无代码认证流程构建器 / 编排",
+        "description": "可视化拖放界面，无需编写代码即可构建和自定义认证旅程。"
+      },
+      "identity_proofing": {
+        "name": "身份验证 / 证件核验",
+        "description": "使用政府签发的证件、生物特征活体检测或第三方身份核验服务来验证用户身份。"
+      },
+      "decentralized_identity": {
+        "name": "去中心化 / 可验证凭证",
+        "description": "支持 W3C 可验证凭证和去中心化身份标准（DID、基于钱包的认证）。"
+      },
+      "billing_integration": {
+        "name": "内置计费 / 订阅管理",
+        "description": "原生计费集成（例如 Stripe），可直接在身份平台内实现应用访问的变现。"
+      },
+      "agentic_identity": {
+        "name": "智能体 AI / MCP 服务器认证",
+        "description": "为 AI 智能体提供认证支持，包括 MCP（Model Context Protocol）服务器认证以及面向自动化智能体的 OAuth 2.0。"
+      },
+      "pq_hybrid_key_exchange": {
+        "name": "后量子混合 TLS 密钥交换",
+        "description": "在公共认证端点上支持 NIST 标准化的后量子混合密钥交换（ML-KEM/Kyber，例如 X25519MLKEM768），以抵御“先收集，后解密”攻击。"
+      },
+      "pq_signature_algorithms": {
+        "name": "后量子数字签名算法",
+        "description": "支持使用 NIST 标准化的后量子数字签名算法（ML-DSA/Dilithium、SLH-DSA/SPHINCS+）对令牌（JWT）、SAML 断言或证书进行签名。"
+      },
+      "pq_migration_roadmap": {
+        "name": "后量子迁移路线图",
+        "description": "公开记录的路线图、声明或密码敏捷性框架，说明厂商向 NIST 后量子密码标准迁移的计划。"
+      },
+      "pq_token_encryption": {
+        "name": "后量子令牌与数据加密",
+        "description": "支持使用 NIST 标准化的后量子密钥封装机制（ML-KEM/Kyber）或 HPKE（RFC 9180）加密 JSON Web Encryption（JWE）载荷、SAML 断言主体或用户机密。"
+      },
+      "pq_mtls_certificates": {
+        "name": "后量子证书与 mTLS 支持",
+        "description": "在双向 TLS（mTLS）客户端认证和身份提供方联合端点中，支持后量子或混合 X.509 证书（ML-DSA / Dilithium）。"
+      },
+      "pq_stateful_hash_signatures": {
+        "name": "后量子有状态哈希签名",
+        "description": "在高安全性固件、软件更新或信任根认证中，支持 NIST SP 800-208 有状态哈希签名方案（LMS/HSS、XMSS/XMSS^MT）。"
+      },
+      "macaroon_tokens": {
+        "name": "Macaroon 令牌",
+        "description": "支持将 Macaroon 令牌作为 JWT 之外的持有者凭证替代方案，提供带上下文限制条件（caveat）的去中心化授权以及离线权限衰减。"
+      },
+      "paseto_tokens": {
+        "name": "平台无关安全令牌（PASETO）",
+        "description": "支持将平台无关安全令牌（PASETO）作为 JWT/JOSE 的安全替代方案，提供防篡改令牌、强加密默认值，并避免算法敏捷性漏洞。"
+      },
+      "cwt_cose_tokens": {
+        "name": "CBOR Web 令牌（CWT）与 COSE",
+        "description": "支持 CBOR Web 令牌（CWT - RFC 8392）和 CBOR 对象签名与加密（COSE - RFC 9052），作为 JSON Web 令牌（JWT）和 JOSE 的紧凑二进制序列化替代方案。"
+      },
+      "biscuit_tokens": {
+        "name": "Biscuit 令牌",
+        "description": "支持将 Biscuit 授权令牌作为 JWT 的替代方案，具备基于能力的去中心化授权、离线加密衰减以及内嵌的基于 Datalog 的策略验证。"
+      }
+    }
+  },
+  "oidc": {
+    "categories": {
+      "grant_types": "授权类型",
+      "extensions": "扩展",
+      "endpoints": "端点",
+      "token_endpoint_authentication_methods": "令牌端点认证方式",
+      "prompts": "提示",
+      "features": "功能",
+      "fapi": "金融级 API（FAPI）"
+    },
+    "features": {
+      "authorization_code_grant": {
+        "name": "授权码",
+        "description": "授权码授权类型供机密客户端和公共客户端使用，用授权码换取访问令牌。"
+      },
+      "refresh_token_grant": {
+        "name": "刷新令牌",
+        "description": "刷新令牌授权类型供客户端在访问令牌过期时，用刷新令牌换取访问令牌。"
+      },
+      "client_credentials_grant": {
+        "name": "客户端凭证",
+        "description": "客户端凭证授权类型供客户端在不涉及用户的情况下获取访问令牌。"
+      },
+      "implicit_grant": {
+        "name": "隐式",
+        "description": "隐式授权类型供客户端直接从授权端点获取访问令牌。"
+      },
+      "urn:ietf:params:oauth:grant-type:token-exchange": {
+        "name": "令牌交换",
+        "description": "令牌交换授权类型供客户端将一个令牌换取为另一个令牌。"
+      },
+      "urn:openid:params:grant-type:ciba": {
+        "name": "客户端发起的后端通道认证",
+        "description": "客户端发起的后端通道认证授权类型供客户端通过后端通道对用户进行认证。"
+      },
+      "urn:ietf:params:oauth:grant-type:device_code": {
+        "name": "设备授权许可",
+        "description": "设备授权许可供客户端在输入能力受限的设备上获取访问令牌。"
+      },
+      "urn:ietf:params:oauth:grant-type:jwt-bearer": {
+        "name": "JWT 持有者令牌",
+        "description": "JWT 持有者令牌授权类型供客户端将 JWT 换取为访问令牌。"
+      },
+      "urn:ietf:params:oauth:grant-type:saml2-bearer": {
+        "name": "SAML 2.0 持有者断言",
+        "description": "SAML 2.0 持有者断言授权类型供客户端将 SAML 2.0 断言换取为访问令牌。"
+      },
+      "password_grant": {
+        "name": "资源所有者密码凭证",
+        "description": "资源所有者密码凭证授权类型供客户端将用户的凭证换取为访问令牌。"
+      },
+      "rp_initiated_logout": {
+        "name": "RP 发起的登出",
+        "description": "RP 发起的登出供客户端将用户从授权服务器登出。"
+      },
+      "pkce_extension": {
+        "name": "PKCE",
+        "description": "代码交换证明密钥（PKCE）是 OAuth 2.0 的安全扩展，用于保护授权码。"
+      },
+      "par_extension": {
+        "name": "PAR",
+        "description": "推送授权请求（PAR）是 OAuth 2.0 的安全扩展，允许客户端将授权请求推送到授权服务器。"
+      },
+      "rar_extension": {
+        "name": "RAR",
+        "description": "丰富授权请求（RAR）是 OAuth 2.0 的安全扩展，允许客户端请求额外的授权信息。"
+      },
+      "jar_extension": {
+        "name": "JAR",
+        "description": "JWT 保护的授权请求（JAR）是 OAuth 2.0 的安全扩展，允许客户端对授权请求进行签名。"
+      },
+      "authorization_endpoint": {
+        "name": "授权端点",
+        "description": "授权端点供客户端从资源所有者处获取授权。"
+      },
+      "token_endpoint": {
+        "name": "令牌端点",
+        "description": "令牌端点供客户端获取访问令牌和刷新令牌。"
+      },
+      "userinfo_endpoint": {
+        "name": "UserInfo 端点",
+        "description": "UserInfo 端点供客户端获取用户信息。"
+      },
+      "token_revocation_endpoint": {
+        "name": "令牌撤销",
+        "description": "OAuth 2.0 令牌撤销是一项安全功能，允许客户端撤销访问令牌和刷新令牌。"
+      },
+      "token_introspection_endpoint": {
+        "name": "令牌内省",
+        "description": "OAuth 2.0 令牌内省是一项安全功能，允许客户端对访问令牌和刷新令牌进行内省。"
+      },
+      "device_authorization_endpoint": {
+        "name": "设备授权端点",
+        "description": "设备授权端点供设备客户端获取授权码，该授权码可换取访问令牌和刷新令牌。"
+      },
+      "openid_connect_discovery_endpoint": {
+        "name": "OpenID Connect 发现端点",
+        "description": "供 OpenID Connect 依赖方发现 OpenID 提供方，并获取与其交互所需信息的机制。"
+      },
+      "oauth_authorization_server_metadata_endpoint": {
+        "name": "OAuth 2.0 授权服务器元数据端点",
+        "description": "一种元数据格式，OAuth 2.0 客户端可通过它获取与 OAuth 2.0 授权服务器交互所需的信息。"
+      },
+      "none_prompt": {
+        "name": "none",
+        "description": "none 提示用于请求授权服务器不显示任何用户界面。"
+      },
+      "login_prompt": {
+        "name": "login",
+        "description": "login 提示用于请求授权服务器显示登录用户界面。"
+      },
+      "consent_prompt": {
+        "name": "consent",
+        "description": "consent 提示用于请求授权服务器显示同意用户界面。"
+      },
+      "select_account_prompt": {
+        "name": "select_account",
+        "description": "select_account 提示用于请求授权服务器显示账号选择用户界面。"
+      },
+      "create_prompt": {
+        "name": "create",
+        "description": "create 提示用于请求授权服务器显示创建新账号的用户界面。"
+      },
+      "none_token_endpoint_auth": {
+        "name": "none",
+        "description": "none 令牌端点认证方式表示客户端不向令牌端点进行认证。"
+      },
+      "client_secret_basic_token_endpoint_auth": {
+        "name": "client_secret_basic",
+        "description": "client_secret_basic 使用包含客户端 ID 和客户端密钥的 HTTP Basic 认证向令牌端点进行认证。"
+      },
+      "client_secret_post_token_endpoint_auth": {
+        "name": "client_secret_post",
+        "description": "client_secret_post 在请求正文中使用客户端 ID 和客户端密钥向令牌端点进行认证。"
+      },
+      "client_secret_jwt_token_endpoint_auth": {
+        "name": "client_secret_jwt",
+        "description": "client_secret_jwt 使用以客户端密钥签名的 JWT 向令牌端点进行认证。"
+      },
+      "private_key_jwt_token_endpoint_auth": {
+        "name": "private_key_jwt",
+        "description": "private_key_jwt 使用以客户端私钥签名的 JWT 向令牌端点进行认证。"
+      },
+      "tls_client_auth_token_endpoint_auth": {
+        "name": "tls_client_auth",
+        "description": "tls_client_auth 使用 TLS 客户端认证向令牌端点进行认证。"
+      },
+      "dynamic_client_registration": {
+        "name": "动态客户端注册协议",
+        "description": "动态客户端注册使客户端能够向授权服务器注册。"
+      },
+      "dynamic_client_registration_management": {
+        "name": "动态客户端注册管理协议",
+        "description": "动态客户端注册管理使客户端能够管理其在授权服务器上的注册信息。"
+      },
+      "refresh_token_rotation": {
+        "name": "刷新令牌轮换",
+        "description": "刷新令牌轮换是一项安全功能，使授权服务器在每次访问令牌请求时签发新的刷新令牌。"
+      },
+      "refresh_token_rotation_grace_period": {
+        "name": "刷新令牌轮换宽限期",
+        "description": "刷新令牌轮换宽限期（或称容差 / 重叠窗口）是一项配置，允许先前使用过的刷新令牌在短时间内保持有效，以缓解竞态条件或网络重试问题。"
+      },
+      "dpop": {
+        "name": "OAuth 2.0 持有证明演示（DPoP）",
+        "description": "持有证明演示（DPoP）是一种应用层机制，用于对 OAuth 访问令牌和刷新令牌进行发送方约束。客户端通过在 HTTP 请求中包含 DPoP 标头，证明其持有一对公钥 / 私钥。"
+      },
+      "fapi_1_0_baseline": {
+        "name": "FAPI 1.0 安全配置文件 - 第 1 部分：基线"
+      },
+      "fapi_1_0_advanced": {
+        "name": "FAPI 1.0 安全配置文件 - 第 2 部分：高级"
+      },
+      "fapi_2_0_security_profile": {
+        "name": "FAPI 2.0 安全配置文件"
+      },
+      "fapi_2_0_message_signing": {
+        "name": "FAPI 2.0 消息签名"
+      },
+      "jarm": {
+        "name": "JARM"
+      }
+    }
+  }
+}
