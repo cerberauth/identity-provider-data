@@ -1,0 +1,663 @@
+{
+  "iam": {
+    "categories": {
+      "authentication_methods": "Métodos de autenticação",
+      "mfa": "Autenticação multifator (MFA)",
+      "integration_protocols": "Protocolos de integração",
+      "identity_federation": "Federação de identidades",
+      "user_management": "Gestão de usuários",
+      "access_control": "Controle de acesso e autorização",
+      "security": "Segurança",
+      "multi_tenancy": "Multitenancy / Organizações",
+      "branding_ux": "Marca e UX",
+      "analytics": "Análises e auditoria",
+      "compliance": "Conformidade",
+      "developer_integration": "Integração para desenvolvedores",
+      "advanced": "Avançado / Diferenciais",
+      "post_quantum_cryptography": "Criptografia pós-quântica",
+      "token_formats": "Formatos de token e alternativas ao JWT"
+    },
+    "features": {
+      "username_and_password_authentication": {
+        "name": "Nome de usuário e senha",
+        "description": "O método de autenticação com nome de usuário e senha é usado pelos usuários para se autenticarem com o nome de usuário e a senha que conhecem."
+      },
+      "social_sign_in_authentication": {
+        "name": "Login social",
+        "description": "O método de autenticação por login social é usado pelos usuários para se autenticarem com a conta de uma rede social."
+      },
+      "passkey_authentication": {
+        "name": "Passkey",
+        "description": "O método de autenticação por passkey é usado pelos usuários para se autenticarem com a sua passkey (FIDO2/WebAuthn)."
+      },
+      "email_passwordless_authentication": {
+        "name": "Sem senha por e-mail",
+        "description": "O método sem senha por e-mail é usado pelos usuários para se autenticarem com um código de uso único enviado para o seu endereço de e-mail."
+      },
+      "phone_passwordless_authentication": {
+        "name": "Sem senha por telefone",
+        "description": "O método sem senha por telefone é usado pelos usuários para se autenticarem com um código de uso único enviado por SMS para o seu número de telefone."
+      },
+      "magic_link_authentication": {
+        "name": "Magic link",
+        "description": "O método de autenticação por magic link é usado pelos usuários para se autenticarem ao clicar em um link de uso único enviado para o seu endereço de e-mail."
+      },
+      "anonymous_authentication": {
+        "name": "Anônimo / Convidado",
+        "description": "Permite que os usuários acessem o aplicativo sem criar uma conta, com a opção de vinculá-la a uma conta completa mais tarde."
+      },
+      "totp_mfa": {
+        "name": "Senha de uso único baseada em tempo (TOTP)",
+        "description": "O método MFA de senha de uso único baseada em tempo (TOTP) é usado pelos usuários para se autenticarem com o código TOTP gerado por um aplicativo autenticador."
+      },
+      "hotp_mfa": {
+        "name": "Senha de uso único baseada em HMAC (HOTP)",
+        "description": "O método MFA de senha de uso único baseada em HMAC (HOTP) é usado pelos usuários para se autenticarem com o código OTP baseado em contador."
+      },
+      "u2f_mfa": {
+        "name": "Universal 2nd Factor (U2F)",
+        "description": "O método MFA Universal 2nd Factor (U2F) é usado pelos usuários para se autenticarem com a sua chave de segurança de hardware."
+      },
+      "webauthn_mfa": {
+        "name": "WebAuthn",
+        "description": "O método MFA WebAuthn é usado pelos usuários para se autenticarem com biometria ou chaves de segurança de hardware, por meio de autenticadores de plataforma e itinerantes."
+      },
+      "email_code_mfa": {
+        "name": "Código por e-mail",
+        "description": "O método MFA de código por e-mail é usado pelos usuários para se autenticarem, como segundo fator, com um código de uso único enviado para o seu endereço de e-mail."
+      },
+      "phone_code_mfa": {
+        "name": "Código por telefone",
+        "description": "O método MFA de código por telefone é usado pelos usuários para se autenticarem, como segundo fator, com um código de uso único enviado por SMS."
+      },
+      "recovery_code_mfa": {
+        "name": "Código de recuperação",
+        "description": "O método MFA de código de recuperação é usado pelos usuários para recuperarem o acesso à conta com códigos de backup de uso único gerados no cadastro do MFA."
+      },
+      "push_notification_mfa": {
+        "name": "Notificação push",
+        "description": "O método MFA de notificação push é usado pelos usuários para se autenticarem aprovando uma notificação push enviada para o seu dispositivo móvel."
+      },
+      "adaptive_mfa": {
+        "name": "MFA adaptativo / baseado em risco",
+        "description": "O MFA adaptativo exige dinamicamente fatores de autenticação adicionais com base em sinais de risco, como dispositivo, localização e reputação do IP."
+      },
+      "cisco_duo_mfa": {
+        "name": "Cisco Duo",
+        "description": "Integração com o Cisco Duo como provedor de autenticação multifator."
+      },
+      "step_up_authentication": {
+        "name": "Autenticação step-up",
+        "description": "A autenticação step-up exige que os usuários se autentiquem novamente ou concluam uma verificação adicional antes de acessar recursos sensíveis."
+      },
+      "oidc_protocol": {
+        "name": "OpenID Connect (OIDC)",
+        "description": "O protocolo OpenID Connect é compatível com o provedor de identidade para autenticação e federação de identidades."
+      },
+      "saml2_protocol": {
+        "name": "SAML 2.0",
+        "description": "O protocolo SAML 2.0 é compatível com o provedor de identidade para SSO corporativo, tanto como Identity Provider quanto como Service Provider."
+      },
+      "ws_federation_protocol": {
+        "name": "WS-Federation",
+        "description": "O protocolo WS-Federation é compatível com o provedor de identidade para federação de SSO corporativo."
+      },
+      "machine_to_machine": {
+        "name": "Autenticação máquina a máquina (M2M)",
+        "description": "Concessão Client Credentials do OAuth 2.0 para fluxos de autenticação de serviço a serviço e de máquina a máquina."
+      },
+      "oidc_federation": {
+        "name": "Federação OpenID Connect (OIDC)",
+        "description": "Suporte à configuração de conexões de federação de identidade OIDC por cliente ou por organização para SSO corporativo."
+      },
+      "saml_federation": {
+        "name": "Federação SAML 2.0",
+        "description": "Suporte à configuração de conexões de federação de identidade SAML 2.0 por cliente ou por organização para SSO corporativo."
+      },
+      "active_directory_ldap": {
+        "name": "Active Directory / LDAP",
+        "description": "Integração com diretórios Active Directory ou LDAP locais para federação de identidades corporativas."
+      },
+      "azure_ad_integration": {
+        "name": "Azure Active Directory (Entra ID)",
+        "description": "Integração nativa com o Microsoft Entra ID (antigo Azure AD) para federação de identidades corporativas."
+      },
+      "bulk_user_import": {
+        "name": "Importação em massa de usuários",
+        "description": "Importe grandes quantidades de usuários de fontes externas por upload de arquivo ou API."
+      },
+      "password_hash_import": {
+        "name": "Importação de hashes de senha (vários formatos)",
+        "description": "Importe usuários com hashes de senha existentes em diversos formatos (bcrypt, argon2, PBKDF2, scrypt, SHA, MD5 etc.) para evitar redefinições forçadas de senha."
+      },
+      "bulk_user_export": {
+        "name": "Exportação em massa de usuários",
+        "description": "Exporte dados de usuários em massa para sistemas externos ou para fins de migração."
+      },
+      "bulk_user_update_delete": {
+        "name": "Atualização / exclusão em massa de usuários",
+        "description": "Execute operações de atualização ou exclusão em massa em vários usuários simultaneamente por API ou ferramentas."
+      },
+      "upsert_on_import": {
+        "name": "Upsert na importação",
+        "description": "Atualize usuários existentes ou insira novos durante uma operação de importação em massa."
+      },
+      "legacy_username_import": {
+        "name": "Importação de nomes de usuário legados (caracteres não permitidos)",
+        "description": "Suporte à importação de nomes de usuário legados que contenham caracteres especiais ou fora do padrão."
+      },
+      "mfa_enrollment_import": {
+        "name": "Importação de cadastros de MFA",
+        "description": "Importe cadastros de MFA existentes (TOTP, SMS, e-mail) junto com as contas de usuário durante uma migração em massa."
+      },
+      "inbound_scim_provisioning": {
+        "name": "Provisionamento SCIM de entrada",
+        "description": "O provisionamento SCIM 2.0 de entrada permite que provedores de identidade externos criem, atualizem e desativem usuários automaticamente."
+      },
+      "outbound_scim_provisioning": {
+        "name": "Provisionamento SCIM de saída",
+        "description": "O provisionamento SCIM 2.0 de saída permite que o provedor de identidade envie alterações de usuários para aplicativos de terceiros conectados."
+      },
+      "scim_groups": {
+        "name": "Provisionamento de grupos via SCIM",
+        "description": "Sincronize a participação em grupos via SCIM 2.0 para o controle de acesso nos aplicativos conectados."
+      },
+      "jit_provisioning": {
+        "name": "Provisionamento de usuários Just-In-Time (JIT)",
+        "description": "Cria contas de usuário automaticamente no primeiro login via SSO corporativo, sem provisionamento prévio."
+      },
+      "lazy_migration": {
+        "name": "Migração gradual (lazy / trickle) de um banco de dados legado",
+        "description": "Migre usuários de um repositório de identidades legado no primeiro login, sem forçar a redefinição de senha."
+      },
+      "self_service_profile_management": {
+        "name": "Portal de autoatendimento para gerenciamento de perfil",
+        "description": "Um portal integrado para o usuário final gerenciar informações de perfil, contas conectadas e configurações de segurança."
+      },
+      "account_linking": {
+        "name": "Vinculação de contas de usuário",
+        "description": "Vincule várias identidades de autenticação (social, corporativa, local) a uma única conta de usuário."
+      },
+      "user_blocking": {
+        "name": "Bloqueio / banimento de usuários",
+        "description": "Bloqueie ou bana contas de usuário específicas para impedir a autenticação."
+      },
+      "user_metadata": {
+        "name": "Metadados do usuário",
+        "description": "Armazene atributos personalizados editáveis pelo usuário junto com o perfil do usuário."
+      },
+      "app_metadata": {
+        "name": "Metadados do aplicativo",
+        "description": "Armazene atributos personalizados, exclusivos de administradores, no perfil do usuário e que não podem ser editados pelos usuários finais."
+      },
+      "metadata_size_limits": {
+        "name": "Limites de tamanho dos metadados",
+        "description": "Limites configuráveis ou bem documentados para o tamanho de armazenamento dos metadados de usuários e aplicativos."
+      },
+      "user_search": {
+        "name": "Pesquisa de usuários",
+        "description": "Pesquise e filtre usuários por atributos de perfil, metadados e outros campos via API ou painel."
+      },
+      "rbac": {
+        "name": "Controle de acesso baseado em função (RBAC)",
+        "description": "Atribua funções e permissões aos usuários para controlar o acesso a recursos e APIs."
+      },
+      "organizations_multitenancy": {
+        "name": "Organizações (multitenancy B2B)",
+        "description": "Suporte a casos de uso B2B multitenant com isolamento, marca e controle de acesso no nível da organização."
+      },
+      "password_strength_policy": {
+        "name": "Políticas de força de senha",
+        "description": "Configure e aplique requisitos de complexidade de senha para as contas de usuário."
+      },
+      "username_restrictions": {
+        "name": "Restrições de nome de usuário",
+        "description": "Defina conjuntos de caracteres permitidos, limites de tamanho e regras de formato para nomes de usuário."
+      },
+      "progressive_profiling": {
+        "name": "Progressive profiling / formulários",
+        "description": "Colete informações adicionais do usuário de forma incremental durante os fluxos de autenticação, usando formulários ou lógica condicional."
+      },
+      "abac": {
+        "name": "Controle de acesso baseado em atributos (ABAC)",
+        "description": "Controle o acesso a recursos com base em atributos do usuário, do recurso e do ambiente, por meio de avaliação de políticas."
+      },
+      "fine_grained_authorization": {
+        "name": "Autorização refinada (FGA / ReBAC)",
+        "description": "Controle de acesso baseado em relacionamentos (ReBAC) para permissões refinadas no nível do objeto, semelhante ao Google Zanzibar."
+      },
+      "api_authorization": {
+        "name": "Autorização de API (escopos / permissões)",
+        "description": "Defina e aplique escopos e permissões do OAuth 2.0 para o controle de acesso a APIs."
+      },
+      "soc2_type2": {
+        "name": "Certificação SOC 2 Tipo II",
+        "description": "O provedor de identidade mantém uma certificação SOC 2 Tipo II que abrange segurança, disponibilidade e critérios de serviços de confiança relacionados."
+      },
+      "iso_27001": {
+        "name": "Certificação ISO 27001 / 27017 / 27018",
+        "description": "O provedor de identidade mantém as certificações ISO 27001 (segurança da informação), 27017 (segurança em nuvem) e/ou 27018 (privacidade em nuvem)."
+      },
+      "hipaa_baa": {
+        "name": "HIPAA Business Associate Agreement (BAA)",
+        "description": "O provedor de identidade oferece um HIPAA Business Associate Agreement para clientes que lidam com informações de saúde protegidas."
+      },
+      "pci_dss": {
+        "name": "Conformidade com PCI DSS",
+        "description": "O provedor de identidade oferece opções de implantação em conformidade com o PCI DSS para ambientes de processamento de pagamentos."
+      },
+      "csa_star": {
+        "name": "Certificação CSA STAR",
+        "description": "O provedor de identidade possui a certificação STAR da Cloud Security Alliance (CSA) para práticas de segurança em nuvem."
+      },
+      "fedramp": {
+        "name": "Autorização FedRAMP",
+        "description": "O provedor de identidade possui autorização FedRAMP (Moderate ou High) para casos de uso do governo federal dos EUA."
+      },
+      "gdpr_data_export": {
+        "name": "GDPR: exportação de dados (portabilidade)",
+        "description": "Capacidade de exportar dados de usuários para atender ao direito à portabilidade de dados do Artigo 20 do GDPR."
+      },
+      "gdpr_right_to_erasure": {
+        "name": "GDPR: direito ao esquecimento (exclusão de usuário)",
+        "description": "Capacidade de excluir usuários para atender ao direito ao apagamento do Artigo 17 do GDPR."
+      },
+      "consent_management": {
+        "name": "Gerenciamento de consentimento",
+        "description": "Suporte integrado para coletar e gerenciar o consentimento do usuário para o tratamento de dados, termos de serviço e escopos OAuth."
+      },
+      "region_deployment": {
+        "name": "Implantação por região",
+        "description": "Regiões geográficas disponíveis em que o provedor de identidade pode ser implantado para atender a requisitos de residência de dados."
+      },
+      "private_cloud_deployment": {
+        "name": "Implantação em nuvem privada",
+        "description": "Implantação single-tenant em nuvem privada nos provedores de nuvem compatíveis, para maior isolamento e conformidade."
+      },
+      "audit_log_retention": {
+        "name": "Retenção de logs de auditoria",
+        "description": "Período de retenção configurável para os logs de auditoria de autenticação e administrativos."
+      },
+      "audit_log_streaming": {
+        "name": "Streaming de logs de auditoria",
+        "description": "Transmita os logs de auditoria em tempo real para plataformas externas de SIEM ou observabilidade."
+      },
+      "security_center": {
+        "name": "Security Center (painel de monitoramento de ameaças)",
+        "description": "Um painel integrado para monitorar ameaças de autenticação, anomalias e eventos de segurança."
+      },
+      "encryption_at_rest": {
+        "name": "Criptografia em repouso",
+        "description": "Todos os dados e credenciais de usuários armazenados são criptografados em repouso com algoritmos de criptografia robustos."
+      },
+      "encryption_in_transit": {
+        "name": "Criptografia em trânsito",
+        "description": "Todos os dados em trânsito são criptografados com TLS 1.2 ou superior."
+      },
+      "customer_managed_keys": {
+        "name": "Chaves gerenciadas pelo cliente (BYOK)",
+        "description": "Suporte à criptografia com chaves próprias (BYOK), em que os clientes gerenciam as suas próprias chaves de criptografia."
+      },
+      "bot_detection": {
+        "name": "Detecção de bots",
+        "description": "Detecte e desafie a atividade automatizada de bots durante os fluxos de autenticação, usando CAPTCHA ou detecção baseada em ML."
+      },
+      "brute_force_protection": {
+        "name": "Proteção contra força bruta",
+        "description": "Bloqueia ou limita automaticamente as tentativas de login após um número configurável de falhas, para evitar ataques de força bruta."
+      },
+      "suspicious_ip_throttling": {
+        "name": "Limitação de IPs suspeitos",
+        "description": "Detecte e limite tentativas de login e de cadastro rápidas ou suspeitas a partir de um único endereço IP."
+      },
+      "breached_password_detection": {
+        "name": "Detecção de senhas vazadas",
+        "description": "Verifique as credenciais dos usuários em bancos de dados públicos de vazamentos conhecidos e bloqueie ou alerte sobre senhas comprometidas."
+      },
+      "credential_guard": {
+        "name": "Credential Guard (monitoramento da dark web)",
+        "description": "Monitore proativamente a dark web em busca de credenciais comprometidas associadas aos usuários do tenant."
+      },
+      "tenant_acl": {
+        "name": "Lista de controle de acesso do tenant (ACL de IP)",
+        "description": "Restrinja o acesso ao provedor de identidade com base no endereço IP, na localização geográfica ou em fingerprints TLS."
+      },
+      "device_fingerprinting": {
+        "name": "Fingerprinting de dispositivos",
+        "description": "Acompanhe e avalie as características dos dispositivos para detectar padrões de login anômalos e evitar o sequestro de contas."
+      },
+      "per_org_branding": {
+        "name": "Marca por organização",
+        "description": "Personalize a aparência da página de login (logotipo, cores, domínio) de forma independente para cada organização B2B ou tenant."
+      },
+      "per_org_mfa_policy": {
+        "name": "Política de MFA por organização",
+        "description": "Defina e aplique requisitos de MFA diferentes por organização ou por tenant."
+      },
+      "hosted_login_page": {
+        "name": "Página de login hospedada / universal",
+        "description": "Uma página de login hospedada centralmente e gerenciada pelo provedor de identidade, que garante uma UX de autenticação segura e consistente."
+      },
+      "embedded_login": {
+        "name": "Componentes de login incorporados / nativos",
+        "description": "Componentes de UI prontos (React, React Native, iOS, Android) que incorporam a experiência de login diretamente no seu aplicativo, sem redirecionamentos."
+      },
+      "white_label": {
+        "name": "White-label / remoção completa da marca",
+        "description": "Remova toda a marca do provedor de identidade da experiência de login, para um produto totalmente white-label."
+      },
+      "localization": {
+        "name": "Localização / i18n",
+        "description": "Suporte a vários idiomas e à formatação específica de cada localidade na interface de login e de gerenciamento de conta."
+      },
+      "prebuilt_ui_components": {
+        "name": "Componentes de UI prontos (SDK)",
+        "description": "Componentes de UI oficiais distribuídos nos SDKs para integrar rapidamente fluxos de autenticação em aplicativos web e móveis."
+      },
+      "login_analytics": {
+        "name": "Painel de análises de login / autenticação",
+        "description": "Análises integradas que mostram taxas de sucesso da autenticação, usuários ativos, tendências de erros e métricas de funil."
+      },
+      "sdk_coverage": {
+        "name": "Cobertura de SDKs",
+        "description": "SDKs oficiais disponíveis para várias linguagens de programação e frameworks."
+      },
+      "management_api": {
+        "name": "API de gerenciamento",
+        "description": "Uma API REST abrangente para gerenciar programaticamente todos os recursos do provedor de identidade."
+      },
+      "authentication_api_rate_limits": {
+        "name": "Limites de taxa da API de autenticação",
+        "description": "Limites de taxa documentados e configuráveis para os endpoints da API de autenticação."
+      },
+      "actions_extensibility": {
+        "name": "Actions / pipeline de extensibilidade",
+        "description": "Hooks de extensibilidade orientados a eventos que permitem executar código personalizado em pontos-chave do fluxo de autenticação."
+      },
+      "typescript_in_actions": {
+        "name": "Suporte a TypeScript na extensibilidade",
+        "description": "Suporte a TypeScript em scripts de extensibilidade, actions ou hooks."
+      },
+      "custom_domain": {
+        "name": "Domínio personalizado",
+        "description": "Use um domínio personalizado para os endpoints de autenticação e as páginas de login do provedor de identidade."
+      },
+      "deploy_cli": {
+        "name": "CLI de implantação (Infrastructure as Code)",
+        "description": "Uma ferramenta de CLI para exportar e importar a configuração do tenant, com suporte a fluxos de infraestrutura como código e CI/CD."
+      },
+      "terraform_provider": {
+        "name": "Provider Terraform",
+        "description": "Um provider Terraform oficial para gerenciar a configuração do provedor de identidade como código."
+      },
+      "custom_database_connections": {
+        "name": "Conexões de banco de dados personalizadas",
+        "description": "Conecte-se a um banco de dados de usuários personalizado ou legado por meio de scripts configuráveis para autenticação e gerenciamento de usuários."
+      },
+      "native_webhooks": {
+        "name": "Suporte nativo a webhooks",
+        "description": "Envie notificações de eventos em tempo real para sistemas externos por meio de webhooks."
+      },
+      "universal_login_customization": {
+        "name": "Personalização do Universal Login / página de login hospedada",
+        "description": "Personalize a aparência da página de login hospedada com temas, modelos ou HTML/CSS próprios."
+      },
+      "custom_email_provider": {
+        "name": "Provedor de e-mail personalizado (SMTP)",
+        "description": "Configure um servidor SMTP ou provedor de e-mail externo para enviar os e-mails relacionados à autenticação."
+      },
+      "email_templates": {
+        "name": "Modelos de e-mail",
+        "description": "Personalize o conteúdo e o design dos e-mails transacionais (verificação, redefinição de senha, MFA etc.)."
+      },
+      "custom_oidc_claims": {
+        "name": "Claims OIDC personalizadas / enriquecimento de tokens",
+        "description": "Adicione claims personalizadas aos access tokens e ID tokens por meio de hooks de extensibilidade ou configuração."
+      },
+      "nocode_flow_builder": {
+        "name": "Construtor de fluxos de autenticação sem código / orquestração",
+        "description": "Interface visual de arrastar e soltar para criar e personalizar jornadas de autenticação sem escrever código."
+      },
+      "identity_proofing": {
+        "name": "Verificação de identidade / prova de documentos",
+        "description": "Verifique a identidade dos usuários com documentos oficiais, verificações biométricas de vivacidade ou serviços de verificação de identidade de terceiros."
+      },
+      "decentralized_identity": {
+        "name": "Credenciais descentralizadas / verificáveis",
+        "description": "Suporte a Verifiable Credentials do W3C e a padrões de identidade descentralizada (DID, autenticação baseada em carteira)."
+      },
+      "billing_integration": {
+        "name": "Cobrança / gerenciamento de assinaturas integrados",
+        "description": "Integração nativa de cobrança (por exemplo, Stripe) para monetizar o acesso ao seu aplicativo a partir da própria plataforma de identidade."
+      },
+      "agentic_identity": {
+        "name": "IA agêntica / autenticação de servidores MCP",
+        "description": "Suporte de autenticação para agentes de IA, incluindo autenticação de servidores MCP (Model Context Protocol) e OAuth 2.0 para agentes automatizados."
+      },
+      "pq_hybrid_key_exchange": {
+        "name": "Troca de chaves TLS híbrida pós-quântica",
+        "description": "Suporte à troca de chaves híbrida pós-quântica padronizada pelo NIST (ML-KEM/Kyber, por exemplo X25519MLKEM768) nos endpoints públicos de autenticação, protegendo contra ataques do tipo \"colher agora, decifrar depois\"."
+      },
+      "pq_signature_algorithms": {
+        "name": "Algoritmos de assinatura digital pós-quânticos",
+        "description": "Suporte a algoritmos de assinatura digital pós-quânticos padronizados pelo NIST (ML-DSA/Dilithium, SLH-DSA/SPHINCS+) para assinar tokens (JWTs), asserções SAML ou certificados."
+      },
+      "pq_migration_roadmap": {
+        "name": "Roteiro de migração pós-quântica",
+        "description": "Um roteiro, declaração ou framework de agilidade criptográfica publicamente documentado que descreve o plano do fornecedor para migrar para os padrões de criptografia pós-quântica do NIST."
+      },
+      "pq_token_encryption": {
+        "name": "Criptografia pós-quântica de tokens e dados",
+        "description": "Suporte a mecanismos de encapsulamento de chaves pós-quânticos padronizados pelo NIST (ML-KEM/Kyber) ou HPKE (RFC 9180) para criptografar payloads JSON Web Encryption (JWE), corpos de asserções SAML ou segredos de usuários."
+      },
+      "pq_mtls_certificates": {
+        "name": "Suporte a certificados pós-quânticos e mTLS",
+        "description": "Suporte a certificados X.509 pós-quânticos ou híbridos (ML-DSA / Dilithium) na autenticação de cliente com Mutual TLS (mTLS) e nos endpoints de federação do provedor de identidade."
+      },
+      "pq_stateful_hash_signatures": {
+        "name": "Assinaturas pós-quânticas baseadas em hash com estado",
+        "description": "Suporte a esquemas de assinatura baseados em hash com estado do NIST SP 800-208 (LMS/HSS, XMSS/XMSS^MT) em firmware de alta segurança, atualizações de software ou autenticação de raiz de confiança."
+      },
+      "macaroon_tokens": {
+        "name": "Tokens Macaroon",
+        "description": "Suporte a tokens Macaroon como alternativa de credencial bearer aos JWTs, oferecendo autorização descentralizada com caveats contextuais e atenuação offline de permissões."
+      },
+      "paseto_tokens": {
+        "name": "Platform-Agnostic Security Tokens (PASETO)",
+        "description": "Suporte a Platform-Agnostic Security Tokens (PASETO) como alternativa segura ao JWT/JOSE, com tokens à prova de adulteração, padrões criptográficos robustos e sem as vulnerabilidades da agilidade de algoritmos."
+      },
+      "cwt_cose_tokens": {
+        "name": "CBOR Web Token (CWT) e COSE",
+        "description": "Suporte a CBOR Web Tokens (CWT – RFC 8392) e CBOR Object Signing and Encryption (COSE – RFC 9052) como alternativa compacta de serialização binária aos JSON Web Tokens (JWT) e ao JOSE."
+      },
+      "biscuit_tokens": {
+        "name": "Tokens Biscuit",
+        "description": "Suporte a tokens de autorização Biscuit como alternativa aos JWTs, com autorização descentralizada baseada em capacidades, atenuação criptográfica offline e verificação de políticas baseada em Datalog incorporada."
+      }
+    }
+  },
+  "oidc": {
+    "categories": {
+      "grant_types": "Tipos de concessão (grant types)",
+      "extensions": "Extensões",
+      "endpoints": "Endpoints",
+      "token_endpoint_authentication_methods": "Métodos de autenticação do endpoint de token",
+      "prompts": "Prompts",
+      "features": "Recursos",
+      "fapi": "Financial-grade API (FAPI)"
+    },
+    "features": {
+      "authorization_code_grant": {
+        "name": "Authorization Code",
+        "description": "A concessão Authorization Code é usada por clientes confidenciais e públicos para trocar um código de autorização por um access token."
+      },
+      "refresh_token_grant": {
+        "name": "Refresh Token",
+        "description": "A concessão Refresh Token é usada pelos clientes para trocar um refresh token por um access token quando o access token expirou."
+      },
+      "client_credentials_grant": {
+        "name": "Client Credentials",
+        "description": "A concessão Client Credentials é usada pelos clientes para obter um access token fora do contexto de um usuário."
+      },
+      "implicit_grant": {
+        "name": "Implicit",
+        "description": "A concessão Implicit é usada pelos clientes para obter um access token diretamente do endpoint de autorização."
+      },
+      "urn:ietf:params:oauth:grant-type:token-exchange": {
+        "name": "Token Exchange",
+        "description": "A concessão Token Exchange é usada pelos clientes para trocar um token por outro token."
+      },
+      "urn:openid:params:grant-type:ciba": {
+        "name": "Client Initiated BackChannel Authentication",
+        "description": "A concessão Client Initiated BackChannel Authentication é usada pelos clientes para autenticar usuários por meio de um backchannel."
+      },
+      "urn:ietf:params:oauth:grant-type:device_code": {
+        "name": "Device Authorization Grant",
+        "description": "O Device Authorization Grant é usado pelos clientes para obter um access token em dispositivos com recursos de entrada limitados."
+      },
+      "urn:ietf:params:oauth:grant-type:jwt-bearer": {
+        "name": "JWT Bearer Token",
+        "description": "A concessão JWT Bearer Token é usada pelos clientes para trocar um JWT por um access token."
+      },
+      "urn:ietf:params:oauth:grant-type:saml2-bearer": {
+        "name": "SAML 2.0 Bearer Assertion",
+        "description": "A concessão SAML 2.0 Bearer Assertion é usada pelos clientes para trocar uma asserção SAML 2.0 por um access token."
+      },
+      "password_grant": {
+        "name": "Resource Owner Password Credentials",
+        "description": "A concessão Resource Owner Password Credentials é usada pelos clientes para trocar as credenciais de um usuário por um access token."
+      },
+      "rp_initiated_logout": {
+        "name": "RP-initiated Logout",
+        "description": "O RP-initiated Logout é usado pelos clientes para desconectar usuários do servidor de autorização."
+      },
+      "pkce_extension": {
+        "name": "PKCE",
+        "description": "Proof Key for Code Exchange (PKCE) é uma extensão de segurança do OAuth 2.0 que protege os códigos de autorização."
+      },
+      "par_extension": {
+        "name": "PAR",
+        "description": "Pushed Authorization Requests (PAR) é uma extensão de segurança do OAuth 2.0 que permite aos clientes enviar requisições de autorização ao servidor de autorização."
+      },
+      "rar_extension": {
+        "name": "RAR",
+        "description": "Rich Authorization Requests (RAR) é uma extensão de segurança do OAuth 2.0 que permite aos clientes solicitar informações de autorização adicionais."
+      },
+      "jar_extension": {
+        "name": "JAR",
+        "description": "JWT Secured Authorization Requests (JAR) é uma extensão de segurança do OAuth 2.0 que permite aos clientes assinar requisições de autorização."
+      },
+      "authorization_endpoint": {
+        "name": "Endpoint de autorização",
+        "description": "O endpoint de autorização é usado pelos clientes para obter a autorização do proprietário do recurso."
+      },
+      "token_endpoint": {
+        "name": "Endpoint de token",
+        "description": "O endpoint de token é usado pelos clientes para obter um access token e um refresh token."
+      },
+      "userinfo_endpoint": {
+        "name": "Endpoint UserInfo",
+        "description": "O endpoint UserInfo é usado pelos clientes para obter informações do usuário."
+      },
+      "token_revocation_endpoint": {
+        "name": "Revogação de token",
+        "description": "A revogação de token do OAuth 2.0 é um recurso de segurança que permite aos clientes revogar access tokens e refresh tokens."
+      },
+      "token_introspection_endpoint": {
+        "name": "Introspecção de token",
+        "description": "A introspecção de token do OAuth 2.0 é um recurso de segurança que permite aos clientes inspecionar access tokens e refresh tokens."
+      },
+      "device_authorization_endpoint": {
+        "name": "Endpoint de autorização de dispositivo",
+        "description": "O endpoint de autorização de dispositivo é usado por clientes em dispositivos para obter um código de autorização, que pode ser trocado por um access token e um refresh token."
+      },
+      "openid_connect_discovery_endpoint": {
+        "name": "Endpoint de descoberta do OpenID Connect",
+        "description": "Mecanismo para que uma Relying Party do OpenID Connect descubra o OpenID Provider e obtenha as informações necessárias para interagir com ele."
+      },
+      "oauth_authorization_server_metadata_endpoint": {
+        "name": "Endpoint de metadados do servidor de autorização OAuth 2.0",
+        "description": "Um formato de metadados que um cliente OAuth 2.0 pode usar para obter as informações necessárias para interagir com um servidor de autorização OAuth 2.0."
+      },
+      "none_prompt": {
+        "name": "none",
+        "description": "O prompt none é usado para solicitar que o servidor de autorização não exiba nenhuma interface de usuário."
+      },
+      "login_prompt": {
+        "name": "login",
+        "description": "O prompt login é usado para solicitar que o servidor de autorização exiba uma interface de login."
+      },
+      "consent_prompt": {
+        "name": "consent",
+        "description": "O prompt consent é usado para solicitar que o servidor de autorização exiba uma interface de consentimento."
+      },
+      "select_account_prompt": {
+        "name": "select_account",
+        "description": "O prompt select_account é usado para solicitar que o servidor de autorização exiba uma interface de seleção de conta."
+      },
+      "create_prompt": {
+        "name": "create",
+        "description": "O prompt create é usado para solicitar que o servidor de autorização exiba uma interface para criar uma nova conta."
+      },
+      "none_token_endpoint_auth": {
+        "name": "none",
+        "description": "O método de autenticação none do endpoint de token é usado para solicitar que o cliente não se autentique no endpoint de token."
+      },
+      "client_secret_basic_token_endpoint_auth": {
+        "name": "client_secret_basic",
+        "description": "O client_secret_basic usa a autenticação HTTP Basic com o client ID e o client secret para se autenticar no endpoint de token."
+      },
+      "client_secret_post_token_endpoint_auth": {
+        "name": "client_secret_post",
+        "description": "O client_secret_post usa o client ID e o client secret no corpo da requisição para se autenticar no endpoint de token."
+      },
+      "client_secret_jwt_token_endpoint_auth": {
+        "name": "client_secret_jwt",
+        "description": "O client_secret_jwt usa um JWT assinado com o client secret para se autenticar no endpoint de token."
+      },
+      "private_key_jwt_token_endpoint_auth": {
+        "name": "private_key_jwt",
+        "description": "O private_key_jwt usa um JWT assinado com a chave privada do cliente para se autenticar no endpoint de token."
+      },
+      "tls_client_auth_token_endpoint_auth": {
+        "name": "tls_client_auth",
+        "description": "O tls_client_auth usa a autenticação de cliente TLS para se autenticar no endpoint de token."
+      },
+      "dynamic_client_registration": {
+        "name": "Protocolo de registro dinâmico de clientes",
+        "description": "O registro dinâmico de clientes permite que os clientes se registrem no servidor de autorização."
+      },
+      "dynamic_client_registration_management": {
+        "name": "Protocolo de gerenciamento do registro dinâmico de clientes",
+        "description": "O gerenciamento do registro dinâmico de clientes permite que os clientes gerenciem o registro de clientes no servidor de autorização."
+      },
+      "refresh_token_rotation": {
+        "name": "Rotação de refresh token",
+        "description": "A rotação de refresh token é um recurso de segurança que permite ao servidor de autorização emitir um novo refresh token a cada requisição de access token."
+      },
+      "refresh_token_rotation_grace_period": {
+        "name": "Período de tolerância da rotação de refresh token",
+        "description": "O período de tolerância da rotação de refresh token (ou janela de sobreposição) é uma configuração que permite que um refresh token já utilizado continue válido por uma janela curta, atenuando condições de corrida ou novas tentativas de rede."
+      },
+      "dpop": {
+        "name": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+        "description": "O Demonstrating Proof of Possession (DPoP) é um mecanismo em nível de aplicação para vincular access tokens e refresh tokens do OAuth ao remetente. Ele permite que um cliente comprove a posse de um par de chaves pública/privada ao incluir um cabeçalho DPoP em uma requisição HTTP."
+      },
+      "fapi_1_0_baseline": {
+        "name": "FAPI 1.0 Security Profile – Parte 1: Baseline"
+      },
+      "fapi_1_0_advanced": {
+        "name": "FAPI 1.0 Security Profile – Parte 2: Advanced"
+      },
+      "fapi_2_0_security_profile": {
+        "name": "FAPI 2.0 Security Profile"
+      },
+      "fapi_2_0_message_signing": {
+        "name": "FAPI 2.0 Message Signing"
+      },
+      "jarm": {
+        "name": "JARM"
+      }
+    }
+  }
+}

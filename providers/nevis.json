@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Nevis",
-  "abstract": "Swiss customer identity and access management from Nevis Security AG, Zurich, sold as SaaS. The Nevis ID Platform covers identity management, orchestration, authentication, MFA, single sign-on, fraud detection, DevOps tooling and web and API access, aimed at banking, healthcare, insurance, iGaming and government. Nevis Authentication Cloud provides passwordless and usernameless login, MFA and transaction confirmation. Customers include UBS, Swisscom, SIX, PostFinance, Helvetia and Generali. Shows SOC 2 Type 2 and ISO certification badges. Pricing is not published.",
+  "abstract": {
+    "en": "Swiss customer identity and access management from Nevis Security AG, Zurich, sold as SaaS. The Nevis ID Platform covers identity management, orchestration, authentication, MFA, single sign-on, fraud detection, DevOps tooling and web and API access, aimed at banking, healthcare, insurance, iGaming and government. Nevis Authentication Cloud provides passwordless and usernameless login, MFA and transaction confirmation. Customers include UBS, Swisscom, SIX, PostFinance, Helvetia and Generali. Shows SOC 2 Type 2 and ISO certification badges. Pricing is not published.",
+    "es": "Gestión de identidades y accesos de clientes suiza de Nevis Security AG, Zúrich, comercializada como SaaS. La Nevis ID Platform abarca gestión de identidades, orquestación, autenticación, MFA, inicio de sesión único, detección de fraude, herramientas DevOps y acceso web y API, dirigida a banca, sanidad, seguros, iGaming y administración pública. Nevis Authentication Cloud ofrece inicio de sesión sin contraseña y sin nombre de usuario, MFA y confirmación de transacciones. Entre sus clientes figuran UBS, Swisscom, SIX, PostFinance, Helvetia y Generali. Muestra insignias de certificación SOC 2 Type 2 e ISO. Los precios no se publican.",
+    "ja": "Nevis Security AG(チューリッヒ)が SaaS として提供する、スイス発の顧客向け ID およびアクセス管理です。Nevis ID Platform は、ID 管理、オーケストレーション、認証、MFA、シングルサインオン、不正検出、DevOps ツール、Web および API アクセスを網羅し、銀行、医療、保険、iGaming、行政を対象としています。Nevis Authentication Cloud は、パスワードレスおよびユーザー名レスのログイン、MFA、トランザクション確認を提供します。顧客には UBS、Swisscom、SIX、PostFinance、Helvetia、Generali が含まれます。SOC 2 Type 2 と ISO 認証のバッジが表示されています。料金は公開されていません。",
+    "de": "Schweizer Customer Identity and Access Management der Nevis Security AG, Zürich, vertrieben als SaaS. Die Nevis ID Platform deckt Identitätsverwaltung, Orchestrierung, Authentifizierung, MFA, Single Sign-on, Betrugserkennung, DevOps-Tooling sowie Web- und API-Zugriff ab und richtet sich an Banken, Gesundheitswesen, Versicherungen, iGaming und Behörden. Nevis Authentication Cloud bietet passwortlosen und benutzernamenlosen Login, MFA und Transaktionsbestätigung. Zu den Kunden zählen UBS, Swisscom, SIX, PostFinance, Helvetia und Generali. Zeigt Badges für SOC 2 Type 2 und ISO-Zertifizierung. Die Preise werden nicht veröffentlicht.",
+    "pt": "Gerenciamento de identidade e acesso do cliente suíço da Nevis Security AG, Zurique, vendido como SaaS. A Nevis ID Platform cobre gerenciamento de identidade, orquestração, autenticação, MFA, single sign-on, detecção de fraude, ferramentas de DevOps e acesso web e de APIs, voltada a bancos, saúde, seguros, iGaming e governo. A Nevis Authentication Cloud oferece login sem senha e sem nome de usuário, MFA e confirmação de transações. Entre os clientes estão UBS, Swisscom, SIX, PostFinance, Helvetia e Generali. Exibe selos de certificação SOC 2 Tipo 2 e ISO. O preço não é divulgado.",
+    "zh": "来自瑞士苏黎世 Nevis Security AG 的瑞士客户身份与访问管理，以 SaaS 形式销售。Nevis ID Platform 涵盖身份管理、编排、认证、MFA、单点登录、欺诈检测、DevOps 工具以及 Web 和 API 访问，面向银行、医疗、保险、iGaming 和政府。Nevis Authentication Cloud 提供无密码和无用户名登录、MFA 和交易确认。客户包括 UBS、Swisscom、SIX、PostFinance、Helvetia 和 Generali。显示有 SOC 2 Type 2 和 ISO 认证徽章。定价未公布。"
+  },
   "identifier": "nevis",
   "aliases": ["Nevis Security", "Nevis ID Platform"],
   "status": "active",
@@ -11,7 +18,9 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/nevis.svg"
   },
-  "website": "https://www.nevis.net",
+  "website": {
+    "en": "https://www.nevis.net"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -20,7 +29,9 @@
   "nationality": "Switzerland",
   "vendor": {
     "name": "Nevis Security AG",
-    "url": "https://www.nevis.net"
+    "url": {
+      "en": "https://www.nevis.net"
+    }
   },
   "headquarters": {
     "country": "CH",
@@ -29,13 +40,22 @@
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "custom",
-    "pricingUrl": "https://www.nevis.net",
+    "pricingUrl": {
+      "en": "https://www.nevis.net"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Enterprise",
-        "price": "Contact sales"
+        "price": {
+          "en": "Contact sales",
+          "es": "Contactar con ventas",
+          "ja": "営業へお問い合わせください",
+          "de": "Vertrieb kontaktieren",
+          "pt": "Fale com vendas",
+          "zh": "联系销售"
+        }
       }
     ]
   },
@@ -54,7 +74,14 @@
     {
       "identifier": "passkey_authentication",
       "status": "partial",
-      "description": "Passwordless and usernameless login, FIDO and passkey support not confirmed.",
+      "description": {
+        "en": "Passwordless and usernameless login, FIDO and passkey support not confirmed.",
+        "es": "Inicio de sesión sin contraseña y sin nombre de usuario; la compatibilidad con FIDO y passkeys no está confirmada.",
+        "ja": "パスワードレスおよびユーザー名レスのログイン。FIDO およびパスキーへの対応は確認されていません。",
+        "de": "Passwortloser und benutzernamenloser Login, Unterstützung von FIDO und Passkeys nicht bestätigt.",
+        "pt": "Login sem senha e sem nome de usuário; suporte a FIDO e passkey não confirmado.",
+        "zh": "无密码和无用户名登录，未确认 FIDO 和通行密钥支持。"
+      },
       "links": ["https://www.nevis.net"],
       "plans": ["Enterprise"]
     },
@@ -131,7 +158,14 @@
     {
       "identifier": "step_up_authentication",
       "status": "supported",
-      "description": "Transaction confirmation.",
+      "description": {
+        "en": "Transaction confirmation.",
+        "es": "Confirmación de transacciones.",
+        "ja": "トランザクション確認。",
+        "de": "Transaktionsbestätigung.",
+        "pt": "Confirmação de transação.",
+        "zh": "交易确认。"
+      },
       "links": ["https://www.nevis.net"],
       "plans": ["Enterprise"]
     },
@@ -399,7 +433,14 @@
     {
       "identifier": "bot_detection",
       "status": "partial",
-      "description": "Fraud detection listed.",
+      "description": {
+        "en": "Fraud detection listed.",
+        "es": "Detección de fraude listada.",
+        "ja": "不正検出が記載されています。",
+        "de": "Betrugserkennung aufgeführt.",
+        "pt": "Detecção de fraude listada.",
+        "zh": "列出了欺诈检测。"
+      },
       "links": ["https://www.nevis.net"],
       "plans": ["Enterprise"]
     },
@@ -546,7 +587,14 @@
     {
       "identifier": "nocode_flow_builder",
       "status": "partial",
-      "description": "Identity orchestration listed.",
+      "description": {
+        "en": "Identity orchestration listed.",
+        "es": "Orquestación de identidades listada.",
+        "ja": "ID オーケストレーションが記載されています。",
+        "de": "Identitätsorchestrierung aufgeführt.",
+        "pt": "Orquestração de identidade listada.",
+        "zh": "列出了身份编排。"
+      },
       "links": ["https://www.nevis.net"],
       "plans": ["Enterprise"]
     },

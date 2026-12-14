@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Oracle OCI IAM",
-  "abstract": "Identity and access management service of Oracle Cloud Infrastructure. Identity domains are containers for users, groups and security settings, offering single sign-on for Oracle and non-Oracle SaaS, cloud and on-premises applications, MFA, sign-on policies, adaptive security with third-party risk scores, federation with external identity providers, self-registration profiles, app gateways and a Microsoft AD bridge. Managed through the Console, the IAM API and the Identity Domains REST API. Identity domains replace Oracle Identity Cloud Service, which customers are migrating from.",
+  "abstract": {
+    "en": "Identity and access management service of Oracle Cloud Infrastructure. Identity domains are containers for users, groups and security settings, offering single sign-on for Oracle and non-Oracle SaaS, cloud and on-premises applications, MFA, sign-on policies, adaptive security with third-party risk scores, federation with external identity providers, self-registration profiles, app gateways and a Microsoft AD bridge. Managed through the Console, the IAM API and the Identity Domains REST API. Identity domains replace Oracle Identity Cloud Service, which customers are migrating from.",
+    "es": "Servicio de gestión de identidades y accesos de Oracle Cloud Infrastructure. Los dominios de identidad son contenedores de usuarios, grupos y ajustes de seguridad, y ofrecen inicio de sesión único para aplicaciones SaaS, en la nube y locales, tanto de Oracle como de terceros, MFA, políticas de inicio de sesión, seguridad adaptativa con puntuaciones de riesgo de terceros, federación con proveedores de identidad externos, perfiles de autorregistro, pasarelas de aplicaciones y un puente con Microsoft AD. Se gestiona mediante la Console, la API de IAM y la API REST de Identity Domains. Los dominios de identidad sustituyen a Oracle Identity Cloud Service, desde el cual migran los clientes.",
+    "ja": "Oracle Cloud Infrastructureのアイデンティティおよびアクセス管理サービス。アイデンティティドメインは、ユーザー、グループ、セキュリティ設定を格納するコンテナであり、Oracleおよび非OracleのSaaS、クラウド、オンプレミスアプリケーション向けのシングルサインオン、MFA、サインオンポリシー、サードパーティのリスクスコアを用いたアダプティブセキュリティ、外部IDプロバイダーとのフェデレーション、セルフ登録プロファイル、アプリゲートウェイ、Microsoft ADブリッジを提供します。コンソール、IAM API、Identity Domains REST APIで管理します。アイデンティティドメインはOracle Identity Cloud Serviceの後継であり、顧客はそこから移行しています。",
+    "de": "Identity-and-Access-Management-Dienst der Oracle Cloud Infrastructure. Identitätsdomänen sind Container für Benutzer, Gruppen und Sicherheitseinstellungen und bieten Single Sign-on für Oracle- und Nicht-Oracle-SaaS-, Cloud- und lokale Anwendungen, MFA, Anmelderichtlinien, adaptive Sicherheit mit Risikobewertungen von Drittanbietern, Föderation mit externen Identitätsanbietern, Profile zur Selbstregistrierung, App-Gateways und eine Microsoft-AD-Bridge. Verwaltung über die Konsole, die IAM-API und die Identity-Domains-REST-API. Identitätsdomänen ersetzen Oracle Identity Cloud Service, von dem Kunden migrieren.",
+    "pt": "Serviço de gerenciamento de identidade e acesso da Oracle Cloud Infrastructure. Os domínios de identidade são contêineres para usuários, grupos e configurações de segurança, e oferecem single sign-on para aplicativos SaaS, em nuvem e locais, da Oracle e de terceiros, MFA, políticas de login, segurança adaptativa com pontuações de risco de terceiros, federação com provedores de identidade externos, perfis de autocadastro, gateways de aplicativos e uma ponte com o Microsoft AD. Gerenciado pelo Console, pela API do IAM e pela API REST do Identity Domains. Os domínios de identidade substituem o Oracle Identity Cloud Service, do qual os clientes estão migrando.",
+    "zh": "Oracle Cloud Infrastructure 的身份与访问管理服务。身份域是用户、群组和安全设置的容器，为 Oracle 和非 Oracle 的 SaaS、云和本地应用提供单点登录，并提供 MFA、登录策略、带第三方风险评分的自适应安全、与外部身份提供方的联合、自助注册配置文件、应用网关和 Microsoft AD 桥接。通过控制台、IAM API 和 Identity Domains REST API 管理。身份域取代了 Oracle Identity Cloud Service，客户正从后者迁移。"
+  },
   "identifier": "oracle-oci-iam",
   "aliases": ["OCI IAM identity domains", "Oracle Identity Cloud Service"],
   "status": "active",
@@ -11,8 +18,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/oracle.svg"
   },
-  "website": "https://www.oracle.com/security/cloud-security/identity-cloud/",
-  "documentationUrl": "https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm",
+  "website": {
+    "en": "https://www.oracle.com/security/cloud-security/identity-cloud/"
+  },
+  "documentationUrl": {
+    "en": "https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -21,19 +32,37 @@
   "nationality": "USA",
   "vendor": {
     "name": "Oracle",
-    "url": "https://www.oracle.com"
+    "url": {
+      "en": "https://www.oracle.com"
+    }
   },
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free domain type with limited features. Pricing page not rechecked.",
+    "freeTierLimit": {
+      "en": "Free domain type with limited features. Pricing page not rechecked.",
+      "es": "Tipo de dominio gratuito con funciones limitadas. Página de precios no revisada de nuevo.",
+      "ja": "機能が限定された無料ドメインタイプ。料金ページは再確認していません。",
+      "de": "Kostenloser Domaintyp mit eingeschränkten Funktionen. Preisseite nicht erneut geprüft.",
+      "pt": "Tipo de domínio gratuito com recursos limitados. Página de preços não verificada novamente.",
+      "zh": "免费域名类型，功能有限。未重新核对定价页面。"
+    },
     "pricingModel": "custom",
-    "pricingUrl": "https://www.oracle.com/security/cloud-security/pricing/",
+    "pricingUrl": {
+      "en": "https://www.oracle.com/security/cloud-security/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Identity domain editions",
-        "price": "See Oracle pricing page"
+        "price": {
+          "en": "See Oracle pricing page",
+          "es": "Consulte la página de precios de Oracle",
+          "ja": "Oracleの料金ページを参照",
+          "de": "Siehe Oracle-Preisseite",
+          "pt": "Consulte a página de preços da Oracle",
+          "zh": "见 Oracle 定价页面"
+        }
       }
     ]
   },
@@ -77,7 +106,14 @@
     {
       "identifier": "totp_mfa",
       "status": "partial",
-      "description": "MFA is configured per domain, factor types not confirmed.",
+      "description": {
+        "en": "MFA is configured per domain, factor types not confirmed.",
+        "es": "La MFA se configura por dominio; los tipos de factor no están confirmados.",
+        "ja": "MFAはドメインごとに設定されます。要素の種類は未確認です。",
+        "de": "MFA wird pro Domain konfiguriert, Faktortypen nicht bestätigt.",
+        "pt": "O MFA é configurado por domínio, tipos de fator não confirmados.",
+        "zh": "MFA 按域名配置，未确认因素类型。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -119,7 +155,14 @@
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Adaptive security with contextual and threat analysis and third-party risk scores.",
+      "description": {
+        "en": "Adaptive security with contextual and threat analysis and third-party risk scores.",
+        "es": "Seguridad adaptativa con análisis contextual y de amenazas, y puntuaciones de riesgo de terceros.",
+        "ja": "コンテキストおよび脅威分析とサードパーティのリスクスコアによるアダプティブセキュリティ。",
+        "de": "Adaptive Sicherheit mit Kontext- und Bedrohungsanalyse und Risikobewertungen von Drittanbietern.",
+        "pt": "Segurança adaptativa com análise contextual e de ameaças e pontuações de risco de terceiros.",
+        "zh": "带有情境和威胁分析以及第三方风险评分的自适应安全。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -161,14 +204,27 @@
     {
       "identifier": "saml_federation",
       "status": "supported",
-      "description": "Federation with external identity providers.",
+      "description": {
+        "en": "Federation with external identity providers.",
+        "es": "Federación con proveedores de identidad externos.",
+        "ja": "外部IDプロバイダーとのフェデレーション。",
+        "de": "Föderation mit externen Identitätsanbietern.",
+        "pt": "Federação com provedores de identidade externos.",
+        "zh": "与外部身份提供方的联合。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
     {
       "identifier": "active_directory_ldap",
       "status": "supported",
-      "description": "Microsoft AD Bridge.",
+      "description": {
+        "en": "Microsoft AD Bridge.",
+        "ja": "Microsoft ADブリッジ。",
+        "de": "Microsoft AD Bridge.",
+        "pt": "Microsoft AD Bridge.",
+        "zh": "Microsoft AD 桥接。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -275,14 +331,28 @@
     {
       "identifier": "rbac",
       "status": "supported",
-      "description": "Domain administrator roles and groups.",
+      "description": {
+        "en": "Domain administrator roles and groups.",
+        "es": "Roles de administrador de dominio y grupos.",
+        "ja": "ドメイン管理者ロールとグループ。",
+        "de": "Domänenadministrator-Rollen und -Gruppen.",
+        "pt": "Funções e grupos de administradores de domínio.",
+        "zh": "域名管理员角色和群组。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "partial",
-      "description": "Multiple identity domains per tenancy.",
+      "description": {
+        "en": "Multiple identity domains per tenancy.",
+        "es": "Varios dominios de identidad por tenancy.",
+        "ja": "テナンシーごとに複数のアイデンティティドメイン。",
+        "de": "Mehrere Identitätsdomänen pro Tenancy.",
+        "pt": "Vários domínios de identidade por tenancy.",
+        "zh": "每个租户可有多个身份域。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },
@@ -484,7 +554,14 @@
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "IAM API and Identity Domains REST API.",
+      "description": {
+        "en": "IAM API and Identity Domains REST API.",
+        "es": "API de IAM y API REST de Identity Domains.",
+        "ja": "IAM APIとIdentity Domains REST API。",
+        "de": "IAM-API und Identity-Domains-REST-API.",
+        "pt": "API do IAM e API REST do Identity Domains.",
+        "zh": "IAM API 和 Identity Domains REST API。"
+      },
       "links": ["https://docs.oracle.com/en-us/iaas/Content/Identity/getstarted/identity-domains.htm"],
       "plans": ["Identity domain editions"]
     },

@@ -16,9 +16,8 @@
       "minLength": 1
     },
     "abstract": {
-      "type": "string",
-      "description": "Brief summary or overview of the identity provider.",
-      "minLength": 1
+      "$ref": "#/$defs/localizedText",
+      "description": "Brief summary or overview of the identity provider."
     },
     "identifier": {
       "type": "string",
@@ -100,28 +99,23 @@
       "additionalProperties": false
     },
     "website": {
-      "type": "string",
-      "format": "uri",
+      "$ref": "#/$defs/localizedUrl",
       "description": "Official website URL of the provider."
     },
     "documentationUrl": {
-      "type": "string",
-      "format": "uri",
+      "$ref": "#/$defs/localizedUrl",
       "description": "Entry point of the product documentation."
     },
     "changelogUrl": {
-      "type": "string",
-      "format": "uri",
+      "$ref": "#/$defs/localizedUrl",
       "description": "Release notes or changelog."
     },
     "statusPageUrl": {
-      "type": "string",
-      "format": "uri",
+      "$ref": "#/$defs/localizedUrl",
       "description": "Public status page of the hosted offering."
     },
     "communityUrl": {
-      "type": "string",
-      "format": "uri",
+      "$ref": "#/$defs/localizedUrl",
       "description": "Community forum, chat server or discussion board."
     },
     "github": {
@@ -248,8 +242,7 @@
           "minLength": 1
         },
         "url": {
-          "type": "string",
-          "format": "uri",
+          "$ref": "#/$defs/localizedUrl",
           "description": "Company website."
         }
       },
@@ -308,7 +301,7 @@
           "description": "Indicates whether a free tier, free edition, or free trial is available."
         },
         "freeTierLimit": {
-          "type": "string",
+          "$ref": "#/$defs/localizedText",
           "description": "Details and limits associated with the free tier."
         },
         "freeTierMau": {
@@ -322,8 +315,7 @@
           "enum": ["mau", "freemium", "open-source", "pay-as-you-go", "per_user", "subscription", "usage", "custom"]
         },
         "pricingUrl": {
-          "type": "string",
-          "format": "uri",
+          "$ref": "#/$defs/localizedUrl",
           "description": "URL to the provider's official pricing page."
         },
         "hasEnterprisePlan": {
@@ -361,9 +353,8 @@
                 "minLength": 1
               },
               "price": {
-                "type": "string",
-                "description": "Human-readable price or pricing description of the plan, as displayed by the vendor.",
-                "minLength": 1
+                "$ref": "#/$defs/localizedText",
+                "description": "Human-readable price or pricing description of the plan, as displayed by the vendor."
               },
               "amount": {
                 "type": "number",
@@ -529,14 +520,12 @@
           "maximum": 100
         },
         "url": {
-          "type": "string",
-          "format": "uri",
+          "$ref": "#/$defs/localizedUrl",
           "description": "Page describing the SLA."
         },
         "scope": {
-          "type": "string",
-          "description": "Plans or products the commitment applies to (e.g. \"Enterprise plan\").",
-          "minLength": 1
+          "$ref": "#/$defs/localizedText",
+          "description": "Plans or products the commitment applies to (e.g. \"Enterprise plan\")."
         }
       },
       "required": ["uptimePercent", "url"],
@@ -648,7 +637,7 @@
             "minLength": 1
           },
           "description": {
-            "type": "string",
+            "$ref": "#/$defs/localizedText",
             "description": "Implementation details, limitations, or notes about the feature support."
           },
           "links": {
@@ -720,7 +709,7 @@
                 "enum": ["supported", "not_supported", "partial", "deprecated", "planned", "unknown"]
               },
               "description": {
-                "type": "string",
+                "$ref": "#/$defs/localizedText",
                 "description": "Detailed description or implementation notes regarding OIDC support."
               },
               "links": {
@@ -807,6 +796,30 @@
   "required": ["name", "abstract", "identifier", "icon", "website", "license", "features", "oidc"],
   "additionalProperties": false,
   "$defs": {
+    "localizedText": {
+      "type": "object",
+      "description": "Translatable text keyed by BCP 47 language tag (e.g. \"en\", \"fr\", \"pt-BR\"). \"en\" is required and is the default language, used when a requested language is missing.",
+      "patternProperties": {
+        "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["en"],
+      "additionalProperties": false
+    },
+    "localizedUrl": {
+      "type": "object",
+      "description": "URL that differs by language, keyed by BCP 47 language tag (e.g. \"en\", \"fr\"). \"en\" is required and is the default language, used when a requested language is missing. Languages that share the page of another language are left out.",
+      "patternProperties": {
+        "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": ["en"],
+      "additionalProperties": false
+    },
     "rates": {
       "type": "array",
       "description": "Graduated rates in ascending order of upTo. Each rate bills the units between the previous upTo and its own.",
@@ -844,9 +857,8 @@
           "minLength": 1
         },
         "price": {
-          "type": "string",
-          "description": "Human-readable price of the add-on (e.g. \"$48/month\").",
-          "minLength": 1
+          "$ref": "#/$defs/localizedText",
+          "description": "Human-readable price of the add-on (e.g. \"$48/month\")."
         },
         "amount": {
           "type": "number",
