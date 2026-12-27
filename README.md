@@ -1,5 +1,5 @@
 [![Validate](https://img.shields.io/github/actions/workflow/status/cerberauth/identity-provider-data/validate.yml?branch=main&label=validate&style=for-the-badge)](https://github.com/cerberauth/identity-provider-data/actions/workflows/validate.yml)
-[![Join Discord](https://img.shields.io/discord/1242773130137833493?label=Discord&style=for-the-badge)](https://vulnapi.cerberauth.com/discord)
+[![Join Discord](https://img.shields.io/discord/1242773130137833493?label=Discord&style=for-the-badge)](https://www.cerberauth.com/community)
 [![Github Repo Stars](https://img.shields.io/github/stars/cerberauth/identity-provider-data?style=for-the-badge)](https://github.com/cerberauth/identity-provider-data)
 
 # Identity Provider Comparison
@@ -111,7 +111,7 @@ pull request, or [open an issue](https://github.com/cerberauth/identity-provider
 [CerberAuth](https://www.cerberauth.com) builds open source tools around API and authentication
 security, including:
 
-- [VulnAPI](https://vulnapi.cerberauth.com) — open source API vulnerability scanner.
+- [VulnAPI](https://www.cerberauth.com/vulnapi/) — open source API vulnerability scanner.
 - [Nacho](https://nacho.cerberauth.com/) — OAuth 2.0 and OpenID Connect client creation helper, with
   identity provider benchmarks built on this data.
 - [AUMS](https://www.cerberauth.com/aums/) — admin dashboard to manage users, organizations and audit
