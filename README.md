@@ -111,7 +111,8 @@ Browse and compare this data on [Nacho](https://nacho.cerberauth.com/):
 
 Found a missing provider, a wrong price or an outdated feature? Please fork the repository and open a
 pull request, or [open an issue](https://github.com/cerberauth/identity-provider-data/issues). Run
-`npm test` before submitting to make sure the data is valid.
+`npm test` before submitting to make sure the data is valid. It checks each file against the local
+schemas and against the published one it declares on `schemas.cerberauth.com`, so it needs network access.
 
 ## About CerberAuth
 
