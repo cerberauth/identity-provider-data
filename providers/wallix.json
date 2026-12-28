@@ -59,12 +59,15 @@
   "hosting": {
     "regions": ["EU"]
   },
-  "lastVerified": "2026-10-24",
+  "lastVerified": "2026-12-28",
   "features": [
     {
       "identifier": "username_and_password_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-access-rules/ref-auth-levels"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "social_sign_in_authentication",
@@ -73,8 +76,19 @@
     },
     {
       "identifier": "passkey_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Passkeys are offered as a second factor, presented after the password.",
+        "es": "Las claves de acceso se ofrecen como segundo factor, después de la contraseña.",
+        "ja": "パスキーはパスワードの後に提示する第 2 要素として提供されます。",
+        "de": "Passkeys werden als zweiter Faktor nach dem Passwort angeboten.",
+        "pt": "As passkeys são oferecidas como segundo fator, apresentadas após a senha.",
+        "zh": "通行密钥作为第二因素提供，在输入密码之后使用。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "email_passwordless_authentication",
@@ -98,8 +112,11 @@
     },
     {
       "identifier": "totp_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "hotp_mfa",
@@ -108,38 +125,71 @@
     },
     {
       "identifier": "u2f_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://www.wallix.com/wp-content/uploads/2026/10/DATASHEET_2026_WALLIX_SID_ACCESS_EN.pdf"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "webauthn_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://www.wallix.com/wp-content/uploads/2026/10/DATASHEET_2026_WALLIX_SID_ACCESS_EN.pdf"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "email_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "phone_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "recovery_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Administrators generate a temporary rescue code; users do not receive backup codes at enrollment.",
+        "es": "Los administradores generan un código de rescate temporal; los usuarios no reciben códigos de respaldo al registrarse.",
+        "ja": "管理者が一時的なレスキューコードを発行します。登録時にバックアップコードは配布されません。",
+        "de": "Administratoren erzeugen einen temporären Rettungscode; Benutzer erhalten bei der Registrierung keine Backup-Codes.",
+        "pt": "Os administradores geram um código de resgate temporário; os usuários não recebem códigos de backup no registro.",
+        "zh": "由管理员生成临时救援码；用户在注册时不会获得备份码。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "push_notification_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "adaptive_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Required factors vary by network zone (IP addresses and countries); no risk scoring is documented.",
+        "es": "Los factores exigidos varían según la zona de red (direcciones IP y países); no se documenta puntuación de riesgo.",
+        "ja": "必要な認証要素はネットワークゾーン (IP アドレスと国) ごとに変わります。リスクスコアリングは記載されていません。",
+        "de": "Die geforderten Faktoren hängen von der Netzwerkzone (IP-Adressen und Länder) ab; eine Risikobewertung ist nicht dokumentiert.",
+        "pt": "Os fatores exigidos variam por zona de rede (endereços IP e países); não há pontuação de risco documentada.",
+        "zh": "所需认证因素随网络区域（IP 地址和国家）而变化；未见风险评分的文档。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-network-zones-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "cisco_duo_mfa",
@@ -153,18 +203,27 @@
     },
     {
       "identifier": "oidc_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-saas-introduction"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "ws_federation_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "machine_to_machine",
@@ -173,8 +232,11 @@
     },
     {
       "identifier": "oidc_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/task-users-idp-config"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml_federation",
@@ -194,18 +256,27 @@
     },
     {
       "identifier": "active_directory_ldap",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/task-users-ad-sync"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "azure_ad_integration",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/task-users-azure-ad-sync"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/task-api-script-create"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "password_hash_import",
@@ -214,13 +285,27 @@
     },
     {
       "identifier": "bulk_user_export",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "CSV export of the user activity list (names, e-mail addresses, directory); no full profile export is documented.",
+        "es": "Exportación CSV de la lista de actividad (nombres, correos, directorio); no se documenta la exportación completa de perfiles.",
+        "ja": "ユーザーアクティビティ一覧 (氏名、メール、ディレクトリ) を CSV 出力できます。プロフィール全体の出力は記載されていません。",
+        "de": "CSV-Export der Benutzeraktivitätsliste (Namen, E-Mail, Verzeichnis); ein vollständiger Profilexport ist nicht dokumentiert.",
+        "pt": "Exportação CSV da lista de atividade (nomes, e-mails, diretório); não há exportação completa de perfis documentada.",
+        "zh": "可将用户活动列表（姓名、邮箱、目录）导出为 CSV；未见完整资料导出的文档。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-monitoring-overview/task-monitoring-audit-user-activity"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "bulk_user_update_delete",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/ref-api-users"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "upsert_on_import",
@@ -234,8 +319,19 @@
     },
     {
       "identifier": "mfa_enrollment_import",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "TOTP secrets can be imported through the scripting API.",
+        "es": "Los secretos TOTP se pueden importar mediante la API de scripts.",
+        "ja": "スクリプト API で TOTP シークレットをインポートできます。",
+        "de": "TOTP-Secrets lassen sich über die Skript-API importieren.",
+        "pt": "Segredos TOTP podem ser importados pela API de scripts.",
+        "zh": "可通过脚本 API 导入 TOTP 密钥。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/ref-api-second-factors"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "inbound_scim_provisioning",
@@ -244,18 +340,27 @@
     },
     {
       "identifier": "outbound_scim_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/task-apps-scim-provision"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "scim_groups",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/task-apps-scim-provision"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "jit_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/task-users-idp-config"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "lazy_migration",
@@ -264,18 +369,35 @@
     },
     {
       "identifier": "self_service_profile_management",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Users enroll their factors and reset their password themselves; profile editing is not documented.",
+        "es": "Los usuarios registran sus factores y restablecen su contraseña; no se documenta la edición del perfil.",
+        "ja": "ユーザーは認証要素の登録とパスワードリセットを自身で行えます。プロフィール編集は記載されていません。",
+        "de": "Benutzer registrieren Faktoren und setzen ihr Passwort selbst zurück; eine Profilbearbeitung ist nicht dokumentiert.",
+        "pt": "Os usuários registram fatores e redefinem a senha por conta própria; a edição de perfil não é documentada.",
+        "zh": "用户可自行注册认证因素和重置密码；未见资料编辑的文档。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-saas-introduction"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "account_linking",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/task-global-settings-general-configure"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "user_blocking",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/ref-api-users"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "user_metadata",
@@ -284,8 +406,11 @@
     },
     {
       "identifier": "app_metadata",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/ref-api-users"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "metadata_size_limits",
@@ -294,8 +419,11 @@
     },
     {
       "identifier": "user_search",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-monitoring-overview/task-monitoring-audit-user-activity"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "rbac",
@@ -304,13 +432,27 @@
     },
     {
       "identifier": "organizations_multitenancy",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Delegated administrators manage members of specific groups; per-customer isolation inside an organization is not documented.",
+        "es": "Los administradores delegados gestionan grupos concretos; no se documenta el aislamiento por cliente dentro de una organización.",
+        "ja": "委任管理者は特定グループのメンバーを管理します。組織内での顧客ごとの分離は記載されていません。",
+        "de": "Delegierte Administratoren verwalten bestimmte Gruppen; eine Mandantentrennung innerhalb einer Organisation ist nicht dokumentiert.",
+        "pt": "Administradores delegados gerenciam grupos específicos; não há isolamento por cliente dentro de uma organização documentado.",
+        "zh": "委派管理员管理特定群组的成员；未见组织内按客户隔离的文档。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-users-overview/concept-delegated-admin-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "password_strength_policy",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/task-users-password-policy-define"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "username_restrictions",
@@ -374,8 +516,11 @@
     },
     {
       "identifier": "gdpr_right_to_erasure",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/ref-api-users"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "consent_management",
@@ -384,8 +529,10 @@
     },
     {
       "identifier": "region_deployment",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://www.wallix.com/wp-content/uploads/2026/10/DATASHEET_2026_WALLIX_SID_ACCESS_EN.pdf"],
+      "plans": ["Enterprise"],
+      "values": ["FR"]
     },
     {
       "identifier": "private_cloud_deployment",
@@ -410,8 +557,11 @@
     },
     {
       "identifier": "audit_log_streaming",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-monitoring-overview/task-monitoring-siem-config"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "security_center",
@@ -420,13 +570,27 @@
     },
     {
       "identifier": "encryption_at_rest",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "On-premises appliances use disk encryption (replace the default passphrase); encryption of the SaaS service is not documented.",
+        "es": "Los appliances locales usan cifrado de disco (cambie la frase predeterminada); no se documenta el cifrado del servicio SaaS.",
+        "ja": "オンプレミスアプライアンスはディスク暗号化を使用します (既定のパスフレーズは変更が必要)。SaaS の暗号化は記載されていません。",
+        "de": "On-Premises-Appliances nutzen Festplattenverschlüsselung (Standard-Passphrase ersetzen); die Verschlüsselung des SaaS-Dienstes ist nicht dokumentiert.",
+        "pt": "Os appliances locais usam criptografia de disco (troque a frase padrão); a criptografia do serviço SaaS não é documentada.",
+        "zh": "本地设备使用磁盘加密（请更换默认口令）；未见 SaaS 服务加密的文档。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/deployment/1.0/deploy-wallix-sovereign-identity-access-on-premises/concept-appliance-installation/task-installation-disk-encryption-secure"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "encryption_in_transit",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/deployment/1.0/deploy-wallix-sovereign-identity-access-on-premises/concept-sia-plan-deployment/ref-sia-reverse-proxy-requirements"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "customer_managed_keys",
@@ -440,8 +604,11 @@
     },
     {
       "identifier": "brute_force_protection",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/task-users-password-policy-define"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
@@ -460,8 +627,11 @@
     },
     {
       "identifier": "tenant_acl",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-network-zones-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "device_fingerprinting",
@@ -470,18 +640,27 @@
     },
     {
       "identifier": "per_org_branding",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-user-communication-overview/task-themes-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-auth-access-rules-overview/concept-auth-mfa-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "hosted_login_page",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-overview/ref-sia-organization-addresses"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "embedded_login",
@@ -495,8 +674,12 @@
     },
     {
       "identifier": "localization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+      ],
+      "plans": ["Enterprise"],
+      "values": ["fr-FR", "en-GB"]
     },
     {
       "identifier": "prebuilt_ui_components",
@@ -505,8 +688,11 @@
     },
     {
       "identifier": "login_analytics",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-monitoring-overview/concept-monitoring-dashboard-overview"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
@@ -515,8 +701,19 @@
     },
     {
       "identifier": "management_api",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Management is exposed through TypeScript scripts you write and call over HTTPS, not a fixed REST resource API.",
+        "es": "La gestión se expone mediante scripts TypeScript propios invocados por HTTPS, no con una API REST de recursos fija.",
+        "ja": "管理機能は、自作の TypeScript スクリプトを HTTPS で呼び出す形で提供されます。固定の REST リソース API ではありません。",
+        "de": "Die Verwaltung erfolgt über eigene TypeScript-Skripte, die per HTTPS aufgerufen werden, nicht über eine feste REST-Ressourcen-API.",
+        "pt": "O gerenciamento é exposto por scripts TypeScript próprios chamados via HTTPS, não por uma API REST fixa de recursos.",
+        "zh": "管理功能通过自行编写并经 HTTPS 调用的 TypeScript 脚本提供，而非固定的 REST 资源 API。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-api-functions-overview/task-api-script-create"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "authentication_api_rate_limits",
@@ -525,13 +722,27 @@
     },
     {
       "identifier": "actions_extensibility",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Custom scripts change SAML attributes and OpenID Connect claims; no hooks at other points of the authentication flow are documented.",
+        "es": "Los scripts cambian atributos SAML y claims de OpenID Connect; no se documentan hooks en otros puntos del flujo.",
+        "ja": "カスタムスクリプトで SAML 属性と OpenID Connect クレームを変更できます。認証フローの他の箇所のフックは記載されていません。",
+        "de": "Skripte ändern SAML-Attribute und OpenID-Connect-Claims; Hooks an anderen Stellen des Ablaufs sind nicht dokumentiert.",
+        "pt": "Scripts alteram atributos SAML e claims OpenID Connect; não há hooks documentados em outros pontos do fluxo.",
+        "zh": "自定义脚本可修改 SAML 属性和 OpenID Connect 声明；未见认证流程其他环节的钩子。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/task-apps-scripts-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/task-apps-scripts-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_domain",
@@ -560,23 +771,43 @@
     },
     {
       "identifier": "universal_login_customization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-user-communication-overview/task-themes-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_email_provider",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "An external e-mail provider can be configured for e-mails sent by scripts.",
+        "es": "Se puede configurar un proveedor de correo externo para los correos enviados por scripts.",
+        "ja": "スクリプトが送信するメール用に外部メールプロバイダーを設定できます。",
+        "de": "Für von Skripten versendete E-Mails kann ein externer Anbieter konfiguriert werden.",
+        "pt": "É possível configurar um provedor externo para os e-mails enviados por scripts.",
+        "zh": "可为脚本发送的邮件配置外部邮件服务商。"
+      },
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-user-communication-overview/task-global-settings-providers-configure"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "email_templates",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/administer-wallix-sovereign-identity-access/concept-sia-user-communication-overview/task-global-settings-templates-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_oidc_claims",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/task-apps-scripts-customize"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "nocode_flow_builder",
@@ -662,58 +893,91 @@
     "features": [
       {
         "identifier": "authorization_code_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "client_credentials_grant",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "implicit_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "urn:openid:params:grant-type:ciba",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "password_grant",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "rp_initiated_logout",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "pkce_extension",
@@ -737,18 +1001,27 @@
       },
       {
         "identifier": "authorization_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_revocation_endpoint",
@@ -767,8 +1040,11 @@
       },
       {
         "identifier": "openid_connect_discovery_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-generic-overview/concept-apps-openid-connect-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
@@ -802,32 +1078,50 @@
       },
       {
         "identifier": "none_token_endpoint_auth",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_post_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_jwt_token_endpoint_auth",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "private_key_jwt_token_endpoint_auth",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
         "identifier": "tls_client_auth_token_endpoint_auth",
-        "status": "unknown",
+        "status": "not_supported",
+        "links": [
+          "https://docs.wallix.com/r/en-us/sia/wallix-sovereign-identity-access-applications/concept-apps-overview/concept-apps-catalog-overview/concept-apps-pydio-config"
+        ],
         "plans": []
       },
       {
