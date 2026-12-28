@@ -53,7 +53,7 @@
       }
     ]
   },
-  "lastVerified": "2026-10-24",
+  "lastVerified": "2026-12-28",
   "features": [
     {
       "identifier": "username_and_password_authentication",
@@ -169,33 +169,47 @@
     },
     {
       "identifier": "step_up_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://www.beyondidentity.com/resource/announcing-beyond-identitys-new-auth0-integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "oidc_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/product-guides/secure-sso"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/access-control/identity-providers/generic-saml"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "ws_federation_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/access-control/applications/wsfed"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "machine_to_machine",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "oidc_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "An external OpenID Connect provider verifies users before passkey enrollment; it is not documented as enterprise SSO sign-in.",
+        "es": "Un proveedor OpenID Connect externo verifica a los usuarios antes del registro de la passkey; no se documenta como SSO empresarial.",
+        "ja": "外部 OpenID Connect プロバイダーはパスキー登録前の本人確認に使います。エンタープライズ SSO ログインとしては記載されていません。",
+        "de": "Ein externer OpenID-Connect-Anbieter verifiziert Benutzer vor der Passkey-Registrierung; als Enterprise-SSO-Anmeldung ist er nicht dokumentiert.",
+        "pt": "Um provedor OpenID Connect externo verifica usuários antes do registro da passkey; não é documentado como SSO corporativo.",
+        "zh": "外部 OpenID Connect 提供商用于通行密钥注册前验证用户；未见作为企业 SSO 登录的文档。"
+      },
+      "links": ["https://docs.beyondidentity.com/docs/access-control/identity-providers/generic-oidc"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml_federation",
@@ -209,13 +223,15 @@
     },
     {
       "identifier": "azure_ad_integration",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/access-control/applications/microsoft-eam"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/directory/manage-users/add-users"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "password_hash_import",
@@ -229,8 +245,9 @@
     },
     {
       "identifier": "bulk_user_update_delete",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "upsert_on_import",
@@ -249,8 +266,9 @@
     },
     {
       "identifier": "inbound_scim_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/scim-server"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "outbound_scim_provisioning",
@@ -259,8 +277,9 @@
     },
     {
       "identifier": "scim_groups",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/scim-server"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "jit_provisioning",
@@ -284,8 +303,9 @@
     },
     {
       "identifier": "user_blocking",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/directory/manage-users/suspend-users"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "user_metadata",
@@ -294,8 +314,9 @@
     },
     {
       "identifier": "app_metadata",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/directory/role-management/create-roles"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "metadata_size_limits",
@@ -304,13 +325,23 @@
     },
     {
       "identifier": "user_search",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "SCIM search filters on username (users) and display name (groups) only.",
+        "es": "La búsqueda SCIM solo filtra por nombre de usuario (usuarios) y nombre visible (grupos).",
+        "ja": "SCIM 検索のフィルターはユーザー名 (ユーザー) と表示名 (グループ) のみ対応します。",
+        "de": "Die SCIM-Suche filtert nur nach Benutzername (Benutzer) und Anzeigename (Gruppen).",
+        "pt": "A busca SCIM filtra apenas por nome de usuário (usuários) e nome de exibição (grupos).",
+        "zh": "SCIM 搜索仅支持按用户名（用户）和显示名称（组）过滤。"
+      },
+      "links": ["https://docs.beyondidentity.com/docs/scim-server"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "rbac",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
@@ -344,13 +375,15 @@
     },
     {
       "identifier": "api_authorization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "soc2_type2",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://www.beyondidentity.com/security-and-compliance"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "iso_27001",
@@ -374,8 +407,19 @@
     },
     {
       "identifier": "fedramp",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "FedRAMP Moderate through the SMX Elevate platform, not a standalone authorization.",
+        "es": "FedRAMP Moderate a través de la plataforma SMX Elevate, no como autorización propia.",
+        "ja": "SMX Elevate プラットフォーム経由の FedRAMP Moderate であり、単独の認可ではありません。",
+        "de": "FedRAMP Moderate über die Plattform SMX Elevate, keine eigenständige Autorisierung.",
+        "pt": "FedRAMP Moderate por meio da plataforma SMX Elevate, não uma autorização própria.",
+        "zh": "通过 SMX Elevate 平台获得 FedRAMP Moderate，并非独立授权。"
+      },
+      "links": [
+        "https://www.beyondidentity.com/resource/beyond-identity-fedramp-moderate-certification-through-smx-elevate-platform"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "gdpr_data_export",
@@ -384,8 +428,9 @@
     },
     {
       "identifier": "gdpr_right_to_erasure",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/directory/manage-users/delete-users"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "consent_management",
@@ -394,8 +439,10 @@
     },
     {
       "identifier": "region_deployment",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"],
+      "values": ["US", "EU"]
     },
     {
       "identifier": "private_cloud_deployment",
@@ -409,8 +456,9 @@
     },
     {
       "identifier": "audit_log_streaming",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/tools/integrations/splunk"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "security_center",
@@ -459,8 +507,19 @@
     },
     {
       "identifier": "tenant_acl",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "IP range restriction is documented for roaming authentication only.",
+        "es": "La restricción por rango IP solo se documenta para la autenticación itinerante.",
+        "ja": "IP 範囲による制限はローミング認証についてのみ記載されています。",
+        "de": "Eine IP-Bereichsbeschränkung ist nur für die Roaming-Authentifizierung dokumentiert.",
+        "pt": "A restrição por faixa de IP é documentada apenas para a autenticação em roaming.",
+        "zh": "IP 范围限制仅见于漫游认证的文档。"
+      },
+      "links": [
+        "https://docs.beyondidentity.com/docs/authentication-experience/roaming-authentication/roaming-authentication-config"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "device_fingerprinting",
@@ -470,8 +529,9 @@
     },
     {
       "identifier": "per_org_branding",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "per_org_mfa_policy",
@@ -480,8 +540,9 @@
     },
     {
       "identifier": "hosted_login_page",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "embedded_login",
@@ -510,13 +571,15 @@
     },
     {
       "identifier": "sdk_coverage",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "management_api",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/api/v1"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "authentication_api_rate_limits",
@@ -570,8 +633,9 @@
     },
     {
       "identifier": "email_templates",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.beyondidentity.com/docs/tools/branding"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_oidc_claims",
@@ -671,8 +735,9 @@
     "features": [
       {
         "identifier": "authorization_code_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/api/v1"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
@@ -681,8 +746,9 @@
       },
       {
         "identifier": "client_credentials_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/api/v1"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "implicit_grant",
@@ -726,8 +792,9 @@
       },
       {
         "identifier": "pkce_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/api/v1"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "par_extension",
@@ -746,18 +813,21 @@
       },
       {
         "identifier": "authorization_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/docs/access-control/applications/okta"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/docs/access-control/applications/okta"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/docs/access-control/applications/okta"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_revocation_endpoint",
@@ -776,8 +846,9 @@
       },
       {
         "identifier": "openid_connect_discovery_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/docs/access-control/applications/microsoft-eam"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
@@ -816,13 +887,15 @@
       },
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/api/v1"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_post_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.beyondidentity.com/api/v1"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_jwt_token_endpoint_auth",
