@@ -68,7 +68,7 @@
       }
     ]
   },
-  "lastVerified": "2026-10-24",
+  "lastVerified": "2026-12-28",
   "features": [
     {
       "identifier": "username_and_password_authentication",
@@ -131,8 +131,9 @@
     },
     {
       "identifier": "webauthn_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/integration/generic/web"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "email_code_mfa",
@@ -221,8 +222,20 @@
     },
     {
       "identifier": "bulk_user_export",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Observe exports authentication data including user records; the scheduled Connect passkey export is for Enterprise Private Cloud deployments.",
+        "es": "Observe exporta datos de autenticación con registros de usuario; la exportación programada de passkeys de Connect es para nubes privadas Enterprise.",
+        "ja": "Observe はユーザー記録を含む認証データをエクスポートします。Connect の定期パスキーエクスポートは Enterprise プライベートクラウド向けです。",
+        "de": "Observe exportiert Authentifizierungsdaten inklusive Benutzerdatensätzen; der geplante Passkey-Export von Connect gilt für Enterprise-Private-Cloud.",
+        "pt": "O Observe exporta dados de autenticação com registros de usuários; a exportação agendada de passkeys do Connect é para nuvem privada Enterprise.",
+        "zh": "Observe 可导出包含用户记录的认证数据；Connect 的定期通行密钥导出仅适用于企业私有云部署。"
+      },
+      "links": [
+        "https://docs.corbado.com/corbado-observe/data-access/exports",
+        "https://docs.corbado.com/corbado-connect/security-compliance/passkey-export"
+      ],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "bulk_user_update_delete",
@@ -271,8 +284,17 @@
     },
     {
       "identifier": "self_service_profile_management",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "A prebuilt component lets signed-in users manage their passkeys only.",
+        "es": "Un componente permite a los usuarios gestionar solo sus claves de acceso.",
+        "ja": "事前構築コンポーネントで、ログイン済みユーザーはパスキーのみを管理できます。",
+        "de": "Eine fertige Komponente erlaubt angemeldeten Benutzern nur die Verwaltung ihrer Passkeys.",
+        "pt": "Um componente pronto permite que usuários autenticados gerenciem apenas suas passkeys.",
+        "zh": "预置组件仅允许已登录用户管理其通行密钥。"
+      },
+      "links": ["https://docs.corbado.com/corbado-connect/web-ui-components/corbadoconnectpasskeylist"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "account_linking",
@@ -301,8 +323,9 @@
     },
     {
       "identifier": "user_search",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/management-console/debugging/process-user-search"],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "rbac",
@@ -378,13 +401,15 @@
     },
     {
       "identifier": "gdpr_data_export",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-observe/data-access/exports"],
+      "plans": ["Observe"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-observe/data-access/exports"],
+      "plans": ["Observe"]
     },
     {
       "identifier": "consent_management",
@@ -407,18 +432,24 @@
     },
     {
       "identifier": "private_cloud_deployment",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.corbado.com/corbado-connect/architecture/deployment",
+        "https://docs.corbado.com/corbado-observe/security/deployment-availability"
+      ],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "audit_log_retention",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/security-compliance/audit-log"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "audit_log_streaming",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/security-compliance/security-log"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "security_center",
@@ -427,13 +458,15 @@
     },
     {
       "identifier": "encryption_at_rest",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-observe/security/overview"],
+      "plans": ["Observe"]
     },
     {
       "identifier": "encryption_in_transit",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-observe/security/overview"],
+      "plans": ["Observe"]
     },
     {
       "identifier": "customer_managed_keys",
@@ -492,8 +525,9 @@
     },
     {
       "identifier": "embedded_login",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/web-ui-components/overview"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "white_label",
@@ -507,8 +541,9 @@
     },
     {
       "identifier": "prebuilt_ui_components",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/web-ui-components/overview"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "login_analytics",
@@ -526,13 +561,18 @@
     },
     {
       "identifier": "sdk_coverage",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/sdks/overview"],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "management_api",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.corbado.com/sdks/overview",
+        "https://docs.corbado.com/corbado-observe/data-access/exports"
+      ],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "authentication_api_rate_limits",
@@ -541,13 +581,15 @@
     },
     {
       "identifier": "actions_extensibility",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/architecture/actions"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "typescript_in_actions",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.corbado.com/corbado-connect/architecture/actions"],
+      "plans": ["Connect"]
     },
     {
       "identifier": "custom_domain",
@@ -571,8 +613,12 @@
     },
     {
       "identifier": "native_webhooks",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.corbado.com/corbado-observe/alerting/notifications",
+        "https://docs.corbado.com/corbado-connect/architecture/actions"
+      ],
+      "plans": ["Observe", "Connect"]
     },
     {
       "identifier": "universal_login_customization",
