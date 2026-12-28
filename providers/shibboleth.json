@@ -67,12 +67,13 @@
     }
   },
   "supportChannels": ["community"],
-  "lastVerified": "2026-10-24",
+  "lastVerified": "2026-12-28",
   "features": [
     {
       "identifier": "username_and_password_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505587/PasswordAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "social_sign_in_authentication",
@@ -81,8 +82,9 @@
     },
     {
       "identifier": "passkey_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3878256667/WebAuthnAuthentication"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "email_passwordless_authentication",
@@ -106,12 +108,22 @@
     },
     {
       "identifier": "totp_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "TOTP plugin verifies codes but offers no enrollment or enrollment management.",
+        "es": "El plugin TOTP verifica códigos, pero no ofrece registro ni gestión de registros.",
+        "ja": "TOTP プラグインはコードを検証しますが、登録や登録管理の機能はありません。",
+        "de": "Das TOTP-Plugin prüft Codes, bietet aber keine Registrierung oder deren Verwaltung.",
+        "pt": "O plugin TOTP verifica códigos, mas não oferece registro nem gerenciamento de registros.",
+        "zh": "TOTP 插件可验证动态码，但不提供注册或注册管理功能。"
+      },
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878877/TOTP"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "hotp_mfa",
-      "status": "unknown",
+      "status": "not_supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/5138382853/Cryptographic+Software+Inventory"],
       "plans": []
     },
     {
@@ -121,8 +133,9 @@
     },
     {
       "identifier": "webauthn_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3878256667/WebAuthnAuthentication"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "email_code_mfa",
@@ -146,23 +159,38 @@
     },
     {
       "identifier": "adaptive_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "The MFA flow can be scripted to choose factors by user, service, network or time; no built-in risk scoring is documented.",
+        "es": "El flujo MFA se puede programar según usuario, servicio, red u hora; no se documenta puntuación de riesgo integrada.",
+        "ja": "MFA フローはユーザー、サービス、ネットワーク、時刻に応じてスクリプトで制御できます。組み込みのリスクスコアリングは記載されていません。",
+        "de": "Der MFA-Flow lässt sich nach Benutzer, Dienst, Netzwerk oder Uhrzeit skripten; eine integrierte Risikobewertung ist nicht dokumentiert.",
+        "pt": "O fluxo MFA pode ser programado por usuário, serviço, rede ou horário; não há pontuação de risco nativa documentada.",
+        "zh": "MFA 流程可按用户、服务、网络或时间编写脚本选择因素；未见内置风险评分的文档。"
+      },
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505534/MultiFactorAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "cisco_duo_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1374027959/DuoOIDCAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "step_up_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505253/AuthenticationFlowSelection",
+        "https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199510151/AdministrativeConfiguration"
+      ],
+      "plans": ["Open source"]
     },
     {
       "identifier": "oidc_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878976/OIDC+OP"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "saml2_protocol",
@@ -177,23 +205,29 @@
     },
     {
       "identifier": "machine_to_machine",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2930606124/OPClientCredentialsGrant"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "oidc_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3013804089/OIDCRelyingPartyAuthnConfiguration"
+      ],
+      "plans": ["Open source"]
     },
     {
       "identifier": "saml_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505973/SAMLAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "active_directory_ldap",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505688/LDAPAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "azure_ad_integration",
@@ -262,8 +296,17 @@
     },
     {
       "identifier": "self_service_profile_management",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Users can register their own WebAuthn credentials; there is no profile self-service portal.",
+        "es": "Los usuarios pueden registrar sus credenciales WebAuthn; no hay un portal de autoservicio de perfil.",
+        "ja": "ユーザーは自分の WebAuthn 認証情報を登録できます。プロフィールのセルフサービスポータルはありません。",
+        "de": "Benutzer können eigene WebAuthn-Credentials registrieren; ein Profil-Self-Service-Portal gibt es nicht.",
+        "pt": "Os usuários podem registrar suas credenciais WebAuthn; não há portal de autoatendimento de perfil.",
+        "zh": "用户可注册自己的 WebAuthn 凭据；没有资料自助门户。"
+      },
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3879206915/WebAuthnRegistration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "account_linking",
@@ -272,8 +315,17 @@
     },
     {
       "identifier": "user_blocking",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "An administrative REST flow can lock out an account through the password lockout counter.",
+        "es": "Un flujo REST administrativo puede bloquear una cuenta mediante el contador de bloqueo de contraseña.",
+        "ja": "管理用 REST フローで、パスワードロックアウトのカウンターによりアカウントをロックできます。",
+        "de": "Ein administrativer REST-Flow kann ein Konto über den Passwort-Sperrzähler sperren.",
+        "pt": "Um fluxo REST administrativo pode bloquear uma conta pelo contador de bloqueio de senha.",
+        "zh": "管理 REST 流程可通过密码锁定计数器锁定账户。"
+      },
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199511437/AccountLockoutManagement"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "user_metadata",
@@ -322,8 +374,11 @@
     },
     {
       "identifier": "abac",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199509927/ContextCheckInterceptConfiguration"
+      ],
+      "plans": ["Open source"]
     },
     {
       "identifier": "fine_grained_authorization",
@@ -332,8 +387,9 @@
     },
     {
       "identifier": "api_authorization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3001352203/OPScopeFiltering"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "soc2_type2",
@@ -377,8 +433,9 @@
     },
     {
       "identifier": "consent_management",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199509862/ConsentConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "region_deployment",
@@ -400,13 +457,15 @@
     },
     {
       "identifier": "audit_log_retention",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199506590/ConfigurationFileSummary"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "audit_log_streaming",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199506590/ConfigurationFileSummary"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "security_center",
@@ -435,8 +494,9 @@
     },
     {
       "identifier": "brute_force_protection",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505587/PasswordAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "suspicious_ip_throttling",
@@ -475,8 +535,9 @@
     },
     {
       "identifier": "hosted_login_page",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505587/PasswordAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "embedded_login",
@@ -490,8 +551,9 @@
     },
     {
       "identifier": "localization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199501229/Internationalization"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "prebuilt_ui_components",
@@ -510,8 +572,20 @@
     },
     {
       "identifier": "management_api",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Only a small set of administrative functions is exposed over HTTP; configuration is file based.",
+        "es": "Solo un pequeño conjunto de funciones administrativas se expone por HTTP; la configuración se basa en archivos.",
+        "ja": "HTTP で公開される管理機能はごく一部です。設定はファイルベースです。",
+        "de": "Nur wenige Verwaltungsfunktionen sind über HTTP verfügbar; die Konfiguration ist dateibasiert.",
+        "pt": "Apenas um pequeno conjunto de funções administrativas é exposto via HTTP; a configuração é baseada em arquivos.",
+        "zh": "仅少量管理功能通过 HTTP 提供；配置基于文件。"
+      },
+      "links": [
+        "https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199510151/AdministrativeConfiguration",
+        "https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199511437/AccountLockoutManagement"
+      ],
+      "plans": ["Open source"]
     },
     {
       "identifier": "authentication_api_rate_limits",
@@ -520,8 +594,9 @@
     },
     {
       "identifier": "actions_extensibility",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199509815/ProfileInterceptConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "typescript_in_actions",
@@ -545,8 +620,9 @@
     },
     {
       "identifier": "custom_database_connections",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505587/PasswordAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "native_webhooks",
@@ -555,8 +631,9 @@
     },
     {
       "identifier": "universal_login_customization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199505587/PasswordAuthnConfiguration"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "custom_email_provider",
@@ -570,8 +647,9 @@
     },
     {
       "identifier": "custom_oidc_claims",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879159/OPAttributeResolution"],
+      "plans": ["Open source"]
     },
     {
       "identifier": "nocode_flow_builder",
@@ -657,23 +735,33 @@
     "features": [
       {
         "identifier": "authorization_code_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879088/OPProfileConfiguration-FlowTypes"
+        ],
+        "plans": ["Open source"]
       },
       {
         "identifier": "refresh_token_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879088/OPProfileConfiguration-FlowTypes"
+        ],
+        "plans": ["Open source"]
       },
       {
         "identifier": "client_credentials_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2930606124/OPClientCredentialsGrant"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "implicit_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879088/OPProfileConfiguration-FlowTypes"
+        ],
+        "plans": ["Open source"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
@@ -707,18 +795,21 @@
       },
       {
         "identifier": "rp_initiated_logout",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878976/OIDC+OP"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "pkce_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878976/OIDC+OP"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "par_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/3712647169/OPPushedAuthorization"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "rar_extension",
@@ -727,33 +818,39 @@
       },
       {
         "identifier": "jar_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878976/OIDC+OP"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "authorization_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "token_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "userinfo_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879306/OPUserInfo"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "token_revocation_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879313/OPRevocation"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "token_introspection_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879310/OPIntrospection"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "device_authorization_endpoint",
@@ -762,8 +859,9 @@
       },
       {
         "identifier": "openid_connect_discovery_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879256/OPDiscovery"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
@@ -772,13 +870,15 @@
       },
       {
         "identifier": "none_prompt",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/5821169673/OPLoggingConfiguration"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "login_prompt",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/5821169673/OPLoggingConfiguration"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "consent_prompt",
@@ -797,28 +897,33 @@
       },
       {
         "identifier": "none_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "client_secret_post_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "client_secret_jwt_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "private_key_jwt_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "tls_client_auth_token_endpoint_auth",
@@ -827,8 +932,11 @@
       },
       {
         "identifier": "dynamic_client_registration",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": [
+          "https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376879077/OPDynamicClientRegistration"
+        ],
+        "plans": ["Open source"]
       },
       {
         "identifier": "dynamic_client_registration_management",
@@ -837,8 +945,9 @@
       },
       {
         "identifier": "refresh_token_rotation",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/2931327005/OPToken"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "refresh_token_rotation_grace_period",
@@ -847,8 +956,9 @@
       },
       {
         "identifier": "dpop",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDPPLUGINS/pages/1376878976/OIDC+OP"],
+        "plans": ["Open source"]
       },
       {
         "identifier": "fapi_1_0_baseline",
