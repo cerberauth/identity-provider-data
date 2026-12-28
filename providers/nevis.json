@@ -59,17 +59,19 @@
       }
     ]
   },
-  "lastVerified": "2026-10-24",
+  "lastVerified": "2026-12-28",
   "features": [
     {
       "identifier": "username_and_password_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "social_sign_in_authentication",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "passkey_authentication",
@@ -107,13 +109,15 @@
     },
     {
       "identifier": "totp_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "hotp_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisidm/Configuration/Policy-parameters/OATH---policy-parameters"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "u2f_mfa",
@@ -122,33 +126,39 @@
     },
     {
       "identifier": "webauthn_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "email_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "phone_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "recovery_code_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "push_notification_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "adaptive_mfa",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/risk"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "cisco_duo_mfa",
@@ -171,48 +181,65 @@
     },
     {
       "identifier": "oidc_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml2_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "ws_federation_protocol",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "machine_to_machine",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "oidc_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "saml_federation",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/federation"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "active_directory_ldap",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Users are migrated from LDAP or Active Directory over SCIM; corporate directories federate over OIDC or SAML rather than through a live LDAP connection.",
+        "es": "Los usuarios se migran desde LDAP o Active Directory por SCIM; los directorios corporativos se federan por OIDC o SAML, sin conexión LDAP directa.",
+        "ja": "LDAP や Active Directory のユーザーは SCIM で移行します。社内ディレクトリはライブ LDAP 接続ではなく OIDC や SAML で連携します。",
+        "de": "Benutzer werden per SCIM aus LDAP oder Active Directory migriert; Unternehmensverzeichnisse föderieren über OIDC oder SAML statt per direkter LDAP-Verbindung.",
+        "pt": "Usuários são migrados do LDAP ou Active Directory via SCIM; diretórios corporativos federam por OIDC ou SAML, sem conexão LDAP direta.",
+        "zh": "通过 SCIM 从 LDAP 或 Active Directory 迁移用户；企业目录通过 OIDC 或 SAML 联合，而非实时 LDAP 连接。"
+      },
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "azure_ad_integration",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/b2b"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "bulk_user_import",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "password_hash_import",
@@ -221,8 +248,11 @@
     },
     {
       "identifier": "bulk_user_export",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.nevis.net/nevisidm/Developer-Guide/REST-Interface/SCIM-REST-Service/Export-and-Import-Users"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "bulk_user_update_delete",
@@ -246,13 +276,15 @@
     },
     {
       "identifier": "inbound_scim_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "outbound_scim_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "scim_groups",
@@ -261,8 +293,9 @@
     },
     {
       "identifier": "jit_provisioning",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/b2b"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "lazy_migration",
@@ -271,28 +304,33 @@
     },
     {
       "identifier": "self_service_profile_management",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "account_linking",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "user_blocking",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/how-to-guides/management-console-user-guide/features/identities/users"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "user_metadata",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "app_metadata",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/concepts/units-and-organizational-hierarchy"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "metadata_size_limits",
@@ -301,23 +339,27 @@
     },
     {
       "identifier": "user_search",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/how-to-guides/management-console-user-guide/features/identities/users"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "rbac",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/concepts/applications-roles-and-enterprise-roles"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "organizations_multitenancy",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/delegated-administration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "password_strength_policy",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "username_restrictions",
@@ -326,8 +368,9 @@
     },
     {
       "identifier": "progressive_profiling",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "abac",
@@ -341,8 +384,9 @@
     },
     {
       "identifier": "api_authorization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "soc2_type2",
@@ -352,8 +396,9 @@
     },
     {
       "identifier": "iso_27001",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "hipaa_baa",
@@ -377,53 +422,83 @@
     },
     {
       "identifier": "gdpr_data_export",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "consent_management",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/consent"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "region_deployment",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"],
+      "values": ["CH", "DE", "FR", "EU", "UK", "US East", "US West", "Southeast Asia"]
     },
     {
       "identifier": "private_cloud_deployment",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "audit_log_retention",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "Critical events are retained for 180 days; longer retention requires exporting logs.",
+        "es": "Los eventos críticos se conservan 180 días; para más tiempo hay que exportar los registros.",
+        "ja": "重要なイベントは 180 日間保持されます。それ以上の保持にはログのエクスポートが必要です。",
+        "de": "Kritische Ereignisse werden 180 Tage aufbewahrt; längere Aufbewahrung erfordert den Export der Logs.",
+        "pt": "Eventos críticos são retidos por 180 dias; retenção maior exige exportar os logs.",
+        "zh": "关键事件保留 180 天；更长保留期需导出日志。"
+      },
+      "links": ["https://docs.nevis.net/nevisid/reporting"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "audit_log_streaming",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/reporting"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "security_center",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/risk"],
+      "plans": [],
+      "addOn": {
+        "name": "Extended Threat Detection",
+        "price": {
+          "en": "Contact sales",
+          "es": "Contactar con ventas",
+          "ja": "営業へお問い合わせください",
+          "de": "Vertrieb kontaktieren",
+          "pt": "Fale com vendas",
+          "zh": "联系销售"
+        }
+      }
     },
     {
       "identifier": "encryption_at_rest",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "encryption_in_transit",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "customer_managed_keys",
@@ -446,18 +521,21 @@
     },
     {
       "identifier": "brute_force_protection",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisidm/Configuration/Policy-parameters/OTP"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "suspicious_ip_throttling",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "breached_password_detection",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/risk"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "credential_guard",
@@ -471,8 +549,9 @@
     },
     {
       "identifier": "device_fingerprinting",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/risk"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "per_org_branding",
@@ -486,13 +565,23 @@
     },
     {
       "identifier": "hosted_login_page",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "embedded_login",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "The Mobile Authentication SDK embeds authentication in native apps; prebuilt web login components are not documented.",
+        "es": "El SDK de autenticación móvil integra la autenticación en apps nativas; no se documentan componentes web de inicio de sesión.",
+        "ja": "モバイル認証 SDK でネイティブアプリに認証を組み込めます。Web 向けのログインコンポーネントは記載されていません。",
+        "de": "Das Mobile Authentication SDK bettet die Anmeldung in native Apps ein; vorgefertigte Web-Login-Komponenten sind nicht dokumentiert.",
+        "pt": "O SDK de autenticação móvel incorpora a autenticação em apps nativos; não há componentes web de login documentados.",
+        "zh": "移动认证 SDK 可将认证嵌入原生应用；未见预置的网页登录组件。"
+      },
+      "links": ["https://docs.nevis.net/nevisid/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "white_label",
@@ -501,8 +590,9 @@
     },
     {
       "identifier": "localization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "prebuilt_ui_components",
@@ -511,28 +601,35 @@
     },
     {
       "identifier": "login_analytics",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/reporting"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "sdk_coverage",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "management_api",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "authentication_api_rate_limits",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "actions_extensibility",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": [
+        "https://docs.nevis.net/nevisauth/setup-and-configuration/authentication-plugins-and-authstates/standard-authentication-authstates-and-plugins/scriptstate/writing-scripts-in-groovy"
+      ],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "typescript_in_actions",
@@ -566,23 +663,27 @@
     },
     {
       "identifier": "universal_login_customization",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/faq/"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_email_provider",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/integration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "email_templates",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "custom_oidc_claims",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/references/patterns/authentication"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "nocode_flow_builder",
@@ -600,13 +701,15 @@
     },
     {
       "identifier": "identity_proofing",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/registration"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "decentralized_identity",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/e-id"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "billing_integration",
@@ -615,13 +718,23 @@
     },
     {
       "identifier": "agentic_identity",
-      "status": "unknown",
-      "plans": []
+      "status": "partial",
+      "description": {
+        "en": "An AI agent can act through its own restricted profile of a user; no MCP authorization server support is documented.",
+        "es": "Un agente de IA puede actuar con un perfil restringido propio de un usuario; no se documenta soporte como servidor de autorización MCP.",
+        "ja": "AI エージェントはユーザーに紐づく権限を絞った専用プロファイルで動作できます。MCP 認可サーバー対応は記載されていません。",
+        "de": "Ein KI-Agent kann über ein eigenes eingeschränktes Profil eines Benutzers handeln; Unterstützung als MCP-Autorisierungsserver ist nicht dokumentiert.",
+        "pt": "Um agente de IA pode atuar por um perfil restrito próprio de um usuário; não há suporte documentado a servidor de autorização MCP.",
+        "zh": "AI 代理可通过用户名下受限的独立身份档案行事；未见 MCP 授权服务器支持的文档。"
+      },
+      "links": ["https://docs.nevis.net/nevisid/concepts/users-profiles-and-credentials"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "pq_hybrid_key_exchange",
-      "status": "unknown",
-      "plans": []
+      "status": "supported",
+      "links": ["https://docs.nevis.net/nevisid/deployment"],
+      "plans": ["Enterprise"]
     },
     {
       "identifier": "pq_signature_algorithms",
@@ -677,27 +790,32 @@
     "features": [
       {
         "identifier": "authorization_code_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_credentials_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "implicit_grant",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
-        "status": "unknown",
+        "status": "planned",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
         "plans": []
       },
       {
@@ -707,13 +825,23 @@
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
-        "status": "unknown",
-        "plans": []
+        "status": "partial",
+        "description": {
+          "en": "Supported through custom implementations, not strictly conformant to the RFC.",
+          "es": "Admitido mediante implementaciones personalizadas, sin conformidad estricta con el RFC.",
+          "ja": "カスタム実装で対応します。RFC に厳密に準拠していません。",
+          "de": "Über eigene Implementierungen unterstützt, nicht streng RFC-konform.",
+          "pt": "Suportado por implementações personalizadas, sem conformidade estrita com a RFC.",
+          "zh": "通过定制实现支持，并非严格符合 RFC。"
+        },
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
@@ -727,18 +855,21 @@
       },
       {
         "identifier": "rp_initiated_logout",
-        "status": "unknown",
+        "status": "planned",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
         "plans": []
       },
       {
         "identifier": "pkce_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "par_extension",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "rar_extension",
@@ -752,48 +883,65 @@
       },
       {
         "identifier": "authorization_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_revocation_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "token_introspection_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "device_authorization_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "partial",
+        "description": {
+          "en": "Supported through custom implementations, not strictly conformant to the RFC.",
+          "es": "Admitido mediante implementaciones personalizadas, sin conformidad estricta con el RFC.",
+          "ja": "カスタム実装で対応します。RFC に厳密に準拠していません。",
+          "de": "Über eigene Implementierungen unterstützt, nicht streng RFC-konform.",
+          "pt": "Suportado por implementações personalizadas, sem conformidade estrita com a RFC.",
+          "zh": "通过定制实现支持，并非严格符合 RFC。"
+        },
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "openid_connect_discovery_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/concepts/oauth-oidc-endpoints"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "oauth_authorization_server_metadata_endpoint",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "none_prompt",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisauth/release-notes"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "login_prompt",
@@ -817,13 +965,15 @@
       },
       {
         "identifier": "none_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevismeta/release-notes"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_basic_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisauth/release-notes"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "client_secret_post_token_endpoint_auth",
@@ -837,8 +987,9 @@
       },
       {
         "identifier": "private_key_jwt_token_endpoint_auth",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "tls_client_auth_token_endpoint_auth",
@@ -847,18 +998,29 @@
       },
       {
         "identifier": "dynamic_client_registration",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "dynamic_client_registration_management",
-        "status": "unknown",
-        "plans": []
+        "status": "partial",
+        "description": {
+          "en": "Supported through custom implementations, not strictly conformant to the RFC.",
+          "es": "Admitido mediante implementaciones personalizadas, sin conformidad estricta con el RFC.",
+          "ja": "カスタム実装で対応します。RFC に厳密に準拠していません。",
+          "de": "Über eigene Implementierungen unterstützt, nicht streng RFC-konform.",
+          "pt": "Suportado por implementações personalizadas, sem conformidade estrita com a RFC.",
+          "zh": "通过定制实现支持，并非严格符合 RFC。"
+        },
+        "links": ["https://docs.nevis.net/nevisid/federation"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "refresh_token_rotation",
-        "status": "unknown",
-        "plans": []
+        "status": "supported",
+        "links": ["https://docs.nevis.net/nevisauth/release-notes"],
+        "plans": ["Enterprise"]
       },
       {
         "identifier": "refresh_token_rotation_grace_period",
@@ -867,7 +1029,8 @@
       },
       {
         "identifier": "dpop",
-        "status": "unknown",
+        "status": "planned",
+        "links": ["https://docs.nevis.net/nevisid/federation"],
         "plans": []
       },
       {
