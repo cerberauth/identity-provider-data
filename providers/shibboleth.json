@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Shibboleth Identity Provider",
-  "abstract": "Open-source SAML 2.0 identity provider from the Shibboleth Consortium, standard in research and education federations such as eduGAIN. Version 5 is the supported line and runs on Java servlet containers. Provides SAML 2.0 and CAS single sign-on, a flexible attribute resolver and filter, pluggable multifactor authentication, and metadata-driven federation. An OpenID Connect provider is available as a separate extension. Self-hosted only under Apache-2.0, supported by the consortium and partner vendors.",
+  "abstract": {
+    "en": "Open-source SAML 2.0 identity provider from the Shibboleth Consortium, standard in research and education federations such as eduGAIN. Version 5 is the supported line and runs on Java servlet containers. Provides SAML 2.0 and CAS single sign-on, a flexible attribute resolver and filter, pluggable multifactor authentication, and metadata-driven federation. An OpenID Connect provider is available as a separate extension. Self-hosted only under Apache-2.0, supported by the consortium and partner vendors.",
+    "es": "Proveedor de identidad SAML 2.0 de código abierto del Shibboleth Consortium, estándar en federaciones de investigación y educación como eduGAIN. La versión 5 es la línea con soporte y se ejecuta en contenedores de servlets Java. Proporciona SSO SAML 2.0 y CAS, un resolvedor y filtro de atributos flexible, autenticación multifactor modular y federación basada en metadatos. Hay un proveedor OpenID Connect disponible como extensión independiente. Solo autoalojado bajo Apache-2.0, con soporte del consorcio y de proveedores asociados.",
+    "ja": "Shibboleth Consortium が提供するオープンソースの SAML 2.0 ID プロバイダーで、eduGAIN などの研究・教育フェデレーションで標準的に使われています。バージョン 5 がサポート対象で、Java サーブレットコンテナ上で動作します。SAML 2.0 と CAS のシングルサインオン、柔軟なアトリビュートリゾルバーとフィルター、プラガブルな多要素認証、メタデータ駆動のフェデレーションを提供します。OpenID Connect プロバイダーは別の拡張として提供されています。Apache-2.0 の下でセルフホストのみで、コンソーシアムとパートナーベンダーがサポートしています。",
+    "de": "Quelloffener SAML-2.0-Identitätsanbieter des Shibboleth Consortium, Standard in Forschungs- und Bildungsföderationen wie eduGAIN. Version 5 ist die unterstützte Linie und läuft in Java-Servlet-Containern. Bietet SAML-2.0- und CAS-Single-Sign-on, einen flexiblen Attribute Resolver und Filter, steckbare Multi-Faktor-Authentifizierung und metadatengesteuerte Föderation. Ein OpenID-Connect-Provider ist als separate Erweiterung verfügbar. Ausschließlich selbst gehostet unter Apache-2.0, unterstützt vom Konsortium und von Partneranbietern.",
+    "pt": "Provedor de identidade SAML 2.0 de código aberto do Shibboleth Consortium, padrão em federações de pesquisa e educação como a eduGAIN. A versão 5 é a linha com suporte e roda em contêineres de servlets Java. Oferece single sign-on SAML 2.0 e CAS, um resolvedor e filtro de atributos flexível, autenticação multifator plugável e federação orientada por metadados. Um provedor OpenID Connect está disponível como extensão separada. Somente auto-hospedado, sob Apache-2.0, com suporte do consórcio e de fornecedores parceiros.",
+    "zh": "来自 Shibboleth 联盟的开源 SAML 2.0 身份提供方，是 eduGAIN 等科研和教育联合体中的标准。版本 5 是受支持的版本线，运行在 Java Servlet 容器上。提供 SAML 2.0 和 CAS 单点登录、灵活的属性解析器和过滤器、可插拔的多因素认证以及由元数据驱动的联合。OpenID Connect 提供方作为独立扩展提供。仅支持自托管，采用 Apache-2.0 许可证，由联盟和合作伙伴厂商提供支持。"
+  },
   "identifier": "shibboleth",
   "aliases": ["Shibboleth IdP"],
   "status": "active",
@@ -11,8 +18,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/shibboleth.svg"
   },
-  "website": "https://shibboleth.net",
-  "documentationUrl": "https://shibboleth.atlassian.net/wiki/spaces/IDP5/overview",
+  "website": {
+    "en": "https://shibboleth.net"
+  },
+  "documentationUrl": {
+    "en": "https://shibboleth.atlassian.net/wiki/spaces/IDP5/overview"
+  },
   "license": "Apache-2.0",
   "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
   "openSource": {
@@ -22,15 +33,31 @@
   "governance": "foundation",
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Free and open source, no usage limits.",
+    "freeTierLimit": {
+      "en": "Free and open source, no usage limits.",
+      "es": "Gratuito y de código abierto, sin límites de uso.",
+      "ja": "無料のオープンソースで、利用上限はありません。",
+      "de": "Kostenlos und quelloffen, keine Nutzungsbeschränkungen.",
+      "pt": "Gratuito e de código aberto, sem limites de uso.",
+      "zh": "免费且开源，无使用限制。"
+    },
     "pricingModel": "open-source",
-    "pricingUrl": "https://shibboleth.net",
+    "pricingUrl": {
+      "en": "https://shibboleth.net"
+    },
     "hasEnterprisePlan": false,
     "contactSalesRequired": false,
     "plans": [
       {
         "name": "Open source",
-        "price": "Free"
+        "price": {
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料",
+          "de": "Kostenlos",
+          "pt": "Gratuito",
+          "zh": "免费"
+        }
       }
     ]
   },
@@ -140,7 +167,6 @@
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "description": "Core SAML 2.0 identity provider.",
       "links": ["https://shibboleth.atlassian.net/wiki/spaces/IDP5/overview"],
       "plans": ["Open source"]
     },
@@ -362,7 +388,14 @@
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Self-hosted Java web application.",
+      "description": {
+        "en": "Self-hosted Java web application.",
+        "es": "Aplicación web Java autoalojada.",
+        "ja": "セルフホスト型の Java Web アプリケーション。",
+        "de": "Selbst gehostete Java-Webanwendung.",
+        "pt": "Aplicação web Java auto-hospedada.",
+        "zh": "自托管 Java Web 应用。"
+      },
       "plans": ["Open source"]
     },
     {

@@ -34,6 +34,13 @@ Browse and compare this data on [Nacho](https://nacho.cerberauth.com/):
 
 - `providers/<id>.json` — one file per provider. Shared metadata (name, abstract,
   website, license, nationality, icon, pricing) plus:
+  - Translatable text and language-specific URLs are objects keyed by BCP 47 language tag, with `en` required and
+    used as the default language: `"abstract": { "en": "…", "fr": "…" }`,
+    `"documentationUrl": { "en": "https://example.com/docs", "fr": "https://example.com/fr/docs" }`. Most providers
+    only have `en`; add other languages only when a real translation or localized page exists. This applies to
+    `abstract`, `website`, `documentationUrl`, `changelogUrl`, `statusPageUrl`, `communityUrl`, `vendor.url`,
+    `pricing.pricingUrl`, `pricing.freeTierLimit`, `pricing.plans[].price`, `sla.url`, `sla.scope`,
+    `features[].description`, `oidc.features[].description` and `features[].addOn.price`.
   - `type` — optional, `platform` (default; standalone hosted or self-hosted
     service/server) or `library` (embedded in the host application). Libraries
     may also list the `languages` they can be embedded in.

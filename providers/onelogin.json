@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "OneLogin",
-  "abstract": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list.",
+  "abstract": {
+    "en": "Commercial cloud identity and access management product for workforce single sign-on, now the main product of One Identity, which acquired OneLogin in 2021. Acts as an OpenID Connect and SAML identity provider, with an OIDC API that supports the authorization code, implicit, refresh token, password, client credentials and device code flows, PKCE, token introspection and revocation, and dynamic client registration. Sold through sales-quoted plans, with no public price list.",
+    "es": "Producto comercial de gestión de identidades y accesos en la nube para el inicio de sesión único de la plantilla, ahora el producto principal de One Identity, que adquirió OneLogin en 2021. Actúa como proveedor de identidad OpenID Connect y SAML, con una API OIDC que admite los flujos de código de autorización, implícito, token de actualización, contraseña, credenciales de cliente y código de dispositivo, PKCE, introspección y revocación de tokens, y registro dinámico de clientes. Se vende mediante planes presupuestados por el área comercial, sin lista de precios pública.",
+    "ja": "ワークフォース向けシングルサインオンのための商用クラウドIDおよびアクセス管理製品。2021年にOneLoginを買収したOne Identityの主力製品となっています。OpenID ConnectおよびSAMLのIDプロバイダーとして動作し、OIDC APIは認可コード、インプリシット、リフレッシュトークン、パスワード、クライアントクレデンシャル、デバイスコードの各フロー、PKCE、トークンイントロスペクションと失効、動的クライアント登録をサポートします。営業見積もり制のプランで販売されており、公開価格表はありません。",
+    "de": "Kommerzielles Cloud-Produkt für Identity and Access Management für Workforce-Single-Sign-on, heute das Hauptprodukt von One Identity, das OneLogin 2021 übernommen hat. Fungiert als OpenID-Connect- und SAML-Identitätsanbieter, mit einer OIDC-API, die die Flows Authorization Code, Implicit, Refresh Token, Password, Client Credentials und Device Code, PKCE, Token-Introspektion und -Widerruf sowie Dynamic Client Registration unterstützt. Vertrieben über vom Vertrieb angebotene Pläne, ohne öffentliche Preisliste.",
+    "pt": "Produto comercial de gerenciamento de identidade e acesso em nuvem para single sign-on da força de trabalho, hoje o principal produto da One Identity, que adquiriu o OneLogin em 2021. Atua como provedor de identidade OpenID Connect e SAML, com uma API OIDC que oferece suporte aos fluxos authorization code, implicit, refresh token, password, client credentials e device code, PKCE, introspecção e revogação de tokens e registro dinâmico de clientes. Vendido por meio de planos sob orçamento da equipe de vendas, sem tabela de preços pública.",
+    "zh": "用于员工单点登录的商业云身份与访问管理产品，现为 One Identity 的主要产品，One Identity 于 2021 年收购了 OneLogin。作为 OpenID Connect 和 SAML 身份提供方，其 OIDC API 支持授权码、隐式、刷新令牌、密码、客户端凭证和设备码流程、PKCE、令牌内省和撤销以及动态客户端注册。通过销售报价的方案销售，没有公开价目表。"
+  },
   "identifier": "onelogin",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,8 +17,12 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/onelogin.svg"
   },
-  "website": "https://www.onelogin.com",
-  "documentationUrl": "https://developers.onelogin.com",
+  "website": {
+    "en": "https://www.onelogin.com"
+  },
+  "documentationUrl": {
+    "en": "https://developers.onelogin.com"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -20,7 +31,9 @@
   "nationality": "USA",
   "vendor": {
     "name": "One Identity",
-    "url": "https://www.oneidentity.com"
+    "url": {
+      "en": "https://www.oneidentity.com"
+    }
   },
   "foundedYear": 2009,
   "acquiredBy": {
@@ -30,13 +43,22 @@
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "per_user",
-    "pricingUrl": "https://www.onelogin.com/pricing",
+    "pricingUrl": {
+      "en": "https://www.onelogin.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Custom",
-        "price": "Quoted per user by sales"
+        "price": {
+          "en": "Quoted per user by sales",
+          "es": "Presupuestado por usuario por el área comercial",
+          "ja": "ユーザーあたりの金額は営業が見積もり",
+          "de": "Pro Benutzer vom Vertrieb angeboten",
+          "pt": "Cotado por usuário pelo time de vendas",
+          "zh": "由销售按用户报价"
+        }
       }
     ]
   },
@@ -135,7 +157,14 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "OpenID Connect API under /oidc/2.",
+      "description": {
+        "en": "OpenID Connect API under /oidc/2.",
+        "es": "API de OpenID Connect en /oidc/2.",
+        "ja": "/oidc/2 配下のOpenID Connect API。",
+        "de": "OpenID-Connect-API unter /oidc/2.",
+        "pt": "API OpenID Connect em /oidc/2.",
+        "zh": "/oidc/2 下的 OpenID Connect API。"
+      },
       "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
       "plans": ["Custom"]
     },
@@ -153,7 +182,14 @@
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OIDC client credentials grant for machine-to-machine access.",
+      "description": {
+        "en": "OIDC client credentials grant for machine-to-machine access.",
+        "es": "Concesión de credenciales de cliente OIDC para el acceso máquina a máquina.",
+        "ja": "マシン間アクセスのためのOIDCクライアントクレデンシャルグラント。",
+        "de": "OIDC-Client-Credentials-Grant für den Machine-to-Machine-Zugriff.",
+        "pt": "Concessão client credentials do OIDC para acesso máquina a máquina.",
+        "zh": "用于机器对机器访问的 OIDC 客户端凭证授权。"
+      },
       "links": ["https://developers.onelogin.com/docs/openid-connect/api/client-credentials-grant/"],
       "plans": ["Custom"]
     },
@@ -689,7 +725,14 @@
       {
         "identifier": "pkce_extension",
         "status": "supported",
-        "description": "S256 and plain.",
+        "description": {
+          "en": "S256 and plain.",
+          "es": "S256 y plain.",
+          "ja": "S256とplain。",
+          "de": "S256 und plain.",
+          "pt": "S256 e plain.",
+          "zh": "S256 和 plain。"
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },
@@ -723,7 +766,14 @@
       {
         "identifier": "userinfo_endpoint",
         "status": "supported",
-        "description": "Served at /oidc/2/me.",
+        "description": {
+          "en": "Served at /oidc/2/me.",
+          "es": "Servido en /oidc/2/me.",
+          "ja": "/oidc/2/me で提供されます。",
+          "de": "Bereitgestellt unter /oidc/2/me.",
+          "pt": "Disponível em /oidc/2/me.",
+          "zh": "位于 /oidc/2/me。"
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },
@@ -748,7 +798,14 @@
       {
         "identifier": "openid_connect_discovery_endpoint",
         "status": "supported",
-        "description": "Per-subdomain document at /oidc/2/.well-known/openid-configuration.",
+        "description": {
+          "en": "Per-subdomain document at /oidc/2/.well-known/openid-configuration.",
+          "es": "Documento por subdominio en /oidc/2/.well-known/openid-configuration.",
+          "ja": "サブドメインごとのドキュメントが /oidc/2/.well-known/openid-configuration にあります。",
+          "de": "Dokument pro Subdomain unter /oidc/2/.well-known/openid-configuration.",
+          "pt": "Documento por subdomínio em /oidc/2/.well-known/openid-configuration.",
+          "zh": "位于 /oidc/2/.well-known/openid-configuration 的按子域名文档。"
+        },
         "links": ["https://developers.onelogin.com/openid-connect/api/provider-config"],
         "plans": ["Custom"]
       },

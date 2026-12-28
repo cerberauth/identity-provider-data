@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Beyond Identity",
-  "abstract": "Commercial identity security vendor selling phishing-resistant, passwordless MFA built on device-bound passkeys and device trust that checks the security posture of the endpoint before granting access. Integrates with existing SSO and identity providers, and also offers customer authentication. Recent focus is identity defense for non-human identities, covering devices and AI agents, with RealityCheck for deepfake defense and an AI Trust Layer. Aimed at workforce and zero trust use cases rather than as a full user directory. Pricing is published on request.",
+  "abstract": {
+    "en": "Commercial identity security vendor selling phishing-resistant, passwordless MFA built on device-bound passkeys and device trust that checks the security posture of the endpoint before granting access. Integrates with existing SSO and identity providers, and also offers customer authentication. Recent focus is identity defense for non-human identities, covering devices and AI agents, with RealityCheck for deepfake defense and an AI Trust Layer. Aimed at workforce and zero trust use cases rather than as a full user directory. Pricing is published on request.",
+    "es": "Proveedor comercial de seguridad de identidad que ofrece MFA sin contraseña y resistente al phishing, basada en passkeys vinculadas al dispositivo y en confianza del dispositivo, que comprueba el estado de seguridad del endpoint antes de conceder acceso. Se integra con SSO y proveedores de identidad existentes, y también ofrece autenticación de clientes. Su foco reciente es la defensa de identidad para identidades no humanas, incluidos dispositivos y agentes de IA, con RealityCheck para la defensa contra deepfakes y una AI Trust Layer. Orientado a casos de uso de fuerza laboral y zero trust, más que a ser un directorio de usuarios completo. Los precios se publican bajo solicitud.",
+    "ja": "フィッシング耐性のあるパスワードレス MFA を提供する商用のアイデンティティセキュリティベンダーです。デバイスバインド型パスキーと、アクセスを許可する前にエンドポイントのセキュリティ状態を確認するデバイストラストを基盤としています。既存の SSO や ID プロバイダーと統合でき、顧客認証にも対応します。最近は、デバイスや AI エージェントを含む非人間 ID の保護に注力しており、ディープフェイク対策の RealityCheck や AI Trust Layer を提供しています。完全なユーザーディレクトリではなく、ワークフォースやゼロトラストのユースケースを対象としています。料金は要問い合わせです。",
+    "de": "Kommerzieller Anbieter für Identitätssicherheit, der phishing-resistente, passwortlose MFA auf Basis geräte-gebundener Passkeys und Gerätevertrauen anbietet, wobei der Sicherheitszustand des Endgeräts vor der Zugriffsgewährung geprüft wird. Lässt sich in bestehende SSO- und Identitätsanbieter integrieren und bietet auch Kundenauthentifizierung. Der aktuelle Schwerpunkt liegt auf dem Identitätsschutz für nicht-menschliche Identitäten, also Geräte und KI-Agenten, mit RealityCheck zur Deepfake-Abwehr und einem AI Trust Layer. Ausgerichtet auf Workforce- und Zero-Trust-Anwendungsfälle, nicht als vollständiges Benutzerverzeichnis. Die Preise werden auf Anfrage veröffentlicht.",
+    "pt": "Fornecedor comercial de segurança de identidade que vende MFA sem senha e resistente a phishing, construído sobre passkeys vinculadas ao dispositivo e confiança no dispositivo, que verifica a postura de segurança do endpoint antes de conceder acesso. Integra-se aos provedores de SSO e de identidade existentes e também oferece autenticação de clientes. O foco recente é a defesa de identidade para identidades não humanas, abrangendo dispositivos e agentes de IA, com o RealityCheck para defesa contra deepfakes e uma AI Trust Layer. Voltado a casos de uso de força de trabalho e zero trust, e não como um diretório de usuários completo. Os preços são divulgados sob consulta.",
+    "zh": "商业身份安全厂商，销售基于设备绑定通行密钥的抗钓鱼、无密码 MFA，以及在授予访问权限之前检查终端安全态势的设备信任。可与现有 SSO 和身份提供方集成，同时也提供客户认证。近期重点是针对非人类身份（涵盖设备和 AI 智能体）的身份防御，包括用于深度伪造防御的 RealityCheck 和 AI Trust Layer。面向员工和零信任场景，而不是完整的用户目录。定价按需提供。"
+  },
   "identifier": "beyond-identity",
   "status": "active",
   "deploymentModels": ["saas"],
@@ -10,7 +17,9 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/beyond-identity.svg"
   },
-  "website": "https://www.beyondidentity.com",
+  "website": {
+    "en": "https://www.beyondidentity.com"
+  },
   "license": "Proprietary",
   "openSource": {
     "isOpenSource": false
@@ -18,18 +27,29 @@
   "governance": "vendor_led",
   "vendor": {
     "name": "Beyond Identity",
-    "url": "https://www.beyondidentity.com"
+    "url": {
+      "en": "https://www.beyondidentity.com"
+    }
   },
   "pricing": {
     "hasFreeTier": false,
     "pricingModel": "custom",
-    "pricingUrl": "https://www.beyondidentity.com",
+    "pricingUrl": {
+      "en": "https://www.beyondidentity.com"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "plans": [
       {
         "name": "Enterprise",
-        "price": "Custom"
+        "price": {
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム",
+          "de": "Individuell",
+          "pt": "Personalizado",
+          "zh": "定制"
+        }
       }
     ]
   },
@@ -48,7 +68,14 @@
     {
       "identifier": "passkey_authentication",
       "status": "supported",
-      "description": "Device-bound passkeys replace passwords.",
+      "description": {
+        "en": "Device-bound passkeys replace passwords.",
+        "es": "Las passkeys vinculadas al dispositivo sustituyen a las contraseñas.",
+        "ja": "デバイスバインド型パスキーがパスワードに代わります。",
+        "de": "Geräte-gebundene Passkeys ersetzen Passwörter.",
+        "pt": "Passkeys vinculadas ao dispositivo substituem as senhas.",
+        "zh": "设备绑定的通行密钥取代密码。"
+      },
       "links": ["https://www.beyondidentity.com"],
       "plans": ["Enterprise"]
     },
@@ -90,7 +117,14 @@
     {
       "identifier": "webauthn_mfa",
       "status": "supported",
-      "description": "Phishing-resistant MFA.",
+      "description": {
+        "en": "Phishing-resistant MFA.",
+        "es": "MFA resistente al phishing.",
+        "ja": "フィッシング耐性のある MFA。",
+        "de": "Phishing-resistente MFA.",
+        "pt": "MFA resistente a phishing.",
+        "zh": "抗钓鱼的 MFA。"
+      },
       "links": ["https://www.beyondidentity.com"],
       "plans": ["Enterprise"]
     },
@@ -117,7 +151,14 @@
     {
       "identifier": "adaptive_mfa",
       "status": "supported",
-      "description": "Access decisions use device trust and posture.",
+      "description": {
+        "en": "Access decisions use device trust and posture.",
+        "es": "Las decisiones de acceso utilizan la confianza y el estado del dispositivo.",
+        "ja": "アクセス判断にデバイストラストとセキュリティ状態を使用します。",
+        "de": "Zugriffsentscheidungen basieren auf Gerätevertrauen und Gerätezustand.",
+        "pt": "As decisões de acesso usam a confiança e a postura do dispositivo.",
+        "zh": "访问决策使用设备信任和安全态势。"
+      },
       "links": ["https://www.beyondidentity.com"],
       "plans": ["Enterprise"]
     },
@@ -424,7 +465,6 @@
     {
       "identifier": "device_fingerprinting",
       "status": "supported",
-      "description": "Device trust.",
       "links": ["https://www.beyondidentity.com"],
       "plans": ["Enterprise"]
     },
@@ -561,7 +601,14 @@
     {
       "identifier": "agentic_identity",
       "status": "supported",
-      "description": "Identity defense for AI agents and non-human identities.",
+      "description": {
+        "en": "Identity defense for AI agents and non-human identities.",
+        "es": "Defensa de identidad para agentes de IA e identidades no humanas.",
+        "ja": "AI エージェントおよび非人間 ID のための ID 防御。",
+        "de": "Identitätsschutz für KI-Agenten und nicht-menschliche Identitäten.",
+        "pt": "Defesa de identidade para agentes de IA e identidades não humanas.",
+        "zh": "针对 AI 智能体和非人类身份的身份防御。"
+      },
       "links": ["https://www.beyondidentity.com"],
       "plans": ["Enterprise"]
     },

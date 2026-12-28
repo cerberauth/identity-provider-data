@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "SuperTokens",
-  "abstract": "Open-source embedded authentication with no redirects — auth runs on your own domain. Recipe-based modular architecture. Self-hostable for free on PostgreSQL or MySQL, with optional managed cloud. Core differentiator: no hosted login page, no vendor domain in the auth flow.",
+  "abstract": {
+    "en": "Open-source embedded authentication with no redirects — auth runs on your own domain. Recipe-based modular architecture. Self-hostable for free on PostgreSQL or MySQL, with optional managed cloud. Core differentiator: no hosted login page, no vendor domain in the auth flow.",
+    "es": "Autenticación integrada de código abierto sin redirecciones: la autenticación se ejecuta en tu propio dominio. Arquitectura modular basada en recipes. Se puede autoalojar gratis sobre PostgreSQL o MySQL, con nube gestionada opcional. Diferenciador principal: sin página de inicio de sesión alojada ni dominio del proveedor en el flujo de autenticación.",
+    "ja": "リダイレクトなしのオープンソース組み込み型認証で、認証は自社のドメイン上で動作します。レシピベースのモジュラーアーキテクチャです。PostgreSQL または MySQL で無料でセルフホストでき、オプションでマネージドクラウドも利用できます。最大の差別化要因は、ホスト型ログインページがなく、認証フローにベンダーのドメインが登場しないことです。",
+    "de": "Quelloffene eingebettete Authentifizierung ohne Weiterleitungen – die Authentifizierung läuft auf Ihrer eigenen Domain. Modulare Architektur auf Basis von Recipes. Kostenlos selbst hostbar auf PostgreSQL oder MySQL, optional mit verwalteter Cloud. Zentrales Unterscheidungsmerkmal: keine gehostete Login-Seite, keine Anbieter-Domain im Authentifizierungsablauf.",
+    "pt": "Autenticação incorporada de código aberto sem redirecionamentos — a autenticação roda no seu próprio domínio. Arquitetura modular baseada em recipes. Auto-hospedável gratuitamente em PostgreSQL ou MySQL, com nuvem gerenciada opcional. Principal diferencial: sem página de login hospedada e sem domínio do fornecedor no fluxo de autenticação.",
+    "zh": "开源的嵌入式认证，无需重定向——认证在您自己的域名上运行。基于配方（recipe）的模块化架构。可在 PostgreSQL 或 MySQL 上免费自托管，并提供可选的托管云。核心差异化：没有托管登录页面，认证流程中没有厂商域名。"
+  },
   "identifier": "supertokens",
   "status": "active",
   "deploymentModels": ["saas", "self_hosted"],
@@ -10,9 +17,15 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/supertokens.svg"
   },
-  "website": "https://supertokens.com",
-  "documentationUrl": "https://supertokens.com/docs",
-  "communityUrl": "https://supertokens.com/discord",
+  "website": {
+    "en": "https://supertokens.com"
+  },
+  "documentationUrl": {
+    "en": "https://supertokens.com/docs"
+  },
+  "communityUrl": {
+    "en": "https://supertokens.com/discord"
+  },
   "github": "https://github.com/supertokens/supertokens-core",
   "repositories": [
     {
@@ -36,28 +49,53 @@
   "nationality": "USA",
   "vendor": {
     "name": "SuperTokens",
-    "url": "https://supertokens.com"
+    "url": {
+      "en": "https://supertokens.com"
+    }
   },
   "foundedYear": 2019,
   "pricing": {
     "hasFreeTier": true,
-    "freeTierLimit": "Unlimited (self-hosted) / 5,000 MAU (managed cloud)",
+    "freeTierLimit": {
+      "en": "Unlimited (self-hosted) / 5,000 MAU (managed cloud)",
+      "es": "Ilimitado (autoalojado) / 5.000 MAU (nube gestionada)",
+      "ja": "無制限（セルフホスト）/ 5,000 MAU（マネージドクラウド）",
+      "de": "Unbegrenzt (selbst gehostet) / 5.000 MAU (verwaltete Cloud)",
+      "pt": "Ilimitado (auto-hospedado) / 5.000 MAU (nuvem gerenciada)",
+      "zh": "无限制（自托管）/ 5,000 MAU（托管云）"
+    },
     "freeTierMau": 5000,
     "pricingModel": "mau",
-    "pricingUrl": "https://supertokens.com/pricing",
+    "pricingUrl": {
+      "en": "https://supertokens.com/pricing"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Self-hosted",
-        "price": "Free",
+        "price": {
+          "en": "Free",
+          "es": "Gratis",
+          "ja": "無料",
+          "de": "Kostenlos",
+          "pt": "Gratuito",
+          "zh": "免费"
+        },
         "amount": 0,
         "deployment": "self_hosted"
       },
       {
         "name": "Managed Cloud",
-        "price": "$0.02/MAU (min $100/month after 5K MAU)",
+        "price": {
+          "en": "$0.02/MAU (min $100/month after 5K MAU)",
+          "es": "$0.02/MAU (mínimo $100/mes después de 5K MAU)",
+          "ja": "$0.02/MAU（5K MAU 超過後は最低 $100/月）",
+          "de": "0,02 $/MAU (mindestens 100 $/Monat nach 5.000 MAU)",
+          "pt": "US$ 0,02/MAU (mínimo de US$ 100/mês após 5 mil MAU)",
+          "zh": "$0.02/MAU（超过 5K MAU 后每月最低 $100）"
+        },
         "deployment": "saas",
         "amount": 0,
         "usage": {
@@ -72,7 +110,14 @@
       },
       {
         "name": "Enterprise",
-        "price": "Custom",
+        "price": {
+          "en": "Custom",
+          "es": "Personalizado",
+          "ja": "カスタム",
+          "de": "Individuell",
+          "pt": "Personalizado",
+          "zh": "定制"
+        },
         "deployment": "saas"
       }
     ]
@@ -146,7 +191,14 @@
       "identifier": "username_and_password_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email/password authentication via the EmailPassword recipe. Supports sign-up, sign-in, email verification, and password reset flows. Username-based auth also available via the EmailPassword recipe with username as the login identifier. Pre-built React and React Native UI components included.",
+      "description": {
+        "en": "Email/password authentication via the EmailPassword recipe. Supports sign-up, sign-in, email verification, and password reset flows. Username-based auth also available via the EmailPassword recipe with username as the login identifier. Pre-built React and React Native UI components included.",
+        "es": "Autenticación con correo y contraseña mediante la recipe EmailPassword. Admite registro, inicio de sesión, verificación de correo y restablecimiento de contraseña. También está disponible la autenticación por nombre de usuario mediante la recipe EmailPassword usando el nombre de usuario como identificador de inicio de sesión. Incluye componentes de interfaz prediseñados para React y React Native.",
+        "ja": "EmailPassword レシピによるメール/パスワード認証です。サインアップ、サインイン、メール検証、パスワードリセットの各フローをサポートします。ユーザー名をログイン識別子とするユーザー名ベースの認証も、EmailPassword レシピで利用できます。構築済みの React および React Native の UI コンポーネントが含まれます。",
+        "de": "Authentifizierung mit E-Mail/Passwort über das EmailPassword-Recipe. Unterstützt Abläufe für Registrierung, Anmeldung, E-Mail-Verifizierung und Passwort-Zurücksetzung. Die benutzernamenbasierte Authentifizierung ist ebenfalls über das EmailPassword-Recipe mit dem Benutzernamen als Login-Bezeichner verfügbar. Vorgefertigte React- und React-Native-UI-Komponenten inbegriffen.",
+        "pt": "Autenticação por e-mail/senha pelo recipe EmailPassword. Oferece suporte a fluxos de cadastro, login, verificação de e-mail e redefinição de senha. A autenticação por nome de usuário também está disponível pelo recipe EmailPassword, com o nome de usuário como identificador de login. Componentes de UI prontos para React e React Native incluídos.",
+        "zh": "通过 EmailPassword 配方实现邮箱/密码认证。支持注册、登录、邮箱验证和密码重置流程。通过 EmailPassword 配方也可使用以用户名作为登录标识符的基于用户名的认证。包含预构建的 React 和 React Native UI 组件。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -154,7 +206,14 @@
       "identifier": "social_sign_in_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Social login via the ThirdParty recipe. Built-in providers: Google, GitHub, Facebook, Apple, GitLab, Twitter/X, Discord, Bitbucket, LinkedIn, Okta, Active Directory, and any generic OIDC/OAuth2 provider. Can be combined with email/password via the ThirdPartyEmailPassword recipe.",
+      "description": {
+        "en": "Social login via the ThirdParty recipe. Built-in providers: Google, GitHub, Facebook, Apple, GitLab, Twitter/X, Discord, Bitbucket, LinkedIn, Okta, Active Directory, and any generic OIDC/OAuth2 provider. Can be combined with email/password via the ThirdPartyEmailPassword recipe.",
+        "es": "Inicio de sesión social mediante la recipe ThirdParty. Proveedores integrados: Google, GitHub, Facebook, Apple, GitLab, Twitter/X, Discord, Bitbucket, LinkedIn, Okta, Active Directory y cualquier proveedor OIDC/OAuth2 genérico. Se puede combinar con correo/contraseña mediante la recipe ThirdPartyEmailPassword.",
+        "ja": "ThirdParty レシピによるソーシャルログインです。組み込みプロバイダーは Google、GitHub、Facebook、Apple、GitLab、Twitter/X、Discord、Bitbucket、LinkedIn、Okta、Active Directory、および汎用の OIDC/OAuth2 プロバイダーです。ThirdPartyEmailPassword レシピを使うと、メール/パスワードと組み合わせることができます。",
+        "de": "Social Login über das ThirdParty-Recipe. Integrierte Anbieter: Google, GitHub, Facebook, Apple, GitLab, Twitter/X, Discord, Bitbucket, LinkedIn, Okta, Active Directory und jeder generische OIDC-/OAuth2-Anbieter. Über das Recipe ThirdPartyEmailPassword mit E-Mail/Passwort kombinierbar.",
+        "pt": "Login social pelo recipe ThirdParty. Provedores integrados: Google, GitHub, Facebook, Apple, GitLab, Twitter/X, Discord, Bitbucket, LinkedIn, Okta, Active Directory e qualquer provedor OIDC/OAuth2 genérico. Pode ser combinado com e-mail/senha pelo recipe ThirdPartyEmailPassword.",
+        "zh": "通过 ThirdParty 配方实现社交登录。内置提供方：Google、GitHub、Facebook、Apple、GitLab、Twitter/X、Discord、Bitbucket、LinkedIn、Okta、Active Directory，以及任何通用 OIDC/OAuth2 提供方。可通过 ThirdPartyEmailPassword 配方与邮箱/密码结合。"
+      },
       "links": ["https://supertokens.com/docs/authentication/social/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -162,7 +221,14 @@
       "identifier": "passkey_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Passkeys (FIDO2/WebAuthn) supported as a primary authentication method via the WebAuthn recipe. Users can register and authenticate with biometric authenticators (Touch ID, Face ID, Windows Hello) or hardware security keys. Auth runs on the developer's own domain.",
+      "description": {
+        "en": "Passkeys (FIDO2/WebAuthn) supported as a primary authentication method via the WebAuthn recipe. Users can register and authenticate with biometric authenticators (Touch ID, Face ID, Windows Hello) or hardware security keys. Auth runs on the developer's own domain.",
+        "es": "Passkeys (FIDO2/WebAuthn) admitidas como método de autenticación principal mediante la recipe WebAuthn. Los usuarios pueden registrarse y autenticarse con autenticadores biométricos (Touch ID, Face ID, Windows Hello) o llaves de seguridad físicas. La autenticación se ejecuta en el dominio propio del desarrollador.",
+        "ja": "パスキー（FIDO2/WebAuthn）は、WebAuthn レシピにより主要な認証方法としてサポートされます。ユーザーは生体認証（Touch ID、Face ID、Windows Hello）またはハードウェアセキュリティキーで登録および認証できます。認証は開発者自身のドメイン上で動作します。",
+        "de": "Passkeys (FIDO2/WebAuthn) werden über das WebAuthn-Recipe als primäre Authentifizierungsmethode unterstützt. Benutzer können sich mit biometrischen Authenticatoren (Touch ID, Face ID, Windows Hello) oder Hardware-Sicherheitsschlüsseln registrieren und authentifizieren. Die Authentifizierung läuft auf der eigenen Domain des Entwicklers.",
+        "pt": "Passkeys (FIDO2/WebAuthn) compatíveis como método de autenticação principal pelo recipe WebAuthn. Os usuários podem se cadastrar e se autenticar com autenticadores biométricos (Touch ID, Face ID, Windows Hello) ou chaves de segurança de hardware. A autenticação roda no domínio do próprio desenvolvedor.",
+        "zh": "通过 WebAuthn 配方支持通行密钥（FIDO2/WebAuthn）作为主要认证方式。用户可使用生物识别认证器（Touch ID、Face ID、Windows Hello）或硬件安全密钥注册和认证。认证在开发者自己的域名上运行。"
+      },
       "links": ["https://supertokens.com/docs/authentication/passkeys/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -170,7 +236,14 @@
       "identifier": "email_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email OTP (one-time code) for passwordless sign-in via the Passwordless recipe. Configurable code expiry and length. Can be combined with magic links in the same flow. SMTP configuration required.",
+      "description": {
+        "en": "Email OTP (one-time code) for passwordless sign-in via the Passwordless recipe. Configurable code expiry and length. Can be combined with magic links in the same flow. SMTP configuration required.",
+        "es": "OTP por correo (código de un solo uso) para inicio de sesión sin contraseña mediante la recipe Passwordless. Caducidad y longitud del código configurables. Se puede combinar con enlaces mágicos en el mismo flujo. Se requiere configuración SMTP.",
+        "ja": "Passwordless レシピによる、パスワードレスサインイン向けのメール OTP（ワンタイムコード）です。コードの有効期限と長さを設定できます。同じフロー内でマジックリンクと組み合わせることができます。SMTP の設定が必要です。",
+        "de": "E-Mail-OTP (Einmalcode) für die passwortlose Anmeldung über das Passwordless-Recipe. Konfigurierbare Ablaufzeit und Länge des Codes. Kann im selben Ablauf mit Magic Links kombiniert werden. SMTP-Konfiguration erforderlich.",
+        "pt": "OTP por e-mail (código de uso único) para login sem senha pelo recipe Passwordless. Validade e tamanho do código configuráveis. Pode ser combinado com magic links no mesmo fluxo. Exige configuração de SMTP.",
+        "zh": "通过 Passwordless 配方实现无密码登录的邮箱 OTP（一次性验证码）。验证码有效期和长度可配置。可在同一流程中与魔法链接结合。需要配置 SMTP。"
+      },
       "links": ["https://supertokens.com/docs/passwordless/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -178,7 +251,14 @@
       "identifier": "phone_passwordless_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Phone/SMS OTP for passwordless sign-in via the Passwordless recipe. Requires a configured SMS provider (Twilio, AWS SNS, or custom). Can be used alongside email OTP or standalone.",
+      "description": {
+        "en": "Phone/SMS OTP for passwordless sign-in via the Passwordless recipe. Requires a configured SMS provider (Twilio, AWS SNS, or custom). Can be used alongside email OTP or standalone.",
+        "es": "OTP por teléfono/SMS para inicio de sesión sin contraseña mediante la recipe Passwordless. Requiere un proveedor de SMS configurado (Twilio, AWS SNS o personalizado). Se puede usar junto con el OTP por correo o de forma independiente.",
+        "ja": "Passwordless レシピによる、パスワードレスサインイン向けの電話/SMS OTP です。SMS プロバイダー（Twilio、AWS SNS、またはカスタム）の設定が必要です。メール OTP と併用することも、単独で使用することもできます。",
+        "de": "Telefon-/SMS-OTP für die passwortlose Anmeldung über das Passwordless-Recipe. Erfordert einen konfigurierten SMS-Anbieter (Twilio, AWS SNS oder benutzerdefiniert). Kann neben E-Mail-OTP oder eigenständig verwendet werden.",
+        "pt": "OTP por telefone/SMS para login sem senha pelo recipe Passwordless. Exige um provedor de SMS configurado (Twilio, AWS SNS ou personalizado). Pode ser usado junto com o OTP por e-mail ou de forma independente.",
+        "zh": "通过 Passwordless 配方实现无密码登录的手机/短信 OTP。需要配置短信提供方（Twilio、AWS SNS 或自定义）。可与邮箱 OTP 一同使用，也可单独使用。"
+      },
       "links": ["https://supertokens.com/docs/passwordless/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -186,7 +266,14 @@
       "identifier": "magic_link_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Email magic link sign-in via the Passwordless recipe. One-time-use links sent to the user's email. Configurable expiry. Can be combined with OTP codes in the same flow (user sees both options).",
+      "description": {
+        "en": "Email magic link sign-in via the Passwordless recipe. One-time-use links sent to the user's email. Configurable expiry. Can be combined with OTP codes in the same flow (user sees both options).",
+        "es": "Inicio de sesión con enlace mágico por correo mediante la recipe Passwordless. Enlaces de un solo uso enviados al correo del usuario. Caducidad configurable. Se puede combinar con códigos OTP en el mismo flujo (el usuario ve ambas opciones).",
+        "ja": "Passwordless レシピによるメールのマジックリンクサインインです。ユーザーのメールアドレスに 1 回限り有効なリンクが送信されます。有効期限を設定できます。同じフロー内で OTP コードと組み合わせることができます（ユーザーには両方の選択肢が表示されます）。",
+        "de": "Anmeldung per E-Mail-Magic-Link über das Passwordless-Recipe. Einmal verwendbare Links, die an die E-Mail des Benutzers gesendet werden. Konfigurierbare Gültigkeit. Kann im selben Ablauf mit OTP-Codes kombiniert werden (der Benutzer sieht beide Optionen).",
+        "pt": "Login por magic link de e-mail pelo recipe Passwordless. Links de uso único enviados ao e-mail do usuário. Validade configurável. Pode ser combinado com códigos OTP no mesmo fluxo (o usuário vê as duas opções).",
+        "zh": "通过 Passwordless 配方实现邮件魔法链接登录。一次性使用的链接发送到用户邮箱。有效期可配置。可在同一流程中与 OTP 验证码结合（用户会看到两种选项）。"
+      },
       "links": ["https://supertokens.com/docs/passwordless/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -194,7 +281,14 @@
       "identifier": "anonymous_authentication",
       "status": "supported",
       "category": "authentication_methods",
-      "description": "Anonymous sessions supported via the Session recipe — a session cookie is issued without requiring login. Developers track anonymous activity server-side and can link the session to a real user account upon sign-up. No dedicated 'anonymous user' record is created until conversion.",
+      "description": {
+        "en": "Anonymous sessions supported via the Session recipe — a session cookie is issued without requiring login. Developers track anonymous activity server-side and can link the session to a real user account upon sign-up. No dedicated 'anonymous user' record is created until conversion.",
+        "es": "Sesiones anónimas admitidas mediante la recipe Session: se emite una cookie de sesión sin requerir inicio de sesión. Los desarrolladores registran la actividad anónima en el servidor y pueden vincular la sesión a una cuenta de usuario real al registrarse. No se crea ningún registro de «usuario anónimo» hasta la conversión.",
+        "ja": "Session レシピにより、ログイン不要でセッションクッキーを発行する匿名セッションがサポートされます。開発者は匿名のアクティビティをサーバー側で追跡し、サインアップ時にセッションを実在のユーザーアカウントに紐付けることができます。変換されるまで、専用の「匿名ユーザー」レコードは作成されません。",
+        "de": "Anonyme Sitzungen werden über das Session-Recipe unterstützt – ein Sitzungs-Cookie wird ausgestellt, ohne dass ein Login erforderlich ist. Entwickler verfolgen anonyme Aktivitäten serverseitig und können die Sitzung bei der Registrierung mit einem echten Benutzerkonto verknüpfen. Bis zur Umwandlung wird kein dedizierter „anonymer Benutzer“-Datensatz erstellt.",
+        "pt": "Sessões anônimas compatíveis pelo recipe Session — um cookie de sessão é emitido sem exigir login. Os desenvolvedores acompanham a atividade anônima no servidor e podem vincular a sessão a uma conta de usuário real no cadastro. Nenhum registro dedicado de 'usuário anônimo' é criado até a conversão.",
+        "zh": "通过 Session 配方支持匿名会话——无需登录即可签发会话 Cookie。开发者在服务端跟踪匿名活动，并可在注册时将会话关联到真实的用户账号。在转换之前不会创建专用的“匿名用户”记录。"
+      },
       "links": ["https://supertokens.com/docs/session/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -202,7 +296,14 @@
       "identifier": "totp_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "TOTP (Time-based One-Time Password) MFA via the TOTP recipe, part of the MFA module. Self-hosted: included at no extra cost. Managed cloud: +$0.01/MAU add-on (minimum $100/month). Works with any TOTP authenticator app (Google Authenticator, Authy, etc.).",
+      "description": {
+        "en": "TOTP (Time-based One-Time Password) MFA via the TOTP recipe, part of the MFA module. Self-hosted: included at no extra cost. Managed cloud: +$0.01/MAU add-on (minimum $100/month). Works with any TOTP authenticator app (Google Authenticator, Authy, etc.).",
+        "es": "MFA TOTP (contraseña de un solo uso basada en tiempo) mediante la recipe TOTP, parte del módulo MFA. Autoalojado: incluido sin coste adicional. Nube gestionada: complemento de +$0.01/MAU (mínimo $100/mes). Funciona con cualquier aplicación de autenticación TOTP (Google Authenticator, Authy, etc.).",
+        "ja": "MFA モジュールの一部である TOTP レシピによる TOTP（時間ベースのワンタイムパスワード）MFA です。セルフホスト：追加費用なしで含まれます。マネージドクラウド：+$0.01/MAU のアドオン（最低 $100/月）。TOTP 対応のあらゆる認証アプリ（Google Authenticator、Authy など）で動作します。",
+        "de": "TOTP-(Time-based-One-Time-Password-)MFA über das TOTP-Recipe, Teil des MFA-Moduls. Selbst gehostet: ohne Zusatzkosten enthalten. Verwaltete Cloud: Add-on für +0,01 $/MAU (Minimum 100 $/Monat). Funktioniert mit jeder TOTP-Authenticator-App (Google Authenticator, Authy usw.).",
+        "pt": "MFA TOTP (Time-based One-Time Password) pelo recipe TOTP, parte do módulo MFA. Auto-hospedado: incluído sem custo extra. Nuvem gerenciada: add-on de +US$ 0,01/MAU (mínimo de US$ 100/mês). Funciona com qualquer aplicativo autenticador TOTP (Google Authenticator, Authy etc.).",
+        "zh": "通过 TOTP 配方（MFA 模块的一部分）实现 TOTP（基于时间的一次性密码）MFA。自托管：无额外费用。托管云：+$0.01/MAU 附加组件（最低 $100/月）。适用于任何 TOTP 验证器应用（Google Authenticator、Authy 等）。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -210,7 +311,14 @@
       "identifier": "hotp_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "Counter-based HOTP is not supported. The MFA module supports TOTP (time-based), email OTP, and phone/SMS OTP as second factors.",
+      "description": {
+        "en": "Counter-based HOTP is not supported. The MFA module supports TOTP (time-based), email OTP, and phone/SMS OTP as second factors.",
+        "es": "HOTP basado en contador no es compatible. El módulo MFA admite TOTP (basado en tiempo), OTP por correo y OTP por teléfono/SMS como segundos factores.",
+        "ja": "カウンターベースの HOTP はサポートされていません。MFA モジュールは、第 2 要素として TOTP（時間ベース）、メール OTP、電話/SMS OTP をサポートします。",
+        "de": "Zählerbasiertes HOTP wird nicht unterstützt. Das MFA-Modul unterstützt TOTP (zeitbasiert), E-Mail-OTP und Telefon-/SMS-OTP als zweite Faktoren.",
+        "pt": "O HOTP baseado em contador não é compatível. O módulo MFA oferece suporte a TOTP (baseado em tempo), OTP por e-mail e OTP por telefone/SMS como segundos fatores.",
+        "zh": "不支持基于计数器的 HOTP。MFA 模块支持 TOTP（基于时间）、邮箱 OTP 和手机/短信 OTP 作为第二因素。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": []
     },
@@ -218,7 +326,14 @@
       "identifier": "u2f_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "U2F hardware security keys are not supported as a standalone MFA factor. WebAuthn/passkeys are available as a primary authentication method (not as a second factor). U2F is the predecessor spec to WebAuthn and not separately implemented.",
+      "description": {
+        "en": "U2F hardware security keys are not supported as a standalone MFA factor. WebAuthn/passkeys are available as a primary authentication method (not as a second factor). U2F is the predecessor spec to WebAuthn and not separately implemented.",
+        "es": "Las llaves de seguridad físicas U2F no se admiten como factor MFA independiente. WebAuthn/passkeys están disponibles como método de autenticación principal (no como segundo factor). U2F es la especificación predecesora de WebAuthn y no se implementa por separado.",
+        "ja": "U2F ハードウェアセキュリティキーは、単独の MFA 要素としてはサポートされていません。WebAuthn/パスキーは主要な認証方法として利用できます（第 2 要素としては不可）。U2F は WebAuthn の前身の仕様であり、個別には実装されていません。",
+        "de": "U2F-Hardware-Sicherheitsschlüssel werden nicht als eigenständiger MFA-Faktor unterstützt. WebAuthn/Passkeys stehen als primäre Authentifizierungsmethode zur Verfügung (nicht als zweiter Faktor). U2F ist die Vorgängerspezifikation von WebAuthn und wird nicht separat implementiert.",
+        "pt": "Chaves de segurança de hardware U2F não são compatíveis como fator de MFA independente. WebAuthn/passkeys estão disponíveis como método de autenticação principal (e não como segundo fator). O U2F é a especificação anterior ao WebAuthn e não é implementado separadamente.",
+        "zh": "不支持将 U2F 硬件安全密钥作为独立的 MFA 因素。WebAuthn/通行密钥作为主要认证方式提供（不作为第二因素）。U2F 是 WebAuthn 的前代规范，没有单独实现。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": []
     },
@@ -226,7 +341,14 @@
       "identifier": "webauthn_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "WebAuthn/passkeys are implemented as a primary authentication method in the WebAuthn recipe, not as an MFA second factor. Step-up to a passkey challenge as a second factor is not natively supported in the MFA module.",
+      "description": {
+        "en": "WebAuthn/passkeys are implemented as a primary authentication method in the WebAuthn recipe, not as an MFA second factor. Step-up to a passkey challenge as a second factor is not natively supported in the MFA module.",
+        "es": "WebAuthn/passkeys se implementan como método de autenticación principal en la recipe WebAuthn, no como segundo factor MFA. El step-up a un desafío de passkey como segundo factor no es compatible de forma nativa en el módulo MFA.",
+        "ja": "WebAuthn/パスキーは、MFA の第 2 要素ではなく、WebAuthn レシピの主要な認証方法として実装されています。第 2 要素としてのパスキーチャレンジへのステップアップは、MFA モジュールではネイティブにサポートされていません。",
+        "de": "WebAuthn/Passkeys sind im WebAuthn-Recipe als primäre Authentifizierungsmethode umgesetzt, nicht als zweiter MFA-Faktor. Ein Step-up zu einer Passkey-Prüfung als zweitem Faktor wird im MFA-Modul nicht nativ unterstützt.",
+        "pt": "WebAuthn/passkeys são implementados como método de autenticação principal no recipe WebAuthn, e não como segundo fator de MFA. O step-up para um desafio de passkey como segundo fator não é compatível nativamente no módulo MFA.",
+        "zh": "WebAuthn/通行密钥在 WebAuthn 配方中作为主要认证方式实现，而不是 MFA 第二因素。MFA 模块不原生支持将通行密钥质询作为第二因素升级。"
+      },
       "links": ["https://supertokens.com/docs/authentication/passkeys/introduction"],
       "plans": []
     },
@@ -234,7 +356,14 @@
       "identifier": "email_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Email OTP as a second factor via the MFA module (Passwordless recipe as an MFA step). Self-hosted: included. Managed cloud: +$0.01/MAU add-on for the MFA module.",
+      "description": {
+        "en": "Email OTP as a second factor via the MFA module (Passwordless recipe as an MFA step). Self-hosted: included. Managed cloud: +$0.01/MAU add-on for the MFA module.",
+        "es": "OTP por correo como segundo factor mediante el módulo MFA (recipe Passwordless como paso de MFA). Autoalojado: incluido. Nube gestionada: complemento de +$0.01/MAU para el módulo MFA.",
+        "ja": "MFA モジュール（MFA ステップとしての Passwordless レシピ）による、第 2 要素としてのメール OTP です。セルフホスト：含まれます。マネージドクラウド：MFA モジュールは +$0.01/MAU のアドオンです。",
+        "de": "E-Mail-OTP als zweiter Faktor über das MFA-Modul (Passwordless-Recipe als MFA-Schritt). Selbst gehostet: enthalten. Verwaltete Cloud: Add-on für +0,01 $/MAU für das MFA-Modul.",
+        "pt": "OTP por e-mail como segundo fator pelo módulo MFA (recipe Passwordless como etapa de MFA). Auto-hospedado: incluído. Nuvem gerenciada: add-on de +US$ 0,01/MAU para o módulo MFA.",
+        "zh": "通过 MFA 模块的邮箱 OTP 作为第二因素（Passwordless 配方作为 MFA 步骤）。自托管：包含。托管云：MFA 模块 +$0.01/MAU 附加组件。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -242,7 +371,14 @@
       "identifier": "phone_code_mfa",
       "status": "supported",
       "category": "mfa",
-      "description": "Phone/SMS OTP as a second factor via the MFA module. Requires a configured SMS provider (Twilio, AWS SNS, custom). Self-hosted: free. Managed cloud: +$0.01/MAU add-on for the MFA module.",
+      "description": {
+        "en": "Phone/SMS OTP as a second factor via the MFA module. Requires a configured SMS provider (Twilio, AWS SNS, custom). Self-hosted: free. Managed cloud: +$0.01/MAU add-on for the MFA module.",
+        "es": "OTP por teléfono/SMS como segundo factor mediante el módulo MFA. Requiere un proveedor de SMS configurado (Twilio, AWS SNS, personalizado). Autoalojado: gratis. Nube gestionada: complemento de +$0.01/MAU para el módulo MFA.",
+        "ja": "MFA モジュールによる、第 2 要素としての電話/SMS OTP です。SMS プロバイダー（Twilio、AWS SNS、カスタム）の設定が必要です。セルフホスト：無料。マネージドクラウド：MFA モジュールは +$0.01/MAU のアドオンです。",
+        "de": "Telefon-/SMS-OTP als zweiter Faktor über das MFA-Modul. Erfordert einen konfigurierten SMS-Anbieter (Twilio, AWS SNS, benutzerdefiniert). Selbst gehostet: kostenlos. Verwaltete Cloud: Add-on für +0,01 $/MAU für das MFA-Modul.",
+        "pt": "OTP por telefone/SMS como segundo fator pelo módulo MFA. Exige um provedor de SMS configurado (Twilio, AWS SNS, personalizado). Auto-hospedado: gratuito. Nuvem gerenciada: add-on de +US$ 0,01/MAU para o módulo MFA.",
+        "zh": "通过 MFA 模块的手机/短信 OTP 作为第二因素。需要配置短信提供方（Twilio、AWS SNS、自定义）。自托管：免费。托管云：MFA 模块 +$0.01/MAU 附加组件。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -250,7 +386,14 @@
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "Recovery/backup codes are not natively supported as a built-in MFA fallback. Developers must implement a custom recovery flow.",
+      "description": {
+        "en": "Recovery/backup codes are not natively supported as a built-in MFA fallback. Developers must implement a custom recovery flow.",
+        "es": "Los códigos de recuperación/respaldo no son compatibles de forma nativa como alternativa MFA integrada. Los desarrolladores deben implementar un flujo de recuperación personalizado.",
+        "ja": "リカバリー/バックアップコードは、組み込みの MFA フォールバックとしてはネイティブにサポートされていません。開発者はカスタムのリカバリーフローを実装する必要があります。",
+        "de": "Wiederherstellungs-/Backup-Codes werden nicht nativ als integrierter MFA-Fallback unterstützt. Entwickler müssen einen eigenen Wiederherstellungsablauf umsetzen.",
+        "pt": "Códigos de recuperação/backup não são compatíveis nativamente como contingência de MFA integrada. Os desenvolvedores precisam implementar um fluxo de recuperação personalizado.",
+        "zh": "不原生支持将恢复/备用码作为内置的 MFA 回退方式。开发者必须实现自定义恢复流程。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": []
     },
@@ -258,7 +401,14 @@
       "identifier": "push_notification_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "Push notification MFA (e.g., Duo push, custom push) is not natively supported. Not in the MFA module.",
+      "description": {
+        "en": "Push notification MFA (e.g., Duo push, custom push) is not natively supported. Not in the MFA module.",
+        "es": "El MFA con notificaciones push (p. ej., Duo push, push personalizado) no es compatible de forma nativa. No está en el módulo MFA.",
+        "ja": "プッシュ通知 MFA（Duo プッシュ、カスタムプッシュなど）はネイティブにサポートされていません。MFA モジュールには含まれていません。",
+        "de": "Push-Benachrichtigungs-MFA (z. B. Duo Push, benutzerdefinierter Push) wird nicht nativ unterstützt. Nicht im MFA-Modul.",
+        "pt": "O MFA por notificação push (por exemplo, Duo push, push personalizado) não é compatível nativamente. Não está no módulo MFA.",
+        "zh": "不原生支持推送通知 MFA（例如 Duo 推送、自定义推送）。MFA 模块中没有。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": []
     },
@@ -266,7 +416,14 @@
       "identifier": "adaptive_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "Risk-based or adaptive MFA is not natively supported. Custom adaptive logic can be implemented by overriding the MFA recipe functions in the backend SDK to evaluate risk signals before requiring a second factor.",
+      "description": {
+        "en": "Risk-based or adaptive MFA is not natively supported. Custom adaptive logic can be implemented by overriding the MFA recipe functions in the backend SDK to evaluate risk signals before requiring a second factor.",
+        "es": "El MFA basado en riesgo o adaptativo no es compatible de forma nativa. Se puede implementar lógica adaptativa personalizada sobrescribiendo las funciones de la recipe MFA en el SDK de backend para evaluar señales de riesgo antes de exigir un segundo factor.",
+        "ja": "リスクベースまたはアダプティブ MFA はネイティブにサポートされていません。バックエンド SDK で MFA レシピの関数をオーバーライドし、第 2 要素を要求する前にリスクシグナルを評価することで、カスタムのアダプティブロジックを実装できます。",
+        "de": "Risikobasierte oder adaptive MFA wird nicht nativ unterstützt. Eigene adaptive Logik kann umgesetzt werden, indem die Funktionen des MFA-Recipes im Backend-SDK überschrieben werden, um Risikosignale auszuwerten, bevor ein zweiter Faktor verlangt wird.",
+        "pt": "O MFA adaptativo ou baseado em risco não é compatível nativamente. Uma lógica adaptativa personalizada pode ser implementada substituindo as funções do recipe MFA no SDK de backend para avaliar sinais de risco antes de exigir um segundo fator.",
+        "zh": "不原生支持基于风险或自适应的 MFA。可以通过覆盖后端 SDK 中的 MFA 配方函数，在要求第二因素之前评估风险信号，来实现自定义自适应逻辑。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": []
     },
@@ -274,7 +431,14 @@
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
       "category": "mfa",
-      "description": "No native Cisco Duo integration. Duo can be reached indirectly via SAML/OIDC SSO federation (Enterprise plan only).",
+      "description": {
+        "en": "No native Cisco Duo integration. Duo can be reached indirectly via SAML/OIDC SSO federation (Enterprise plan only).",
+        "es": "Sin integración nativa con Cisco Duo. Duo se puede alcanzar de forma indirecta mediante federación SSO SAML/OIDC (solo plan Enterprise).",
+        "ja": "Cisco Duo のネイティブな統合はありません。Duo には SAML/OIDC SSO フェデレーション（Enterprise プランのみ）を通じて間接的に接続できます。",
+        "de": "Keine native Cisco-Duo-Integration. Duo kann indirekt über die SAML-/OIDC-SSO-Föderation erreicht werden (nur im Enterprise-Tarif).",
+        "pt": "Sem integração nativa com o Cisco Duo. O Duo pode ser alcançado indiretamente pela federação de SSO SAML/OIDC (somente no plano Enterprise).",
+        "zh": "没有原生 Cisco Duo 集成。可通过 SAML/OIDC SSO 联合间接使用 Duo（仅限 Enterprise 方案）。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": []
     },
@@ -282,7 +446,14 @@
       "identifier": "step_up_authentication",
       "status": "partial",
       "category": "mfa",
-      "description": "Step-up authentication can be implemented by inspecting the session's completed_factors claim and requiring additional MFA factors for sensitive operations. No built-in declarative step-up policy — requires custom logic in the backend SDK overrides.",
+      "description": {
+        "en": "Step-up authentication can be implemented by inspecting the session's completed_factors claim and requiring additional MFA factors for sensitive operations. No built-in declarative step-up policy — requires custom logic in the backend SDK overrides.",
+        "es": "La autenticación step-up se puede implementar inspeccionando el claim completed_factors de la sesión y exigiendo factores MFA adicionales para operaciones sensibles. No hay una política step-up declarativa integrada: requiere lógica personalizada en las sobrescrituras del SDK de backend.",
+        "ja": "ステップアップ認証は、セッションの completed_factors クレームを検査し、機密性の高い操作に対して追加の MFA 要素を要求することで実装できます。組み込みの宣言的なステップアップポリシーはなく、バックエンド SDK のオーバーライドでカスタムロジックが必要です。",
+        "de": "Die Step-up-Authentifizierung kann umgesetzt werden, indem der Claim completed_factors der Sitzung geprüft und für sensible Vorgänge zusätzliche MFA-Faktoren verlangt werden. Keine integrierte deklarative Step-up-Richtlinie – erfordert eigene Logik in den Überschreibungen des Backend-SDK.",
+        "pt": "A autenticação step-up pode ser implementada inspecionando a claim completed_factors da sessão e exigindo fatores de MFA adicionais para operações sensíveis. Sem política declarativa de step-up integrada — exige lógica personalizada nas substituições do SDK de backend.",
+        "zh": "可通过检查会话的 completed_factors 声明并为敏感操作要求额外的 MFA 因素来实现升级认证。没有内置的声明式升级认证策略——需要在后端 SDK 覆盖中编写自定义逻辑。"
+      },
       "links": ["https://supertokens.com/docs/mfa/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -290,7 +461,14 @@
       "identifier": "oidc_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "SuperTokens acts as an OIDC/OAuth 2.1 provider. Issues JWTs with customizable claims for downstream service authorization. Standard OIDC endpoints available. Custom OIDC/OAuth2 providers can be added as social login via the ThirdParty recipe.",
+      "description": {
+        "en": "SuperTokens acts as an OIDC/OAuth 2.1 provider. Issues JWTs with customizable claims for downstream service authorization. Standard OIDC endpoints available. Custom OIDC/OAuth2 providers can be added as social login via the ThirdParty recipe.",
+        "es": "SuperTokens actúa como proveedor OIDC/OAuth 2.1. Emite JWT con claims personalizables para la autorización de servicios posteriores. Endpoints OIDC estándar disponibles. Se pueden añadir proveedores OIDC/OAuth2 personalizados como inicio de sesión social mediante la recipe ThirdParty.",
+        "ja": "SuperTokens は OIDC/OAuth 2.1 プロバイダーとして動作します。下流サービスの認可向けに、カスタマイズ可能なクレームを持つ JWT を発行します。標準の OIDC エンドポイントを利用できます。カスタムの OIDC/OAuth2 プロバイダーを、ThirdParty レシピを介してソーシャルログインとして追加できます。",
+        "de": "SuperTokens fungiert als OIDC-/OAuth-2.1-Provider. Stellt JWTs mit anpassbaren Claims für die Autorisierung nachgelagerter Dienste aus. Standard-OIDC-Endpunkte sind verfügbar. Benutzerdefinierte OIDC-/OAuth2-Anbieter können über das ThirdParty-Recipe als Social Login hinzugefügt werden.",
+        "pt": "O SuperTokens atua como provedor OIDC/OAuth 2.1. Emite JWTs com claims personalizáveis para a autorização de serviços downstream. Endpoints OIDC padrão disponíveis. Provedores OIDC/OAuth2 personalizados podem ser adicionados como login social pelo recipe ThirdParty.",
+        "zh": "SuperTokens 作为 OIDC/OAuth 2.1 提供方。签发带有可自定义声明的 JWT，用于下游服务授权。提供标准 OIDC 端点。可通过 ThirdParty 配方将自定义 OIDC/OAuth2 提供方添加为社交登录。"
+      },
       "links": ["https://supertokens.com/docs/authentication/social/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -298,7 +476,14 @@
       "identifier": "saml2_protocol",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "SAML 2.0 support available via the dedicated SAML recipe. Can act as a SAML SP connecting to external IdPs. Enterprise plan required for the SSO/SAML functionality in the managed cloud.",
+      "description": {
+        "en": "SAML 2.0 support available via the dedicated SAML recipe. Can act as a SAML SP connecting to external IdPs. Enterprise plan required for the SSO/SAML functionality in the managed cloud.",
+        "es": "Compatibilidad con SAML 2.0 mediante la recipe SAML dedicada. Puede actuar como SP SAML conectándose a IdP externos. Se requiere el plan Enterprise para la funcionalidad SSO/SAML en la nube gestionada.",
+        "ja": "専用の SAML レシピにより SAML 2.0 をサポートします。外部 IdP に接続する SAML SP として動作できます。マネージドクラウドで SSO/SAML 機能を利用するには、Enterprise プランが必要です。",
+        "de": "Die SAML-2.0-Unterstützung ist über das dedizierte SAML-Recipe verfügbar. Kann als SAML-SP fungieren, der sich mit externen IdPs verbindet. Für die SSO-/SAML-Funktionalität in der verwalteten Cloud ist der Enterprise-Tarif erforderlich.",
+        "pt": "Suporte a SAML 2.0 disponível pelo recipe SAML dedicado. Pode atuar como SP SAML que se conecta a IdPs externos. O plano Enterprise é necessário para a funcionalidade de SSO/SAML na nuvem gerenciada.",
+        "zh": "通过专用的 SAML 配方支持 SAML 2.0。可作为 SAML SP 连接到外部 IdP。托管云中的 SSO/SAML 功能需要 Enterprise 方案。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -306,7 +491,14 @@
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
       "category": "integration_protocols",
-      "description": "WS-Federation is not supported. SuperTokens supports OIDC and SAML 2.0 as federation protocols.",
+      "description": {
+        "en": "WS-Federation is not supported. SuperTokens supports OIDC and SAML 2.0 as federation protocols.",
+        "es": "WS-Federation no es compatible. SuperTokens admite OIDC y SAML 2.0 como protocolos de federación.",
+        "ja": "WS-Federation はサポートされていません。SuperTokens はフェデレーションプロトコルとして OIDC と SAML 2.0 をサポートします。",
+        "de": "WS-Federation wird nicht unterstützt. SuperTokens unterstützt OIDC und SAML 2.0 als Föderationsprotokolle.",
+        "pt": "O WS-Federation não é compatível. O SuperTokens oferece suporte a OIDC e SAML 2.0 como protocolos de federação.",
+        "zh": "不支持 WS-Federation。SuperTokens 支持 OIDC 和 SAML 2.0 作为联合协议。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": []
     },
@@ -314,7 +506,14 @@
       "identifier": "machine_to_machine",
       "status": "supported",
       "category": "integration_protocols",
-      "description": "Machine-to-machine authentication via the M2M recipe. Enterprise plan required on managed cloud. Self-hosted deployments can use the M2M recipe without restriction. Implements OAuth 2.1 client credentials flow.",
+      "description": {
+        "en": "Machine-to-machine authentication via the M2M recipe. Enterprise plan required on managed cloud. Self-hosted deployments can use the M2M recipe without restriction. Implements OAuth 2.1 client credentials flow.",
+        "es": "Autenticación machine-to-machine mediante la recipe M2M. Se requiere el plan Enterprise en la nube gestionada. Las implementaciones autoalojadas pueden usar la recipe M2M sin restricciones. Implementa el flujo OAuth 2.1 client credentials.",
+        "ja": "M2M レシピによるマシン間認証です。マネージドクラウドでは Enterprise プランが必要です。セルフホスト環境では制限なく M2M レシピを利用できます。OAuth 2.1 クライアントクレデンシャルフローを実装しています。",
+        "de": "Machine-to-Machine-Authentifizierung über das M2M-Recipe. In der verwalteten Cloud ist der Enterprise-Tarif erforderlich. Selbst gehostete Bereitstellungen können das M2M-Recipe ohne Einschränkung nutzen. Implementiert den OAuth-2.1-Client-Credentials-Flow.",
+        "pt": "Autenticação máquina a máquina pelo recipe M2M. O plano Enterprise é necessário na nuvem gerenciada. As implantações auto-hospedadas podem usar o recipe M2M sem restrição. Implementa o fluxo client credentials do OAuth 2.1.",
+        "zh": "通过 M2M 配方进行机器对机器认证。托管云上需要 Enterprise 方案。自托管部署可无限制使用 M2M 配方。实现 OAuth 2.1 客户端凭证流程。"
+      },
       "links": ["https://supertokens.com/docs/authentication/m2m/introduction"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -323,7 +522,14 @@
       "identifier": "oidc_federation",
       "status": "supported",
       "category": "identity_federation",
-      "description": "OIDC enterprise SSO federation via the ThirdParty recipe and dedicated SSO module. Enterprise plan required on managed cloud. Any OIDC-compliant IdP supported (Okta, Auth0, Google Workspace, etc.). Self-hosted includes this without restrictions.",
+      "description": {
+        "en": "OIDC enterprise SSO federation via the ThirdParty recipe and dedicated SSO module. Enterprise plan required on managed cloud. Any OIDC-compliant IdP supported (Okta, Auth0, Google Workspace, etc.). Self-hosted includes this without restrictions.",
+        "es": "Federación SSO empresarial OIDC mediante la recipe ThirdParty y el módulo SSO dedicado. Se requiere el plan Enterprise en la nube gestionada. Se admite cualquier IdP compatible con OIDC (Okta, Auth0, Google Workspace, etc.). El autoalojado lo incluye sin restricciones.",
+        "ja": "ThirdParty レシピと専用の SSO モジュールによる OIDC エンタープライズ SSO フェデレーションです。マネージドクラウドでは Enterprise プランが必要です。OIDC に準拠したあらゆる IdP（Okta、Auth0、Google Workspace など）をサポートします。セルフホストでは制限なく利用できます。",
+        "de": "OIDC-Enterprise-SSO-Föderation über das ThirdParty-Recipe und das dedizierte SSO-Modul. In der verwalteten Cloud ist der Enterprise-Tarif erforderlich. Jeder OIDC-konforme IdP wird unterstützt (Okta, Auth0, Google Workspace usw.). Selbst gehostet enthält dies ohne Einschränkungen.",
+        "pt": "Federação de SSO corporativo OIDC pelo recipe ThirdParty e pelo módulo SSO dedicado. O plano Enterprise é necessário na nuvem gerenciada. Qualquer IdP compatível com OIDC é aceito (Okta, Auth0, Google Workspace etc.). O auto-hospedado inclui isso sem restrições.",
+        "zh": "通过 ThirdParty 配方和专用 SSO 模块实现 OIDC 企业 SSO 联合。托管云上需要 Enterprise 方案。支持任何符合 OIDC 的 IdP（Okta、Auth0、Google Workspace 等）。自托管包含此功能且无限制。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -332,7 +538,14 @@
       "identifier": "saml_federation",
       "status": "supported",
       "category": "identity_federation",
-      "description": "SAML 2.0 enterprise IdP federation. Enterprise plan required on managed cloud. Any SAML 2.0 IdP supported (Microsoft Entra ID, Okta, etc.). Self-hosted deployments have full access to the SAML recipe.",
+      "description": {
+        "en": "SAML 2.0 enterprise IdP federation. Enterprise plan required on managed cloud. Any SAML 2.0 IdP supported (Microsoft Entra ID, Okta, etc.). Self-hosted deployments have full access to the SAML recipe.",
+        "es": "Federación de IdP empresariales SAML 2.0. Se requiere el plan Enterprise en la nube gestionada. Se admite cualquier IdP SAML 2.0 (Microsoft Entra ID, Okta, etc.). Las implementaciones autoalojadas tienen acceso completo a la recipe SAML.",
+        "ja": "SAML 2.0 によるエンタープライズ IdP フェデレーションです。マネージドクラウドでは Enterprise プランが必要です。あらゆる SAML 2.0 IdP（Microsoft Entra ID、Okta など）をサポートします。セルフホスト環境では SAML レシピにフルアクセスできます。",
+        "de": "SAML-2.0-Enterprise-IdP-Föderation. In der verwalteten Cloud ist der Enterprise-Tarif erforderlich. Jeder SAML-2.0-IdP wird unterstützt (Microsoft Entra ID, Okta usw.). Selbst gehostete Bereitstellungen haben vollen Zugriff auf das SAML-Recipe.",
+        "pt": "Federação de IdP corporativo SAML 2.0. O plano Enterprise é necessário na nuvem gerenciada. Qualquer IdP SAML 2.0 é aceito (Microsoft Entra ID, Okta etc.). As implantações auto-hospedadas têm acesso total ao recipe SAML.",
+        "zh": "SAML 2.0 企业 IdP 联合。托管云上需要 Enterprise 方案。支持任何 SAML 2.0 IdP（Microsoft Entra ID、Okta 等）。自托管部署可完整使用 SAML 配方。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -341,7 +554,14 @@
       "identifier": "active_directory_ldap",
       "status": "not_supported",
       "category": "identity_federation",
-      "description": "No native LDAP or Active Directory connector. AD can be federated via SAML 2.0 or OIDC using Microsoft Entra ID (Azure AD) as an IdP via the ThirdParty recipe.",
+      "description": {
+        "en": "No native LDAP or Active Directory connector. AD can be federated via SAML 2.0 or OIDC using Microsoft Entra ID (Azure AD) as an IdP via the ThirdParty recipe.",
+        "es": "Sin conector nativo de LDAP ni Active Directory. AD se puede federar mediante SAML 2.0 u OIDC usando Microsoft Entra ID (Azure AD) como IdP a través de la recipe ThirdParty.",
+        "ja": "ネイティブの LDAP または Active Directory コネクターはありません。AD は、ThirdParty レシピを介して Microsoft Entra ID（Azure AD）を IdP として使用し、SAML 2.0 または OIDC でフェデレーションできます。",
+        "de": "Kein nativer LDAP- oder Active-Directory-Konnektor. AD kann über SAML 2.0 oder OIDC mit Microsoft Entra ID (Azure AD) als IdP über das ThirdParty-Recipe föderiert werden.",
+        "pt": "Sem conector nativo de LDAP ou Active Directory. O AD pode ser federado por SAML 2.0 ou OIDC, usando o Microsoft Entra ID (Azure AD) como IdP pelo recipe ThirdParty.",
+        "zh": "没有原生的 LDAP 或 Active Directory 连接器。AD 可通过 ThirdParty 配方，使用 Microsoft Entra ID（Azure AD）作为 IdP，通过 SAML 2.0 或 OIDC 联合。"
+      },
       "links": ["https://supertokens.com/docs/authentication/enterprise/saml"],
       "plans": []
     },
@@ -349,7 +569,14 @@
       "identifier": "azure_ad_integration",
       "status": "supported",
       "category": "identity_federation",
-      "description": "Microsoft Entra ID (Azure AD) supported as a social login provider via the ThirdParty recipe (OAuth2/OIDC). For enterprise SSO with SAML or OIDC federation, the Enterprise plan (or self-hosted) is required.",
+      "description": {
+        "en": "Microsoft Entra ID (Azure AD) supported as a social login provider via the ThirdParty recipe (OAuth2/OIDC). For enterprise SSO with SAML or OIDC federation, the Enterprise plan (or self-hosted) is required.",
+        "es": "Microsoft Entra ID (Azure AD) se admite como proveedor de inicio de sesión social mediante la recipe ThirdParty (OAuth2/OIDC). Para SSO empresarial con federación SAML u OIDC, se requiere el plan Enterprise (o autoalojado).",
+        "ja": "Microsoft Entra ID（Azure AD）は、ThirdParty レシピ（OAuth2/OIDC）を介してソーシャルログインプロバイダーとしてサポートされます。SAML または OIDC フェデレーションによるエンタープライズ SSO には、Enterprise プラン（またはセルフホスト）が必要です。",
+        "de": "Microsoft Entra ID (Azure AD) wird über das ThirdParty-Recipe (OAuth2/OIDC) als Social-Login-Anbieter unterstützt. Für Enterprise-SSO mit SAML- oder OIDC-Föderation ist der Enterprise-Tarif (oder selbst gehostet) erforderlich.",
+        "pt": "O Microsoft Entra ID (Azure AD) é compatível como provedor de login social pelo recipe ThirdParty (OAuth2/OIDC). Para SSO corporativo com federação SAML ou OIDC, é necessário o plano Enterprise (ou auto-hospedado).",
+        "zh": "Microsoft Entra ID（Azure AD）通过 ThirdParty 配方（OAuth2/OIDC）支持作为社交登录提供方。对于 SAML 或 OIDC 联合的企业 SSO，需要 Enterprise 方案（或自托管）。"
+      },
       "links": ["https://supertokens.com/docs/authentication/social/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -357,7 +584,14 @@
       "identifier": "bulk_user_import",
       "status": "supported",
       "category": "user_management",
-      "description": "Bulk user import via the User Import API — accepts arrays of users with credentials, metadata, and roles. Supports importing users without triggering sign-up hooks. Available on all plans.",
+      "description": {
+        "en": "Bulk user import via the User Import API — accepts arrays of users with credentials, metadata, and roles. Supports importing users without triggering sign-up hooks. Available on all plans.",
+        "es": "Importación masiva de usuarios mediante la User Import API, que acepta arrays de usuarios con credenciales, metadatos y roles. Permite importar usuarios sin activar los hooks de registro. Disponible en todos los planes.",
+        "ja": "User Import API によるバルクユーザーインポートです。認証情報、メタデータ、ロールを含むユーザーの配列を受け付けます。サインアップフックを発火させずにユーザーをインポートできます。すべてのプランで利用できます。",
+        "de": "Massenimport von Benutzern über die User-Import-API – akzeptiert Arrays von Benutzern mit Zugangsdaten, Metadaten und Rollen. Unterstützt den Import von Benutzern, ohne Hooks zur Registrierung auszulösen. In allen Tarifen verfügbar.",
+        "pt": "Importação de usuários em massa pela User Import API — aceita arrays de usuários com credenciais, metadados e funções. Oferece suporte à importação de usuários sem acionar hooks de cadastro. Disponível em todos os planos.",
+        "zh": "通过 User Import API 批量导入用户——接受带有凭证、元数据和角色的用户数组。支持在不触发注册钩子的情况下导入用户。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -365,7 +599,14 @@
       "identifier": "password_hash_import",
       "status": "supported",
       "category": "user_management",
-      "description": "Password hash import supported for bcrypt, Argon2, and Firebase scrypt hashes. Users can sign in with their original passwords immediately post-migration without a reset step.",
+      "description": {
+        "en": "Password hash import supported for bcrypt, Argon2, and Firebase scrypt hashes. Users can sign in with their original passwords immediately post-migration without a reset step.",
+        "es": "Importación de hashes de contraseña compatible con bcrypt, Argon2 y hashes scrypt de Firebase. Los usuarios pueden iniciar sesión con sus contraseñas originales inmediatamente después de la migración, sin necesidad de restablecerlas.",
+        "ja": "bcrypt、Argon2、Firebase scrypt のハッシュのパスワードハッシュインポートをサポートします。ユーザーは移行直後から、リセット手順なしで元のパスワードでサインインできます。",
+        "de": "Der Import von Passwort-Hashes wird für bcrypt-, Argon2- und Firebase-scrypt-Hashes unterstützt. Benutzer können sich nach der Migration sofort mit ihren ursprünglichen Passwörtern anmelden, ohne einen Schritt zum Zurücksetzen.",
+        "pt": "A importação de hashes de senha é compatível para hashes bcrypt, Argon2 e scrypt do Firebase. Os usuários podem entrar com as senhas originais imediatamente após a migração, sem uma etapa de redefinição.",
+        "zh": "支持导入 bcrypt、Argon2 和 Firebase scrypt 哈希的密码哈希。用户在迁移后可立即使用原密码登录，无需重置步骤。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -373,7 +614,14 @@
       "identifier": "bulk_user_export",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No dedicated REST API for bulk user export. On self-hosted deployments, users can be exported by querying the SuperTokens database (PostgreSQL or MySQL) directly. No export tooling provided out of the box.",
+      "description": {
+        "en": "No dedicated REST API for bulk user export. On self-hosted deployments, users can be exported by querying the SuperTokens database (PostgreSQL or MySQL) directly. No export tooling provided out of the box.",
+        "es": "No hay una API REST dedicada para la exportación masiva de usuarios. En implementaciones autoalojadas, los usuarios se pueden exportar consultando directamente la base de datos de SuperTokens (PostgreSQL o MySQL). No se proporcionan herramientas de exportación de serie.",
+        "ja": "バルクユーザーエクスポート用の専用 REST API はありません。セルフホスト環境では、SuperTokens のデータベース（PostgreSQL または MySQL）に直接クエリを実行してユーザーをエクスポートできます。エクスポート用のツールは標準では提供されていません。",
+        "de": "Keine dedizierte REST-API für den Massenexport von Benutzern. Bei selbst gehosteten Bereitstellungen können Benutzer exportiert werden, indem die SuperTokens-Datenbank (PostgreSQL oder MySQL) direkt abgefragt wird. Es wird kein Export-Tooling mitgeliefert.",
+        "pt": "Sem API REST dedicada para exportação de usuários em massa. Em implantações auto-hospedadas, os usuários podem ser exportados consultando diretamente o banco de dados do SuperTokens (PostgreSQL ou MySQL). Nenhuma ferramenta de exportação é fornecida de fábrica.",
+        "zh": "没有用于批量用户导出的专用 REST API。自托管部署中，可通过直接查询 SuperTokens 数据库（PostgreSQL 或 MySQL）导出用户。没有开箱即用的导出工具。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": []
     },
@@ -381,7 +629,14 @@
       "identifier": "bulk_user_update_delete",
       "status": "supported",
       "category": "user_management",
-      "description": "Bulk user operations available via the Admin API (Node.js, Python, Go, Java, .NET). Delete, update metadata, and revoke sessions for multiple users programmatically. No single batch endpoint — requires scripted individual API calls.",
+      "description": {
+        "en": "Bulk user operations available via the Admin API (Node.js, Python, Go, Java, .NET). Delete, update metadata, and revoke sessions for multiple users programmatically. No single batch endpoint — requires scripted individual API calls.",
+        "es": "Operaciones masivas de usuarios disponibles mediante la Admin API (Node.js, Python, Go, Java, .NET). Eliminar, actualizar metadatos y revocar sesiones de varios usuarios de forma programática. No hay un endpoint de lote único: requiere llamadas individuales a la API mediante scripts.",
+        "ja": "バルクユーザー操作は Admin API（Node.js、Python、Go、Java、.NET）で利用できます。複数のユーザーに対して、削除、メタデータの更新、セッションの失効をプログラムで実行できます。単一のバッチエンドポイントはなく、個別の API 呼び出しをスクリプトで実行する必要があります。",
+        "de": "Massenoperationen für Benutzer sind über die Admin-API verfügbar (Node.js, Python, Go, Java, .NET). Löschen, Aktualisieren von Metadaten und Widerrufen von Sessions für mehrere Benutzer programmatisch. Kein einzelner Batch-Endpunkt – erfordert skriptgesteuerte einzelne API-Aufrufe.",
+        "pt": "Operações de usuários em massa disponíveis pela Admin API (Node.js, Python, Go, Java, .NET). Exclua, atualize metadados e revogue sessões de vários usuários de forma programática. Sem endpoint único em lote — exige chamadas individuais de API por script.",
+        "zh": "可通过 Admin API（Node.js、Python、Go、Java、.NET）进行批量用户操作。以编程方式对多个用户执行删除、更新元数据和撤销会话。没有单一的批处理端点——需要编写脚本逐个调用 API。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -389,7 +644,14 @@
       "identifier": "upsert_on_import",
       "status": "not_supported",
       "category": "user_management",
-      "description": "The import API does not support upsert semantics. Importing a user whose email already exists will result in a duplicate or error. Pre-check for existing users before importing.",
+      "description": {
+        "en": "The import API does not support upsert semantics. Importing a user whose email already exists will result in a duplicate or error. Pre-check for existing users before importing.",
+        "es": "La API de importación no admite semántica de upsert. Importar un usuario cuyo correo ya existe provocará un duplicado o un error. Comprueba previamente si existen usuarios antes de importar.",
+        "ja": "インポート API は upsert のセマンティクスをサポートしていません。メールアドレスが既に存在するユーザーをインポートすると、重複またはエラーになります。インポート前に既存ユーザーを確認してください。",
+        "de": "Die Import-API unterstützt keine Upsert-Semantik. Der Import eines Benutzers, dessen E-Mail bereits existiert, führt zu einem Duplikat oder einem Fehler. Prüfen Sie vor dem Import auf bestehende Benutzer.",
+        "pt": "A API de importação não oferece suporte à semântica de upsert. Importar um usuário cujo e-mail já existe resulta em um duplicado ou em erro. Verifique previamente a existência de usuários antes de importar.",
+        "zh": "导入 API 不支持 upsert 语义。导入邮箱已存在的用户会导致重复或错误。导入前请先检查是否已存在用户。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": []
     },
@@ -397,7 +659,14 @@
       "identifier": "legacy_username_import",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No special handling for importing legacy usernames with non-standard characters. The EmailPassword recipe uses email as the primary login identifier. Username-based auth requires using the username field which enforces alphanumeric constraints.",
+      "description": {
+        "en": "No special handling for importing legacy usernames with non-standard characters. The EmailPassword recipe uses email as the primary login identifier. Username-based auth requires using the username field which enforces alphanumeric constraints.",
+        "es": "No hay un tratamiento especial para importar nombres de usuario heredados con caracteres no estándar. La recipe EmailPassword usa el correo como identificador de inicio de sesión principal. La autenticación por nombre de usuario requiere usar el campo de nombre de usuario, que impone restricciones alfanuméricas.",
+        "ja": "標準的でない文字を含むレガシーなユーザー名のインポートに対する特別な処理はありません。EmailPassword レシピは、メールアドレスを主要なログイン識別子として使用します。ユーザー名ベースの認証では username フィールドを使用する必要があり、英数字の制約が適用されます。",
+        "de": "Keine besondere Behandlung beim Import von Legacy-Benutzernamen mit nicht standardmäßigen Zeichen. Das EmailPassword-Recipe verwendet die E-Mail als primären Login-Bezeichner. Die benutzernamenbasierte Authentifizierung erfordert die Verwendung des Benutzernamenfelds, das alphanumerische Einschränkungen durchsetzt.",
+        "pt": "Sem tratamento especial para importar nomes de usuário legados com caracteres fora do padrão. O recipe EmailPassword usa o e-mail como identificador de login principal. A autenticação por nome de usuário exige o uso do campo de nome de usuário, que impõe restrições alfanuméricas.",
+        "zh": "对于包含非标准字符的旧版用户名，导入时没有特殊处理。EmailPassword 配方使用邮箱作为主要登录标识符。基于用户名的认证需要使用强制字母数字约束的用户名字段。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": []
     },
@@ -405,7 +674,14 @@
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
       "category": "user_management",
-      "description": "Importing pre-existing TOTP secrets or MFA enrollments is not supported. Users must re-enroll in MFA after migration.",
+      "description": {
+        "en": "Importing pre-existing TOTP secrets or MFA enrollments is not supported. Users must re-enroll in MFA after migration.",
+        "es": "No se admite la importación de secretos TOTP ni inscripciones MFA preexistentes. Los usuarios deben volver a inscribirse en MFA tras la migración.",
+        "ja": "既存の TOTP シークレットや MFA 登録のインポートはサポートされていません。ユーザーは移行後に MFA を再登録する必要があります。",
+        "de": "Der Import bereits vorhandener TOTP-Secrets oder MFA-Registrierungen wird nicht unterstützt. Benutzer müssen sich nach der Migration erneut für MFA registrieren.",
+        "pt": "A importação de segredos TOTP ou cadastros de MFA preexistentes não é compatível. Os usuários precisam recadastrar o MFA após a migração.",
+        "zh": "不支持导入已有的 TOTP 密钥或 MFA 注册信息。用户必须在迁移后重新注册 MFA。"
+      },
       "links": ["https://supertokens.com/docs/references/cdi/bulk-import/addbulkimportusers"],
       "plans": []
     },
@@ -413,7 +689,14 @@
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
       "category": "user_management",
-      "description": "SCIM 2.0 is not supported. User provisioning from enterprise IdPs must use the SuperTokens Admin API directly or a custom integration layer.",
+      "description": {
+        "en": "SCIM 2.0 is not supported. User provisioning from enterprise IdPs must use the SuperTokens Admin API directly or a custom integration layer.",
+        "es": "SCIM 2.0 no es compatible. El aprovisionamiento de usuarios desde IdP empresariales debe usar directamente la Admin API de SuperTokens o una capa de integración personalizada.",
+        "ja": "SCIM 2.0 はサポートされていません。エンタープライズ IdP からのユーザープロビジョニングには、SuperTokens Admin API を直接使用するか、カスタムの統合レイヤーを使用する必要があります。",
+        "de": "SCIM 2.0 wird nicht unterstützt. Die Benutzerbereitstellung aus Enterprise-IdPs muss die SuperTokens-Admin-API direkt oder eine eigene Integrationsschicht nutzen.",
+        "pt": "O SCIM 2.0 não é compatível. O provisionamento de usuários a partir de IdPs corporativos precisa usar a Admin API do SuperTokens diretamente ou uma camada de integração personalizada.",
+        "zh": "不支持 SCIM 2.0。来自企业 IdP 的用户预配必须直接使用 SuperTokens Admin API 或自定义集成层。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": []
     },
@@ -421,7 +704,14 @@
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No outbound SCIM provisioning to downstream applications.",
+      "description": {
+        "en": "No outbound SCIM provisioning to downstream applications.",
+        "es": "No hay aprovisionamiento SCIM saliente hacia aplicaciones posteriores.",
+        "ja": "下流のアプリケーションへのアウトバウンド SCIM プロビジョニングはありません。",
+        "de": "Keine ausgehende SCIM-Bereitstellung an nachgelagerte Anwendungen.",
+        "pt": "Sem provisionamento SCIM de saída para aplicativos downstream.",
+        "zh": "没有面向下游应用的出站 SCIM 预配。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": []
     },
@@ -429,7 +719,14 @@
       "identifier": "scim_groups",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No SCIM group management. Groups and roles are managed via the User Roles recipe.",
+      "description": {
+        "en": "No SCIM group management. Groups and roles are managed via the User Roles recipe.",
+        "es": "Sin gestión de grupos SCIM. Los grupos y roles se gestionan mediante la recipe User Roles.",
+        "ja": "SCIM グループ管理はありません。グループとロールは User Roles レシピで管理します。",
+        "de": "Keine SCIM-Gruppenverwaltung. Gruppen und Rollen werden über das User-Roles-Recipe verwaltet.",
+        "pt": "Sem gerenciamento de grupos SCIM. Grupos e funções são gerenciados pelo recipe User Roles.",
+        "zh": "没有 SCIM 群组管理。群组和角色通过 User Roles 配方管理。"
+      },
       "links": ["https://supertokens.com/docs/userroles/introduction"],
       "plans": []
     },
@@ -437,7 +734,14 @@
       "identifier": "jit_provisioning",
       "status": "supported",
       "category": "user_management",
-      "description": "Just-in-time provisioning: users are automatically created on first social/ThirdParty login. The sign-up override hook allows custom logic during provisioning (e.g., role assignment, metadata enrichment).",
+      "description": {
+        "en": "Just-in-time provisioning: users are automatically created on first social/ThirdParty login. The sign-up override hook allows custom logic during provisioning (e.g., role assignment, metadata enrichment).",
+        "es": "Aprovisionamiento just-in-time: los usuarios se crean automáticamente en el primer inicio de sesión social/ThirdParty. El hook de sobrescritura de registro permite lógica personalizada durante el aprovisionamiento (p. ej., asignación de roles, enriquecimiento de metadatos).",
+        "ja": "ジャストインタイムプロビジョニング：ユーザーは、最初のソーシャル/ThirdParty ログイン時に自動的に作成されます。サインアップのオーバーライドフックにより、プロビジョニング中にカスタムロジック（ロールの割り当て、メタデータの拡充など）を実行できます。",
+        "de": "Just-in-Time-Bereitstellung: Benutzer werden beim ersten Social-/ThirdParty-Login automatisch erstellt. Der Override-Hook für die Registrierung erlaubt eigene Logik während der Bereitstellung (z. B. Rollenzuweisung, Anreicherung von Metadaten).",
+        "pt": "Provisionamento just-in-time: os usuários são criados automaticamente no primeiro login social/ThirdParty. O hook de substituição do cadastro permite lógica personalizada durante o provisionamento (por exemplo, atribuição de funções, enriquecimento de metadados).",
+        "zh": "即时预配：用户在首次社交/ThirdParty 登录时自动创建。注册覆盖钩子允许在预配期间使用自定义逻辑（例如角色分配、元数据丰富）。"
+      },
       "links": ["https://supertokens.com/docs/authentication/social/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -445,7 +749,14 @@
       "identifier": "lazy_migration",
       "status": "supported",
       "category": "user_management",
-      "description": "Zero-downtime lazy migration supported: the EmailPassword sign-in override intercepts failed local auth, falls back to the legacy system to verify credentials, then creates the user locally on success. Bulk import API provides an alternative for pre-migration. Works on all plan tiers (self-hosted and managed cloud).",
+      "description": {
+        "en": "Zero-downtime lazy migration supported: the EmailPassword sign-in override intercepts failed local auth, falls back to the legacy system to verify credentials, then creates the user locally on success. Bulk import API provides an alternative for pre-migration. Works on all plan tiers (self-hosted and managed cloud).",
+        "es": "Migración perezosa (lazy migration) sin tiempo de inactividad: la sobrescritura de inicio de sesión de EmailPassword intercepta la autenticación local fallida, recurre al sistema heredado para verificar las credenciales y después crea el usuario localmente si tiene éxito. La API de importación masiva ofrece una alternativa para la premigración. Funciona en todos los niveles de plan (autoalojado y nube gestionada).",
+        "ja": "ゼロダウンタイムの遅延移行をサポートします。EmailPassword のサインインオーバーライドがローカル認証の失敗を捕捉し、レガシーシステムにフォールバックして認証情報を検証し、成功するとローカルにユーザーを作成します。事前移行の代替手段として、バルクインポート API も利用できます。すべてのプラン（セルフホストおよびマネージドクラウド）で動作します。",
+        "de": "Lazy Migration ohne Ausfallzeit wird unterstützt: Die Überschreibung der Anmeldung des EmailPassword-Recipes fängt eine fehlgeschlagene lokale Authentifizierung ab, greift zur Prüfung der Zugangsdaten auf das Legacy-System zurück und erstellt den Benutzer bei Erfolg lokal. Die Bulk-Import-API bietet eine Alternative zur Vorab-Migration. Funktioniert in allen Tarifstufen (selbst gehostet und verwaltete Cloud).",
+        "pt": "Migração gradual (lazy) sem tempo de inatividade compatível: a substituição do login do EmailPassword intercepta a autenticação local com falha, recorre ao sistema legado para verificar as credenciais e então cria o usuário localmente em caso de sucesso. A API de importação em massa oferece uma alternativa de pré-migração. Funciona em todos os níveis de plano (auto-hospedado e nuvem gerenciada).",
+        "zh": "支持零停机延迟迁移：EmailPassword 登录覆盖会拦截失败的本地认证，回退到旧系统验证凭证，成功后在本地创建用户。批量导入 API 提供迁移前的替代方案。适用于所有方案层级（自托管和托管云）。"
+      },
       "links": ["https://supertokens.com/docs/migration/account-migration"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -453,7 +764,14 @@
       "identifier": "self_service_profile_management",
       "status": "partial",
       "category": "user_management",
-      "description": "No built-in self-service profile management page. Users can update their own metadata and password via the SDK. Developers must build profile management UI using the supertokens-auth-react components or a custom implementation.",
+      "description": {
+        "en": "No built-in self-service profile management page. Users can update their own metadata and password via the SDK. Developers must build profile management UI using the supertokens-auth-react components or a custom implementation.",
+        "es": "No hay una página integrada de gestión de perfil de autoservicio. Los usuarios pueden actualizar sus propios metadatos y contraseña mediante el SDK. Los desarrolladores deben crear la interfaz de gestión de perfil con los componentes de supertokens-auth-react o una implementación personalizada.",
+        "ja": "組み込みのセルフサービスのプロフィール管理ページはありません。ユーザーは SDK を使って自身のメタデータとパスワードを更新できます。開発者は、supertokens-auth-react コンポーネントまたはカスタム実装を使ってプロフィール管理 UI を構築する必要があります。",
+        "de": "Keine integrierte Self-Service-Seite zur Profilverwaltung. Benutzer können ihre eigenen Metadaten und ihr Passwort über das SDK aktualisieren. Entwickler müssen die Oberfläche zur Profilverwaltung mit den Komponenten von supertokens-auth-react oder einer eigenen Implementierung bauen.",
+        "pt": "Sem página integrada de gerenciamento de perfil em autoatendimento. Os usuários podem atualizar os próprios metadados e a senha pelo SDK. Os desenvolvedores precisam criar a interface de gerenciamento de perfil com os componentes do supertokens-auth-react ou uma implementação personalizada.",
+        "zh": "没有内置的自助个人资料管理页面。用户可以通过 SDK 更新自己的元数据和密码。开发者必须使用 supertokens-auth-react 组件或自定义实现来构建个人资料管理 UI。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -461,7 +779,14 @@
       "identifier": "account_linking",
       "status": "supported",
       "category": "user_management",
-      "description": "Account linking supported via the Account Linking recipe — merges multiple login methods (email/password, social, passwordless) into a single user record. Managed cloud: +$0.005/MAU add-on. Self-hosted: included at no extra cost.",
+      "description": {
+        "en": "Account linking supported via the Account Linking recipe — merges multiple login methods (email/password, social, passwordless) into a single user record. Managed cloud: +$0.005/MAU add-on. Self-hosted: included at no extra cost.",
+        "es": "Vinculación de cuentas mediante la recipe Account Linking: combina varios métodos de inicio de sesión (correo/contraseña, social, sin contraseña) en un único registro de usuario. Nube gestionada: complemento de +$0.005/MAU. Autoalojado: incluido sin coste adicional.",
+        "ja": "Account Linking レシピによるアカウント連携をサポートします。複数のログイン方法（メール/パスワード、ソーシャル、パスワードレス）を 1 つのユーザーレコードに統合します。マネージドクラウド：+$0.005/MAU のアドオン。セルフホスト：追加費用なしで含まれます。",
+        "de": "Die Kontoverknüpfung wird über das Account-Linking-Recipe unterstützt – führt mehrere Login-Methoden (E-Mail/Passwort, Social, passwortlos) in einem einzigen Benutzerdatensatz zusammen. Verwaltete Cloud: Add-on für +0,005 $/MAU. Selbst gehostet: ohne Zusatzkosten enthalten.",
+        "pt": "A vinculação de contas é compatível pelo recipe Account Linking — mescla vários métodos de login (e-mail/senha, social, sem senha) em um único registro de usuário. Nuvem gerenciada: add-on de +US$ 0,005/MAU. Auto-hospedado: incluído sem custo extra.",
+        "zh": "通过 Account Linking 配方支持账号关联——将多种登录方式（邮箱/密码、社交、无密码）合并为一条用户记录。托管云：+$0.005/MAU 附加组件。自托管：无额外费用。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/account-linking/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -469,7 +794,14 @@
       "identifier": "user_blocking",
       "status": "supported",
       "category": "user_management",
-      "description": "Users can be banned/disabled via the Admin API or the built-in user management dashboard. Banned users have their active sessions revoked and cannot create new sessions.",
+      "description": {
+        "en": "Users can be banned/disabled via the Admin API or the built-in user management dashboard. Banned users have their active sessions revoked and cannot create new sessions.",
+        "es": "Los usuarios pueden ser bloqueados/deshabilitados mediante la Admin API o el panel integrado de gestión de usuarios. A los usuarios bloqueados se les revocan las sesiones activas y no pueden crear nuevas sesiones.",
+        "ja": "ユーザーは Admin API または組み込みのユーザー管理ダッシュボードで、禁止/無効化できます。禁止されたユーザーはアクティブなセッションが失効し、新しいセッションを作成できなくなります。",
+        "de": "Benutzer können über die Admin-API oder das integrierte Dashboard zur Benutzerverwaltung gesperrt/deaktiviert werden. Bei gesperrten Benutzern werden die aktiven Sitzungen widerrufen, und sie können keine neuen Sitzungen erstellen.",
+        "pt": "Os usuários podem ser banidos/desativados pela Admin API ou pelo painel de gerenciamento de usuários integrado. Os usuários banidos têm as sessões ativas revogadas e não conseguem criar novas sessões.",
+        "zh": "可通过 Admin API 或内置的用户管理控制台封禁/停用用户。被封禁的用户的活跃会话会被撤销，且无法创建新会话。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -477,7 +809,14 @@
       "identifier": "user_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "Arbitrary user metadata stored via the User Metadata recipe (a dedicated key-value store per user). Accessible from both the backend SDK and the frontend SDK (with appropriate permissions). Available on all plans.",
+      "description": {
+        "en": "Arbitrary user metadata stored via the User Metadata recipe (a dedicated key-value store per user). Accessible from both the backend SDK and the frontend SDK (with appropriate permissions). Available on all plans.",
+        "es": "Metadatos de usuario arbitrarios almacenados mediante la recipe User Metadata (un almacén clave-valor dedicado por usuario). Accesibles tanto desde el SDK de backend como desde el SDK de frontend (con los permisos adecuados). Disponible en todos los planes.",
+        "ja": "任意のユーザーメタデータを、User Metadata レシピ（ユーザーごとの専用のキーバリューストア）で保存します。バックエンド SDK とフロントエンド SDK の両方からアクセスできます（適切な権限が必要）。すべてのプランで利用できます。",
+        "de": "Beliebige Benutzer-Metadaten werden über das User-Metadata-Recipe gespeichert (ein dedizierter Schlüssel-Wert-Speicher pro Benutzer). Zugänglich sowohl über das Backend-SDK als auch über das Frontend-SDK (mit entsprechenden Berechtigungen). In allen Tarifen verfügbar.",
+        "pt": "Metadados arbitrários do usuário armazenados pelo recipe User Metadata (um repositório de chave-valor dedicado por usuário). Acessíveis pelo SDK de backend e pelo SDK de frontend (com as permissões adequadas). Disponível em todos os planos.",
+        "zh": "通过 User Metadata 配方存储任意用户元数据（每个用户专用的键值存储）。可从后端 SDK 和前端 SDK（带适当权限）访问。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/user-metadata"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -485,7 +824,14 @@
       "identifier": "app_metadata",
       "status": "supported",
       "category": "user_management",
-      "description": "Admin-controlled metadata stored via the User Metadata recipe. Server-side update ensures that sensitive app metadata (e.g., roles, plan info) cannot be modified by the end user. Custom JWT claims include this metadata.",
+      "description": {
+        "en": "Admin-controlled metadata stored via the User Metadata recipe. Server-side update ensures that sensitive app metadata (e.g., roles, plan info) cannot be modified by the end user. Custom JWT claims include this metadata.",
+        "es": "Metadatos controlados por el administrador almacenados mediante la recipe User Metadata. La actualización en el servidor garantiza que los metadatos sensibles de la aplicación (p. ej., roles, información del plan) no puedan ser modificados por el usuario final. Los claims JWT personalizados incluyen estos metadatos.",
+        "ja": "管理者が制御するメタデータを、User Metadata レシピで保存します。サーバー側で更新することで、機密性の高いアプリメタデータ（ロール、プラン情報など）をエンドユーザーが変更できないようにします。カスタム JWT クレームにこのメタデータを含められます。",
+        "de": "Von Administratoren kontrollierte Metadaten werden über das User-Metadata-Recipe gespeichert. Die serverseitige Aktualisierung stellt sicher, dass sensible App-Metadaten (z. B. Rollen, Planinformationen) nicht vom Endbenutzer geändert werden können. Benutzerdefinierte JWT-Claims enthalten diese Metadaten.",
+        "pt": "Metadados controlados pelo administrador armazenados pelo recipe User Metadata. A atualização no servidor garante que metadados sensíveis do aplicativo (por exemplo, funções, informações do plano) não possam ser modificados pelo usuário final. Claims JWT personalizadas incluem esses metadados.",
+        "zh": "通过 User Metadata 配方存储由管理员控制的元数据。服务端更新确保敏感的应用元数据（例如角色、方案信息）无法被终端用户修改。自定义 JWT 声明包含这些元数据。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/user-metadata"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -493,7 +839,14 @@
       "identifier": "metadata_size_limits",
       "status": "partial",
       "category": "user_management",
-      "description": "No officially documented metadata size limit. On self-hosted deployments, metadata is stored in the SuperTokens database (PostgreSQL or MySQL) as a JSON blob. Practical limits depend on database configuration. Large metadata payloads included in JWTs should be kept under 8 KB to avoid HTTP header issues.",
+      "description": {
+        "en": "No officially documented metadata size limit. On self-hosted deployments, metadata is stored in the SuperTokens database (PostgreSQL or MySQL) as a JSON blob. Practical limits depend on database configuration. Large metadata payloads included in JWTs should be kept under 8 KB to avoid HTTP header issues.",
+        "es": "No hay un límite de tamaño de metadatos documentado oficialmente. En implementaciones autoalojadas, los metadatos se almacenan en la base de datos de SuperTokens (PostgreSQL o MySQL) como un blob JSON. Los límites prácticos dependen de la configuración de la base de datos. Las cargas grandes de metadatos incluidas en JWT deben mantenerse por debajo de 8 KB para evitar problemas con las cabeceras HTTP.",
+        "ja": "公式に文書化されたメタデータのサイズ制限はありません。セルフホスト環境では、メタデータは SuperTokens のデータベース（PostgreSQL または MySQL）に JSON blob として保存されます。実用上の上限はデータベースの構成に依存します。JWT に含める大きなメタデータのペイロードは、HTTP ヘッダーの問題を避けるため 8 KB 未満に抑えてください。",
+        "de": "Es ist kein offizielles Größenlimit für Metadaten dokumentiert. Bei selbst gehosteten Bereitstellungen werden Metadaten als JSON-Blob in der SuperTokens-Datenbank (PostgreSQL oder MySQL) gespeichert. Die praktischen Limits hängen von der Datenbankkonfiguration ab. Große, in JWTs aufgenommene Metadaten-Payloads sollten unter 8 KB bleiben, um Probleme mit HTTP-Headern zu vermeiden.",
+        "pt": "Nenhum limite de tamanho de metadados documentado oficialmente. Em implantações auto-hospedadas, os metadados são armazenados no banco de dados do SuperTokens (PostgreSQL ou MySQL) como um blob JSON. Os limites práticos dependem da configuração do banco de dados. Payloads grandes de metadados incluídos em JWTs devem ficar abaixo de 8 KB para evitar problemas com cabeçalhos HTTP.",
+        "zh": "没有官方记载的元数据大小限制。自托管部署中，元数据以 JSON blob 形式存储在 SuperTokens 数据库（PostgreSQL 或 MySQL）中。实际限制取决于数据库配置。包含在 JWT 中的大型元数据载荷应保持在 8 KB 以内，以避免 HTTP 标头问题。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/user-metadata"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -501,7 +854,14 @@
       "identifier": "user_search",
       "status": "supported",
       "category": "user_management",
-      "description": "User search available via the built-in Admin Dashboard (filter by email, phone, recipe type) and via the Admin API. Search by email, phone number, and thirdparty provider supported. Available on all plans.",
+      "description": {
+        "en": "User search available via the built-in Admin Dashboard (filter by email, phone, recipe type) and via the Admin API. Search by email, phone number, and thirdparty provider supported. Available on all plans.",
+        "es": "Búsqueda de usuarios disponible mediante el Admin Dashboard integrado (filtrar por correo, teléfono, tipo de recipe) y mediante la Admin API. Se admite la búsqueda por correo, número de teléfono y proveedor thirdparty. Disponible en todos los planes.",
+        "ja": "ユーザー検索は、組み込みの Admin Dashboard（メール、電話番号、レシピの種類でフィルタリング）と Admin API で利用できます。メール、電話番号、ThirdParty プロバイダーによる検索をサポートします。すべてのプランで利用できます。",
+        "de": "Die Benutzersuche ist über das integrierte Admin-Dashboard (Filter nach E-Mail, Telefon, Recipe-Typ) und über die Admin-API verfügbar. Die Suche nach E-Mail, Telefonnummer und Third-Party-Anbieter wird unterstützt. In allen Tarifen verfügbar.",
+        "pt": "A pesquisa de usuários está disponível no painel de administração integrado (filtro por e-mail, telefone, tipo de recipe) e pela Admin API. A pesquisa por e-mail, número de telefone e provedor de terceiros é compatível. Disponível em todos os planos.",
+        "zh": "可通过内置的管理控制台（按邮箱、手机、配方类型过滤）和 Admin API 搜索用户。支持按邮箱、手机号码和第三方提供方搜索。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -509,7 +869,14 @@
       "identifier": "rbac",
       "status": "supported",
       "category": "user_management",
-      "description": "Role-Based Access Control via the User Roles recipe. Create roles, assign permissions to roles, assign roles to users and tenants. Roles and permissions included in session JWTs. Built-in API for role/permission management. Dashboard for admin management. Available on all plans.",
+      "description": {
+        "en": "Role-Based Access Control via the User Roles recipe. Create roles, assign permissions to roles, assign roles to users and tenants. Roles and permissions included in session JWTs. Built-in API for role/permission management. Dashboard for admin management. Available on all plans.",
+        "es": "Control de acceso basado en roles mediante la recipe User Roles. Permite crear roles, asignar permisos a roles y asignar roles a usuarios y tenants. Los roles y permisos se incluyen en los JWT de sesión. API integrada para la gestión de roles/permisos. Panel para la administración. Disponible en todos los planes.",
+        "ja": "User Roles レシピによるロールベースアクセス制御です。ロールの作成、ロールへの権限の割り当て、ユーザーやテナントへのロールの割り当てができます。ロールと権限はセッション JWT に含まれます。ロール/権限管理用の組み込み API があり、管理用のダッシュボードもあります。すべてのプランで利用できます。",
+        "de": "Rollenbasierte Zugriffskontrolle über das User-Roles-Recipe. Rollen erstellen, Berechtigungen Rollen zuweisen, Rollen Benutzern und Mandanten zuweisen. Rollen und Berechtigungen sind in Session-JWTs enthalten. Integrierte API zur Verwaltung von Rollen/Berechtigungen. Dashboard für die Admin-Verwaltung. In allen Tarifen verfügbar.",
+        "pt": "Controle de acesso baseado em função pelo recipe User Roles. Crie funções, atribua permissões às funções, atribua funções a usuários e tenants. Funções e permissões incluídas nos JWTs de sessão. API integrada para o gerenciamento de funções/permissões. Painel para a administração. Disponível em todos os planos.",
+        "zh": "通过 User Roles 配方实现基于角色的访问控制。创建角色，为角色分配权限，将角色分配给用户和租户。角色和权限包含在会话 JWT 中。内置用于角色/权限管理的 API。提供用于管理员管理的控制台。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/userroles/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -517,7 +884,14 @@
       "identifier": "organizations_multitenancy",
       "status": "supported",
       "category": "user_management",
-      "description": "Multi-tenancy via the Multi-tenancy recipe. Each tenant has isolated user pools, login methods, and SSO configurations. Supports tenant creation/deletion via Admin API, per-tenant login page, and shared users across tenants. Available on all plans.",
+      "description": {
+        "en": "Multi-tenancy via the Multi-tenancy recipe. Each tenant has isolated user pools, login methods, and SSO configurations. Supports tenant creation/deletion via Admin API, per-tenant login page, and shared users across tenants. Available on all plans.",
+        "es": "Multi-tenancy mediante la recipe Multi-tenancy. Cada tenant tiene grupos de usuarios, métodos de inicio de sesión y configuraciones SSO aislados. Admite la creación/eliminación de tenants mediante la Admin API, página de inicio de sesión por tenant y usuarios compartidos entre tenants. Disponible en todos los planes.",
+        "ja": "Multi-tenancy レシピによるマルチテナンシーです。各テナントは、分離されたユーザープール、ログイン方法、SSO 設定を持ちます。Admin API によるテナントの作成/削除、テナントごとのログインページ、テナント間でのユーザーの共有をサポートします。すべてのプランで利用できます。",
+        "de": "Mandantenfähigkeit über das Multi-Tenancy-Recipe. Jeder Mandant hat isolierte Benutzerpools, Login-Methoden und SSO-Konfigurationen. Unterstützt das Erstellen/Löschen von Mandanten über die Admin-API, eine Login-Seite pro Mandant und mandantenübergreifend geteilte Benutzer. In allen Tarifen verfügbar.",
+        "pt": "Multitenancy pelo recipe Multi-tenancy. Cada tenant tem pools de usuários, métodos de login e configurações de SSO isolados. Oferece suporte à criação/exclusão de tenants pela Admin API, página de login por tenant e usuários compartilhados entre tenants. Disponível em todos os planos.",
+        "zh": "通过 Multi-tenancy 配方实现多租户。每个租户都有独立的用户池、登录方式和 SSO 配置。支持通过 Admin API 创建/删除租户、按租户的登录页面以及跨租户共享用户。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/multitenancy/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -525,7 +899,14 @@
       "identifier": "password_strength_policy",
       "status": "supported",
       "category": "user_management",
-      "description": "Password strength policy configurable in the EmailPassword recipe initialization: minimum length, require uppercase/lowercase/numbers/special characters. Custom validators can be added via the override mechanism for more complex policies.",
+      "description": {
+        "en": "Password strength policy configurable in the EmailPassword recipe initialization: minimum length, require uppercase/lowercase/numbers/special characters. Custom validators can be added via the override mechanism for more complex policies.",
+        "es": "Política de robustez de contraseñas configurable en la inicialización de la recipe EmailPassword: longitud mínima, exigir mayúsculas/minúsculas/números/caracteres especiales. Se pueden añadir validadores personalizados mediante el mecanismo de sobrescritura para políticas más complejas.",
+        "ja": "パスワード強度ポリシーは EmailPassword レシピの初期化時に設定できます。最小長、大文字/小文字/数字/特殊文字の要求が可能です。より複雑なポリシーには、オーバーライドの仕組みを通じてカスタムバリデーターを追加できます。",
+        "de": "Die Richtlinie für die Passwortstärke ist bei der Initialisierung des EmailPassword-Recipes konfigurierbar: Mindestlänge, Anforderung von Groß-/Kleinbuchstaben, Ziffern und Sonderzeichen. Über den Override-Mechanismus können eigene Validatoren für komplexere Richtlinien ergänzt werden.",
+        "pt": "A política de força de senha é configurável na inicialização do recipe EmailPassword: tamanho mínimo, exigência de maiúsculas/minúsculas/números/caracteres especiais. Validadores personalizados podem ser adicionados pelo mecanismo de substituição para políticas mais complexas.",
+        "zh": "密码强度策略可在 EmailPassword 配方初始化时配置：最小长度、要求大写/小写/数字/特殊字符。可通过覆盖机制添加自定义验证器，以实现更复杂的策略。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -533,7 +914,14 @@
       "identifier": "username_restrictions",
       "status": "supported",
       "category": "user_management",
-      "description": "Username format restrictions configurable in the EmailPassword recipe. Custom username validators can be added via the override mechanism. Uniqueness is enforced natively.",
+      "description": {
+        "en": "Username format restrictions configurable in the EmailPassword recipe. Custom username validators can be added via the override mechanism. Uniqueness is enforced natively.",
+        "es": "Restricciones de formato de nombre de usuario configurables en la recipe EmailPassword. Se pueden añadir validadores de nombre de usuario personalizados mediante el mecanismo de sobrescritura. La unicidad se aplica de forma nativa.",
+        "ja": "ユーザー名の形式の制限は EmailPassword レシピで設定できます。オーバーライドの仕組みを通じて、カスタムのユーザー名バリデーターを追加できます。一意性はネイティブに強制されます。",
+        "de": "Einschränkungen des Benutzernamenformats sind im EmailPassword-Recipe konfigurierbar. Über den Override-Mechanismus können eigene Validatoren für Benutzernamen ergänzt werden. Die Eindeutigkeit wird nativ durchgesetzt.",
+        "pt": "As restrições de formato de nome de usuário são configuráveis no recipe EmailPassword. Validadores de nome de usuário personalizados podem ser adicionados pelo mecanismo de substituição. A unicidade é imposta nativamente.",
+        "zh": "用户名格式限制可在 EmailPassword 配方中配置。可通过覆盖机制添加自定义用户名验证器。唯一性由原生强制执行。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -541,7 +929,14 @@
       "identifier": "progressive_profiling",
       "status": "not_supported",
       "category": "user_management",
-      "description": "No built-in progressive profiling flow. Can be implemented at the application layer using User Metadata and custom UI.",
+      "description": {
+        "en": "No built-in progressive profiling flow. Can be implemented at the application layer using User Metadata and custom UI.",
+        "es": "No hay un flujo integrado de perfilado progresivo. Se puede implementar en la capa de aplicación usando User Metadata y una interfaz personalizada.",
+        "ja": "組み込みのプログレッシブプロファイリングのフローはありません。User Metadata とカスタム UI を使って、アプリケーション層で実装できます。",
+        "de": "Kein integrierter Ablauf für Progressive Profiling. Kann auf Anwendungsebene mit User Metadata und eigener Oberfläche umgesetzt werden.",
+        "pt": "Sem fluxo integrado de progressive profiling. Pode ser implementado na camada do aplicativo, usando o User Metadata e uma interface personalizada.",
+        "zh": "没有内置的渐进式资料收集流程。可使用 User Metadata 和自定义 UI 在应用层实现。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/user-metadata"],
       "plans": []
     },
@@ -549,7 +944,14 @@
       "identifier": "abac",
       "status": "not_supported",
       "category": "access_control",
-      "description": "No native attribute-based access control policy engine. Custom ABAC can be implemented by including user attributes in JWT claims and enforcing policies in application middleware.",
+      "description": {
+        "en": "No native attribute-based access control policy engine. Custom ABAC can be implemented by including user attributes in JWT claims and enforcing policies in application middleware.",
+        "es": "No hay un motor nativo de políticas de control de acceso basado en atributos. Se puede implementar ABAC personalizado incluyendo atributos de usuario en los claims JWT y aplicando las políticas en el middleware de la aplicación.",
+        "ja": "ネイティブの属性ベースアクセス制御のポリシーエンジンはありません。ユーザー属性を JWT クレームに含め、アプリケーションのミドルウェアでポリシーを適用することで、カスタムの ABAC を実装できます。",
+        "de": "Keine native Policy-Engine für attributbasierte Zugriffskontrolle. Ein eigenes ABAC kann umgesetzt werden, indem Benutzerattribute in JWT-Claims aufgenommen und Richtlinien in der Anwendungs-Middleware durchgesetzt werden.",
+        "pt": "Sem mecanismo nativo de políticas de controle de acesso baseado em atributos. Um ABAC personalizado pode ser implementado incluindo atributos do usuário nas claims JWT e impondo as políticas no middleware do aplicativo.",
+        "zh": "没有原生的基于属性的访问控制策略引擎。可通过在 JWT 声明中包含用户属性并在应用中间件中强制执行策略来实现自定义 ABAC。"
+      },
       "links": ["https://supertokens.com/docs/userroles/introduction"],
       "plans": []
     },
@@ -557,7 +959,14 @@
       "identifier": "fine_grained_authorization",
       "status": "not_supported",
       "category": "access_control",
-      "description": "No relationship-based or fine-grained authorization engine (no ReBAC, no OpenFGA integration). Authorization beyond RBAC must be implemented at the application layer.",
+      "description": {
+        "en": "No relationship-based or fine-grained authorization engine (no ReBAC, no OpenFGA integration). Authorization beyond RBAC must be implemented at the application layer.",
+        "es": "No hay un motor de autorización basado en relaciones o de grano fino (ni ReBAC, ni integración con OpenFGA). La autorización más allá de RBAC debe implementarse en la capa de aplicación.",
+        "ja": "リレーションシップベースまたはきめ細かい認可エンジンはありません（ReBAC なし、OpenFGA 統合なし）。RBAC を超える認可は、アプリケーション層で実装する必要があります。",
+        "de": "Keine beziehungsbasierte oder feingranulare Autorisierungs-Engine (kein ReBAC, keine OpenFGA-Integration). Eine Autorisierung über RBAC hinaus muss auf Anwendungsebene umgesetzt werden.",
+        "pt": "Sem mecanismo de autorização refinada ou baseada em relacionamentos (sem ReBAC, sem integração com o OpenFGA). A autorização além do RBAC precisa ser implementada na camada do aplicativo.",
+        "zh": "没有基于关系或细粒度的授权引擎（没有 ReBAC，没有 OpenFGA 集成）。RBAC 之外的授权必须在应用层实现。"
+      },
       "links": ["https://supertokens.com/docs/userroles/introduction"],
       "plans": []
     },
@@ -565,7 +974,14 @@
       "identifier": "api_authorization",
       "status": "supported",
       "category": "access_control",
-      "description": "Session JWT validation for API authorization. Backend SDKs provide middleware for all major frameworks (Express, FastAPI, Django, Spring, etc.) to verify sessions and check roles/permissions on each request.",
+      "description": {
+        "en": "Session JWT validation for API authorization. Backend SDKs provide middleware for all major frameworks (Express, FastAPI, Django, Spring, etc.) to verify sessions and check roles/permissions on each request.",
+        "es": "Validación de JWT de sesión para la autorización de API. Los SDK de backend proporcionan middleware para todos los frameworks principales (Express, FastAPI, Django, Spring, etc.) para verificar sesiones y comprobar roles/permisos en cada solicitud.",
+        "ja": "API 認可のためのセッション JWT 検証です。バックエンド SDK は、主要なすべてのフレームワーク（Express、FastAPI、Django、Spring など）向けのミドルウェアを提供し、リクエストごとにセッションを検証し、ロール/権限を確認します。",
+        "de": "Validierung von Session-JWTs für die API-Autorisierung. Backend-SDKs bieten Middleware für alle gängigen Frameworks (Express, FastAPI, Django, Spring usw.), um Sitzungen zu verifizieren und bei jeder Anfrage Rollen/Berechtigungen zu prüfen.",
+        "pt": "Validação de JWT de sessão para a autorização de APIs. Os SDKs de backend oferecem middleware para todos os principais frameworks (Express, FastAPI, Django, Spring etc.) para verificar sessões e checar funções/permissões em cada requisição.",
+        "zh": "用于 API 授权的会话 JWT 验证。后端 SDK 为所有主要框架（Express、FastAPI、Django、Spring 等）提供中间件，用于在每个请求上验证会话并检查角色/权限。"
+      },
       "links": ["https://supertokens.com/docs/session/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -573,7 +989,14 @@
       "identifier": "soc2_type2",
       "status": "supported",
       "category": "compliance",
-      "description": "SuperTokens is SOC 2 Type 2 certified. The certification covers the managed cloud service.",
+      "description": {
+        "en": "SuperTokens is SOC 2 Type 2 certified. The certification covers the managed cloud service.",
+        "es": "SuperTokens cuenta con la certificación SOC 2 Type 2. La certificación cubre el servicio de nube gestionada.",
+        "ja": "SuperTokens は SOC 2 Type 2 認証を取得しています。この認証の対象はマネージドクラウドサービスです。",
+        "de": "SuperTokens ist nach SOC 2 Type 2 zertifiziert. Die Zertifizierung deckt den Dienst der verwalteten Cloud ab.",
+        "pt": "O SuperTokens é certificado SOC 2 Tipo 2. A certificação cobre o serviço de nuvem gerenciada.",
+        "zh": "SuperTokens 已通过 SOC 2 Type 2 认证。认证涵盖托管云服务。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -581,7 +1004,14 @@
       "identifier": "iso_27001",
       "status": "not_supported",
       "category": "compliance",
-      "description": "ISO 27001 certification is not held by SuperTokens. Self-hosted deployments rely on the developer's own infrastructure compliance.",
+      "description": {
+        "en": "ISO 27001 certification is not held by SuperTokens. Self-hosted deployments rely on the developer's own infrastructure compliance.",
+        "es": "SuperTokens no cuenta con la certificación ISO 27001. Las implementaciones autoalojadas dependen del cumplimiento normativo de la propia infraestructura del desarrollador.",
+        "ja": "SuperTokens は ISO 27001 認証を保有していません。セルフホスト環境では、開発者自身のインフラのコンプライアンスに依存します。",
+        "de": "Eine ISO-27001-Zertifizierung besitzt SuperTokens nicht. Selbst gehostete Bereitstellungen stützen sich auf die Infrastruktur-Compliance des Entwicklers.",
+        "pt": "O SuperTokens não possui a certificação ISO 27001. As implantações auto-hospedadas dependem da conformidade da infraestrutura do próprio desenvolvedor.",
+        "zh": "SuperTokens 未持有 ISO 27001 认证。自托管部署依赖开发者自己的基础设施合规。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -589,7 +1019,14 @@
       "identifier": "hipaa_baa",
       "status": "not_supported",
       "category": "compliance",
-      "description": "HIPAA BAA is not available. For HIPAA-regulated workloads, self-hosted deployment on HIPAA-compliant infrastructure is the recommended path.",
+      "description": {
+        "en": "HIPAA BAA is not available. For HIPAA-regulated workloads, self-hosted deployment on HIPAA-compliant infrastructure is the recommended path.",
+        "es": "HIPAA BAA no está disponible. Para cargas de trabajo sujetas a HIPAA, la vía recomendada es el despliegue autoalojado en infraestructura conforme a HIPAA.",
+        "ja": "HIPAA BAA は利用できません。HIPAA 規制対象のワークロードには、HIPAA に準拠したインフラ上でのセルフホストが推奨されます。",
+        "de": "Ein HIPAA BAA ist nicht verfügbar. Für HIPAA-regulierte Workloads ist die selbst gehostete Bereitstellung auf HIPAA-konformer Infrastruktur der empfohlene Weg.",
+        "pt": "O HIPAA BAA não está disponível. Para cargas de trabalho regulamentadas pela HIPAA, a implantação auto-hospedada em infraestrutura em conformidade com a HIPAA é o caminho recomendado.",
+        "zh": "不提供 HIPAA BAA。对于受 HIPAA 监管的工作负载，建议的路径是在符合 HIPAA 的基础设施上自托管部署。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -597,7 +1034,14 @@
       "identifier": "pci_dss",
       "status": "not_supported",
       "category": "compliance",
-      "description": "PCI DSS compliance is not certified. SuperTokens is an authentication service and does not process payment data.",
+      "description": {
+        "en": "PCI DSS compliance is not certified. SuperTokens is an authentication service and does not process payment data.",
+        "es": "No cuenta con certificación de cumplimiento PCI DSS. SuperTokens es un servicio de autenticación y no procesa datos de pago.",
+        "ja": "PCI DSS への準拠は認証されていません。SuperTokens は認証サービスであり、支払いデータを処理しません。",
+        "de": "Die PCI-DSS-Konformität ist nicht zertifiziert. SuperTokens ist ein Authentifizierungsdienst und verarbeitet keine Zahlungsdaten.",
+        "pt": "A conformidade com o PCI DSS não é certificada. O SuperTokens é um serviço de autenticação e não processa dados de pagamento.",
+        "zh": "未获得 PCI DSS 合规认证。SuperTokens 是认证服务，不处理支付数据。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -605,7 +1049,14 @@
       "identifier": "csa_star",
       "status": "not_supported",
       "category": "compliance",
-      "description": "CSA STAR certification not held by SuperTokens.",
+      "description": {
+        "en": "CSA STAR certification not held by SuperTokens.",
+        "es": "SuperTokens no cuenta con la certificación CSA STAR.",
+        "ja": "SuperTokens は CSA STAR 認証を保有していません。",
+        "de": "SuperTokens besitzt keine CSA-STAR-Zertifizierung.",
+        "pt": "O SuperTokens não possui a certificação CSA STAR.",
+        "zh": "SuperTokens 未持有 CSA STAR 认证。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -613,7 +1064,14 @@
       "identifier": "fedramp",
       "status": "not_supported",
       "category": "compliance",
-      "description": "FedRAMP authorization not held by SuperTokens. Self-hosted deployment on FedRAMP-authorized cloud infrastructure is required for federal government use cases.",
+      "description": {
+        "en": "FedRAMP authorization not held by SuperTokens. Self-hosted deployment on FedRAMP-authorized cloud infrastructure is required for federal government use cases.",
+        "es": "SuperTokens no cuenta con autorización FedRAMP. Para casos de uso del gobierno federal es necesario un despliegue autoalojado en infraestructura en la nube autorizada por FedRAMP.",
+        "ja": "SuperTokens は FedRAMP 認可を保有していません。連邦政府のユースケースでは、FedRAMP 認可済みのクラウドインフラ上でのセルフホストが必要です。",
+        "de": "SuperTokens besitzt keine FedRAMP-Autorisierung. Für Anwendungsfälle der Bundesregierung ist die selbst gehostete Bereitstellung auf FedRAMP-autorisierter Cloud-Infrastruktur erforderlich.",
+        "pt": "O SuperTokens não possui autorização FedRAMP. A implantação auto-hospedada em infraestrutura de nuvem autorizada pelo FedRAMP é necessária para casos de uso do governo federal.",
+        "zh": "SuperTokens 未持有 FedRAMP 授权。联邦政府使用场景需要在获得 FedRAMP 授权的云基础设施上自托管部署。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -621,7 +1079,14 @@
       "identifier": "gdpr_data_export",
       "status": "supported",
       "category": "compliance",
-      "description": "User data export via the Admin API (get user by ID, list sessions, get metadata). On self-hosted deployments, direct database access enables bulk export. Developers are responsible for exporting data from all related application tables.",
+      "description": {
+        "en": "User data export via the Admin API (get user by ID, list sessions, get metadata). On self-hosted deployments, direct database access enables bulk export. Developers are responsible for exporting data from all related application tables.",
+        "es": "Exportación de datos de usuario mediante la Admin API (obtener usuario por ID, listar sesiones, obtener metadatos). En implementaciones autoalojadas, el acceso directo a la base de datos permite la exportación masiva. Los desarrolladores son responsables de exportar los datos de todas las tablas de aplicación relacionadas.",
+        "ja": "Admin API（ID によるユーザー取得、セッション一覧、メタデータ取得）によるユーザーデータのエクスポートです。セルフホスト環境では、データベースへの直接アクセスによりバルクエクスポートが可能です。関連するすべてのアプリケーションテーブルのデータをエクスポートする責任は、開発者にあります。",
+        "de": "Export von Benutzerdaten über die Admin-API (Benutzer nach ID abrufen, Sessions auflisten, Metadaten abrufen). Bei selbst gehosteten Bereitstellungen ermöglicht der direkte Datenbankzugriff den Massenexport. Entwickler sind dafür verantwortlich, Daten aus allen zugehörigen Anwendungstabellen zu exportieren.",
+        "pt": "Exportação de dados de usuários pela Admin API (obter usuário por ID, listar sessões, obter metadados). Em implantações auto-hospedadas, o acesso direto ao banco de dados permite a exportação em massa. Os desenvolvedores são responsáveis por exportar os dados de todas as tabelas relacionadas do aplicativo.",
+        "zh": "通过 Admin API（按 ID 获取用户、列出会话、获取元数据）导出用户数据。自托管部署中，可通过直接访问数据库实现批量导出。开发者负责从所有相关的应用表中导出数据。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -629,7 +1094,14 @@
       "identifier": "gdpr_right_to_erasure",
       "status": "supported",
       "category": "compliance",
-      "description": "User deletion via the Admin API deletes the SuperTokens user record, sessions, metadata, roles, and third-party identities. Application data in external databases must be deleted separately.",
+      "description": {
+        "en": "User deletion via the Admin API deletes the SuperTokens user record, sessions, metadata, roles, and third-party identities. Application data in external databases must be deleted separately.",
+        "es": "La eliminación de usuarios mediante la Admin API borra el registro de usuario de SuperTokens, las sesiones, los metadatos, los roles y las identidades de terceros. Los datos de aplicación en bases de datos externas deben eliminarse por separado.",
+        "ja": "Admin API によるユーザー削除では、SuperTokens のユーザーレコード、セッション、メタデータ、ロール、サードパーティ ID が削除されます。外部データベースにあるアプリケーションデータは、別途削除する必要があります。",
+        "de": "Das Löschen von Benutzern über die Admin-API löscht den SuperTokens-Benutzerdatensatz, Sessions, Metadaten, Rollen und Third-Party-Identitäten. Anwendungsdaten in externen Datenbanken müssen separat gelöscht werden.",
+        "pt": "A exclusão de usuários pela Admin API apaga o registro de usuário do SuperTokens, as sessões, os metadados, as funções e as identidades de terceiros. Os dados do aplicativo em bancos externos precisam ser excluídos separadamente.",
+        "zh": "通过 Admin API 删除用户会删除 SuperTokens 用户记录、会话、元数据、角色和第三方身份。外部数据库中的应用数据必须单独删除。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -637,7 +1109,14 @@
       "identifier": "consent_management",
       "status": "not_supported",
       "category": "compliance",
-      "description": "No built-in consent management module. Consent must be captured and stored at the application layer using User Metadata.",
+      "description": {
+        "en": "No built-in consent management module. Consent must be captured and stored at the application layer using User Metadata.",
+        "es": "No hay un módulo integrado de gestión del consentimiento. El consentimiento debe capturarse y almacenarse en la capa de aplicación usando User Metadata.",
+        "ja": "組み込みの同意管理モジュールはありません。同意は、アプリケーション層で User Metadata を使って取得し、保存する必要があります。",
+        "de": "Kein integriertes Modul zur Einwilligungsverwaltung. Einwilligungen müssen auf Anwendungsebene mit User Metadata erfasst und gespeichert werden.",
+        "pt": "Sem módulo integrado de gerenciamento de consentimento. O consentimento precisa ser coletado e armazenado na camada do aplicativo, usando o User Metadata.",
+        "zh": "没有内置的同意管理模块。必须在应用层使用 User Metadata 捕获并存储同意。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/user-metadata"],
       "plans": []
     },
@@ -645,7 +1124,14 @@
       "identifier": "region_deployment",
       "status": "supported",
       "category": "compliance",
-      "description": "Self-hosted deployments give full data residency control — deploy anywhere. Managed cloud region selection available (US and EU). For strict data residency requirements, self-hosting is recommended.",
+      "description": {
+        "en": "Self-hosted deployments give full data residency control — deploy anywhere. Managed cloud region selection available (US and EU). For strict data residency requirements, self-hosting is recommended.",
+        "es": "Las implementaciones autoalojadas ofrecen control total sobre la residencia de datos: despliega donde quieras. En la nube gestionada se puede elegir la región (EE. UU. y UE). Para requisitos estrictos de residencia de datos se recomienda el autoalojamiento.",
+        "ja": "セルフホスト環境では、データレジデンシーを完全に制御でき、どこにでもデプロイできます。マネージドクラウドではリージョンを選択できます（米国および EU）。厳格なデータレジデンシー要件がある場合は、セルフホストが推奨されます。",
+        "de": "Selbst gehostete Bereitstellungen bieten volle Kontrolle über die Datenresidenz – Bereitstellung an beliebigem Ort. In der verwalteten Cloud ist die Regionsauswahl verfügbar (USA und EU). Bei strengen Anforderungen an die Datenresidenz wird das Selbsthosting empfohlen.",
+        "pt": "As implantações auto-hospedadas dão controle total da residência de dados — implante em qualquer lugar. Seleção de região na nuvem gerenciada disponível (EUA e UE). Para requisitos rígidos de residência de dados, recomenda-se a auto-hospedagem.",
+        "zh": "自托管部署让您完全控制数据驻留——可部署在任何位置。托管云可选择区域（美国和欧盟）。对于严格的数据驻留要求，建议自托管。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "values": ["US", "EU", "Self-hosted"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
@@ -654,7 +1140,14 @@
       "identifier": "private_cloud_deployment",
       "status": "supported",
       "category": "compliance",
-      "description": "Open-source core is self-hostable on any cloud provider or on-premises with PostgreSQL or MySQL as the backend database. Docker images and Helm charts available. Enterprise plan provides SLA-backed managed deployments with multiple availability zones.",
+      "description": {
+        "en": "Open-source core is self-hostable on any cloud provider or on-premises with PostgreSQL or MySQL as the backend database. Docker images and Helm charts available. Enterprise plan provides SLA-backed managed deployments with multiple availability zones.",
+        "es": "El núcleo de código abierto se puede autoalojar en cualquier proveedor de nube o en local con PostgreSQL o MySQL como base de datos de backend. Hay imágenes Docker y charts de Helm disponibles. El plan Enterprise ofrece despliegues gestionados con SLA y varias zonas de disponibilidad.",
+        "ja": "オープンソースのコアは、バックエンドデータベースとして PostgreSQL または MySQL を使用し、任意のクラウドプロバイダー上またはオンプレミスでセルフホストできます。Docker イメージと Helm チャートが利用できます。Enterprise プランでは、複数のアベイラビリティゾーンを備えた SLA 付きのマネージドデプロイメントを提供します。",
+        "de": "Der quelloffene Kern kann bei jedem Cloud-Anbieter oder On-Premises mit PostgreSQL oder MySQL als Backend-Datenbank selbst gehostet werden. Docker-Images und Helm-Charts sind verfügbar. Der Enterprise-Tarif bietet verwaltete Bereitstellungen mit SLA über mehrere Verfügbarkeitszonen.",
+        "pt": "O núcleo de código aberto pode ser auto-hospedado em qualquer provedor de nuvem ou on-premises, com PostgreSQL ou MySQL como banco de dados de backend. Imagens Docker e charts Helm disponíveis. O plano Enterprise oferece implantações gerenciadas com SLA em várias zonas de disponibilidade.",
+        "zh": "开源核心可在任何云提供商或本地自托管，以 PostgreSQL 或 MySQL 作为后端数据库。提供 Docker 镜像和 Helm chart。Enterprise 方案提供带 SLA 保障、多可用区的托管部署。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "values": ["AWS", "Azure", "GCP", "On-premises"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
@@ -663,7 +1156,14 @@
       "identifier": "audit_log_retention",
       "status": "partial",
       "category": "security",
-      "description": "On self-hosted deployments, auth events are written to the SuperTokens database tables — retention is controlled by the operator. Managed cloud has limited built-in log visibility. No dedicated audit log retention policy or configurable retention period on managed cloud.",
+      "description": {
+        "en": "On self-hosted deployments, auth events are written to the SuperTokens database tables — retention is controlled by the operator. Managed cloud has limited built-in log visibility. No dedicated audit log retention policy or configurable retention period on managed cloud.",
+        "es": "En implementaciones autoalojadas, los eventos de autenticación se escriben en las tablas de la base de datos de SuperTokens; la retención la controla el operador. La nube gestionada tiene una visibilidad de registros integrada limitada. No hay una política de retención de registros de auditoría dedicada ni un periodo de retención configurable en la nube gestionada.",
+        "ja": "セルフホスト環境では、認証イベントは SuperTokens のデータベーステーブルに書き込まれ、保持期間は運用者が管理します。マネージドクラウドで組み込みのログを確認できる範囲は限定的です。マネージドクラウドには、専用の監査ログ保持ポリシーや、設定可能な保持期間はありません。",
+        "de": "Bei selbst gehosteten Bereitstellungen werden Auth-Ereignisse in die Datenbanktabellen von SuperTokens geschrieben – die Aufbewahrung steuert der Betreiber. Die verwaltete Cloud hat eine begrenzte integrierte Sichtbarkeit der Logs. Keine dedizierte Richtlinie zur Aufbewahrung von Audit-Logs und keine konfigurierbare Aufbewahrungsdauer in der verwalteten Cloud.",
+        "pt": "Em implantações auto-hospedadas, os eventos de autenticação são gravados nas tabelas do banco de dados do SuperTokens — a retenção é controlada pelo operador. A nuvem gerenciada tem visibilidade de logs integrada limitada. Sem política dedicada de retenção de logs de auditoria nem período de retenção configurável na nuvem gerenciada.",
+        "zh": "自托管部署中，认证事件会写入 SuperTokens 数据库表——保留期由运营方控制。托管云的内置日志可见性有限。托管云上没有专用的审计日志保留策略或可配置的保留期。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -671,7 +1171,14 @@
       "identifier": "audit_log_streaming",
       "status": "not_supported",
       "category": "security",
-      "description": "No native audit log streaming to external SIEM or logging platforms. On self-hosted, logs can be captured from the database or application server and forwarded to external systems at the infrastructure level.",
+      "description": {
+        "en": "No native audit log streaming to external SIEM or logging platforms. On self-hosted, logs can be captured from the database or application server and forwarded to external systems at the infrastructure level.",
+        "es": "Sin transmisión nativa de registros de auditoría a SIEM o plataformas de registro externas. En autoalojado, los registros pueden capturarse desde la base de datos o el servidor de aplicaciones y reenviarse a sistemas externos a nivel de infraestructura.",
+        "ja": "外部の SIEM やログプラットフォームへのネイティブな監査ログのストリーミングはありません。セルフホスト環境では、データベースまたはアプリケーションサーバーからログを取得し、インフラレベルで外部システムに転送できます。",
+        "de": "Kein natives Streaming von Audit-Logs an externe SIEM- oder Logging-Plattformen. Bei Selbsthosting können Logs aus der Datenbank oder dem Anwendungsserver erfasst und auf Infrastrukturebene an externe Systeme weitergeleitet werden.",
+        "pt": "Sem streaming nativo de logs de auditoria para plataformas externas de SIEM ou de logs. No auto-hospedado, os logs podem ser capturados do banco de dados ou do servidor do aplicativo e encaminhados a sistemas externos no nível da infraestrutura.",
+        "zh": "没有向外部 SIEM 或日志平台的原生审计日志流式传输。自托管时，可从数据库或应用服务器捕获日志，并在基础设施级别转发到外部系统。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "plans": []
     },
@@ -679,7 +1186,14 @@
       "identifier": "security_center",
       "status": "not_supported",
       "category": "security",
-      "description": "No dedicated security monitoring dashboard or threat intelligence center. Auth events visible in the built-in user management dashboard but no real-time security alerting.",
+      "description": {
+        "en": "No dedicated security monitoring dashboard or threat intelligence center. Auth events visible in the built-in user management dashboard but no real-time security alerting.",
+        "es": "No hay un panel de monitorización de seguridad ni un centro de inteligencia de amenazas dedicados. Los eventos de autenticación son visibles en el panel integrado de gestión de usuarios, pero no hay alertas de seguridad en tiempo real.",
+        "ja": "専用のセキュリティ監視ダッシュボードや脅威インテリジェンスセンターはありません。認証イベントは組み込みのユーザー管理ダッシュボードで確認できますが、リアルタイムのセキュリティアラートはありません。",
+        "de": "Kein dediziertes Dashboard zur Sicherheitsüberwachung und kein Threat-Intelligence-Center. Auth-Ereignisse sind im integrierten Dashboard zur Benutzerverwaltung sichtbar, aber es gibt keine Sicherheitsbenachrichtigungen in Echtzeit.",
+        "pt": "Sem painel dedicado de monitoramento de segurança nem centro de inteligência de ameaças. Os eventos de autenticação são visíveis no painel de gerenciamento de usuários integrado, mas não há alertas de segurança em tempo real.",
+        "zh": "没有专用的安全监控仪表板或威胁情报中心。认证事件可在内置的用户管理控制台中查看，但没有实时安全告警。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": []
     },
@@ -687,7 +1201,14 @@
       "identifier": "encryption_at_rest",
       "status": "supported",
       "category": "security",
-      "description": "Managed cloud: data encrypted at rest by the underlying cloud provider. Self-hosted: encryption at rest is the responsibility of the operator's infrastructure (e.g., encrypted EBS volumes, RDS encryption).",
+      "description": {
+        "en": "Managed cloud: data encrypted at rest by the underlying cloud provider. Self-hosted: encryption at rest is the responsibility of the operator's infrastructure (e.g., encrypted EBS volumes, RDS encryption).",
+        "es": "Nube gestionada: datos cifrados en reposo por el proveedor de nube subyacente. Autoalojado: el cifrado en reposo es responsabilidad de la infraestructura del operador (p. ej., volúmenes EBS cifrados, cifrado de RDS).",
+        "ja": "マネージドクラウド：データは基盤となるクラウドプロバイダーによって保存時に暗号化されます。セルフホスト：保存時の暗号化は運用者のインフラの責任です（例：暗号化された EBS ボリューム、RDS の暗号化）。",
+        "de": "Verwaltete Cloud: Daten werden vom zugrunde liegenden Cloud-Anbieter im Ruhezustand verschlüsselt. Selbst gehostet: Die Verschlüsselung im Ruhezustand liegt in der Verantwortung der Infrastruktur des Betreibers (z. B. verschlüsselte EBS-Volumes, RDS-Verschlüsselung).",
+        "pt": "Nuvem gerenciada: dados criptografados em repouso pelo provedor de nuvem subjacente. Auto-hospedado: a criptografia em repouso é responsabilidade da infraestrutura do operador (por exemplo, volumes EBS criptografados, criptografia do RDS).",
+        "zh": "托管云：数据由底层云提供商静态加密。自托管：静态加密由运营方基础设施负责（例如加密的 EBS 卷、RDS 加密）。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -695,7 +1216,14 @@
       "identifier": "encryption_in_transit",
       "status": "supported",
       "category": "security",
-      "description": "All SuperTokens Core API connections use TLS. Backend SDK to Core communication can be configured with API keys over HTTPS. Self-hosted: TLS must be configured by the operator at the reverse proxy or application level.",
+      "description": {
+        "en": "All SuperTokens Core API connections use TLS. Backend SDK to Core communication can be configured with API keys over HTTPS. Self-hosted: TLS must be configured by the operator at the reverse proxy or application level.",
+        "es": "Todas las conexiones de la API de SuperTokens Core usan TLS. La comunicación del SDK de backend con Core se puede configurar con claves de API sobre HTTPS. Autoalojado: el operador debe configurar TLS en el proxy inverso o a nivel de aplicación.",
+        "ja": "SuperTokens Core API へのすべての接続は TLS を使用します。バックエンド SDK から Core への通信は、HTTPS 上で API キーを使って構成できます。セルフホスト：TLS は、運用者がリバースプロキシまたはアプリケーションレベルで構成する必要があります。",
+        "de": "Alle Verbindungen zur SuperTokens-Core-API verwenden TLS. Die Kommunikation vom Backend-SDK zum Core kann mit API-Schlüsseln über HTTPS konfiguriert werden. Selbst gehostet: TLS muss vom Betreiber am Reverse-Proxy oder auf Anwendungsebene konfiguriert werden.",
+        "pt": "Todas as conexões com a Core API do SuperTokens usam TLS. A comunicação do SDK de backend com o Core pode ser configurada com chaves de API por HTTPS. Auto-hospedado: o TLS precisa ser configurado pelo operador no proxy reverso ou no nível do aplicativo.",
+        "zh": "所有 SuperTokens Core API 连接均使用 TLS。后端 SDK 到 Core 的通信可配置 API 密钥并通过 HTTPS 进行。自托管：TLS 必须由运营方在反向代理或应用级别配置。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -703,7 +1231,14 @@
       "identifier": "customer_managed_keys",
       "status": "not_supported",
       "category": "security",
-      "description": "Customer-managed encryption keys not available on the managed cloud. Self-hosted deployments give full control over encryption keys at the database and storage level.",
+      "description": {
+        "en": "Customer-managed encryption keys not available on the managed cloud. Self-hosted deployments give full control over encryption keys at the database and storage level.",
+        "es": "Las claves de cifrado gestionadas por el cliente no están disponibles en la nube gestionada. Las implementaciones autoalojadas ofrecen control total sobre las claves de cifrado a nivel de base de datos y almacenamiento.",
+        "ja": "マネージドクラウドでは、顧客管理の暗号鍵は利用できません。セルフホスト環境では、データベースおよびストレージレベルで暗号鍵を完全に制御できます。",
+        "de": "Vom Kunden verwaltete Verschlüsselungsschlüssel sind in der verwalteten Cloud nicht verfügbar. Selbst gehostete Bereitstellungen bieten volle Kontrolle über die Verschlüsselungsschlüssel auf Datenbank- und Speicherebene.",
+        "pt": "Chaves de criptografia gerenciadas pelo cliente não estão disponíveis na nuvem gerenciada. As implantações auto-hospedadas dão controle total das chaves de criptografia no nível do banco de dados e do armazenamento.",
+        "zh": "托管云不提供客户管理的加密密钥。自托管部署让您完全控制数据库和存储级别的加密密钥。"
+      },
       "links": ["https://supertokens.com/security"],
       "plans": []
     },
@@ -711,7 +1246,14 @@
       "identifier": "bot_detection",
       "status": "partial",
       "category": "security",
-      "description": "Bot detection available as part of the Attack Protection Suite (Enterprise plan). Includes CAPTCHA integration (reCAPTCHA v2/v3, Cloudflare Turnstile). Not included in Self-hosted or Managed Cloud standard plans.",
+      "description": {
+        "en": "Bot detection available as part of the Attack Protection Suite (Enterprise plan). Includes CAPTCHA integration (reCAPTCHA v2/v3, Cloudflare Turnstile). Not included in Self-hosted or Managed Cloud standard plans.",
+        "es": "Detección de bots disponible como parte del Attack Protection Suite (plan Enterprise). Incluye integración con CAPTCHA (reCAPTCHA v2/v3, Cloudflare Turnstile). No se incluye en los planes estándar Autoalojado ni Nube gestionada.",
+        "ja": "ボット検出は、Attack Protection Suite（Enterprise プラン）の一部として利用できます。CAPTCHA 統合（reCAPTCHA v2/v3、Cloudflare Turnstile）を含みます。セルフホストまたはマネージドクラウドの標準プランには含まれません。",
+        "de": "Bot-Erkennung ist Teil der Attack Protection Suite (Enterprise-Tarif). Umfasst die CAPTCHA-Integration (reCAPTCHA v2/v3, Cloudflare Turnstile). Nicht in den Standardtarifen für Selbsthosting oder verwaltete Cloud enthalten.",
+        "pt": "A detecção de bots está disponível como parte da Attack Protection Suite (plano Enterprise). Inclui a integração de CAPTCHA (reCAPTCHA v2/v3, Cloudflare Turnstile). Não incluída nos planos padrão do auto-hospedado nem da nuvem gerenciada.",
+        "zh": "机器人检测作为 Attack Protection Suite（Enterprise 方案）的一部分提供。包括 CAPTCHA 集成（reCAPTCHA v2/v3、Cloudflare Turnstile）。自托管或托管云标准方案不包含。"
+      },
       "links": ["https://supertokens.com/docs/additional-verification/attack-protection-suite/introduction"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -720,7 +1262,14 @@
       "identifier": "brute_force_protection",
       "status": "supported",
       "category": "security",
-      "description": "Built-in rate limiting on sign-in attempts via the EmailPassword recipe. Failed attempts are tracked and throttled. Configurable via the recipe initialization. Available on all plans.",
+      "description": {
+        "en": "Built-in rate limiting on sign-in attempts via the EmailPassword recipe. Failed attempts are tracked and throttled. Configurable via the recipe initialization. Available on all plans.",
+        "es": "Limitación de tasa integrada en los intentos de inicio de sesión mediante la recipe EmailPassword. Los intentos fallidos se registran y se limitan. Configurable en la inicialización de la recipe. Disponible en todos los planes.",
+        "ja": "EmailPassword レシピによる、サインイン試行に対する組み込みのレート制限です。失敗した試行は追跡され、スロットリングされます。レシピの初期化時に設定できます。すべてのプランで利用できます。",
+        "de": "Integrierte Ratenbegrenzung bei Anmeldeversuchen über das EmailPassword-Recipe. Fehlversuche werden erfasst und gedrosselt. Über die Initialisierung des Recipes konfigurierbar. In allen Tarifen verfügbar.",
+        "pt": "Limitação de taxa integrada nas tentativas de login pelo recipe EmailPassword. As tentativas falhas são acompanhadas e limitadas. Configurável pela inicialização do recipe. Disponível em todos os planos.",
+        "zh": "通过 EmailPassword 配方对登录尝试进行内置速率限制。会跟踪并限制失败尝试。可通过配方初始化配置。所有方案均可用。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -728,7 +1277,14 @@
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
       "category": "security",
-      "description": "IP-level suspicious activity detection part of the Attack Protection Suite (Enterprise plan). Standard plans include only basic rate limiting without IP intelligence.",
+      "description": {
+        "en": "IP-level suspicious activity detection part of the Attack Protection Suite (Enterprise plan). Standard plans include only basic rate limiting without IP intelligence.",
+        "es": "La detección de actividad sospechosa a nivel de IP forma parte del Attack Protection Suite (plan Enterprise). Los planes estándar solo incluyen limitación de tasa básica sin inteligencia de IP.",
+        "ja": "IP レベルの不審なアクティビティの検出は、Attack Protection Suite（Enterprise プラン）の一部です。標準プランには、IP インテリジェンスを伴わない基本的なレート制限のみが含まれます。",
+        "de": "Die Erkennung verdächtiger Aktivität auf IP-Ebene ist Teil der Attack Protection Suite (Enterprise-Tarif). Standardtarife enthalten nur eine einfache Ratenbegrenzung ohne IP-Intelligenz.",
+        "pt": "A detecção de atividade suspeita em nível de IP faz parte da Attack Protection Suite (plano Enterprise). Os planos padrão incluem apenas limitação de taxa básica, sem inteligência de IP.",
+        "zh": "IP 级可疑活动检测属于 Attack Protection Suite（Enterprise 方案）的一部分。标准方案仅包含基本的速率限制，不带 IP 情报。"
+      },
       "links": ["https://supertokens.com/docs/additional-verification/attack-protection-suite/introduction"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -737,7 +1293,14 @@
       "identifier": "breached_password_detection",
       "status": "partial",
       "category": "security",
-      "description": "Breached/compromised password detection part of the Attack Protection Suite (Enterprise plan). Checks against known credential breach databases. Not available on Self-hosted or standard Managed Cloud plans without Enterprise.",
+      "description": {
+        "en": "Breached/compromised password detection part of the Attack Protection Suite (Enterprise plan). Checks against known credential breach databases. Not available on Self-hosted or standard Managed Cloud plans without Enterprise.",
+        "es": "La detección de contraseñas filtradas/comprometidas forma parte del Attack Protection Suite (plan Enterprise). Comprueba contra bases de datos conocidas de filtraciones de credenciales. No está disponible en Autoalojado ni en los planes estándar de Nube gestionada sin Enterprise.",
+        "ja": "漏洩/侵害されたパスワードの検出は、Attack Protection Suite（Enterprise プラン）の一部です。既知の認証情報漏洩データベースと照合します。セルフホストまたは標準のマネージドクラウドプランでは、Enterprise なしでは利用できません。",
+        "de": "Die Erkennung kompromittierter Passwörter ist Teil der Attack Protection Suite (Enterprise-Tarif). Prüft gegen bekannte Datenbanken mit Zugangsdatenlecks. Ohne Enterprise nicht in den Standardtarifen für Selbsthosting oder verwaltete Cloud verfügbar.",
+        "pt": "A detecção de senhas vazadas/comprometidas faz parte da Attack Protection Suite (plano Enterprise). Verifica em bancos de dados de vazamentos de credenciais conhecidos. Não disponível no auto-hospedado nem nos planos padrão da nuvem gerenciada sem o Enterprise.",
+        "zh": "泄露/已被攻破密码检测属于 Attack Protection Suite（Enterprise 方案）的一部分。对照已知凭证泄露数据库检查。没有 Enterprise 的自托管或标准托管云方案不可用。"
+      },
       "links": ["https://supertokens.com/docs/additional-verification/attack-protection-suite/introduction"],
       "plans": ["Enterprise"],
       "tier": "enterprise"
@@ -746,7 +1309,14 @@
       "identifier": "credential_guard",
       "status": "not_supported",
       "category": "security",
-      "description": "No proactive dark web monitoring or credential stuffing guard. Breached password detection at sign-up/change is available on Enterprise plan only.",
+      "description": {
+        "en": "No proactive dark web monitoring or credential stuffing guard. Breached password detection at sign-up/change is available on Enterprise plan only.",
+        "es": "No hay monitorización proactiva de la dark web ni protección contra credential stuffing. La detección de contraseñas filtradas en el registro o cambio de contraseña solo está disponible en el plan Enterprise.",
+        "ja": "プロアクティブなダークウェブ監視や、クレデンシャルスタッフィングガードはありません。サインアップ/変更時の漏洩パスワード検出は、Enterprise プランでのみ利用できます。",
+        "de": "Keine proaktive Dark-Web-Überwachung und kein Schutz vor Credential Stuffing. Die Erkennung kompromittierter Passwörter bei Registrierung/Änderung ist nur im Enterprise-Tarif verfügbar.",
+        "pt": "Sem monitoramento proativo da dark web nem proteção contra credential stuffing. A detecção de senhas vazadas no cadastro/alteração está disponível apenas no plano Enterprise.",
+        "zh": "没有主动的暗网监控或撞库防护。注册/更改时的泄露密码检测仅 Enterprise 方案提供。"
+      },
       "links": ["https://supertokens.com/docs/additional-verification/attack-protection-suite/introduction"],
       "plans": []
     },
@@ -754,7 +1324,14 @@
       "identifier": "tenant_acl",
       "status": "not_supported",
       "category": "security",
-      "description": "No tenant-level access control lists for restricting auth traffic by IP or geography. Access control must be enforced at the reverse proxy or application layer.",
+      "description": {
+        "en": "No tenant-level access control lists for restricting auth traffic by IP or geography. Access control must be enforced at the reverse proxy or application layer.",
+        "es": "No hay listas de control de acceso a nivel de tenant para restringir el tráfico de autenticación por IP o geografía. El control de acceso debe aplicarse en el proxy inverso o en la capa de aplicación.",
+        "ja": "IP や地域によって認証トラフィックを制限する、テナントレベルのアクセス制御リストはありません。アクセス制御は、リバースプロキシまたはアプリケーション層で適用する必要があります。",
+        "de": "Keine Zugriffskontrolllisten auf Mandantenebene, um den Auth-Verkehr nach IP oder Geografie einzuschränken. Die Zugriffskontrolle muss am Reverse-Proxy oder auf Anwendungsebene durchgesetzt werden.",
+        "pt": "Sem listas de controle de acesso em nível de tenant para restringir o tráfego de autenticação por IP ou geografia. O controle de acesso precisa ser imposto no proxy reverso ou na camada do aplicativo.",
+        "zh": "没有用于按 IP 或地理位置限制认证流量的租户级访问控制列表。访问控制必须在反向代理或应用层强制执行。"
+      },
       "links": ["https://supertokens.com/docs/multitenancy/introduction"],
       "plans": []
     },
@@ -762,7 +1339,14 @@
       "identifier": "device_fingerprinting",
       "status": "not_supported",
       "category": "security",
-      "description": "No built-in device fingerprinting. Sessions are cookie/JWT based without device-level identification. Third-party fingerprinting libraries can be integrated at the application layer.",
+      "description": {
+        "en": "No built-in device fingerprinting. Sessions are cookie/JWT based without device-level identification. Third-party fingerprinting libraries can be integrated at the application layer.",
+        "es": "Sin huella digital de dispositivo integrada. Las sesiones se basan en cookies/JWT sin identificación a nivel de dispositivo. Se pueden integrar bibliotecas de huella digital de terceros en la capa de aplicación.",
+        "ja": "組み込みのデバイスフィンガープリンティングはありません。セッションはクッキー/JWT ベースで、デバイスレベルの識別は行いません。サードパーティのフィンガープリンティングライブラリを、アプリケーション層で統合できます。",
+        "de": "Kein integriertes Geräte-Fingerprinting. Sitzungen basieren auf Cookie/JWT ohne Identifizierung auf Geräteebene. Fingerprinting-Bibliotheken von Drittanbietern können auf Anwendungsebene integriert werden.",
+        "pt": "Sem device fingerprinting integrado. As sessões são baseadas em cookie/JWT, sem identificação em nível de dispositivo. Bibliotecas de fingerprinting de terceiros podem ser integradas na camada do aplicativo.",
+        "zh": "没有内置的设备指纹。会话基于 Cookie/JWT，没有设备级识别。可在应用层集成第三方指纹库。"
+      },
       "links": ["https://supertokens.com/docs/session/introduction"],
       "plans": []
     },
@@ -770,7 +1354,14 @@
       "identifier": "per_org_branding",
       "status": "not_supported",
       "category": "multi_tenancy",
-      "description": "No per-tenant branding support. The pre-built React UI uses global theme configuration. Per-tenant custom UI requires building a fully custom authentication flow.",
+      "description": {
+        "en": "No per-tenant branding support. The pre-built React UI uses global theme configuration. Per-tenant custom UI requires building a fully custom authentication flow.",
+        "es": "No hay compatibilidad con marca personalizada por tenant. La interfaz React prediseñada usa una configuración de tema global. Una interfaz personalizada por tenant requiere crear un flujo de autenticación totalmente personalizado.",
+        "ja": "テナントごとのブランディングはサポートされていません。構築済みの React UI は、グローバルなテーマ設定を使用します。テナントごとのカスタム UI には、完全にカスタムの認証フローを構築する必要があります。",
+        "de": "Keine Unterstützung für Branding pro Mandant. Die vorgefertigte React-Oberfläche verwendet eine globale Theme-Konfiguration. Eine eigene Oberfläche pro Mandant erfordert den Bau eines vollständig eigenen Authentifizierungsablaufs.",
+        "pt": "Sem suporte a marca por tenant. A interface React pronta usa uma configuração de tema global. Uma interface personalizada por tenant exige a construção de um fluxo de autenticação totalmente personalizado.",
+        "zh": "不支持按租户的品牌定制。预构建的 React UI 使用全局主题配置。按租户的自定义 UI 需要构建完全自定义的认证流程。"
+      },
       "links": ["https://supertokens.com/docs/multitenancy/introduction"],
       "plans": []
     },
@@ -778,7 +1369,14 @@
       "identifier": "per_org_mfa_policy",
       "status": "not_supported",
       "category": "multi_tenancy",
-      "description": "MFA policies are configured globally, not per tenant. Per-tenant MFA enforcement requires custom logic in the MFA recipe override.",
+      "description": {
+        "en": "MFA policies are configured globally, not per tenant. Per-tenant MFA enforcement requires custom logic in the MFA recipe override.",
+        "es": "Las políticas de MFA se configuran de forma global, no por tenant. Aplicar MFA por tenant requiere lógica personalizada en la sobrescritura de la recipe MFA.",
+        "ja": "MFA ポリシーはグローバルに設定され、テナントごとには設定できません。テナントごとの MFA の強制には、MFA レシピのオーバーライドでカスタムロジックが必要です。",
+        "de": "MFA-Richtlinien werden global konfiguriert, nicht pro Mandant. Die Durchsetzung von MFA pro Mandant erfordert eigene Logik in der Überschreibung des MFA-Recipes.",
+        "pt": "As políticas de MFA são configuradas globalmente, e não por tenant. A imposição de MFA por tenant exige lógica personalizada na substituição do recipe MFA.",
+        "zh": "MFA 策略为全局配置，而不是按租户。按租户强制执行 MFA 需要在 MFA 配方覆盖中编写自定义逻辑。"
+      },
       "links": ["https://supertokens.com/docs/multitenancy/introduction"],
       "plans": []
     },
@@ -786,7 +1384,14 @@
       "identifier": "hosted_login_page",
       "status": "not_supported",
       "category": "branding_ux",
-      "description": "SuperTokens is embedded-only by design — a core architectural differentiator. There is no hosted login page or redirect-based auth flow. Auth UI runs entirely on the developer's own domain, eliminating the vendor's subdomain from the user journey.",
+      "description": {
+        "en": "SuperTokens is embedded-only by design — a core architectural differentiator. There is no hosted login page or redirect-based auth flow. Auth UI runs entirely on the developer's own domain, eliminating the vendor's subdomain from the user journey.",
+        "es": "SuperTokens es exclusivamente integrado por diseño, un diferenciador arquitectónico clave. No hay página de inicio de sesión alojada ni flujo de autenticación basado en redirecciones. La interfaz de autenticación se ejecuta íntegramente en el dominio propio del desarrollador, eliminando el subdominio del proveedor del recorrido del usuario.",
+        "ja": "SuperTokens は設計上、組み込み型のみです。これは中核となるアーキテクチャ上の差別化要因です。ホスト型ログインページやリダイレクトベースの認証フローはありません。認証 UI は完全に開発者自身のドメイン上で動作し、ユーザーの動線からベンダーのサブドメインを排除します。",
+        "de": "SuperTokens ist konzeptionell ausschließlich eingebettet – ein zentrales architektonisches Unterscheidungsmerkmal. Es gibt keine gehostete Login-Seite und keinen weiterleitungsbasierten Auth-Ablauf. Die Auth-Oberfläche läuft vollständig auf der eigenen Domain des Entwicklers, sodass die Subdomain des Anbieters in der User Journey entfällt.",
+        "pt": "O SuperTokens é somente incorporado por concepção — um diferencial arquitetural central. Não há página de login hospedada nem fluxo de autenticação por redirecionamento. A interface de autenticação roda inteiramente no domínio do próprio desenvolvedor, eliminando o subdomínio do fornecedor da jornada do usuário.",
+        "zh": "SuperTokens 在设计上仅支持嵌入式——这是核心架构差异化。没有托管登录页面或基于重定向的认证流程。认证 UI 完全在开发者自己的域名上运行，使厂商的子域名不会出现在用户旅程中。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -794,7 +1399,14 @@
       "identifier": "embedded_login",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Core product feature: auth runs on the developer's own domain with no redirects. Pre-built React and React Native UI components provided. The backend SDK exposes API routes that the frontend components communicate with directly. No cross-domain auth flow.",
+      "description": {
+        "en": "Core product feature: auth runs on the developer's own domain with no redirects. Pre-built React and React Native UI components provided. The backend SDK exposes API routes that the frontend components communicate with directly. No cross-domain auth flow.",
+        "es": "Característica principal del producto: la autenticación se ejecuta en el dominio propio del desarrollador sin redirecciones. Se proporcionan componentes de interfaz prediseñados para React y React Native. El SDK de backend expone rutas de API con las que los componentes de frontend se comunican directamente. Sin flujo de autenticación entre dominios.",
+        "ja": "中核となる製品機能：認証は開発者自身のドメイン上で、リダイレクトなしで動作します。構築済みの React および React Native の UI コンポーネントを提供します。バックエンド SDK は、フロントエンドコンポーネントが直接通信する API ルートを公開します。クロスドメインの認証フローはありません。",
+        "de": "Zentrale Produktfunktion: Die Authentifizierung läuft ohne Weiterleitungen auf der eigenen Domain des Entwicklers. Vorgefertigte React- und React-Native-UI-Komponenten werden bereitgestellt. Das Backend-SDK stellt API-Routen bereit, mit denen die Frontend-Komponenten direkt kommunizieren. Kein domänenübergreifender Auth-Ablauf.",
+        "pt": "Recurso central do produto: a autenticação roda no domínio do próprio desenvolvedor, sem redirecionamentos. Componentes de UI prontos para React e React Native são fornecidos. O SDK de backend expõe rotas de API com as quais os componentes de frontend se comunicam diretamente. Sem fluxo de autenticação entre domínios.",
+        "zh": "核心产品功能：认证在开发者自己的域名上运行，无需重定向。提供预构建的 React 和 React Native UI 组件。后端 SDK 公开前端组件直接与之通信的 API 路由。没有跨域认证流程。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -802,7 +1414,14 @@
       "identifier": "white_label",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Full white-labeling by design — auth runs on the developer's own domain with no SuperTokens branding. The open-source UI components are fully customizable. CSS and component overrides supported. No paid brand-removal add-on required.",
+      "description": {
+        "en": "Full white-labeling by design — auth runs on the developer's own domain with no SuperTokens branding. The open-source UI components are fully customizable. CSS and component overrides supported. No paid brand-removal add-on required.",
+        "es": "Marca blanca completa por diseño: la autenticación se ejecuta en el dominio propio del desarrollador sin marca de SuperTokens. Los componentes de interfaz de código abierto son totalmente personalizables. Se admiten sobrescrituras de CSS y de componentes. No se requiere ningún complemento de pago para eliminar la marca.",
+        "ja": "設計上、完全なホワイトラベル化が可能です。認証は開発者自身のドメイン上で動作し、SuperTokens のブランディングは表示されません。オープンソースの UI コンポーネントは完全にカスタマイズできます。CSS とコンポーネントのオーバーライドをサポートします。有料のブランド削除アドオンは不要です。",
+        "de": "Vollständiges White-Labeling konzeptionell: Die Authentifizierung läuft auf der eigenen Domain des Entwicklers ohne SuperTokens-Branding. Die quelloffenen UI-Komponenten sind vollständig anpassbar. CSS- und Komponenten-Überschreibungen werden unterstützt. Es ist kein kostenpflichtiges Add-on zum Entfernen der Marke erforderlich.",
+        "pt": "White-label completo por concepção — a autenticação roda no domínio do próprio desenvolvedor, sem a marca SuperTokens. Os componentes de UI de código aberto são totalmente personalizáveis. Substituições de CSS e de componentes são compatíveis. Não é necessário add-on pago para remover a marca.",
+        "zh": "设计上即为完整白标——认证在开发者自己的域名上运行，没有 SuperTokens 品牌标识。开源 UI 组件可完全自定义。支持 CSS 和组件覆盖。无需付费的移除品牌附加组件。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -810,7 +1429,14 @@
       "identifier": "localization",
       "status": "partial",
       "category": "branding_ux",
-      "description": "Pre-built UI components have limited built-in i18n support. Translation strings can be overridden in the component configuration for supported languages. Full localization for all languages requires building a custom UI.",
+      "description": {
+        "en": "Pre-built UI components have limited built-in i18n support. Translation strings can be overridden in the component configuration for supported languages. Full localization for all languages requires building a custom UI.",
+        "es": "Los componentes de interfaz prediseñados tienen un soporte i18n integrado limitado. Las cadenas de traducción se pueden sobrescribir en la configuración del componente para los idiomas admitidos. La localización completa a todos los idiomas requiere crear una interfaz personalizada.",
+        "ja": "構築済みの UI コンポーネントの組み込み i18n サポートは限定的です。サポートされている言語については、コンポーネントの設定で翻訳文字列をオーバーライドできます。すべての言語に対応した完全なローカライズには、カスタム UI の構築が必要です。",
+        "de": "Die vorgefertigten UI-Komponenten haben eine eingeschränkte integrierte i18n-Unterstützung. Übersetzungstexte können in der Komponentenkonfiguration für unterstützte Sprachen überschrieben werden. Eine vollständige Lokalisierung für alle Sprachen erfordert den Bau einer eigenen Oberfläche.",
+        "pt": "Os componentes de UI prontos têm suporte limitado a i18n integrado. As strings de tradução podem ser substituídas na configuração do componente para os idiomas compatíveis. A localização completa para todos os idiomas exige a construção de uma interface personalizada.",
+        "zh": "预构建 UI 组件的内置 i18n 支持有限。可在组件配置中针对受支持的语言覆盖翻译字符串。所有语言的完整本地化需要构建自定义 UI。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -818,7 +1444,14 @@
       "identifier": "prebuilt_ui_components",
       "status": "supported",
       "category": "branding_ux",
-      "description": "Pre-built UI provided as supertokens-auth-react (React) and supertokens-react-native (React Native). Components for sign-in, sign-up, password reset, email verification, MFA enrollment, and session management. Customizable via theme overrides and override components.",
+      "description": {
+        "en": "Pre-built UI provided as supertokens-auth-react (React) and supertokens-react-native (React Native). Components for sign-in, sign-up, password reset, email verification, MFA enrollment, and session management. Customizable via theme overrides and override components.",
+        "es": "Interfaz prediseñada proporcionada como supertokens-auth-react (React) y supertokens-react-native (React Native). Componentes para inicio de sesión, registro, restablecimiento de contraseña, verificación de correo, inscripción en MFA y gestión de sesiones. Personalizable mediante sobrescrituras de tema y componentes de sobrescritura.",
+        "ja": "構築済み UI は、supertokens-auth-react（React）と supertokens-react-native（React Native）として提供されます。サインイン、サインアップ、パスワードリセット、メール検証、MFA 登録、セッション管理のコンポーネントがあります。テーマのオーバーライドとオーバーライドコンポーネントでカスタマイズできます。",
+        "de": "Vorgefertigte Oberfläche als supertokens-auth-react (React) und supertokens-react-native (React Native). Komponenten für Anmeldung, Registrierung, Passwort-Zurücksetzung, E-Mail-Verifizierung, MFA-Registrierung und Sitzungsverwaltung. Anpassbar über Theme-Überschreibungen und Override-Komponenten.",
+        "pt": "Interface pronta fornecida como supertokens-auth-react (React) e supertokens-react-native (React Native). Componentes para login, cadastro, redefinição de senha, verificação de e-mail, cadastro de MFA e gerenciamento de sessões. Personalizável por substituições de tema e componentes de override.",
+        "zh": "预构建 UI 以 supertokens-auth-react（React）和 supertokens-react-native（React Native）形式提供。包含用于登录、注册、密码重置、邮箱验证、MFA 注册和会话管理的组件。可通过主题覆盖和覆盖组件自定义。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -826,7 +1459,14 @@
       "identifier": "login_analytics",
       "status": "partial",
       "category": "analytics",
-      "description": "Built-in admin dashboard shows user counts, active sessions, and basic user activity. No dedicated authentication analytics (funnel rates, MAU trends, geographic distribution). Detailed analytics require exporting data from the database on self-hosted, or integrating an external analytics platform.",
+      "description": {
+        "en": "Built-in admin dashboard shows user counts, active sessions, and basic user activity. No dedicated authentication analytics (funnel rates, MAU trends, geographic distribution). Detailed analytics require exporting data from the database on self-hosted, or integrating an external analytics platform.",
+        "es": "El panel de administración integrado muestra el número de usuarios, las sesiones activas y la actividad básica de los usuarios. No hay analítica de autenticación dedicada (tasas de embudo, tendencias de MAU, distribución geográfica). La analítica detallada requiere exportar datos de la base de datos en autoalojado o integrar una plataforma de analítica externa.",
+        "ja": "組み込みの管理ダッシュボードには、ユーザー数、アクティブなセッション、基本的なユーザーアクティビティが表示されます。専用の認証アナリティクス（ファネル率、MAU の推移、地理的分布）はありません。詳細なアナリティクスには、セルフホストではデータベースからデータをエクスポートするか、外部のアナリティクスプラットフォームを統合する必要があります。",
+        "de": "Das integrierte Admin-Dashboard zeigt Benutzerzahlen, aktive Sitzungen und grundlegende Benutzeraktivität. Keine dedizierten Authentifizierungsanalysen (Funnel-Raten, MAU-Trends, geografische Verteilung). Detaillierte Analysen erfordern bei Selbsthosting den Export von Daten aus der Datenbank oder die Integration einer externen Analyseplattform.",
+        "pt": "O painel de administração integrado mostra contagens de usuários, sessões ativas e atividade básica dos usuários. Sem análises de autenticação dedicadas (taxas de funil, tendências de MAU, distribuição geográfica). Análises detalhadas exigem exportar dados do banco de dados no auto-hospedado ou integrar uma plataforma externa de análises.",
+        "zh": "内置管理控制台显示用户数量、活跃会话和基本用户活动。没有专用的认证分析（漏斗率、MAU 趋势、地理分布）。详细分析需要在自托管时从数据库导出数据，或集成外部分析平台。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -834,7 +1474,14 @@
       "identifier": "sdk_coverage",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Backend SDKs: Node.js (Express, Hapi, Fastify, Koa, Nest.js), Python (Django, FastAPI, Flask), Go (net/http, Chi, Gin, Fiber), Java (Spring Boot), .NET (ASP.NET Core). Frontend SDKs: React, React Native, Vanilla JS, Next.js (app + pages router). Mobile: iOS (Swift), Android (Kotlin), Flutter. 25+ frameworks supported.",
+      "description": {
+        "en": "Backend SDKs: Node.js (Express, Hapi, Fastify, Koa, Nest.js), Python (Django, FastAPI, Flask), Go (net/http, Chi, Gin, Fiber), Java (Spring Boot), .NET (ASP.NET Core). Frontend SDKs: React, React Native, Vanilla JS, Next.js (app + pages router). Mobile: iOS (Swift), Android (Kotlin), Flutter. 25+ frameworks supported.",
+        "es": "SDK de backend: Node.js (Express, Hapi, Fastify, Koa, Nest.js), Python (Django, FastAPI, Flask), Go (net/http, Chi, Gin, Fiber), Java (Spring Boot), .NET (ASP.NET Core). SDK de frontend: React, React Native, Vanilla JS, Next.js (app + pages router). Móvil: iOS (Swift), Android (Kotlin), Flutter. Más de 25 frameworks compatibles.",
+        "ja": "バックエンド SDK：Node.js（Express、Hapi、Fastify、Koa、Nest.js）、Python（Django、FastAPI、Flask）、Go（net/http、Chi、Gin、Fiber）、Java（Spring Boot）、.NET（ASP.NET Core）。フロントエンド SDK：React、React Native、Vanilla JS、Next.js（app および pages ルーター）。モバイル：iOS（Swift）、Android（Kotlin）、Flutter。25 以上のフレームワークをサポートしています。",
+        "de": "Backend-SDKs: Node.js (Express, Hapi, Fastify, Koa, Nest.js), Python (Django, FastAPI, Flask), Go (net/http, Chi, Gin, Fiber), Java (Spring Boot), .NET (ASP.NET Core). Frontend-SDKs: React, React Native, Vanilla JS, Next.js (App- und Pages-Router). Mobil: iOS (Swift), Android (Kotlin), Flutter. Über 25 unterstützte Frameworks.",
+        "pt": "SDKs de backend: Node.js (Express, Hapi, Fastify, Koa, Nest.js), Python (Django, FastAPI, Flask), Go (net/http, Chi, Gin, Fiber), Java (Spring Boot), .NET (ASP.NET Core). SDKs de frontend: React, React Native, Vanilla JS, Next.js (app e pages router). Móvel: iOS (Swift), Android (Kotlin), Flutter. Mais de 25 frameworks compatíveis.",
+        "zh": "后端 SDK：Node.js（Express、Hapi、Fastify、Koa、Nest.js）、Python（Django、FastAPI、Flask）、Go（net/http、Chi、Gin、Fiber）、Java（Spring Boot）、.NET（ASP.NET Core）。前端 SDK：React、React Native、原生 JS、Next.js（app 和 pages 路由）。移动端：iOS（Swift）、Android（Kotlin）、Flutter。支持 25 个以上框架。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "values": [
         "JavaScript",
@@ -857,7 +1504,14 @@
       "identifier": "management_api",
       "status": "supported",
       "category": "developer_integration",
-      "description": "SuperTokens Core exposes a REST API (accessible only from the backend SDK or with an API key). Full user management: CRUD operations, session management, roles/permissions, metadata, MFA enrollment, tenant management. Swagger-documented.",
+      "description": {
+        "en": "SuperTokens Core exposes a REST API (accessible only from the backend SDK or with an API key). Full user management: CRUD operations, session management, roles/permissions, metadata, MFA enrollment, tenant management. Swagger-documented.",
+        "es": "SuperTokens Core expone una API REST (accesible solo desde el SDK de backend o con una clave de API). Gestión completa de usuarios: operaciones CRUD, gestión de sesiones, roles/permisos, metadatos, inscripción en MFA, gestión de tenants. Documentada con Swagger.",
+        "ja": "SuperTokens Core は REST API を公開しています（バックエンド SDK からのみ、または API キーを使ってアクセス可能）。CRUD 操作、セッション管理、ロール/権限、メタデータ、MFA 登録、テナント管理を含む、完全なユーザー管理を提供します。Swagger で文書化されています。",
+        "de": "SuperTokens Core stellt eine REST-API bereit (nur vom Backend-SDK oder mit einem API-Schlüssel zugänglich). Vollständige Benutzerverwaltung: CRUD-Operationen, Sitzungsverwaltung, Rollen/Berechtigungen, Metadaten, MFA-Registrierung, Mandantenverwaltung. Mit Swagger dokumentiert.",
+        "pt": "O SuperTokens Core expõe uma API REST (acessível apenas pelo SDK de backend ou com uma chave de API). Gerenciamento completo de usuários: operações CRUD, gerenciamento de sessões, funções/permissões, metadados, cadastro de MFA, gerenciamento de tenants. Documentada com Swagger.",
+        "zh": "SuperTokens Core 公开 REST API（仅可从后端 SDK 或使用 API 密钥访问）。完整的用户管理：CRUD 操作、会话管理、角色/权限、元数据、MFA 注册、租户管理。带有 Swagger 文档。"
+      },
       "links": ["https://supertokens.com/docs/post-authentication/user-management/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -865,7 +1519,14 @@
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Rate limits on sign-in attempts configurable in the EmailPassword recipe. Core API has built-in rate limiting on failed auth attempts. Self-hosted: additional infrastructure-level rate limiting (Nginx, load balancer) controlled by the operator.",
+      "description": {
+        "en": "Rate limits on sign-in attempts configurable in the EmailPassword recipe. Core API has built-in rate limiting on failed auth attempts. Self-hosted: additional infrastructure-level rate limiting (Nginx, load balancer) controlled by the operator.",
+        "es": "Los límites de tasa de los intentos de inicio de sesión son configurables en la recipe EmailPassword. La API de Core tiene limitación de tasa integrada para intentos de autenticación fallidos. Autoalojado: limitación de tasa adicional a nivel de infraestructura (Nginx, balanceador de carga) controlada por el operador.",
+        "ja": "サインイン試行のレート制限は EmailPassword レシピで設定できます。Core API には、認証失敗に対する組み込みのレート制限があります。セルフホスト：インフラレベルの追加のレート制限（Nginx、ロードバランサー）は運用者が制御します。",
+        "de": "Ratenlimits für Anmeldeversuche sind im EmailPassword-Recipe konfigurierbar. Die Core-API hat eine integrierte Ratenbegrenzung bei fehlgeschlagenen Authentifizierungsversuchen. Selbst gehostet: zusätzliche Ratenbegrenzung auf Infrastrukturebene (Nginx, Load Balancer), vom Betreiber gesteuert.",
+        "pt": "Os limites de taxa nas tentativas de login são configuráveis no recipe EmailPassword. A Core API tem limitação de taxa integrada em tentativas de autenticação com falha. Auto-hospedado: limitação de taxa adicional em nível de infraestrutura (Nginx, balanceador de carga) controlada pelo operador.",
+        "zh": "登录尝试的速率限制可在 EmailPassword 配方中配置。Core API 对失败的认证尝试有内置速率限制。自托管：运营方控制额外的基础设施级速率限制（Nginx、负载均衡器）。"
+      },
       "links": ["https://supertokens.com/docs/session/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -873,7 +1534,14 @@
       "identifier": "actions_extensibility",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Override any recipe function in the backend SDK: sign-up, sign-in, token creation, session refresh, sign-out, etc. Full control over all auth lifecycle events without limits on execution environment. Overrides are written in the same language as the backend SDK (Node.js, Python, Go, Java, .NET).",
+      "description": {
+        "en": "Override any recipe function in the backend SDK: sign-up, sign-in, token creation, session refresh, sign-out, etc. Full control over all auth lifecycle events without limits on execution environment. Overrides are written in the same language as the backend SDK (Node.js, Python, Go, Java, .NET).",
+        "es": "Sobrescribe cualquier función de recipe en el SDK de backend: registro, inicio de sesión, creación de tokens, renovación de sesión, cierre de sesión, etc. Control total sobre todos los eventos del ciclo de vida de la autenticación sin límites en el entorno de ejecución. Las sobrescrituras se escriben en el mismo lenguaje que el SDK de backend (Node.js, Python, Go, Java, .NET).",
+        "ja": "バックエンド SDK の任意のレシピ関数（サインアップ、サインイン、トークン作成、セッションリフレッシュ、サインアウトなど）をオーバーライドできます。実行環境の制限なしに、認証ライフサイクルのすべてのイベントを完全に制御できます。オーバーライドは、バックエンド SDK と同じ言語（Node.js、Python、Go、Java、.NET）で記述します。",
+        "de": "Jede Recipe-Funktion im Backend-SDK kann überschrieben werden: Registrierung, Anmeldung, Token-Erstellung, Sitzungserneuerung, Abmeldung usw. Volle Kontrolle über alle Ereignisse im Auth-Lifecycle ohne Beschränkungen der Ausführungsumgebung. Überschreibungen werden in derselben Sprache wie das Backend-SDK geschrieben (Node.js, Python, Go, Java, .NET).",
+        "pt": "Substitua qualquer função de recipe no SDK de backend: cadastro, login, criação de token, renovação de sessão, logout etc. Controle total sobre todos os eventos do ciclo de vida da autenticação, sem limites no ambiente de execução. As substituições são escritas na mesma linguagem do SDK de backend (Node.js, Python, Go, Java, .NET).",
+        "zh": "可覆盖后端 SDK 中的任何配方函数：注册、登录、令牌创建、会话刷新、登出等。可完全控制所有认证生命周期事件，对执行环境没有限制。覆盖使用与后端 SDK 相同的语言编写（Node.js、Python、Go、Java、.NET）。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -881,7 +1549,14 @@
       "identifier": "typescript_in_actions",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Node.js backend SDK is written in TypeScript with full TypeScript support for all recipe overrides. Python, Go, Java, and .NET SDKs support their respective type systems.",
+      "description": {
+        "en": "Node.js backend SDK is written in TypeScript with full TypeScript support for all recipe overrides. Python, Go, Java, and .NET SDKs support their respective type systems.",
+        "es": "El SDK de backend de Node.js está escrito en TypeScript, con compatibilidad total con TypeScript para todas las sobrescrituras de recipes. Los SDK de Python, Go, Java y .NET admiten sus respectivos sistemas de tipos.",
+        "ja": "Node.js バックエンド SDK は TypeScript で書かれており、すべてのレシピのオーバーライドで TypeScript を完全にサポートします。Python、Go、Java、.NET の SDK は、それぞれの型システムをサポートします。",
+        "de": "Das Node.js-Backend-SDK ist in TypeScript geschrieben, mit voller TypeScript-Unterstützung für alle Recipe-Überschreibungen. Die SDKs für Python, Go, Java und .NET unterstützen ihre jeweiligen Typsysteme.",
+        "pt": "O SDK de backend em Node.js é escrito em TypeScript, com suporte total a TypeScript para todas as substituições de recipes. Os SDKs de Python, Go, Java e .NET oferecem suporte aos seus respectivos sistemas de tipos.",
+        "zh": "Node.js 后端 SDK 使用 TypeScript 编写，所有配方覆盖均完整支持 TypeScript。Python、Go、Java 和 .NET SDK 支持各自的类型系统。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -889,7 +1564,14 @@
       "identifier": "custom_domain",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Auth runs on the developer's own domain by default — no configuration required. The SuperTokens Core API is deployed at a developer-specified URL (typically an internal service URL). The frontend SDK is configured to point to the developer's own backend routes.",
+      "description": {
+        "en": "Auth runs on the developer's own domain by default — no configuration required. The SuperTokens Core API is deployed at a developer-specified URL (typically an internal service URL). The frontend SDK is configured to point to the developer's own backend routes.",
+        "es": "La autenticación se ejecuta por defecto en el dominio propio del desarrollador, sin configuración necesaria. La API de SuperTokens Core se despliega en una URL especificada por el desarrollador (normalmente la URL de un servicio interno). El SDK de frontend se configura para apuntar a las rutas de backend del propio desarrollador.",
+        "ja": "認証はデフォルトで開発者自身のドメイン上で動作し、設定は不要です。SuperTokens Core API は、開発者が指定した URL（通常は内部サービスの URL）にデプロイされます。フロントエンド SDK は、開発者自身のバックエンドルートを指すように設定します。",
+        "de": "Die Authentifizierung läuft standardmäßig auf der eigenen Domain des Entwicklers – keine Konfiguration erforderlich. Die SuperTokens-Core-API wird unter einer vom Entwickler festgelegten URL bereitgestellt (typischerweise eine interne Service-URL). Das Frontend-SDK wird so konfiguriert, dass es auf die eigenen Backend-Routen des Entwicklers zeigt.",
+        "pt": "A autenticação roda no domínio do próprio desenvolvedor por padrão — nenhuma configuração necessária. A Core API do SuperTokens é implantada em uma URL especificada pelo desenvolvedor (normalmente uma URL de serviço interna). O SDK de frontend é configurado para apontar para as rotas de backend do próprio desenvolvedor.",
+        "zh": "认证默认在开发者自己的域名上运行——无需配置。SuperTokens Core API 部署在开发者指定的 URL（通常是内部服务 URL）。前端 SDK 配置为指向开发者自己的后端路由。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -897,7 +1579,14 @@
       "identifier": "deploy_cli",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "No official CLI tool for SuperTokens deployment or configuration management. Infrastructure is managed via Docker, Helm charts, or cloud provider tooling. Configuration is done via environment variables and the backend SDK initialization.",
+      "description": {
+        "en": "No official CLI tool for SuperTokens deployment or configuration management. Infrastructure is managed via Docker, Helm charts, or cloud provider tooling. Configuration is done via environment variables and the backend SDK initialization.",
+        "es": "No hay una herramienta CLI oficial para el despliegue o la gestión de configuración de SuperTokens. La infraestructura se gestiona mediante Docker, charts de Helm o las herramientas del proveedor de nube. La configuración se realiza mediante variables de entorno y la inicialización del SDK de backend.",
+        "ja": "SuperTokens のデプロイや構成管理のための公式 CLI ツールはありません。インフラは Docker、Helm チャート、またはクラウドプロバイダーのツールで管理します。構成は環境変数とバックエンド SDK の初期化で行います。",
+        "de": "Kein offizielles CLI-Tool für die Bereitstellung oder Konfigurationsverwaltung von SuperTokens. Die Infrastruktur wird über Docker, Helm-Charts oder Tooling des Cloud-Anbieters verwaltet. Die Konfiguration erfolgt über Umgebungsvariablen und die Initialisierung des Backend-SDK.",
+        "pt": "Sem CLI oficial do SuperTokens para implantação ou gerenciamento de configuração. A infraestrutura é gerenciada por Docker, charts Helm ou ferramentas do provedor de nuvem. A configuração é feita por variáveis de ambiente e pela inicialização do SDK de backend.",
+        "zh": "没有用于 SuperTokens 部署或配置管理的官方 CLI 工具。基础设施通过 Docker、Helm chart 或云提供商工具管理。配置通过环境变量和后端 SDK 初始化完成。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "plans": []
     },
@@ -905,7 +1594,14 @@
       "identifier": "terraform_provider",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "No official Terraform provider for SuperTokens. Infrastructure provisioning is managed via standard cloud infrastructure tools. Community contributions exist but are not officially maintained.",
+      "description": {
+        "en": "No official Terraform provider for SuperTokens. Infrastructure provisioning is managed via standard cloud infrastructure tools. Community contributions exist but are not officially maintained.",
+        "es": "No hay un proveedor oficial de Terraform para SuperTokens. El aprovisionamiento de infraestructura se gestiona con herramientas estándar de infraestructura en la nube. Existen contribuciones de la comunidad, pero no cuentan con mantenimiento oficial.",
+        "ja": "SuperTokens の公式 Terraform プロバイダーはありません。インフラのプロビジョニングは、標準的なクラウドインフラツールで管理します。コミュニティによる貢献はありますが、公式にはメンテナンスされていません。",
+        "de": "Kein offizieller Terraform-Provider für SuperTokens. Die Bereitstellung der Infrastruktur erfolgt über gängige Cloud-Infrastruktur-Tools. Beiträge der Community existieren, werden aber nicht offiziell gepflegt.",
+        "pt": "Sem provider Terraform oficial do SuperTokens. O provisionamento da infraestrutura é feito por ferramentas padrão de infraestrutura em nuvem. Existem contribuições da comunidade, mas não são mantidas oficialmente.",
+        "zh": "没有官方的 SuperTokens Terraform provider。基础设施预配通过标准的云基础设施工具管理。存在社区贡献，但没有官方维护。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "plans": []
     },
@@ -913,7 +1609,14 @@
       "identifier": "custom_database_connections",
       "status": "supported",
       "category": "developer_integration",
-      "description": "SuperTokens Core requires PostgreSQL or MySQL as the backend database. Self-hosted deployments use the operator's existing database infrastructure. No custom connector scripts needed — SuperTokens manages its own schema within the configured database.",
+      "description": {
+        "en": "SuperTokens Core requires PostgreSQL or MySQL as the backend database. Self-hosted deployments use the operator's existing database infrastructure. No custom connector scripts needed — SuperTokens manages its own schema within the configured database.",
+        "es": "SuperTokens Core requiere PostgreSQL o MySQL como base de datos de backend. Las implementaciones autoalojadas usan la infraestructura de base de datos existente del operador. No se necesitan scripts de conector personalizados: SuperTokens gestiona su propio esquema dentro de la base de datos configurada.",
+        "ja": "SuperTokens Core は、バックエンドデータベースとして PostgreSQL または MySQL を必要とします。セルフホスト環境では、運用者の既存のデータベースインフラを使用します。カスタムコネクタースクリプトは不要で、SuperTokens は設定されたデータベース内で自身のスキーマを管理します。",
+        "de": "SuperTokens Core erfordert PostgreSQL oder MySQL als Backend-Datenbank. Selbst gehostete Bereitstellungen nutzen die vorhandene Datenbankinfrastruktur des Betreibers. Keine benutzerdefinierten Konnektor-Skripte nötig – SuperTokens verwaltet sein eigenes Schema innerhalb der konfigurierten Datenbank.",
+        "pt": "O SuperTokens Core exige PostgreSQL ou MySQL como banco de dados de backend. As implantações auto-hospedadas usam a infraestrutura de banco de dados já existente do operador. Sem necessidade de scripts de conector personalizados — o SuperTokens gerencia o seu próprio esquema dentro do banco de dados configurado.",
+        "zh": "SuperTokens Core 需要 PostgreSQL 或 MySQL 作为后端数据库。自托管部署使用运营方现有的数据库基础设施。无需自定义连接器脚本——SuperTokens 在所配置的数据库中管理自己的架构。"
+      },
       "links": ["https://supertokens.com/docs/deployment/self-host-supertokens"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -921,7 +1624,14 @@
       "identifier": "native_webhooks",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Webhooks supported via the recipe override mechanism and outgoing HTTP calls from backend SDK overrides. Any auth lifecycle event can trigger an outbound webhook. No hosted webhook management UI — implemented in backend code.",
+      "description": {
+        "en": "Webhooks supported via the recipe override mechanism and outgoing HTTP calls from backend SDK overrides. Any auth lifecycle event can trigger an outbound webhook. No hosted webhook management UI — implemented in backend code.",
+        "es": "Webhooks admitidos mediante el mecanismo de sobrescritura de recipes y llamadas HTTP salientes desde las sobrescrituras del SDK de backend. Cualquier evento del ciclo de vida de la autenticación puede activar un webhook saliente. No hay una interfaz alojada de gestión de webhooks: se implementa en el código de backend.",
+        "ja": "Webhook は、レシピのオーバーライドの仕組みと、バックエンド SDK のオーバーライドからの外向き HTTP 呼び出しでサポートされます。あらゆる認証ライフサイクルイベントで、外向きの Webhook をトリガーできます。ホスト型の Webhook 管理 UI はなく、バックエンドのコードで実装します。",
+        "de": "Webhooks werden über den Recipe-Override-Mechanismus und ausgehende HTTP-Aufrufe aus Überschreibungen des Backend-SDK unterstützt. Jedes Ereignis im Auth-Lifecycle kann einen ausgehenden Webhook auslösen. Keine gehostete Oberfläche zur Webhook-Verwaltung – im Backend-Code umgesetzt.",
+        "pt": "Webhooks compatíveis pelo mecanismo de substituição de recipes e por chamadas HTTP de saída a partir das substituições do SDK de backend. Qualquer evento do ciclo de vida da autenticação pode acionar um webhook de saída. Sem interface hospedada de gerenciamento de webhooks — implementado no código de backend.",
+        "zh": "通过配方覆盖机制和后端 SDK 覆盖中的出站 HTTP 调用支持 Webhook。任何认证生命周期事件都可以触发出站 Webhook。没有托管的 Webhook 管理界面——在后端代码中实现。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -929,7 +1639,14 @@
       "identifier": "universal_login_customization",
       "status": "not_supported",
       "category": "developer_integration",
-      "description": "No hosted login page to customize. SuperTokens is embedded-only — the developer owns the entire UI. Customization is done via component override props and CSS in the supertokens-auth-react library.",
+      "description": {
+        "en": "No hosted login page to customize. SuperTokens is embedded-only — the developer owns the entire UI. Customization is done via component override props and CSS in the supertokens-auth-react library.",
+        "es": "No hay página de inicio de sesión alojada que personalizar. SuperTokens es exclusivamente integrado: el desarrollador es dueño de toda la interfaz. La personalización se realiza mediante props de sobrescritura de componentes y CSS en la biblioteca supertokens-auth-react.",
+        "ja": "カスタマイズ対象のホスト型ログインページはありません。SuperTokens は組み込み型のみで、UI 全体を開発者が所有します。カスタマイズは、supertokens-auth-react ライブラリのコンポーネントのオーバーライド用 props と CSS で行います。",
+        "de": "Keine gehostete Login-Seite zum Anpassen. SuperTokens ist ausschließlich eingebettet – die gesamte Oberfläche gehört dem Entwickler. Die Anpassung erfolgt über Override-Props von Komponenten und CSS in der Bibliothek supertokens-auth-react.",
+        "pt": "Sem página de login hospedada para personalizar. O SuperTokens é somente incorporado — o desenvolvedor é dono de toda a interface. A personalização é feita por props de override de componentes e CSS na biblioteca supertokens-auth-react.",
+        "zh": "没有可自定义的托管登录页面。SuperTokens 仅支持嵌入式——开发者拥有整个 UI。自定义通过 supertokens-auth-react 库中的组件覆盖属性和 CSS 完成。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -937,7 +1654,14 @@
       "identifier": "custom_email_provider",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Custom email provider configurable in recipe initialization via the emailDelivery.override field. Send email via any SMTP server or HTTP API (SendGrid, SES, Mailgun, Postmark, etc.) by overriding the sendEmail function in the backend SDK.",
+      "description": {
+        "en": "Custom email provider configurable in recipe initialization via the emailDelivery.override field. Send email via any SMTP server or HTTP API (SendGrid, SES, Mailgun, Postmark, etc.) by overriding the sendEmail function in the backend SDK.",
+        "es": "Proveedor de correo personalizado configurable en la inicialización de la recipe mediante el campo emailDelivery.override. Envía correo mediante cualquier servidor SMTP o API HTTP (SendGrid, SES, Mailgun, Postmark, etc.) sobrescribiendo la función sendEmail en el SDK de backend.",
+        "ja": "カスタムメールプロバイダーは、レシピの初期化時に emailDelivery.override フィールドで設定できます。バックエンド SDK の sendEmail 関数をオーバーライドすることで、任意の SMTP サーバーまたは HTTP API（SendGrid、SES、Mailgun、Postmark など）経由でメールを送信できます。",
+        "de": "Ein benutzerdefinierter E-Mail-Anbieter ist bei der Initialisierung des Recipes über das Feld emailDelivery.override konfigurierbar. E-Mail-Versand über jeden SMTP-Server oder jede HTTP-API (SendGrid, SES, Mailgun, Postmark usw.), indem die Funktion sendEmail im Backend-SDK überschrieben wird.",
+        "pt": "Provedor de e-mail personalizado configurável na inicialização do recipe pelo campo emailDelivery.override. Envie e-mails por qualquer servidor SMTP ou API HTTP (SendGrid, SES, Mailgun, Postmark etc.) substituindo a função sendEmail no SDK de backend.",
+        "zh": "可在配方初始化中通过 emailDelivery.override 字段配置自定义邮件提供方。通过覆盖后端 SDK 中的 sendEmail 函数，可通过任意 SMTP 服务器或 HTTP API（SendGrid、SES、Mailgun、Postmark 等）发送邮件。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -945,7 +1669,14 @@
       "identifier": "email_templates",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Built-in email templates for email verification, password reset, magic link, and OTP flows. Fully customizable — override the sendEmail function to modify subject, body, and sender. HTML and plaintext templates supported.",
+      "description": {
+        "en": "Built-in email templates for email verification, password reset, magic link, and OTP flows. Fully customizable — override the sendEmail function to modify subject, body, and sender. HTML and plaintext templates supported.",
+        "es": "Plantillas de correo integradas para los flujos de verificación de correo, restablecimiento de contraseña, enlace mágico y OTP. Totalmente personalizables: sobrescribe la función sendEmail para modificar el asunto, el cuerpo y el remitente. Se admiten plantillas HTML y de texto plano.",
+        "ja": "メール検証、パスワードリセット、マジックリンク、OTP の各フロー向けの組み込みメールテンプレートがあります。完全にカスタマイズ可能で、sendEmail 関数をオーバーライドして件名、本文、送信者を変更できます。HTML とプレーンテキストのテンプレートをサポートします。",
+        "de": "Integrierte E-Mail-Vorlagen für E-Mail-Verifizierung, Passwort-Zurücksetzung, Magic Link und OTP-Abläufe. Vollständig anpassbar – überschreiben Sie die Funktion sendEmail, um Betreff, Inhalt und Absender zu ändern. HTML- und Nur-Text-Vorlagen werden unterstützt.",
+        "pt": "Modelos de e-mail integrados para verificação de e-mail, redefinição de senha, magic link e fluxos de OTP. Totalmente personalizáveis — substitua a função sendEmail para modificar assunto, corpo e remetente. Modelos HTML e de texto simples são compatíveis.",
+        "zh": "内置用于邮箱验证、密码重置、魔法链接和 OTP 流程的邮件模板。可完全自定义——覆盖 sendEmail 函数以修改主题、正文和发件人。支持 HTML 和纯文本模板。"
+      },
       "links": ["https://supertokens.com/docs/authentication/email-password/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -953,7 +1684,14 @@
       "identifier": "custom_oidc_claims",
       "status": "supported",
       "category": "developer_integration",
-      "description": "Custom JWT/session claims added via the Session recipe override (createNewSession or getAccessTokenPayload). Any additional data can be included in the access token payload. Session claim validators enforce claim presence/value on the frontend.",
+      "description": {
+        "en": "Custom JWT/session claims added via the Session recipe override (createNewSession or getAccessTokenPayload). Any additional data can be included in the access token payload. Session claim validators enforce claim presence/value on the frontend.",
+        "es": "Claims JWT/de sesión personalizados añadidos mediante la sobrescritura de la recipe Session (createNewSession o getAccessTokenPayload). Se puede incluir cualquier dato adicional en la carga útil del access token. Los validadores de claims de sesión exigen la presencia/valor del claim en el frontend.",
+        "ja": "カスタム JWT/セッションクレームは、Session レシピのオーバーライド（createNewSession または getAccessTokenPayload）で追加します。追加のデータはすべて、アクセストークンのペイロードに含めることができます。セッションクレームバリデーターは、フロントエンドでクレームの有無や値を強制します。",
+        "de": "Benutzerdefinierte JWT-/Sitzungs-Claims werden über die Überschreibung des Session-Recipes (createNewSession oder getAccessTokenPayload) hinzugefügt. Beliebige zusätzliche Daten können in die Access-Token-Payload aufgenommen werden. Session-Claim-Validatoren erzwingen im Frontend das Vorhandensein/den Wert von Claims.",
+        "pt": "Claims JWT/de sessão personalizadas adicionadas pela substituição do recipe Session (createNewSession ou getAccessTokenPayload). Quaisquer dados adicionais podem ser incluídos no payload do access token. Os validadores de claims de sessão impõem a presença/o valor das claims no frontend.",
+        "zh": "通过 Session 配方覆盖（createNewSession 或 getAccessTokenPayload）添加自定义 JWT/会话声明。任何额外数据都可以包含在访问令牌载荷中。会话声明验证器在前端强制执行声明的存在/取值。"
+      },
       "links": ["https://supertokens.com/docs/session/introduction"],
       "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
     },
@@ -961,7 +1699,14 @@
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No visual/no-code authentication flow builder. Auth flows are configured programmatically in the backend SDK recipe initialization.",
+      "description": {
+        "en": "No visual/no-code authentication flow builder. Auth flows are configured programmatically in the backend SDK recipe initialization.",
+        "es": "No hay un constructor visual/sin código de flujos de autenticación. Los flujos de autenticación se configuran de forma programática en la inicialización de las recipes del SDK de backend.",
+        "ja": "ビジュアル/ノーコードの認証フロービルダーはありません。認証フローは、バックエンド SDK のレシピ初期化でプログラムにより設定します。",
+        "de": "Kein visueller/No-Code-Builder für Authentifizierungsabläufe. Auth-Abläufe werden programmatisch bei der Initialisierung der Recipes im Backend-SDK konfiguriert.",
+        "pt": "Sem construtor visual/sem código de fluxos de autenticação. Os fluxos de autenticação são configurados programaticamente na inicialização dos recipes do SDK de backend.",
+        "zh": "没有可视化/无代码认证流程构建器。认证流程通过后端 SDK 配方初始化以编程方式配置。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -969,7 +1714,14 @@
       "identifier": "identity_proofing",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No built-in identity document verification or biometric liveness proofing. Must be integrated at the application layer via third-party services.",
+      "description": {
+        "en": "No built-in identity document verification or biometric liveness proofing. Must be integrated at the application layer via third-party services.",
+        "es": "No incluye verificación de documentos de identidad ni comprobación biométrica de vida (liveness). Debe integrarse en la capa de aplicación mediante servicios de terceros.",
+        "ja": "組み込みの本人確認書類の検証や生体のライブネス検証はありません。アプリケーション層でサードパーティのサービスを通じて統合する必要があります。",
+        "de": "Keine integrierte Verifizierung von Identitätsdokumenten oder biometrische Liveness-Prüfung. Muss auf Anwendungsebene über Dienste von Drittanbietern integriert werden.",
+        "pt": "Sem verificação de documentos de identidade nem prova biométrica de vivacidade integradas. É preciso integrar serviços de terceiros na camada do aplicativo.",
+        "zh": "没有内置的证件核验或生物特征活体检测。必须在应用层通过第三方服务集成。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -977,7 +1729,14 @@
       "identifier": "decentralized_identity",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No support for W3C Verifiable Credentials, DIDs, or wallet-based authentication.",
+      "description": {
+        "en": "No support for W3C Verifiable Credentials, DIDs, or wallet-based authentication.",
+        "es": "No admite W3C Verifiable Credentials, DID ni autenticación basada en wallets.",
+        "ja": "W3C Verifiable Credentials、DID、ウォレットベースの認証はサポートされていません。",
+        "de": "Keine Unterstützung für W3C Verifiable Credentials, DIDs oder wallet-basierte Authentifizierung.",
+        "pt": "Sem suporte a W3C Verifiable Credentials, DIDs nem a autenticação baseada em carteira.",
+        "zh": "不支持 W3C 可验证凭证、DID 或基于钱包的认证。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -985,7 +1744,14 @@
       "identifier": "billing_integration",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No native billing or subscription management integration. Must be handled at the application layer via third-party billing services.",
+      "description": {
+        "en": "No native billing or subscription management integration. Must be handled at the application layer via third-party billing services.",
+        "es": "Sin integración nativa de facturación o gestión de suscripciones. Debe gestionarse en la capa de aplicación mediante servicios de facturación de terceros.",
+        "ja": "課金やサブスクリプション管理のネイティブな統合はありません。アプリケーション層で、サードパーティの課金サービスを通じて処理する必要があります。",
+        "de": "Keine native Integration für Abrechnung oder Abonnementverwaltung. Muss auf Anwendungsebene über Abrechnungsdienste von Drittanbietern abgewickelt werden.",
+        "pt": "Sem integração nativa de cobrança ou gerenciamento de assinaturas. Precisa ser tratada na camada do aplicativo por serviços de cobrança de terceiros.",
+        "zh": "没有原生的计费或订阅管理集成。必须在应用层通过第三方计费服务处理。"
+      },
       "links": ["https://supertokens.com/docs/guides"],
       "plans": []
     },
@@ -993,7 +1759,14 @@
       "identifier": "agentic_identity",
       "status": "not_supported",
       "category": "advanced",
-      "description": "No native MCP (Model Context Protocol) authorization or AI agent identity flows. OAuth 2.1 M2M tokens (Enterprise plan) can be used for machine-to-machine agent authentication but without dedicated MCP-spec tooling.",
+      "description": {
+        "en": "No native MCP (Model Context Protocol) authorization or AI agent identity flows. OAuth 2.1 M2M tokens (Enterprise plan) can be used for machine-to-machine agent authentication but without dedicated MCP-spec tooling.",
+        "es": "Sin autorización MCP (Model Context Protocol) nativa ni flujos de identidad para agentes de IA. Los tokens M2M de OAuth 2.1 (plan Enterprise) se pueden usar para la autenticación machine-to-machine de agentes, pero sin herramientas dedicadas conformes a la especificación MCP.",
+        "ja": "MCP（Model Context Protocol）の認可や AI エージェントの ID フローに対するネイティブなサポートはありません。OAuth 2.1 M2M トークン（Enterprise プラン）をエージェントのマシン間認証に使用できますが、MCP 仕様に準拠した専用のツールはありません。",
+        "de": "Keine native MCP-(Model-Context-Protocol-)Autorisierung und keine Identitätsabläufe für KI-Agenten. OAuth-2.1-M2M-Tokens (Enterprise-Tarif) können zur Machine-to-Machine-Authentifizierung von Agenten verwendet werden, aber ohne dediziertes Tooling nach MCP-Spezifikation.",
+        "pt": "Sem autorização MCP (Model Context Protocol) nativa nem fluxos de identidade para agentes de IA. Tokens M2M OAuth 2.1 (plano Enterprise) podem ser usados para a autenticação máquina a máquina de agentes, mas sem ferramentas dedicadas conforme a especificação MCP.",
+        "zh": "没有原生的 MCP（Model Context Protocol）授权或 AI 智能体身份流程。OAuth 2.1 M2M 令牌（Enterprise 方案）可用于机器对机器的智能体认证，但没有专用的 MCP 规范工具。"
+      },
       "links": ["https://supertokens.com/docs/authentication/m2m/introduction"],
       "plans": []
     },
@@ -1001,21 +1774,42 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "SuperTokens Core is a Java-based HTTP microservice. Like Keycloak, it would be subject to OpenJDK's TLS provider not yet supporting ML-KEM/PQC TLS groups (JEP 527 targets JDK 27, not GA). In practice, SuperTokens Core typically sits behind the developer's own backend/reverse proxy rather than being directly internet-facing, so effective TLS PQC support depends entirely on the operator's own proxy - no SuperTokens-specific documentation on TLS stack or PQC was found.",
+      "description": {
+        "en": "SuperTokens Core is a Java-based HTTP microservice. Like Keycloak, it would be subject to OpenJDK's TLS provider not yet supporting ML-KEM/PQC TLS groups (JEP 527 targets JDK 27, not GA). In practice, SuperTokens Core typically sits behind the developer's own backend/reverse proxy rather than being directly internet-facing, so effective TLS PQC support depends entirely on the operator's own proxy - no SuperTokens-specific documentation on TLS stack or PQC was found.",
+        "es": "SuperTokens Core es un microservicio HTTP basado en Java. Al igual que Keycloak, estaría sujeto a que el proveedor TLS de OpenJDK aún no admite los grupos TLS ML-KEM/PQC (JEP 527 apunta a JDK 27, aún no GA). En la práctica, SuperTokens Core suele estar detrás del backend/proxy inverso del propio desarrollador en lugar de estar expuesto directamente a internet, por lo que el soporte PQC efectivo en TLS depende por completo del proxy del operador; no se encontró documentación específica de SuperTokens sobre la pila TLS ni sobre PQC.",
+        "ja": "SuperTokens Core は Java ベースの HTTP マイクロサービスです。Keycloak と同様に、OpenJDK の TLS プロバイダーがまだ ML-KEM/PQC の TLS グループをサポートしていないという制約を受けます（JEP 527 は JDK 27 を対象としており、GA ではありません）。実際には、SuperTokens Core は通常、インターネットに直接公開されるのではなく、開発者自身のバックエンド/リバースプロキシの背後に置かれるため、TLS における実質的な PQC サポートは運用者自身のプロキシに完全に依存します。SuperTokens の TLS スタックや PQC に関する固有のドキュメントは見つかっていません。",
+        "de": "SuperTokens Core ist ein Java-basierter HTTP-Microservice. Wie Keycloak unterläge er der Einschränkung, dass der TLS-Provider von OpenJDK ML-KEM-/PQC-TLS-Gruppen noch nicht unterstützt (JEP 527 ist für JDK 27 vorgesehen, noch nicht GA). In der Praxis steht SuperTokens Core typischerweise hinter dem eigenen Backend/Reverse-Proxy des Entwicklers und ist nicht direkt aus dem Internet erreichbar, daher hängt die effektive PQC-TLS-Unterstützung vollständig vom eigenen Proxy des Betreibers ab – es wurde keine SuperTokens-spezifische Dokumentation zum TLS-Stack oder zu PQC gefunden.",
+        "pt": "O SuperTokens Core é um microsserviço HTTP baseado em Java. Como o Keycloak, estaria sujeito ao fato de o provedor TLS do OpenJDK ainda não oferecer suporte a grupos TLS ML-KEM/PQC (o JEP 527 é voltado ao JDK 27, ainda sem GA). Na prática, o SuperTokens Core normalmente fica atrás do próprio backend/proxy reverso do desenvolvedor, e não diretamente exposto à internet, portanto o suporte efetivo a TLS PQC depende inteiramente do próprio proxy do operador — nenhuma documentação específica do SuperTokens sobre a pilha TLS ou sobre PQC foi encontrada.",
+        "zh": "SuperTokens Core 是基于 Java 的 HTTP 微服务。与 Keycloak 类似，它会受到 OpenJDK TLS 提供程序尚不支持 ML-KEM/后量子 TLS 组的影响（JEP 527 目标为 JDK 27，尚未正式发布）。实际上，SuperTokens Core 通常位于开发者自己的后端/反向代理之后，而不是直接面向互联网，因此有效的后量子 TLS 支持完全取决于运营方自己的代理——没有找到关于 TLS 栈或后量子的 SuperTokens 专属文档。"
+      },
       "plans": []
     },
     {
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of ML-DSA/SLH-DSA/Falcon support for session JWT signing in SuperTokens. No GitHub issues or blog posts on PQC signature algorithms were found in the supertokens-core or related repositories.",
+      "description": {
+        "en": "No public evidence found of ML-DSA/SLH-DSA/Falcon support for session JWT signing in SuperTokens. No GitHub issues or blog posts on PQC signature algorithms were found in the supertokens-core or related repositories.",
+        "es": "No se encontraron pruebas públicas de compatibilidad con ML-DSA/SLH-DSA/Falcon para la firma de JWT de sesión en SuperTokens. No se hallaron issues de GitHub ni entradas de blog sobre algoritmos de firma PQC en supertokens-core ni en repositorios relacionados.",
+        "ja": "SuperTokens でセッション JWT の署名に ML-DSA/SLH-DSA/Falcon をサポートしているという公的な証拠は見つかっていません。supertokens-core または関連リポジトリに、PQC 署名アルゴリズムに関する GitHub の issue やブログ記事は見つかっていません。",
+        "de": "Es wurde kein öffentlicher Nachweis für die Unterstützung von ML-DSA/SLH-DSA/Falcon bei der Signierung von Session-JWTs in SuperTokens gefunden. In supertokens-core oder verwandten Repositories wurden keine GitHub-Issues oder Blogbeiträge zu PQC-Signaturalgorithmen gefunden.",
+        "pt": "Nenhuma evidência pública foi encontrada de suporte a ML-DSA/SLH-DSA/Falcon na assinatura de JWTs de sessão do SuperTokens. Nenhuma issue do GitHub ou post de blog sobre algoritmos de assinatura PQC foi encontrado no supertokens-core ou em repositórios relacionados.",
+        "zh": "没有公开证据表明 SuperTokens 支持使用 ML-DSA/SLH-DSA/Falcon 进行会话 JWT 签名。在 supertokens-core 或相关仓库中没有找到关于后量子签名算法的 GitHub issue 或博客文章。"
+      },
       "plans": []
     },
     {
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public roadmap, blog post, or GitHub discussion found. SuperTokens' public product roadmap contains no mention of post-quantum or quantum-safe cryptography.",
+      "description": {
+        "en": "No public roadmap, blog post, or GitHub discussion found. SuperTokens' public product roadmap contains no mention of post-quantum or quantum-safe cryptography.",
+        "es": "No se encontró ninguna hoja de ruta pública, entrada de blog ni discusión de GitHub. La hoja de ruta pública del producto de SuperTokens no menciona la criptografía poscuántica ni resistente a la computación cuántica.",
+        "ja": "公開ロードマップ、ブログ記事、GitHub のディスカッションは見つかっていません。SuperTokens の公開製品ロードマップには、ポスト量子暗号や量子耐性暗号についての記述がありません。",
+        "de": "Es wurde keine öffentliche Roadmap, kein Blogbeitrag und keine GitHub-Diskussion gefunden. Die öffentliche Produkt-Roadmap von SuperTokens enthält keine Erwähnung von Post-Quanten- oder quantensicherer Kryptografie.",
+        "pt": "Nenhum roteiro público, post de blog ou discussão no GitHub foi encontrado. O roteiro público de produto do SuperTokens não menciona criptografia pós-quântica ou resistente a computação quântica.",
+        "zh": "未找到公开的路线图、博客文章或 GitHub 讨论。SuperTokens 公开的产品路线图中没有提及后量子或量子安全密码。"
+      },
       "links": ["https://supertokens.com/product-roadmap"],
       "plans": []
     },
@@ -1023,21 +1817,18 @@
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {
@@ -1070,7 +1861,14 @@
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "description": "Provided by the OAuth2 provider recipe, which is built on Ory Hydra.",
+        "description": {
+          "en": "Provided by the OAuth2 provider recipe, which is built on Ory Hydra.",
+          "es": "Proporcionado por la recipe del proveedor OAuth2, que está construida sobre Ory Hydra.",
+          "ja": "Ory Hydra をベースに構築された OAuth2 プロバイダーレシピによって提供されます。",
+          "de": "Bereitgestellt vom OAuth2-Provider-Recipe, das auf Ory Hydra basiert.",
+          "pt": "Fornecido pelo recipe do provedor OAuth2, construído sobre o Ory Hydra.",
+          "zh": "由基于 Ory Hydra 构建的 OAuth2 provider 配方提供。"
+        },
         "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
       },
       {
@@ -1101,7 +1899,14 @@
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "not_supported",
-        "description": "SuperTokens documents the device code grant as not supported natively.",
+        "description": {
+          "en": "SuperTokens documents the device code grant as not supported natively.",
+          "es": "SuperTokens documenta que la concesión device code no es compatible de forma nativa.",
+          "ja": "SuperTokens のドキュメントでは、デバイスコードグラントはネイティブにはサポートされていないとされています。",
+          "de": "SuperTokens dokumentiert den Device-Code-Grant als nicht nativ unterstützt.",
+          "pt": "O SuperTokens documenta que a concessão device code não é compatível nativamente.",
+          "zh": "SuperTokens 文档记载设备码授权不被原生支持。"
+        },
         "plans": []
       },
       {
@@ -1122,7 +1927,14 @@
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "description": "Handled by the OAuth2 provider logout API.",
+        "description": {
+          "en": "Handled by the OAuth2 provider logout API.",
+          "es": "Gestionado por la API de cierre de sesión del proveedor OAuth2.",
+          "ja": "OAuth2 プロバイダーのログアウト API で処理されます。",
+          "de": "Wird von der Logout-API des OAuth2-Providers verarbeitet.",
+          "pt": "Tratado pela API de logout do provedor OAuth2.",
+          "zh": "由 OAuth2 provider 登出 API 处理。"
+        },
         "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
       },
       {
@@ -1243,7 +2055,14 @@
       {
         "identifier": "dynamic_client_registration",
         "status": "not_supported",
-        "description": "Clients are created through the Core admin API.",
+        "description": {
+          "en": "Clients are created through the Core admin API.",
+          "es": "Los clientes se crean mediante la API de administración de Core.",
+          "ja": "クライアントは Core の管理 API を通じて作成されます。",
+          "de": "Clients werden über die Core-Admin-API erstellt.",
+          "pt": "Os clientes são criados pela API de administração do Core.",
+          "zh": "客户端通过 Core 管理 API 创建。"
+        },
         "plans": []
       },
       {
@@ -1254,7 +2073,14 @@
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "description": "Enabled per client.",
+        "description": {
+          "en": "Enabled per client.",
+          "es": "Habilitado por cliente.",
+          "ja": "クライアントごとに有効化します。",
+          "de": "Pro Client aktiviert.",
+          "pt": "Habilitado por cliente.",
+          "zh": "按客户端启用。"
+        },
         "plans": ["Self-hosted", "Managed Cloud", "Enterprise"]
       },
       {

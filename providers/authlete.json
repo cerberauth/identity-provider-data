@@ -1,7 +1,14 @@
 {
   "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
   "name": "Authlete",
-  "abstract": "Headless OAuth 2.0 and OpenID Connect backend engine from Japan, founded 2015. Authlete is not a full-stack CIAM: it handles only the OAuth/OIDC protocol layer and token lifecycle management — authentication UI, user database, and MFA are customer-owned. Exceptionally strong protocol coverage: FAPI 1.0/2.0, CIBA, DPoP, PAR, JAR, mTLS, OpenID Identity Assurance, OID4VCI, and OpenID Federation. OpenID-certified across Basic, Implicit, Hybrid, FAPI 1.0 Advanced, FAPI-CIBA, FAPI 2.0, and multiple open banking profiles (UK, Australia CDR, Brazil, Saudi Arabia). ISO/IEC 27001 certified. Available as shared cloud, dedicated cloud, or self-managed.",
+  "abstract": {
+    "en": "Headless OAuth 2.0 and OpenID Connect backend engine from Japan, founded 2015. Authlete is not a full-stack CIAM: it handles only the OAuth/OIDC protocol layer and token lifecycle management — authentication UI, user database, and MFA are customer-owned. Exceptionally strong protocol coverage: FAPI 1.0/2.0, CIBA, DPoP, PAR, JAR, mTLS, OpenID Identity Assurance, OID4VCI, and OpenID Federation. OpenID-certified across Basic, Implicit, Hybrid, FAPI 1.0 Advanced, FAPI-CIBA, FAPI 2.0, and multiple open banking profiles (UK, Australia CDR, Brazil, Saudi Arabia). ISO/IEC 27001 certified. Available as shared cloud, dedicated cloud, or self-managed.",
+    "es": "Motor backend headless de OAuth 2.0 y OpenID Connect procedente de Japón, fundado en 2015. Authlete no es un CIAM completo: solo gestiona la capa de protocolo OAuth/OIDC y la gestión del ciclo de vida de los tokens; la interfaz de autenticación, la base de datos de usuarios y la MFA corren por cuenta del cliente. Cobertura de protocolos excepcionalmente amplia: FAPI 1.0/2.0, CIBA, DPoP, PAR, JAR, mTLS, OpenID Identity Assurance, OID4VCI y OpenID Federation. Certificado por OpenID en Basic, Implicit, Hybrid, FAPI 1.0 Advanced, FAPI-CIBA, FAPI 2.0 y varios perfiles de open banking (Reino Unido, Australia CDR, Brasil, Arabia Saudí). Certificado ISO/IEC 27001. Disponible como nube compartida, nube dedicada o autogestionado.",
+    "ja": "2015 年に日本で設立された、ヘッドレスの OAuth 2.0 および OpenID Connect バックエンドエンジン。Authlete はフルスタックの CIAM ではなく、OAuth/OIDC のプロトコル層とトークンライフサイクル管理のみを扱います。認証 UI、ユーザーデータベース、MFA は顧客側の責任範囲です。FAPI 1.0/2.0、CIBA、DPoP、PAR、JAR、mTLS、OpenID Identity Assurance、OID4VCI、OpenID Federation を含む、非常に幅広いプロトコルに対応しています。Basic、Implicit、Hybrid、FAPI 1.0 Advanced、FAPI-CIBA、FAPI 2.0 に加え、複数のオープンバンキングプロファイル(英国、オーストラリア CDR、ブラジル、サウジアラビア)で OpenID 認定を取得しています。ISO/IEC 27001 認証取得済み。共有クラウド、専用クラウド、またはセルフマネージドで利用できます。",
+    "de": "Headless-Backend-Engine für OAuth 2.0 und OpenID Connect aus Japan, gegründet 2015. Authlete ist kein vollständiges CIAM: Es deckt nur die OAuth-/OIDC-Protokollschicht und die Verwaltung des Token-Lebenszyklus ab – Authentifizierungsoberfläche, Benutzerdatenbank und MFA liegen in der Hand des Kunden. Außergewöhnlich starke Protokollabdeckung: FAPI 1.0/2.0, CIBA, DPoP, PAR, JAR, mTLS, OpenID Identity Assurance, OID4VCI und OpenID Federation. OpenID-zertifiziert für Basic, Implicit, Hybrid, FAPI 1.0 Advanced, FAPI-CIBA, FAPI 2.0 und mehrere Open-Banking-Profile (UK, Australien CDR, Brasilien, Saudi-Arabien). ISO/IEC-27001-zertifiziert. Verfügbar als Shared Cloud, Dedicated Cloud oder selbst verwaltet.",
+    "pt": "Motor de backend headless de OAuth 2.0 e OpenID Connect do Japão, fundado em 2015. A Authlete não é um CIAM completo: ela cuida apenas da camada de protocolo OAuth/OIDC e do gerenciamento do ciclo de vida dos tokens — interface de autenticação, banco de dados de usuários e MFA ficam a cargo do cliente. Cobertura de protocolos excepcionalmente forte: FAPI 1.0/2.0, CIBA, DPoP, PAR, JAR, mTLS, OpenID Identity Assurance, OID4VCI e OpenID Federation. Certificada pelo OpenID em Basic, Implicit, Hybrid, FAPI 1.0 Advanced, FAPI-CIBA, FAPI 2.0 e vários perfis de open banking (Reino Unido, Austrália CDR, Brasil, Arábia Saudita). Certificada ISO/IEC 27001. Disponível como nuvem compartilhada, nuvem dedicada ou autogerenciada.",
+    "zh": "来自日本的无头（headless）OAuth 2.0 和 OpenID Connect 后端引擎，成立于 2015 年。Authlete 不是全栈 CIAM：它只处理 OAuth/OIDC 协议层和令牌生命周期管理——认证 UI、用户数据库和 MFA 由客户自行负责。协议覆盖异常全面：FAPI 1.0/2.0、CIBA、DPoP、PAR、JAR、mTLS、OpenID Identity Assurance、OID4VCI 和 OpenID Federation。已在 Basic、Implicit、Hybrid、FAPI 1.0 Advanced、FAPI-CIBA、FAPI 2.0 以及多个开放银行配置文件（英国、澳大利亚 CDR、巴西、沙特阿拉伯）方面通过 OpenID 认证。已获得 ISO/IEC 27001 认证。提供共享云、专属云或自管三种形式。"
+  },
   "identifier": "authlete",
   "status": "active",
   "deploymentModels": ["saas", "self_hosted"],
@@ -10,10 +17,18 @@
   "icon": {
     "contentUrl": "https://nacho.cerberauth.com/logos/authlete.svg"
   },
-  "website": "https://www.authlete.com",
-  "documentationUrl": "https://www.authlete.com/developers/",
-  "changelogUrl": "https://www.authlete.com/developers/relnotes/",
-  "statusPageUrl": "https://status.authlete.com",
+  "website": {
+    "en": "https://www.authlete.com"
+  },
+  "documentationUrl": {
+    "en": "https://www.authlete.com/developers/"
+  },
+  "changelogUrl": {
+    "en": "https://www.authlete.com/developers/relnotes/"
+  },
+  "statusPageUrl": {
+    "en": "https://status.authlete.com"
+  },
   "github": "https://github.com/authlete",
   "license": "Proprietary",
   "openSource": {
@@ -23,7 +38,9 @@
   "nationality": "Japan",
   "vendor": {
     "name": "Authlete",
-    "url": "https://www.authlete.com"
+    "url": {
+      "en": "https://www.authlete.com"
+    }
   },
   "foundedYear": 2015,
   "headquarters": {
@@ -31,32 +48,69 @@
   },
   "pricing": {
     "hasFreeTier": false,
-    "freeTierLimit": "30-day free trial (3 services, 100 client apps, shared cloud, no credit card required)",
+    "freeTierLimit": {
+      "en": "30-day free trial (3 services, 100 client apps, shared cloud, no credit card required)",
+      "es": "Prueba gratuita de 30 días (3 servicios, 100 aplicaciones cliente, nube compartida, sin tarjeta de crédito)",
+      "ja": "30 日間の無料トライアル(3 サービス、100 クライアントアプリ、共有クラウド、クレジットカード不要)",
+      "de": "30 Tage kostenlos testen (3 Services, 100 Client-Apps, Shared Cloud, keine Kreditkarte erforderlich)",
+      "pt": "Teste gratuito de 30 dias (3 serviços, 100 aplicativos cliente, nuvem compartilhada, sem necessidade de cartão de crédito)",
+      "zh": "30 天免费试用（3 个服务、100 个客户端应用、共享云，无需信用卡）"
+    },
     "pricingModel": "usage",
-    "pricingUrl": "https://www.authlete.com/pricing/",
+    "pricingUrl": {
+      "en": "https://www.authlete.com/pricing/"
+    },
     "hasEnterprisePlan": true,
     "contactSalesRequired": true,
     "currency": "USD",
     "plans": [
       {
         "name": "Trial",
-        "price": "Free (30 days)",
+        "price": {
+          "en": "Free (30 days)",
+          "es": "Gratis (30 días)",
+          "ja": "無料(30 日間)",
+          "de": "Kostenlos (30 Tage)",
+          "pt": "Gratuito (30 dias)",
+          "zh": "免费（30 天）"
+        },
         "amount": 0,
         "deployment": "saas"
       },
       {
         "name": "Business",
-        "price": "$999+/month (shared cloud, usage-based on Monthly Active Tokens)",
+        "price": {
+          "en": "$999+/month (shared cloud, usage-based on Monthly Active Tokens)",
+          "es": "$999+/mes (nube compartida, basado en el uso de Monthly Active Tokens)",
+          "ja": "$999 以上/月(共有クラウド、Monthly Active Tokens に基づく従量課金)",
+          "de": "Ab 999 $/Monat (Shared Cloud, nutzungsbasiert nach Monthly Active Tokens)",
+          "pt": "A partir de US$ 999/mês (nuvem compartilhada, baseado em uso por Monthly Active Tokens)",
+          "zh": "每月 $999 起（共享云，按月活跃令牌用量计费）"
+        },
         "deployment": "saas"
       },
       {
         "name": "Enterprise (Managed)",
-        "price": "Custom (dedicated cloud, unlimited services)",
+        "price": {
+          "en": "Custom (dedicated cloud, unlimited services)",
+          "es": "Personalizado (nube dedicada, servicios ilimitados)",
+          "ja": "カスタム(専用クラウド、サービス数無制限)",
+          "de": "Individuell (Dedicated Cloud, unbegrenzte Services)",
+          "pt": "Personalizado (nuvem dedicada, serviços ilimitados)",
+          "zh": "定制（专属云、无限服务）"
+        },
         "deployment": "saas"
       },
       {
         "name": "Enterprise (Self-Managed)",
-        "price": "Custom (on-premises or private cloud)",
+        "price": {
+          "en": "Custom (on-premises or private cloud)",
+          "es": "Personalizado (local o nube privada)",
+          "ja": "カスタム(オンプレミスまたはプライベートクラウド)",
+          "de": "Individuell (On-Premises oder Private Cloud)",
+          "pt": "Personalizado (local ou nuvem privada)",
+          "zh": "定制（本地部署或私有云）"
+        },
         "deployment": "self_hosted"
       }
     ]
@@ -110,339 +164,653 @@
     {
       "identifier": "username_and_password_authentication",
       "status": "not_supported",
-      "description": "Authlete is a headless OAuth/OIDC backend engine. End-user authentication (username/password, social, MFA, etc.) is entirely the responsibility of the customer's own authentication layer. Authlete only handles the protocol and token lifecycle.",
+      "description": {
+        "en": "Authlete is a headless OAuth/OIDC backend engine. End-user authentication (username/password, social, MFA, etc.) is entirely the responsibility of the customer's own authentication layer. Authlete only handles the protocol and token lifecycle.",
+        "es": "Authlete es un motor backend headless de OAuth/OIDC. La autenticación del usuario final (usuario/contraseña, social, MFA, etc.) es responsabilidad exclusiva de la capa de autenticación del propio cliente. Authlete solo gestiona el protocolo y el ciclo de vida de los tokens.",
+        "ja": "Authlete はヘッドレスの OAuth/OIDC バックエンドエンジンです。エンドユーザー認証(ユーザー名/パスワード、ソーシャル、MFA など)は、すべて顧客自身の認証レイヤーの責任範囲です。Authlete はプロトコルとトークンライフサイクルのみを扱います。",
+        "de": "Authlete ist eine Headless-Backend-Engine für OAuth/OIDC. Die Endbenutzer-Authentifizierung (Benutzername/Passwort, Social, MFA usw.) liegt vollständig in der Verantwortung der eigenen Authentifizierungsschicht des Kunden. Authlete übernimmt nur das Protokoll und den Token-Lebenszyklus.",
+        "pt": "A Authlete é um mecanismo de backend headless de OAuth/OIDC. A autenticação do usuário final (nome de usuário/senha, social, MFA etc.) é inteiramente responsabilidade da própria camada de autenticação do cliente. A Authlete cuida apenas do protocolo e do ciclo de vida dos tokens.",
+        "zh": "Authlete 是无头的 OAuth/OIDC 后端引擎。终端用户认证（用户名/密码、社交、MFA 等）完全由客户自己的认证层负责。Authlete 只处理协议和令牌生命周期。"
+      },
       "plans": []
     },
     {
       "identifier": "social_sign_in_authentication",
       "status": "not_supported",
-      "description": "Authlete does not implement authentication. Social sign-in must be handled by the customer's authentication frontend before Authlete issues tokens.",
+      "description": {
+        "en": "Authlete does not implement authentication. Social sign-in must be handled by the customer's authentication frontend before Authlete issues tokens.",
+        "es": "Authlete no implementa la autenticación. El inicio de sesión social debe gestionarlo el frontend de autenticación del cliente antes de que Authlete emita tokens.",
+        "ja": "Authlete は認証を実装していません。ソーシャルサインインは、Authlete がトークンを発行する前に、顧客の認証フロントエンドで処理する必要があります。",
+        "de": "Authlete implementiert keine Authentifizierung. Social Sign-in muss vom Authentifizierungs-Frontend des Kunden übernommen werden, bevor Authlete Tokens ausstellt.",
+        "pt": "A Authlete não implementa autenticação. O login social deve ser tratado pelo frontend de autenticação do cliente antes de a Authlete emitir tokens.",
+        "zh": "Authlete 不实现认证。社交登录必须由客户的认证前端在 Authlete 签发令牌之前处理。"
+      },
       "plans": []
     },
     {
       "identifier": "passkey_authentication",
       "status": "not_supported",
-      "description": "Authlete is a headless token engine. Passkey/WebAuthn authentication is the responsibility of the customer's own authentication layer.",
+      "description": {
+        "en": "Authlete is a headless token engine. Passkey/WebAuthn authentication is the responsibility of the customer's own authentication layer.",
+        "es": "Authlete es un motor de tokens headless. La autenticación con passkeys/WebAuthn es responsabilidad de la capa de autenticación del propio cliente.",
+        "ja": "Authlete はヘッドレスのトークンエンジンです。パスキー/WebAuthn 認証は、顧客自身の認証レイヤーの責任範囲です。",
+        "de": "Authlete ist eine Headless-Token-Engine. Die Passkey-/WebAuthn-Authentifizierung liegt in der Verantwortung der eigenen Authentifizierungsschicht des Kunden.",
+        "pt": "A Authlete é um mecanismo de tokens headless. A autenticação por passkey/WebAuthn é responsabilidade da própria camada de autenticação do cliente.",
+        "zh": "Authlete 是无头令牌引擎。通行密钥/WebAuthn 认证由客户自己的认证层负责。"
+      },
       "plans": []
     },
     {
       "identifier": "email_passwordless_authentication",
       "status": "not_supported",
-      "description": "No authentication UI or passwordless flows built in. Customer implements authentication; Authlete handles the downstream OAuth/OIDC token issuance.",
+      "description": {
+        "en": "No authentication UI or passwordless flows built in. Customer implements authentication; Authlete handles the downstream OAuth/OIDC token issuance.",
+        "es": "No incluye interfaz de autenticación ni flujos sin contraseña. El cliente implementa la autenticación; Authlete gestiona la emisión posterior de tokens OAuth/OIDC.",
+        "ja": "認証 UI やパスワードレスフローは組み込まれていません。認証は顧客が実装し、Authlete は下流の OAuth/OIDC トークン発行を担当します。",
+        "de": "Keine integrierte Authentifizierungsoberfläche und keine passwortlosen Abläufe. Der Kunde implementiert die Authentifizierung; Authlete übernimmt die nachgelagerte OAuth/OIDC-Token-Ausstellung.",
+        "pt": "Sem interface de autenticação nem fluxos sem senha integrados. O cliente implementa a autenticação; a Authlete cuida da emissão de tokens OAuth/OIDC a jusante.",
+        "zh": "没有内置的认证 UI 或无密码流程。由客户实现认证；Authlete 负责下游的 OAuth/OIDC 令牌签发。"
+      },
       "plans": []
     },
     {
       "identifier": "phone_passwordless_authentication",
       "status": "not_supported",
-      "description": "No built-in SMS OTP or phone-based authentication. Customer-owned auth layer.",
+      "description": {
+        "en": "No built-in SMS OTP or phone-based authentication. Customer-owned auth layer.",
+        "es": "No incluye SMS OTP ni autenticación por teléfono. Capa de autenticación a cargo del cliente.",
+        "ja": "SMS OTP や電話ベースの認証は組み込まれていません。顧客所有の認証レイヤーが担当します。",
+        "de": "Keine integrierte SMS-OTP- oder telefonbasierte Authentifizierung. Authentifizierungsschicht liegt beim Kunden.",
+        "pt": "Sem OTP por SMS nem autenticação por telefone integrados. Camada de autenticação de propriedade do cliente.",
+        "zh": "没有内置的短信 OTP 或基于手机的认证。由客户自己的认证层负责。"
+      },
       "plans": []
     },
     {
       "identifier": "magic_link_authentication",
       "status": "not_supported",
-      "description": "No built-in magic link flow. Customer-owned auth layer.",
+      "description": {
+        "en": "No built-in magic link flow. Customer-owned auth layer.",
+        "es": "No incluye flujo de enlace mágico. Capa de autenticación a cargo del cliente.",
+        "ja": "マジックリンクフローは組み込まれていません。顧客所有の認証レイヤーが担当します。",
+        "de": "Kein integrierter Magic-Link-Flow. Authentifizierungsschicht liegt beim Kunden.",
+        "pt": "Sem fluxo de magic link integrado. Camada de autenticação de propriedade do cliente.",
+        "zh": "没有内置的魔法链接流程。由客户自己的认证层负责。"
+      },
       "plans": []
     },
     {
       "identifier": "anonymous_authentication",
       "status": "not_supported",
-      "description": "No anonymous or guest session support built in. Customer-owned auth layer.",
+      "description": {
+        "en": "No anonymous or guest session support built in. Customer-owned auth layer.",
+        "es": "No incluye compatibilidad con sesiones anónimas o de invitado. Capa de autenticación a cargo del cliente.",
+        "ja": "匿名セッションやゲストセッションのサポートは組み込まれていません。顧客所有の認証レイヤーが担当します。",
+        "de": "Keine integrierte Unterstützung für anonyme oder Gast-Sitzungen. Authentifizierungsschicht liegt beim Kunden.",
+        "pt": "Sem suporte integrado a sessões anônimas ou de convidado. Camada de autenticação de propriedade do cliente.",
+        "zh": "没有内置的匿名或访客会话支持。由客户自己的认证层负责。"
+      },
       "plans": []
     },
     {
       "identifier": "totp_mfa",
       "status": "not_supported",
-      "description": "MFA is not handled by Authlete. CIBA (Client-Initiated Backchannel Authentication) can be used to decouple the authentication challenge from the token issuance, enabling MFA in the customer's authentication server.",
+      "description": {
+        "en": "MFA is not handled by Authlete. CIBA (Client-Initiated Backchannel Authentication) can be used to decouple the authentication challenge from the token issuance, enabling MFA in the customer's authentication server.",
+        "es": "Authlete no gestiona la MFA. CIBA (Client-Initiated Backchannel Authentication) permite desacoplar el desafío de autenticación de la emisión de tokens, habilitando MFA en el servidor de autenticación del cliente.",
+        "ja": "MFA は Authlete では扱いません。CIBA(Client-Initiated Backchannel Authentication)を使うと、認証チャレンジをトークン発行から切り離し、顧客の認証サーバーで MFA を実現できます。",
+        "de": "MFA wird von Authlete nicht übernommen. CIBA (Client-Initiated Backchannel Authentication) kann genutzt werden, um die Authentifizierungsaufforderung von der Token-Ausstellung zu entkoppeln und so MFA im Authentifizierungsserver des Kunden zu ermöglichen.",
+        "pt": "O MFA não é tratado pela Authlete. O CIBA (Client-Initiated Backchannel Authentication) pode ser usado para desacoplar o desafio de autenticação da emissão do token, permitindo MFA no servidor de autenticação do cliente.",
+        "zh": "MFA 不由 Authlete 处理。可使用 CIBA（客户端发起的后端通道认证）将认证质询与令牌签发解耦，在客户的认证服务器中实现 MFA。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": []
     },
     {
       "identifier": "hotp_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "u2f_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "webauthn_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "email_code_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "phone_code_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "recovery_code_mfa",
       "status": "not_supported",
-      "description": "MFA is delegated entirely to the customer's authentication system.",
+      "description": {
+        "en": "MFA is delegated entirely to the customer's authentication system.",
+        "es": "La MFA se delega por completo en el sistema de autenticación del cliente.",
+        "ja": "MFA は完全に顧客の認証システムに委ねられます。",
+        "de": "MFA wird vollständig an das Authentifizierungssystem des Kunden delegiert.",
+        "pt": "O MFA é delegado inteiramente ao sistema de autenticação do cliente.",
+        "zh": "MFA 完全委托给客户的认证系统。"
+      },
       "plans": []
     },
     {
       "identifier": "push_notification_mfa",
       "status": "not_supported",
-      "description": "No built-in push MFA. However, CIBA (Client-Initiated Backchannel Authentication) natively supports decoupled push-style challenge flows that can drive push notifications in a custom authentication device.",
+      "description": {
+        "en": "No built-in push MFA. However, CIBA (Client-Initiated Backchannel Authentication) natively supports decoupled push-style challenge flows that can drive push notifications in a custom authentication device.",
+        "es": "No incluye MFA push. Sin embargo, CIBA (Client-Initiated Backchannel Authentication) admite de forma nativa flujos de desafío desacoplados de tipo push que pueden impulsar notificaciones push en un dispositivo de autenticación personalizado.",
+        "ja": "プッシュ MFA は組み込まれていません。ただし CIBA(Client-Initiated Backchannel Authentication)は、デカップルされたプッシュ型のチャレンジフローをネイティブにサポートしており、カスタム認証デバイスでプッシュ通知を駆動できます。",
+        "de": "Keine integrierte Push-MFA. CIBA (Client-Initiated Backchannel Authentication) unterstützt jedoch nativ entkoppelte Challenge-Abläufe im Push-Stil, die Push-Benachrichtigungen auf einem benutzerdefinierten Authentifizierungsgerät auslösen können.",
+        "pt": "Sem MFA por push integrado. No entanto, o CIBA (Client-Initiated Backchannel Authentication) oferece suporte nativo a fluxos de desafio desacoplados no estilo push, que podem acionar notificações push em um dispositivo de autenticação personalizado.",
+        "zh": "没有内置的推送 MFA。不过，CIBA（客户端发起的后端通道认证）原生支持解耦的推送式质询流程，可驱动自定义认证设备中的推送通知。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": []
     },
     {
       "identifier": "adaptive_mfa",
       "status": "not_supported",
-      "description": "Risk-based and adaptive MFA are outside Authlete's scope. Authlete processes tokens; risk evaluation lives in the customer's authentication layer.",
+      "description": {
+        "en": "Risk-based and adaptive MFA are outside Authlete's scope. Authlete processes tokens; risk evaluation lives in the customer's authentication layer.",
+        "es": "La MFA basada en riesgo y adaptativa queda fuera del alcance de Authlete. Authlete procesa tokens; la evaluación de riesgo reside en la capa de autenticación del cliente.",
+        "ja": "リスクベースおよびアダプティブ MFA は Authlete の対象外です。Authlete はトークンを処理し、リスク評価は顧客の認証レイヤーで行われます。",
+        "de": "Risikobasierte und adaptive MFA liegen außerhalb des Umfangs von Authlete. Authlete verarbeitet Tokens; die Risikobewertung liegt in der Authentifizierungsschicht des Kunden.",
+        "pt": "O MFA baseado em risco e adaptativo está fora do escopo da Authlete. A Authlete processa tokens; a avaliação de risco fica na camada de autenticação do cliente.",
+        "zh": "基于风险的自适应 MFA 不在 Authlete 的范围之内。Authlete 处理令牌；风险评估位于客户的认证层。"
+      },
       "plans": []
     },
     {
       "identifier": "cisco_duo_mfa",
       "status": "not_supported",
-      "description": "No Cisco Duo integration. MFA provider integrations are the customer's responsibility.",
+      "description": {
+        "en": "No Cisco Duo integration. MFA provider integrations are the customer's responsibility.",
+        "es": "No hay integración con Cisco Duo. Las integraciones con proveedores de MFA son responsabilidad del cliente.",
+        "ja": "Cisco Duo との統合はありません。MFA プロバイダーとの統合は顧客の責任です。",
+        "de": "Keine Cisco-Duo-Integration. Integrationen von MFA-Anbietern liegen in der Verantwortung des Kunden.",
+        "pt": "Sem integração com o Cisco Duo. As integrações com provedores de MFA são responsabilidade do cliente.",
+        "zh": "没有 Cisco Duo 集成。MFA 提供方的集成由客户负责。"
+      },
       "plans": []
     },
     {
       "identifier": "step_up_authentication",
       "status": "partial",
-      "description": "OAuth 2.0 Step-Up Authentication (RFC 9470) is supported, enabling resource servers to request re-authentication at a higher ACR. The actual step-up challenge is handled by the customer's auth server.",
+      "description": {
+        "en": "OAuth 2.0 Step-Up Authentication (RFC 9470) is supported, enabling resource servers to request re-authentication at a higher ACR. The actual step-up challenge is handled by the customer's auth server.",
+        "es": "Compatible con OAuth 2.0 Step-Up Authentication (RFC 9470), que permite a los servidores de recursos solicitar una reautenticación con un ACR superior. El desafío de step-up en sí lo gestiona el servidor de autenticación del cliente.",
+        "ja": "OAuth 2.0 Step-Up Authentication(RFC 9470)に対応しており、リソースサーバーはより高い ACR での再認証を要求できます。実際のステップアップチャレンジは、顧客の認証サーバーが処理します。",
+        "de": "OAuth 2.0 Step-up Authentication (RFC 9470) wird unterstützt und ermöglicht es Resource Servern, bei einem höheren ACR eine erneute Authentifizierung anzufordern. Die eigentliche Step-up-Aufforderung wird vom Auth-Server des Kunden abgewickelt.",
+        "pt": "O OAuth 2.0 Step-Up Authentication (RFC 9470) é compatível, permitindo que resource servers solicitem a reautenticação em um ACR mais alto. O desafio de step-up em si é tratado pelo servidor de autenticação do cliente.",
+        "zh": "支持 OAuth 2.0 升级认证（RFC 9470），使资源服务器可以请求以更高的 ACR 重新认证。实际的升级质询由客户的认证服务器处理。"
+      },
       "links": ["https://authlete.webflow.io/product#conformance"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "description": "Core product offering. OpenID-certified across Basic, Implicit, Hybrid, Config, Dynamic, and Form Post profiles. Supports OpenID Connect Core 1.0, Discovery 1.0, CIBA, Identity Assurance 1.0, and Federation 1.0.",
+      "description": {
+        "en": "Core product offering. OpenID-certified across Basic, Implicit, Hybrid, Config, Dynamic, and Form Post profiles. Supports OpenID Connect Core 1.0, Discovery 1.0, CIBA, Identity Assurance 1.0, and Federation 1.0.",
+        "es": "Oferta principal del producto. Certificado por OpenID en los perfiles Basic, Implicit, Hybrid, Config, Dynamic y Form Post. Compatible con OpenID Connect Core 1.0, Discovery 1.0, CIBA, Identity Assurance 1.0 y Federation 1.0.",
+        "ja": "中核となる提供機能です。Basic、Implicit、Hybrid、Config、Dynamic、Form Post の各プロファイルで OpenID 認定を取得しています。OpenID Connect Core 1.0、Discovery 1.0、CIBA、Identity Assurance 1.0、Federation 1.0 をサポートします。",
+        "de": "Zentrales Produktangebot. OpenID-zertifiziert für die Profile Basic, Implicit, Hybrid, Config, Dynamic und Form Post. Unterstützt OpenID Connect Core 1.0, Discovery 1.0, CIBA, Identity Assurance 1.0 und Federation 1.0.",
+        "pt": "Oferta principal do produto. Certificada pelo OpenID nos perfis Basic, Implicit, Hybrid, Config, Dynamic e Form Post. Oferece suporte a OpenID Connect Core 1.0, Discovery 1.0, CIBA, Identity Assurance 1.0 e Federation 1.0.",
+        "zh": "核心产品能力。已在 Basic、Implicit、Hybrid、Config、Dynamic 和 Form Post 配置文件方面通过 OpenID 认证。支持 OpenID Connect Core 1.0、Discovery 1.0、CIBA、Identity Assurance 1.0 和 Federation 1.0。"
+      },
       "links": ["https://authlete.webflow.io/product#conformance"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "not_supported",
-      "description": "Authlete is exclusively an OAuth 2.0 and OpenID Connect engine. SAML 2.0 is not supported.",
+      "description": {
+        "en": "Authlete is exclusively an OAuth 2.0 and OpenID Connect engine. SAML 2.0 is not supported.",
+        "es": "Authlete es exclusivamente un motor OAuth 2.0 y OpenID Connect. SAML 2.0 no es compatible.",
+        "ja": "Authlete は OAuth 2.0 と OpenID Connect 専用のエンジンです。SAML 2.0 には対応していません。",
+        "de": "Authlete ist ausschließlich eine Engine für OAuth 2.0 und OpenID Connect. SAML 2.0 wird nicht unterstützt.",
+        "pt": "A Authlete é exclusivamente um mecanismo OAuth 2.0 e OpenID Connect. O SAML 2.0 não é compatível.",
+        "zh": "Authlete 仅是 OAuth 2.0 和 OpenID Connect 引擎。不支持 SAML 2.0。"
+      },
       "plans": []
     },
     {
       "identifier": "ws_federation_protocol",
       "status": "not_supported",
-      "description": "WS-Federation is not supported. Authlete is limited to OAuth 2.0 and OpenID Connect protocols.",
+      "description": {
+        "en": "WS-Federation is not supported. Authlete is limited to OAuth 2.0 and OpenID Connect protocols.",
+        "es": "WS-Federation no es compatible. Authlete se limita a los protocolos OAuth 2.0 y OpenID Connect.",
+        "ja": "WS-Federation には対応していません。Authlete は OAuth 2.0 と OpenID Connect プロトコルに限定されています。",
+        "de": "WS-Federation wird nicht unterstützt. Authlete beschränkt sich auf die Protokolle OAuth 2.0 und OpenID Connect.",
+        "pt": "O WS-Federation não é compatível. A Authlete se limita aos protocolos OAuth 2.0 e OpenID Connect.",
+        "zh": "不支持 WS-Federation。Authlete 仅限于 OAuth 2.0 和 OpenID Connect 协议。"
+      },
       "plans": []
     },
     {
       "identifier": "machine_to_machine",
       "status": "supported",
-      "description": "OAuth 2.0 Client Credentials grant (RFC 6749) natively supported for M2M authentication. DPoP and mTLS sender-constraining available for M2M tokens.",
+      "description": {
+        "en": "OAuth 2.0 Client Credentials grant (RFC 6749) natively supported for M2M authentication. DPoP and mTLS sender-constraining available for M2M tokens.",
+        "es": "La concesión de credenciales de cliente de OAuth 2.0 (RFC 6749) es compatible de forma nativa para la autenticación M2M. La restricción de emisor con DPoP y mTLS está disponible para los tokens M2M.",
+        "ja": "M2M 認証向けに、OAuth 2.0 Client Credentials グラント(RFC 6749)をネイティブにサポートしています。M2M トークンには、DPoP と mTLS による送信者制約を利用できます。",
+        "de": "Der OAuth-2.0-Client-Credentials-Grant (RFC 6749) wird für die M2M-Authentifizierung nativ unterstützt. DPoP und mTLS als Sender-Constraining sind für M2M-Tokens verfügbar.",
+        "pt": "Concessão client credentials do OAuth 2.0 (RFC 6749) compatível nativamente para autenticação M2M. DPoP e mTLS como sender-constraining estão disponíveis para tokens M2M.",
+        "zh": "原生支持 OAuth 2.0 客户端凭证授权（RFC 6749）用于 M2M 认证。M2M 令牌可使用 DPoP 和 mTLS 发送方约束。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "oidc_federation",
       "status": "supported",
-      "description": "OpenID Connect Federation 1.0 supported, enabling trust chain-based federated identity across organizations.",
+      "description": {
+        "en": "OpenID Connect Federation 1.0 supported, enabling trust chain-based federated identity across organizations.",
+        "es": "Compatible con OpenID Connect Federation 1.0, que permite la identidad federada entre organizaciones basada en cadenas de confianza.",
+        "ja": "OpenID Connect Federation 1.0 に対応しており、組織間でトラストチェーンに基づくフェデレーション ID を実現できます。",
+        "de": "OpenID Connect Federation 1.0 wird unterstützt und ermöglicht eine auf Trust Chains basierende föderierte Identität über Organisationen hinweg.",
+        "pt": "O OpenID Connect Federation 1.0 é compatível, permitindo identidade federada baseada em cadeias de confiança entre organizações.",
+        "zh": "支持 OpenID Connect Federation 1.0，可实现跨组织基于信任链的联合身份。"
+      },
       "links": ["https://authlete.webflow.io/product#conformance"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "saml_federation",
       "status": "not_supported",
-      "description": "SAML federation is not supported. Authlete is a pure OAuth 2.0/OIDC engine.",
+      "description": {
+        "en": "SAML federation is not supported. Authlete is a pure OAuth 2.0/OIDC engine.",
+        "es": "La federación SAML no es compatible. Authlete es un motor OAuth 2.0/OIDC puro.",
+        "ja": "SAML フェデレーションには対応していません。Authlete は純粋な OAuth 2.0/OIDC エンジンです。",
+        "de": "Die SAML-Föderation wird nicht unterstützt. Authlete ist eine reine OAuth-2.0-/OIDC-Engine.",
+        "pt": "A federação SAML não é compatível. A Authlete é um mecanismo OAuth 2.0/OIDC puro.",
+        "zh": "不支持 SAML 联合。Authlete 是纯粹的 OAuth 2.0/OIDC 引擎。"
+      },
       "plans": []
     },
     {
       "identifier": "active_directory_ldap",
       "status": "not_supported",
-      "description": "Authlete is headless and does not connect to LDAP or Active Directory. Directory integration is the customer's responsibility in their own authentication layer.",
+      "description": {
+        "en": "Authlete is headless and does not connect to LDAP or Active Directory. Directory integration is the customer's responsibility in their own authentication layer.",
+        "es": "Authlete es headless y no se conecta a LDAP ni a Active Directory. La integración con directorios es responsabilidad del cliente en su propia capa de autenticación.",
+        "ja": "Authlete はヘッドレスであり、LDAP や Active Directory には接続しません。ディレクトリ統合は、顧客が自身の認証レイヤーで行う責任があります。",
+        "de": "Authlete ist headless und verbindet sich nicht mit LDAP oder Active Directory. Die Verzeichnisintegration liegt in der Verantwortung des Kunden in dessen eigener Authentifizierungsschicht.",
+        "pt": "A Authlete é headless e não se conecta a LDAP nem ao Active Directory. A integração de diretórios é responsabilidade do cliente, na sua própria camada de autenticação.",
+        "zh": "Authlete 是无头的，不连接 LDAP 或 Active Directory。目录集成由客户在自己的认证层中负责。"
+      },
       "plans": []
     },
     {
       "identifier": "azure_ad_integration",
       "status": "not_supported",
-      "description": "No built-in Azure AD/Entra ID integration. Customers may federate via OIDC in their own authentication layer and then use Authlete for token issuance.",
+      "description": {
+        "en": "No built-in Azure AD/Entra ID integration. Customers may federate via OIDC in their own authentication layer and then use Authlete for token issuance.",
+        "es": "No hay integración integrada con Azure AD/Entra ID. Los clientes pueden federar mediante OIDC en su propia capa de autenticación y luego usar Authlete para la emisión de tokens.",
+        "ja": "Azure AD/Entra ID との統合は組み込まれていません。顧客は自身の認証レイヤーで OIDC によるフェデレーションを行い、その後 Authlete をトークン発行に使用できます。",
+        "de": "Keine integrierte Azure-AD-/Entra-ID-Integration. Kunden können in ihrer eigenen Authentifizierungsschicht über OIDC föderieren und dann Authlete für die Token-Ausstellung nutzen.",
+        "pt": "Sem integração nativa com Azure AD/Entra ID. Os clientes podem federar por OIDC na sua própria camada de autenticação e depois usar a Authlete para a emissão de tokens.",
+        "zh": "没有内置的 Azure AD/Entra ID 集成。客户可在自己的认证层中通过 OIDC 进行联合，然后使用 Authlete 签发令牌。"
+      },
       "plans": []
     },
     {
       "identifier": "bulk_user_import",
       "status": "not_supported",
-      "description": "Authlete does not store or manage users. User databases are owned and operated by the customer.",
+      "description": {
+        "en": "Authlete does not store or manage users. User databases are owned and operated by the customer.",
+        "es": "Authlete no almacena ni gestiona usuarios. Las bases de datos de usuarios son propiedad del cliente y las opera él.",
+        "ja": "Authlete はユーザーを保存も管理もしません。ユーザーデータベースは顧客が所有し、運用します。",
+        "de": "Authlete speichert und verwaltet keine Benutzer. Benutzerdatenbanken gehören dem Kunden und werden von ihm betrieben.",
+        "pt": "A Authlete não armazena nem gerencia usuários. Os bancos de dados de usuários pertencem ao cliente e são operados por ele.",
+        "zh": "Authlete 不存储或管理用户。用户数据库由客户拥有并运营。"
+      },
       "plans": []
     },
     {
       "identifier": "password_hash_import",
       "status": "not_supported",
-      "description": "No user or credential storage in Authlete.",
       "plans": []
     },
     {
       "identifier": "bulk_user_export",
       "status": "not_supported",
-      "description": "No user storage in Authlete. Data export is the customer's responsibility for their own user store.",
+      "description": {
+        "en": "No user storage in Authlete. Data export is the customer's responsibility for their own user store.",
+        "es": "Authlete no almacena usuarios. La exportación de datos es responsabilidad del cliente respecto a su propio almacén de usuarios.",
+        "ja": "Authlete にユーザーストレージはありません。データのエクスポートは、顧客自身のユーザーストアに対する顧客の責任です。",
+        "de": "Keine Benutzerspeicherung in Authlete. Der Datenexport liegt in der Verantwortung des Kunden für dessen eigenen Benutzerspeicher.",
+        "pt": "Sem armazenamento de usuários na Authlete. A exportação de dados é responsabilidade do cliente para o seu próprio repositório de usuários.",
+        "zh": "Authlete 中没有用户存储。数据导出由客户针对其自己的用户存储负责。"
+      },
       "plans": []
     },
     {
       "identifier": "bulk_user_update_delete",
       "status": "not_supported",
-      "description": "No user management in Authlete.",
       "plans": []
     },
     {
       "identifier": "upsert_on_import",
       "status": "not_supported",
-      "description": "No user management in Authlete.",
       "plans": []
     },
     {
       "identifier": "legacy_username_import",
       "status": "not_supported",
-      "description": "No user management in Authlete.",
       "plans": []
     },
     {
       "identifier": "mfa_enrollment_import",
       "status": "not_supported",
-      "description": "No user or MFA enrollment management in Authlete.",
       "plans": []
     },
     {
       "identifier": "inbound_scim_provisioning",
       "status": "not_supported",
-      "description": "Authlete has no user store and does not expose a SCIM endpoint.",
+      "description": {
+        "en": "Authlete has no user store and does not expose a SCIM endpoint.",
+        "es": "Authlete no tiene almacén de usuarios y no expone un endpoint SCIM.",
+        "ja": "Authlete にはユーザーストアがなく、SCIM エンドポイントも公開していません。",
+        "de": "Authlete hat keinen Benutzerspeicher und stellt keinen SCIM-Endpunkt bereit.",
+        "pt": "A Authlete não tem repositório de usuários e não expõe um endpoint SCIM.",
+        "zh": "Authlete 没有用户存储，也不提供 SCIM 端点。"
+      },
       "plans": []
     },
     {
       "identifier": "outbound_scim_provisioning",
       "status": "not_supported",
-      "description": "No outbound SCIM provisioning. Authlete manages tokens and OAuth clients, not user accounts.",
+      "description": {
+        "en": "No outbound SCIM provisioning. Authlete manages tokens and OAuth clients, not user accounts.",
+        "es": "No hay aprovisionamiento SCIM saliente. Authlete gestiona tokens y clientes OAuth, no cuentas de usuario.",
+        "ja": "アウトバウンドの SCIM プロビジョニングはありません。Authlete が管理するのはトークンと OAuth クライアントであり、ユーザーアカウントではありません。",
+        "de": "Keine ausgehende SCIM-Bereitstellung. Authlete verwaltet Tokens und OAuth-Clients, keine Benutzerkonten.",
+        "pt": "Sem provisionamento SCIM de saída. A Authlete gerencia tokens e clientes OAuth, não contas de usuário.",
+        "zh": "没有出站 SCIM 预配。Authlete 管理令牌和 OAuth 客户端，而不是用户账号。"
+      },
       "plans": []
     },
     {
       "identifier": "scim_groups",
       "status": "not_supported",
-      "description": "No SCIM or group management in Authlete.",
       "plans": []
     },
     {
       "identifier": "jit_provisioning",
       "status": "not_supported",
-      "description": "JIT provisioning is not a built-in feature. Customers can implement JIT user creation in their own auth layer triggered at first login.",
+      "description": {
+        "en": "JIT provisioning is not a built-in feature. Customers can implement JIT user creation in their own auth layer triggered at first login.",
+        "es": "El aprovisionamiento JIT no es una función integrada. Los clientes pueden implementar la creación JIT de usuarios en su propia capa de autenticación, activada en el primer inicio de sesión.",
+        "ja": "JIT プロビジョニングは組み込み機能ではありません。顧客は、初回ログイン時にトリガーされる JIT ユーザー作成を、自身の認証レイヤーで実装できます。",
+        "de": "JIT-Bereitstellung ist keine integrierte Funktion. Kunden können die JIT-Benutzererstellung in ihrer eigenen Auth-Schicht beim ersten Login auslösen.",
+        "pt": "O provisionamento JIT não é um recurso integrado. Os clientes podem implementar a criação JIT de usuários na sua própria camada de autenticação, acionada no primeiro login.",
+        "zh": "JIT 预配不是内置功能。客户可以在自己的认证层中实现首次登录时触发的 JIT 用户创建。"
+      },
       "plans": []
     },
     {
       "identifier": "lazy_migration",
       "status": "not_supported",
-      "description": "No lazy migration support. Credential validation and user migration are the customer's own concern.",
+      "description": {
+        "en": "No lazy migration support. Credential validation and user migration are the customer's own concern.",
+        "es": "No hay compatibilidad con migración perezosa. La validación de credenciales y la migración de usuarios son asunto del cliente.",
+        "ja": "遅延移行(レイジーマイグレーション)には対応していません。認証情報の検証とユーザー移行は、顧客自身の担当です。",
+        "de": "Keine Unterstützung für Lazy Migration. Die Validierung von Zugangsdaten und die Benutzermigration sind Sache des Kunden.",
+        "pt": "Sem suporte a migração gradual (lazy). A validação de credenciais e a migração de usuários são responsabilidade do cliente.",
+        "zh": "不支持延迟迁移。凭证验证和用户迁移由客户自行负责。"
+      },
       "plans": []
     },
     {
       "identifier": "self_service_profile_management",
       "status": "not_supported",
-      "description": "No end-user portal. Authlete is a pure backend protocol engine with no user-facing UI.",
+      "description": {
+        "en": "No end-user portal. Authlete is a pure backend protocol engine with no user-facing UI.",
+        "es": "No hay portal para el usuario final. Authlete es un motor de protocolo backend puro, sin interfaz orientada al usuario.",
+        "ja": "エンドユーザー向けポータルはありません。Authlete は、ユーザー向け UI を持たない純粋なバックエンドのプロトコルエンジンです。",
+        "de": "Kein Endbenutzerportal. Authlete ist eine reine Backend-Protokoll-Engine ohne benutzerseitige Oberfläche.",
+        "pt": "Sem portal para o usuário final. A Authlete é um mecanismo de protocolo de backend puro, sem interface voltada ao usuário.",
+        "zh": "没有终端用户门户。Authlete 是纯后端协议引擎，没有面向用户的 UI。"
+      },
       "plans": []
     },
     {
       "identifier": "account_linking",
       "status": "not_supported",
-      "description": "No account linking built in. Subject identifiers in tokens are managed by the customer's authentication system.",
+      "description": {
+        "en": "No account linking built in. Subject identifiers in tokens are managed by the customer's authentication system.",
+        "es": "No incluye vinculación de cuentas. Los identificadores de sujeto de los tokens los gestiona el sistema de autenticación del cliente.",
+        "ja": "アカウントリンクは組み込まれていません。トークン内のサブジェクト識別子は、顧客の認証システムが管理します。",
+        "de": "Keine integrierte Kontoverknüpfung. Subject-Identifier in Tokens werden vom Authentifizierungssystem des Kunden verwaltet.",
+        "pt": "Sem vinculação de contas integrada. Os identificadores de subject nos tokens são gerenciados pelo sistema de autenticação do cliente.",
+        "zh": "没有内置的账号关联。令牌中的主体标识符由客户的认证系统管理。"
+      },
       "plans": []
     },
     {
       "identifier": "user_blocking",
       "status": "not_supported",
-      "description": "No user management. Token revocation for a subject can be performed via the token revocation API, which achieves a similar result.",
+      "description": {
+        "en": "No user management. Token revocation for a subject can be performed via the token revocation API, which achieves a similar result.",
+        "es": "No hay gestión de usuarios. La revocación de tokens de un sujeto puede realizarse mediante la API de revocación de tokens, lo que logra un resultado similar.",
+        "ja": "ユーザー管理はありません。サブジェクトのトークン失効は、トークン失効 API で実行でき、同様の結果が得られます。",
+        "de": "Keine Benutzerverwaltung. Der Widerruf von Tokens für ein Subject kann über die Token-Widerrufs-API erfolgen, was ein ähnliches Ergebnis erzielt.",
+        "pt": "Sem gerenciamento de usuários. A revogação de tokens de um subject pode ser feita pela API de revogação de tokens, o que produz um resultado semelhante.",
+        "zh": "没有用户管理。可通过令牌撤销 API 撤销某个主体的令牌，达到类似的效果。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": []
     },
     {
       "identifier": "user_metadata",
       "status": "partial",
-      "description": "Custom 'extra properties' can be bound to access tokens at issuance time, encoding user-level metadata. Authlete does not store a user profile; the customer's auth layer provides metadata at token request time.",
+      "description": {
+        "en": "Custom 'extra properties' can be bound to access tokens at issuance time, encoding user-level metadata. Authlete does not store a user profile; the customer's auth layer provides metadata at token request time.",
+        "es": "Se pueden vincular \"propiedades extra\" personalizadas a los access tokens en el momento de la emisión, codificando metadatos a nivel de usuario. Authlete no almacena un perfil de usuario; la capa de autenticación del cliente aporta los metadatos al solicitar el token.",
+        "ja": "カスタムの「extra properties」を、発行時にアクセストークンにバインドして、ユーザーレベルのメタデータをエンコードできます。Authlete はユーザープロフィールを保存せず、メタデータはトークンリクエスト時に顧客の認証レイヤーが提供します。",
+        "de": "Benutzerdefinierte „Extra Properties“ können bei der Ausstellung an Access-Tokens gebunden werden und Metadaten auf Benutzerebene kodieren. Authlete speichert kein Benutzerprofil; die Auth-Schicht des Kunden liefert die Metadaten zum Zeitpunkt der Token-Anfrage.",
+        "pt": "'Extra properties' personalizadas podem ser vinculadas aos access tokens na emissão, codificando metadados em nível de usuário. A Authlete não armazena um perfil de usuário; a camada de autenticação do cliente fornece os metadados no momento da requisição do token.",
+        "zh": "可在签发时将自定义的“额外属性”绑定到访问令牌，编码用户级元数据。Authlete 不存储用户资料；客户的认证层在令牌请求时提供元数据。"
+      },
       "links": ["https://developers.authlete.com/get-started/introduction-to-authlete/overview"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "app_metadata",
       "status": "supported",
-      "description": "OAuth client metadata is fully managed via Dynamic Client Registration (RFC 7591/7592) and the management API, supporting custom attributes per application.",
+      "description": {
+        "en": "OAuth client metadata is fully managed via Dynamic Client Registration (RFC 7591/7592) and the management API, supporting custom attributes per application.",
+        "es": "Los metadatos de cliente OAuth se gestionan por completo mediante Dynamic Client Registration (RFC 7591/7592) y la API de gestión, con compatibilidad con atributos personalizados por aplicación.",
+        "ja": "OAuth クライアントメタデータは、Dynamic Client Registration(RFC 7591/7592)と管理 API で完全に管理され、アプリケーションごとのカスタム属性をサポートします。",
+        "de": "Metadaten von OAuth-Clients werden vollständig über Dynamic Client Registration (RFC 7591/7592) und die Management-API verwaltet und unterstützen benutzerdefinierte Attribute pro Anwendung.",
+        "pt": "Os metadados dos clientes OAuth são totalmente gerenciados pelo Dynamic Client Registration (RFC 7591/7592) e pela API de gerenciamento, com suporte a atributos personalizados por aplicativo.",
+        "zh": "OAuth 客户端元数据通过动态客户端注册（RFC 7591/7592）和管理 API 完全管理，支持按应用设置自定义属性。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "metadata_size_limits",
       "status": "unknown",
-      "description": "Specific limits on extra properties and client metadata size are not publicly documented.",
+      "description": {
+        "en": "Specific limits on extra properties and client metadata size are not publicly documented.",
+        "es": "Los límites específicos de tamaño de las propiedades extra y de los metadatos de cliente no están documentados públicamente.",
+        "ja": "extra properties とクライアントメタデータのサイズに関する具体的な制限は、公開されていません。",
+        "de": "Spezifische Limits für Extra Properties und die Größe von Client-Metadaten sind nicht öffentlich dokumentiert.",
+        "pt": "Os limites específicos para extra properties e para o tamanho dos metadados de clientes não são documentados publicamente.",
+        "zh": "额外属性和客户端元数据大小的具体限制没有公开文档。"
+      },
       "plans": []
     },
     {
       "identifier": "user_search",
       "status": "not_supported",
-      "description": "No user store in Authlete. User search is the customer's responsibility.",
+      "description": {
+        "en": "No user store in Authlete. User search is the customer's responsibility.",
+        "es": "No hay almacén de usuarios en Authlete. La búsqueda de usuarios es responsabilidad del cliente.",
+        "ja": "Authlete にユーザーストアはありません。ユーザー検索は顧客の責任です。",
+        "de": "Kein Benutzerspeicher in Authlete. Die Benutzersuche liegt in der Verantwortung des Kunden.",
+        "pt": "Sem repositório de usuários na Authlete. A pesquisa de usuários é responsabilidade do cliente.",
+        "zh": "Authlete 中没有用户存储。用户搜索由客户负责。"
+      },
       "plans": []
     },
     {
       "identifier": "rbac",
       "status": "partial",
-      "description": "Role-based access control is achieved via OAuth 2.0 scopes and custom claims injected at token issuance. No built-in role management UI; roles are modeled as scopes or extra properties.",
+      "description": {
+        "en": "Role-based access control is achieved via OAuth 2.0 scopes and custom claims injected at token issuance. No built-in role management UI; roles are modeled as scopes or extra properties.",
+        "es": "El control de acceso basado en roles se logra mediante scopes de OAuth 2.0 y claims personalizados inyectados en la emisión de tokens. No hay interfaz integrada de gestión de roles; los roles se modelan como scopes o propiedades extra.",
+        "ja": "ロールベースのアクセス制御は、OAuth 2.0 スコープと、トークン発行時に注入されるカスタムクレームによって実現します。組み込みのロール管理 UI はなく、ロールはスコープまたは extra properties としてモデル化されます。",
+        "de": "Rollenbasierte Zugriffskontrolle wird über OAuth-2.0-Scopes und benutzerdefinierte Claims erreicht, die bei der Token-Ausstellung eingefügt werden. Keine integrierte Oberfläche zur Rollenverwaltung; Rollen werden als Scopes oder Extra Properties modelliert.",
+        "pt": "O controle de acesso baseado em função é obtido por escopos OAuth 2.0 e claims personalizadas injetadas na emissão do token. Sem interface integrada de gerenciamento de funções; as funções são modeladas como escopos ou extra properties.",
+        "zh": "基于角色的访问控制通过 OAuth 2.0 作用域和签发时注入的自定义声明实现。没有内置的角色管理 UI；角色以作用域或额外属性的形式建模。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "organizations_multitenancy",
       "status": "supported",
-      "description": "Multi-tenancy supported via the 'Services' concept: each service is an isolated OAuth/OIDC tenant with its own clients, tokens, keys, and configuration. Multiple services managed from a single console.",
+      "description": {
+        "en": "Multi-tenancy supported via the 'Services' concept: each service is an isolated OAuth/OIDC tenant with its own clients, tokens, keys, and configuration. Multiple services managed from a single console.",
+        "es": "La multitenencia se admite mediante el concepto de \"Services\": cada servicio es un inquilino OAuth/OIDC aislado, con sus propios clientes, tokens, claves y configuración. Se pueden gestionar varios servicios desde una única consola.",
+        "ja": "マルチテナントは「Services」の概念でサポートされます。各サービスは、独自のクライアント、トークン、キー、設定を持つ、分離された OAuth/OIDC テナントです。複数のサービスを 1 つのコンソールから管理できます。",
+        "de": "Mandantenfähigkeit wird über das Konzept „Services“ unterstützt: Jeder Service ist ein isolierter OAuth/OIDC-Mandant mit eigenen Clients, Tokens, Schlüsseln und eigener Konfiguration. Mehrere Services werden über eine einzige Konsole verwaltet.",
+        "pt": "A multitenancy é compatível pelo conceito de 'Services': cada serviço é um tenant OAuth/OIDC isolado, com seus próprios clientes, tokens, chaves e configuração. Vários serviços são gerenciados a partir de um único console.",
+        "zh": "通过“Services”概念支持多租户：每个 service 都是一个独立的 OAuth/OIDC 租户，拥有自己的客户端、令牌、密钥和配置。多个 service 可在一个控制台中管理。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "password_strength_policy",
       "status": "not_supported",
-      "description": "No credential or password management in Authlete.",
       "plans": []
     },
     {
       "identifier": "username_restrictions",
       "status": "not_supported",
-      "description": "No user or credential management in Authlete.",
       "plans": []
     },
     {
       "identifier": "progressive_profiling",
       "status": "not_supported",
-      "description": "No authentication UI or profiling flows in Authlete. The headless architecture allows customers to build this in their own frontend.",
+      "description": {
+        "en": "No authentication UI or profiling flows in Authlete. The headless architecture allows customers to build this in their own frontend.",
+        "es": "Authlete no incluye interfaz de autenticación ni flujos de perfilado. La arquitectura headless permite a los clientes construirlos en su propio frontend.",
+        "ja": "Authlete に認証 UI やプロファイリングフローはありません。ヘッドレスアーキテクチャにより、顧客は自身のフロントエンドで構築できます。",
+        "de": "Keine Authentifizierungsoberfläche und keine Profiling-Abläufe in Authlete. Die Headless-Architektur ermöglicht es Kunden, dies im eigenen Frontend zu bauen.",
+        "pt": "Sem interface de autenticação nem fluxos de profiling na Authlete. A arquitetura headless permite que os clientes construam isso no próprio frontend.",
+        "zh": "Authlete 中没有认证 UI 或资料收集流程。无头架构允许客户在自己的前端构建这些功能。"
+      },
       "plans": []
     },
     {
       "identifier": "abac",
       "status": "partial",
-      "description": "Attribute-based access control achievable via Rich Authorization Requests (RAR, RFC 9396) and extra properties bound to tokens. No built-in policy engine; decisions are made in the customer's authorization layer.",
+      "description": {
+        "en": "Attribute-based access control achievable via Rich Authorization Requests (RAR, RFC 9396) and extra properties bound to tokens. No built-in policy engine; decisions are made in the customer's authorization layer.",
+        "es": "El control de acceso basado en atributos se puede lograr mediante Rich Authorization Requests (RAR, RFC 9396) y propiedades extra vinculadas a los tokens. No hay un motor de políticas integrado; las decisiones se toman en la capa de autorización del cliente.",
+        "ja": "属性ベースのアクセス制御は、Rich Authorization Requests(RAR、RFC 9396)と、トークンにバインドされた extra properties によって実現できます。組み込みのポリシーエンジンはなく、判断は顧客の認可レイヤーで行われます。",
+        "de": "Attributbasierte Zugriffskontrolle ist über Rich Authorization Requests (RAR, RFC 9396) und an Tokens gebundene Extra Properties erreichbar. Keine integrierte Policy-Engine; Entscheidungen werden in der Autorisierungsschicht des Kunden getroffen.",
+        "pt": "O controle de acesso baseado em atributos é possível por Rich Authorization Requests (RAR, RFC 9396) e extra properties vinculadas aos tokens. Sem mecanismo de políticas integrado; as decisões são tomadas na camada de autorização do cliente.",
+        "zh": "基于属性的访问控制可通过丰富授权请求（RAR，RFC 9396）和绑定到令牌的额外属性实现。没有内置的策略引擎；决策在客户的授权层中做出。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "fine_grained_authorization",
       "status": "partial",
-      "description": "Rich Authorization Requests (RAR) enable fine-grained authorization details within tokens. Authlete processes RAR data but does not provide a policy engine; FGA logic resides in the customer's resource server or authorization layer.",
+      "description": {
+        "en": "Rich Authorization Requests (RAR) enable fine-grained authorization details within tokens. Authlete processes RAR data but does not provide a policy engine; FGA logic resides in the customer's resource server or authorization layer.",
+        "es": "Las Rich Authorization Requests (RAR) permiten detalles de autorización de grano fino dentro de los tokens. Authlete procesa los datos RAR pero no ofrece un motor de políticas; la lógica FGA reside en el servidor de recursos o en la capa de autorización del cliente.",
+        "ja": "Rich Authorization Requests(RAR)により、トークン内できめ細かな認可の詳細を表現できます。Authlete は RAR データを処理しますが、ポリシーエンジンは提供しません。FGA のロジックは、顧客のリソースサーバーまたは認可レイヤーにあります。",
+        "de": "Rich Authorization Requests (RAR) ermöglichen feingranulare Autorisierungsdetails in Tokens. Authlete verarbeitet RAR-Daten, bietet aber keine Policy-Engine; die FGA-Logik liegt im Resource Server oder in der Autorisierungsschicht des Kunden.",
+        "pt": "As Rich Authorization Requests (RAR) permitem detalhes de autorização refinados dentro dos tokens. A Authlete processa dados RAR, mas não oferece um mecanismo de políticas; a lógica FGA fica no resource server ou na camada de autorização do cliente.",
+        "zh": "丰富授权请求（RAR）支持在令牌中携带细粒度授权详情。Authlete 处理 RAR 数据，但不提供策略引擎；FGA 逻辑位于客户的资源服务器或授权层中。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "api_authorization",
       "status": "supported",
-      "description": "Core use case. OAuth 2.0 scopes, resource indicators (RFC 8707), token introspection (RFC 7662), DPoP (RFC 9449), mTLS sender-constraining (RFC 8705), and certificate-bound access tokens provide comprehensive API authorization.",
+      "description": {
+        "en": "Core use case. OAuth 2.0 scopes, resource indicators (RFC 8707), token introspection (RFC 7662), DPoP (RFC 9449), mTLS sender-constraining (RFC 8705), and certificate-bound access tokens provide comprehensive API authorization.",
+        "es": "Caso de uso principal. Los scopes de OAuth 2.0, los indicadores de recurso (RFC 8707), la introspección de tokens (RFC 7662), DPoP (RFC 9449), la restricción de emisor con mTLS (RFC 8705) y los access tokens vinculados a certificados ofrecen una autorización de API completa.",
+        "ja": "中核となるユースケースです。OAuth 2.0 スコープ、リソースインジケーター(RFC 8707)、トークンイントロスペクション(RFC 7662)、DPoP(RFC 9449)、mTLS による送信者制約(RFC 8705)、証明書にバインドされたアクセストークンにより、包括的な API 認可を提供します。",
+        "de": "Zentraler Anwendungsfall. OAuth-2.0-Scopes, Resource Indicators (RFC 8707), Token-Introspektion (RFC 7662), DPoP (RFC 9449), mTLS-Sender-Constraining (RFC 8705) und zertifikatsgebundene Access-Tokens bieten eine umfassende API-Autorisierung.",
+        "pt": "Caso de uso principal. Escopos OAuth 2.0, resource indicators (RFC 8707), introspecção de tokens (RFC 7662), DPoP (RFC 9449), sender-constraining por mTLS (RFC 8705) e access tokens vinculados a certificados oferecem autorização de API abrangente.",
+        "zh": "核心使用场景。OAuth 2.0 作用域、资源指示符（RFC 8707）、令牌内省（RFC 7662）、DPoP（RFC 9449）、mTLS 发送方约束（RFC 8705）以及证书绑定的访问令牌，提供全面的 API 授权。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "soc2_type2",
       "status": "unknown",
-      "description": "SOC 2 Type II certification is not mentioned in public documentation. ISO/IEC 27001 is confirmed.",
+      "description": {
+        "en": "SOC 2 Type II certification is not mentioned in public documentation. ISO/IEC 27001 is confirmed.",
+        "es": "La certificación SOC 2 Type II no se menciona en la documentación pública. ISO/IEC 27001 está confirmada.",
+        "ja": "SOC 2 Type II 認証は、公開ドキュメントには記載されていません。ISO/IEC 27001 は確認されています。",
+        "de": "Eine SOC-2-Type-II-Zertifizierung wird in der öffentlichen Dokumentation nicht erwähnt. ISO/IEC 27001 ist bestätigt.",
+        "pt": "A certificação SOC 2 Tipo II não é mencionada na documentação pública. A ISO/IEC 27001 é confirmada.",
+        "zh": "公开文档中未提及 SOC 2 Type II 认证。已确认持有 ISO/IEC 27001。"
+      },
       "plans": []
     },
     {
@@ -474,35 +842,70 @@
     {
       "identifier": "gdpr_data_export",
       "status": "partial",
-      "description": "Authlete stores minimal data (tokens, client registrations). Token and client data deletion is available via API. Full GDPR data portability depends on the customer's own user data store.",
+      "description": {
+        "en": "Authlete stores minimal data (tokens, client registrations). Token and client data deletion is available via API. Full GDPR data portability depends on the customer's own user data store.",
+        "es": "Authlete almacena datos mínimos (tokens, registros de clientes). La eliminación de datos de tokens y clientes está disponible mediante la API. La portabilidad completa de datos conforme al RGPD depende del almacén de datos de usuario del propio cliente.",
+        "ja": "Authlete が保存するデータは最小限(トークンとクライアント登録)です。トークンとクライアントのデータは API で削除できます。GDPR のデータポータビリティの完全な対応は、顧客自身のユーザーデータストアに依存します。",
+        "de": "Authlete speichert nur minimale Daten (Tokens, Client-Registrierungen). Das Löschen von Token- und Client-Daten ist über die API möglich. Die vollständige DSGVO-Datenübertragbarkeit hängt vom eigenen Benutzerdatenspeicher des Kunden ab.",
+        "pt": "A Authlete armazena dados mínimos (tokens, registros de clientes). A exclusão de dados de tokens e clientes está disponível pela API. A portabilidade completa de dados do GDPR depende do repositório de dados de usuários do próprio cliente.",
+        "zh": "Authlete 存储的数据极少（令牌、客户端注册）。可通过 API 删除令牌和客户端数据。完整的 GDPR 数据可携带性取决于客户自己的用户数据存储。"
+      },
       "links": ["https://www.authlete.com/privacy-policy/"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "gdpr_right_to_erasure",
       "status": "partial",
-      "description": "Token revocation and client deletion APIs allow removal of Authlete-held data. User-level erasure must be handled in the customer's own systems.",
+      "description": {
+        "en": "Token revocation and client deletion APIs allow removal of Authlete-held data. User-level erasure must be handled in the customer's own systems.",
+        "es": "Las API de revocación de tokens y eliminación de clientes permiten eliminar los datos que conserva Authlete. El borrado a nivel de usuario debe gestionarse en los sistemas del propio cliente.",
+        "ja": "トークン失効 API とクライアント削除 API により、Authlete が保持するデータを削除できます。ユーザー単位の消去は、顧客自身のシステムで処理する必要があります。",
+        "de": "Die APIs für Token-Widerruf und Client-Löschung ermöglichen das Entfernen von bei Authlete gespeicherten Daten. Die Löschung auf Benutzerebene muss in den eigenen Systemen des Kunden erfolgen.",
+        "pt": "As APIs de revogação de tokens e exclusão de clientes permitem remover os dados mantidos pela Authlete. O apagamento em nível de usuário deve ser tratado nos sistemas do próprio cliente.",
+        "zh": "令牌撤销和客户端删除 API 可用于移除 Authlete 持有的数据。用户级删除必须在客户自己的系统中处理。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "consent_management",
       "status": "supported",
-      "description": "OAuth 2.0 consent is a built-in part of Authlete's authorization code flow. Consent UI is rendered by the customer; consent decisions are persisted and managed by Authlete.",
+      "description": {
+        "en": "OAuth 2.0 consent is a built-in part of Authlete's authorization code flow. Consent UI is rendered by the customer; consent decisions are persisted and managed by Authlete.",
+        "es": "El consentimiento de OAuth 2.0 forma parte integrada del flujo de código de autorización de Authlete. La interfaz de consentimiento la renderiza el cliente; las decisiones de consentimiento las conserva y gestiona Authlete.",
+        "ja": "OAuth 2.0 の同意は、Authlete の authorization code フローに組み込まれた機能です。同意 UI は顧客が描画し、同意の決定は Authlete が保存および管理します。",
+        "de": "Die OAuth-2.0-Einwilligung ist fester Bestandteil des Authorization-Code-Flows von Authlete. Die Einwilligungsoberfläche wird vom Kunden gerendert; Einwilligungsentscheidungen werden von Authlete persistiert und verwaltet.",
+        "pt": "O consentimento OAuth 2.0 faz parte integrante do fluxo authorization code da Authlete. A interface de consentimento é renderizada pelo cliente; as decisões de consentimento são persistidas e gerenciadas pela Authlete.",
+        "zh": "OAuth 2.0 同意是 Authlete 授权码流程的内置部分。同意 UI 由客户渲染；同意决定由 Authlete 持久化和管理。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "region_deployment",
       "status": "supported",
-      "description": "Business plan offers cluster locations in United States, Japan, Brazil, and EU. Enterprise plan adds multi-region disaster recovery.",
+      "description": {
+        "en": "Business plan offers cluster locations in United States, Japan, Brazil, and EU. Enterprise plan adds multi-region disaster recovery.",
+        "es": "El plan Business ofrece ubicaciones de clúster en Estados Unidos, Japón, Brasil y la UE. El plan Enterprise añade recuperación ante desastres multirregión.",
+        "ja": "Business プランでは、米国、日本、ブラジル、EU のクラスターロケーションを選択できます。Enterprise プランでは、マルチリージョンのディザスタリカバリーが追加されます。",
+        "de": "Der Business-Tarif bietet Cluster-Standorte in den USA, Japan, Brasilien und der EU. Der Enterprise-Tarif ergänzt Disaster Recovery über mehrere Regionen.",
+        "pt": "O plano Business oferece localizações de cluster nos Estados Unidos, no Japão, no Brasil e na UE. O plano Enterprise adiciona recuperação de desastres multirregião.",
+        "zh": "Business 方案提供美国、日本、巴西和欧盟的集群位置。Enterprise 方案增加多区域灾难恢复。"
+      },
       "links": ["https://authlete.webflow.io/pricing"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "private_cloud_deployment",
       "status": "supported",
-      "description": "Enterprise Self-Managed plan allows full on-premises or private cloud deployment. Dedicated Cloud Enterprise plan offers single-tenant managed hosting.",
+      "description": {
+        "en": "Enterprise Self-Managed plan allows full on-premises or private cloud deployment. Dedicated Cloud Enterprise plan offers single-tenant managed hosting.",
+        "es": "El plan Enterprise Self-Managed permite un despliegue completo local o en nube privada. El plan Dedicated Cloud Enterprise ofrece alojamiento gestionado de inquilino único.",
+        "ja": "Enterprise Self-Managed プランでは、完全なオンプレミスまたはプライベートクラウドへのデプロイが可能です。Dedicated Cloud Enterprise プランでは、シングルテナントのマネージドホスティングを提供します。",
+        "de": "Der Enterprise-Self-Managed-Tarif ermöglicht eine vollständige On-Premises- oder Private-Cloud-Bereitstellung. Der Tarif Dedicated Cloud Enterprise bietet verwaltetes Single-Tenant-Hosting.",
+        "pt": "O plano Enterprise Self-Managed permite implantação totalmente on-premises ou em nuvem privada. O plano Dedicated Cloud Enterprise oferece hospedagem gerenciada single-tenant.",
+        "zh": "Enterprise Self-Managed 方案允许完整的本地部署或私有云部署。Dedicated Cloud Enterprise 方案提供单租户托管。"
+      },
       "links": ["https://authlete.webflow.io/pricing"],
       "values": ["AWS", "Azure", "GCP", "On-premises"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
@@ -510,65 +913,127 @@
     {
       "identifier": "audit_log_retention",
       "status": "partial",
-      "description": "Audit and activity logs available in the management console. Specific retention policies by plan are not publicly documented.",
+      "description": {
+        "en": "Audit and activity logs available in the management console. Specific retention policies by plan are not publicly documented.",
+        "es": "Los registros de auditoría y de actividad están disponibles en la consola de gestión. Las políticas de retención específicas por plan no están documentadas públicamente.",
+        "ja": "監査ログとアクティビティログは管理コンソールで利用できます。プランごとの具体的な保持ポリシーは公開されていません。",
+        "de": "Audit- und Aktivitätsprotokolle sind in der Management-Konsole verfügbar. Spezifische Aufbewahrungsrichtlinien pro Tarif sind nicht öffentlich dokumentiert.",
+        "pt": "Logs de auditoria e de atividade disponíveis no console de gerenciamento. As políticas específicas de retenção por plano não são documentadas publicamente.",
+        "zh": "管理控制台中提供审计和活动日志。各方案的具体保留策略没有公开文档。"
+      },
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "audit_log_streaming",
       "status": "unknown",
-      "description": "External log streaming to SIEM systems is not explicitly documented in public materials.",
+      "description": {
+        "en": "External log streaming to SIEM systems is not explicitly documented in public materials.",
+        "es": "El envío externo de registros a sistemas SIEM no está documentado de forma explícita en los materiales públicos.",
+        "ja": "SIEM システムへの外部ログストリーミングは、公開資料に明示されていません。",
+        "de": "Externes Log-Streaming an SIEM-Systeme ist in öffentlichen Materialien nicht ausdrücklich dokumentiert.",
+        "pt": "O streaming externo de logs para sistemas SIEM não está explicitamente documentado nos materiais públicos.",
+        "zh": "公开资料中没有明确记载向 SIEM 系统的外部日志流式传输。"
+      },
       "plans": []
     },
     {
       "identifier": "security_center",
       "status": "not_supported",
-      "description": "No built-in threat monitoring dashboard. Authlete provides token and service management analytics in the console but no dedicated security center.",
+      "description": {
+        "en": "No built-in threat monitoring dashboard. Authlete provides token and service management analytics in the console but no dedicated security center.",
+        "es": "No hay panel integrado de monitorización de amenazas. Authlete ofrece analítica de gestión de tokens y servicios en la consola, pero no un centro de seguridad específico.",
+        "ja": "組み込みの脅威監視ダッシュボードはありません。Authlete はコンソールでトークンとサービス管理の分析を提供しますが、専用のセキュリティセンターはありません。",
+        "de": "Kein integriertes Dashboard zur Bedrohungsüberwachung. Authlete bietet in der Konsole Analysen zur Token- und Service-Verwaltung, aber kein dediziertes Security Center.",
+        "pt": "Sem painel de monitoramento de ameaças integrado. A Authlete oferece no console análises de gerenciamento de tokens e serviços, mas nenhum security center dedicado.",
+        "zh": "没有内置的威胁监控仪表板。Authlete 在控制台中提供令牌和服务管理分析，但没有专用的安全中心。"
+      },
       "plans": []
     },
     {
       "identifier": "encryption_at_rest",
       "status": "supported",
-      "description": "ISO/IEC 27001 certified managed cloud ensures encryption at rest for all stored tokens and client data.",
+      "description": {
+        "en": "ISO/IEC 27001 certified managed cloud ensures encryption at rest for all stored tokens and client data.",
+        "es": "La nube gestionada con certificación ISO/IEC 27001 garantiza el cifrado en reposo de todos los tokens y datos de clientes almacenados.",
+        "ja": "ISO/IEC 27001 認証取得済みのマネージドクラウドにより、保存されるすべてのトークンとクライアントデータの保存時暗号化が確保されます。",
+        "de": "Die nach ISO/IEC 27001 zertifizierte Managed Cloud stellt die Verschlüsselung aller gespeicherten Tokens und Client-Daten im Ruhezustand sicher.",
+        "pt": "A nuvem gerenciada certificada ISO/IEC 27001 garante a criptografia em repouso de todos os tokens e dados de clientes armazenados.",
+        "zh": "通过 ISO/IEC 27001 认证的托管云确保所有存储的令牌和客户端数据静态加密。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "encryption_in_transit",
       "status": "supported",
-      "description": "All API communication is over TLS. Mutual TLS (mTLS, RFC 8705) is natively supported for certificate-bound client authentication.",
+      "description": {
+        "en": "All API communication is over TLS. Mutual TLS (mTLS, RFC 8705) is natively supported for certificate-bound client authentication.",
+        "es": "Toda la comunicación con la API se realiza por TLS. Mutual TLS (mTLS, RFC 8705) es compatible de forma nativa para la autenticación de clientes vinculada a certificados.",
+        "ja": "すべての API 通信は TLS 経由です。証明書にバインドされたクライアント認証向けに、相互 TLS(mTLS、RFC 8705)をネイティブにサポートしています。",
+        "de": "Die gesamte API-Kommunikation läuft über TLS. Mutual TLS (mTLS, RFC 8705) wird für die zertifikatsgebundene Client-Authentifizierung nativ unterstützt.",
+        "pt": "Toda a comunicação da API usa TLS. O Mutual TLS (mTLS, RFC 8705) é compatível nativamente para autenticação de clientes vinculada a certificados.",
+        "zh": "所有 API 通信均通过 TLS。原生支持双向 TLS（mTLS，RFC 8705）用于证书绑定的客户端认证。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "customer_managed_keys",
       "status": "partial",
-      "description": "Full key control available in the Enterprise Self-Managed deployment. In managed cloud, JWK key sets are customer-configurable for signing and encryption.",
+      "description": {
+        "en": "Full key control available in the Enterprise Self-Managed deployment. In managed cloud, JWK key sets are customer-configurable for signing and encryption.",
+        "es": "El control total de las claves está disponible en el despliegue Enterprise Self-Managed. En la nube gestionada, los conjuntos de claves JWK son configurables por el cliente para firma y cifrado.",
+        "ja": "Enterprise Self-Managed デプロイでは、完全な鍵管理が可能です。マネージドクラウドでは、署名と暗号化に使用する JWK キーセットを顧客が設定できます。",
+        "de": "Volle Schlüsselkontrolle ist in der Enterprise-Self-Managed-Bereitstellung verfügbar. In der Managed Cloud sind die JWK-Sets für Signierung und Verschlüsselung vom Kunden konfigurierbar.",
+        "pt": "O controle total das chaves está disponível na implantação Enterprise Self-Managed. Na nuvem gerenciada, os conjuntos de chaves JWK são configuráveis pelo cliente para assinatura e criptografia.",
+        "zh": "Enterprise Self-Managed 部署提供完整的密钥控制。在托管云中，JWK 密钥集可由客户配置，用于签名和加密。"
+      },
       "links": ["https://authlete.webflow.io/pricing"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "bot_detection",
       "status": "not_supported",
-      "description": "Authlete has no login UI and does not interact with end users directly. Bot detection is the responsibility of the customer's authentication frontend.",
+      "description": {
+        "en": "Authlete has no login UI and does not interact with end users directly. Bot detection is the responsibility of the customer's authentication frontend.",
+        "es": "Authlete no tiene interfaz de inicio de sesión y no interactúa directamente con los usuarios finales. La detección de bots es responsabilidad del frontend de autenticación del cliente.",
+        "ja": "Authlete にはログイン UI がなく、エンドユーザーと直接やり取りしません。ボット検出は、顧客の認証フロントエンドの責任です。",
+        "de": "Authlete hat keine Login-Oberfläche und interagiert nicht direkt mit Endbenutzern. Die Bot-Erkennung liegt in der Verantwortung des Authentifizierungs-Frontends des Kunden.",
+        "pt": "A Authlete não tem interface de login e não interage diretamente com usuários finais. A detecção de bots é responsabilidade do frontend de autenticação do cliente.",
+        "zh": "Authlete 没有登录 UI，也不直接与终端用户交互。机器人检测由客户的认证前端负责。"
+      },
       "plans": []
     },
     {
       "identifier": "brute_force_protection",
       "status": "not_supported",
-      "description": "No credential validation in Authlete. Brute-force protection for login attempts is the customer's responsibility.",
+      "description": {
+        "en": "No credential validation in Authlete. Brute-force protection for login attempts is the customer's responsibility.",
+        "es": "Authlete no valida credenciales. La protección contra fuerza bruta en los intentos de inicio de sesión es responsabilidad del cliente.",
+        "ja": "Authlete に認証情報の検証はありません。ログイン試行に対するブルートフォース対策は、顧客の責任です。",
+        "de": "Keine Validierung von Zugangsdaten in Authlete. Der Brute-Force-Schutz für Anmeldeversuche liegt in der Verantwortung des Kunden.",
+        "pt": "Sem validação de credenciais na Authlete. A proteção contra força bruta nas tentativas de login é responsabilidade do cliente.",
+        "zh": "Authlete 中没有凭证验证。登录尝试的暴力破解防护由客户负责。"
+      },
       "plans": []
     },
     {
       "identifier": "suspicious_ip_throttling",
       "status": "partial",
-      "description": "API rate limiting is applied at the Authlete service level. Token endpoint throttling can be configured. No dedicated suspicious IP detection for login flows.",
+      "description": {
+        "en": "API rate limiting is applied at the Authlete service level. Token endpoint throttling can be configured. No dedicated suspicious IP detection for login flows.",
+        "es": "La limitación de tasa de la API se aplica a nivel del servicio Authlete. Se puede configurar la limitación del endpoint de tokens. No hay detección específica de IP sospechosas para los flujos de inicio de sesión.",
+        "ja": "API のレート制限は Authlete のサービスレベルで適用されます。トークンエンドポイントのスロットリングを設定できます。ログインフロー向けの専用の不審 IP 検出はありません。",
+        "de": "Die API-Ratenbegrenzung wird auf Ebene des Authlete-Service angewendet. Die Drosselung des Token-Endpunkts kann konfiguriert werden. Keine dedizierte Erkennung verdächtiger IPs für Login-Abläufe.",
+        "pt": "A limitação de taxa da API é aplicada no nível do serviço Authlete. A limitação do endpoint de token pode ser configurada. Sem detecção dedicada de IPs suspeitos para fluxos de login.",
+        "zh": "API 速率限制在 Authlete 服务级别应用。可以配置令牌端点限流。没有针对登录流程的专用可疑 IP 检测。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "breached_password_detection",
       "status": "not_supported",
-      "description": "No credential or password management in Authlete.",
       "plans": []
     },
     {
@@ -579,175 +1044,356 @@
     {
       "identifier": "tenant_acl",
       "status": "supported",
-      "description": "IP allowlist and access control at the service level available. Enterprise dedicated and self-managed deployments support network-level ACLs.",
+      "description": {
+        "en": "IP allowlist and access control at the service level available. Enterprise dedicated and self-managed deployments support network-level ACLs.",
+        "es": "Están disponibles la lista de IP permitidas y el control de acceso a nivel de servicio. Los despliegues Enterprise dedicados y autogestionados admiten ACL a nivel de red.",
+        "ja": "サービスレベルでの IP 許可リストとアクセス制御を利用できます。Enterprise の専用デプロイおよびセルフマネージドデプロイは、ネットワークレベルの ACL をサポートします。",
+        "de": "IP-Allowlist und Zugriffskontrolle auf Service-Ebene verfügbar. Dedizierte Enterprise- und selbst verwaltete Bereitstellungen unterstützen ACLs auf Netzwerkebene.",
+        "pt": "Lista de IPs permitidos e controle de acesso no nível do serviço disponíveis. As implantações Enterprise dedicadas e autogerenciadas oferecem suporte a ACLs em nível de rede.",
+        "zh": "可在服务级别使用 IP 允许列表和访问控制。Enterprise 专属和自管部署支持网络级 ACL。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "device_fingerprinting",
       "status": "not_supported",
-      "description": "No user-facing login or device tracking in Authlete. Device context may be passed as extra properties by the customer's auth layer.",
+      "description": {
+        "en": "No user-facing login or device tracking in Authlete. Device context may be passed as extra properties by the customer's auth layer.",
+        "es": "Authlete no tiene inicio de sesión orientado al usuario ni seguimiento de dispositivos. La capa de autenticación del cliente puede pasar el contexto del dispositivo como propiedades extra.",
+        "ja": "Authlete にユーザー向けのログインやデバイス追跡はありません。デバイスのコンテキストは、顧客の認証レイヤーが extra properties として渡すことができます。",
+        "de": "Kein benutzerseitiger Login und kein Geräte-Tracking in Authlete. Der Gerätekontext kann von der Auth-Schicht des Kunden als Extra Properties übergeben werden.",
+        "pt": "Sem login voltado ao usuário nem rastreamento de dispositivos na Authlete. O contexto do dispositivo pode ser repassado como extra properties pela camada de autenticação do cliente.",
+        "zh": "Authlete 中没有面向用户的登录或设备跟踪。设备上下文可由客户的认证层作为额外属性传入。"
+      },
       "plans": []
     },
     {
       "identifier": "per_org_branding",
       "status": "not_supported",
-      "description": "Authlete is headless with no login UI. Branding is entirely the customer's responsibility.",
+      "description": {
+        "en": "Authlete is headless with no login UI. Branding is entirely the customer's responsibility.",
+        "es": "Authlete es headless y no tiene interfaz de inicio de sesión. La personalización de marca es responsabilidad exclusiva del cliente.",
+        "ja": "Authlete はヘッドレスでログイン UI がありません。ブランディングは完全に顧客の責任です。",
+        "de": "Authlete ist headless und hat keine Login-Oberfläche. Das Branding liegt vollständig in der Verantwortung des Kunden.",
+        "pt": "A Authlete é headless, sem interface de login. A marca é inteiramente responsabilidade do cliente.",
+        "zh": "Authlete 是无头的，没有登录 UI。品牌定制完全由客户负责。"
+      },
       "plans": []
     },
     {
       "identifier": "per_org_mfa_policy",
       "status": "not_supported",
-      "description": "MFA policies are outside Authlete's scope. Per-organization MFA must be implemented in the customer's authentication layer.",
+      "description": {
+        "en": "MFA policies are outside Authlete's scope. Per-organization MFA must be implemented in the customer's authentication layer.",
+        "es": "Las políticas de MFA quedan fuera del alcance de Authlete. La MFA por organización debe implementarse en la capa de autenticación del cliente.",
+        "ja": "MFA ポリシーは Authlete の対象外です。組織ごとの MFA は、顧客の認証レイヤーで実装する必要があります。",
+        "de": "MFA-Richtlinien liegen außerhalb des Umfangs von Authlete. MFA pro Organisation muss in der Authentifizierungsschicht des Kunden umgesetzt werden.",
+        "pt": "As políticas de MFA estão fora do escopo da Authlete. O MFA por organização deve ser implementado na camada de autenticação do cliente.",
+        "zh": "MFA 策略不在 Authlete 的范围之内。按组织的 MFA 必须在客户的认证层中实现。"
+      },
       "plans": []
     },
     {
       "identifier": "hosted_login_page",
       "status": "not_supported",
-      "description": "Authlete is a headless backend engine. Authorization endpoints live in the customer's environment; Authlete provides no hosted login page.",
+      "description": {
+        "en": "Authlete is a headless backend engine. Authorization endpoints live in the customer's environment; Authlete provides no hosted login page.",
+        "es": "Authlete es un motor backend headless. Los endpoints de autorización residen en el entorno del cliente; Authlete no ofrece página de inicio de sesión alojada.",
+        "ja": "Authlete はヘッドレスのバックエンドエンジンです。認可エンドポイントは顧客の環境にあり、Authlete はホスト型のログインページを提供しません。",
+        "de": "Authlete ist eine Headless-Backend-Engine. Die Autorisierungsendpunkte liegen in der Umgebung des Kunden; Authlete stellt keine gehostete Login-Seite bereit.",
+        "pt": "A Authlete é um mecanismo de backend headless. Os endpoints de autorização ficam no ambiente do cliente; a Authlete não oferece página de login hospedada.",
+        "zh": "Authlete 是无头后端引擎。授权端点位于客户的环境中；Authlete 不提供托管登录页面。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": []
     },
     {
       "identifier": "embedded_login",
       "status": "not_supported",
-      "description": "No embedded or native login components. The headless model gives customers complete freedom to build their own login UI.",
+      "description": {
+        "en": "No embedded or native login components. The headless model gives customers complete freedom to build their own login UI.",
+        "es": "No hay componentes de inicio de sesión incrustados ni nativos. El modelo headless da a los clientes total libertad para construir su propia interfaz de inicio de sesión.",
+        "ja": "埋め込み型やネイティブのログインコンポーネントはありません。ヘッドレスモデルにより、顧客は独自のログイン UI を自由に構築できます。",
+        "de": "Keine eingebetteten oder nativen Login-Komponenten. Das Headless-Modell gibt Kunden völlige Freiheit, eine eigene Login-Oberfläche zu bauen.",
+        "pt": "Sem componentes de login incorporados ou nativos. O modelo headless dá aos clientes total liberdade para construir a própria interface de login.",
+        "zh": "没有嵌入式或原生登录组件。无头模式让客户可以完全自由地构建自己的登录 UI。"
+      },
       "plans": []
     },
     {
       "identifier": "white_label",
       "status": "supported",
-      "description": "Fully white-labeled by design. Authlete never appears in the end-user experience; the entire login and consent UI is built and branded by the customer.",
+      "description": {
+        "en": "Fully white-labeled by design. Authlete never appears in the end-user experience; the entire login and consent UI is built and branded by the customer.",
+        "es": "Marca blanca total por diseño. Authlete nunca aparece en la experiencia del usuario final; toda la interfaz de inicio de sesión y consentimiento la construye y personaliza el cliente.",
+        "ja": "設計上、完全にホワイトラベルです。Authlete がエンドユーザー体験に現れることはなく、ログインと同意の UI はすべて顧客が構築し、ブランド化します。",
+        "de": "Konzeptionell vollständig White-Label. Authlete erscheint nie in der Endbenutzererfahrung; die gesamte Login- und Einwilligungsoberfläche wird vom Kunden gebaut und gebrandet.",
+        "pt": "Totalmente white-label por concepção. A Authlete nunca aparece na experiência do usuário final; toda a interface de login e consentimento é construída e personalizada pelo cliente.",
+        "zh": "设计上即为完全白标。Authlete 从不出现在终端用户体验中；整个登录和同意 UI 由客户构建并定制品牌。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "localization",
       "status": "not_supported",
-      "description": "No UI components to localize. Internationalization of the login experience is the customer's responsibility.",
+      "description": {
+        "en": "No UI components to localize. Internationalization of the login experience is the customer's responsibility.",
+        "es": "No hay componentes de interfaz que localizar. La internacionalización de la experiencia de inicio de sesión es responsabilidad del cliente.",
+        "ja": "ローカライズする UI コンポーネントはありません。ログイン体験の国際化は顧客の責任です。",
+        "de": "Keine UI-Komponenten, die lokalisiert werden müssten. Die Internationalisierung des Login-Erlebnisses liegt in der Verantwortung des Kunden.",
+        "pt": "Sem componentes de UI para localizar. A internacionalização da experiência de login é responsabilidade do cliente.",
+        "zh": "没有需要本地化的 UI 组件。登录体验的国际化由客户负责。"
+      },
       "plans": []
     },
     {
       "identifier": "prebuilt_ui_components",
       "status": "not_supported",
-      "description": "Authlete provides no UI components. Open-source sample implementations are available on GitHub as starting points.",
+      "description": {
+        "en": "Authlete provides no UI components. Open-source sample implementations are available on GitHub as starting points.",
+        "es": "Authlete no ofrece componentes de interfaz. Hay implementaciones de ejemplo de código abierto en GitHub como punto de partida.",
+        "ja": "Authlete は UI コンポーネントを提供しません。出発点として使えるオープンソースのサンプル実装が GitHub で公開されています。",
+        "de": "Authlete stellt keine UI-Komponenten bereit. Quelloffene Beispielimplementierungen stehen auf GitHub als Ausgangspunkt zur Verfügung.",
+        "pt": "A Authlete não oferece componentes de UI. Implementações de exemplo de código aberto estão disponíveis no GitHub como ponto de partida.",
+        "zh": "Authlete 不提供 UI 组件。GitHub 上提供开源示例实现作为起点。"
+      },
       "links": ["https://github.com/authlete"],
       "plans": []
     },
     {
       "identifier": "login_analytics",
       "status": "partial",
-      "description": "The management console provides token issuance metrics and service-level usage analytics. No end-user login funnel or authentication event dashboard.",
+      "description": {
+        "en": "The management console provides token issuance metrics and service-level usage analytics. No end-user login funnel or authentication event dashboard.",
+        "es": "La consola de gestión ofrece métricas de emisión de tokens y analítica de uso a nivel de servicio. No hay embudo de inicio de sesión del usuario final ni panel de eventos de autenticación.",
+        "ja": "管理コンソールでは、トークン発行のメトリクスとサービスレベルの利用状況分析を提供します。エンドユーザーのログインファネルや認証イベントのダッシュボードはありません。",
+        "de": "Die Management-Konsole bietet Metriken zur Token-Ausstellung und Analysen zur Nutzung auf Service-Ebene. Kein Login-Funnel für Endbenutzer und kein Dashboard für Authentifizierungsereignisse.",
+        "pt": "O console de gerenciamento oferece métricas de emissão de tokens e análises de uso no nível do serviço. Sem funil de login do usuário final nem painel de eventos de autenticação.",
+        "zh": "管理控制台提供令牌签发指标和服务级使用分析。没有终端用户登录漏斗或认证事件仪表板。"
+      },
       "links": ["https://console.authlete.com"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "sdk_coverage",
       "status": "supported",
-      "description": "Open-source server-side libraries and reference implementations for Java, Python, Go, Node.js, PHP (Laravel), C# (.NET), and Ruby available on GitHub.",
+      "description": {
+        "en": "Open-source server-side libraries and reference implementations for Java, Python, Go, Node.js, PHP (Laravel), C# (.NET), and Ruby available on GitHub.",
+        "es": "Bibliotecas de servidor de código abierto e implementaciones de referencia para Java, Python, Go, Node.js, PHP (Laravel), C# (.NET) y Ruby disponibles en GitHub.",
+        "ja": "Java、Python、Go、Node.js、PHP(Laravel)、C#(.NET)、Ruby 向けのオープンソースのサーバーサイドライブラリとリファレンス実装が GitHub で公開されています。",
+        "de": "Quelloffene serverseitige Bibliotheken und Referenzimplementierungen für Java, Python, Go, Node.js, PHP (Laravel), C# (.NET) und Ruby sind auf GitHub verfügbar.",
+        "pt": "Bibliotecas de servidor e implementações de referência de código aberto para Java, Python, Go, Node.js, PHP (Laravel), C# (.NET) e Ruby estão disponíveis no GitHub.",
+        "zh": "GitHub 上提供 Java、Python、Go、Node.js、PHP（Laravel）、C#（.NET）和 Ruby 的开源服务端库和参考实现。"
+      },
       "links": ["https://github.com/authlete"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "management_api",
       "status": "supported",
-      "description": "Comprehensive REST Web API covering service management, client registration (RFC 7591/7592), token operations, JWK management, and introspection. All features available programmatically.",
+      "description": {
+        "en": "Comprehensive REST Web API covering service management, client registration (RFC 7591/7592), token operations, JWK management, and introspection. All features available programmatically.",
+        "es": "API web REST completa que cubre la gestión de servicios, el registro de clientes (RFC 7591/7592), las operaciones con tokens, la gestión de JWK y la introspección. Todas las funciones están disponibles mediante programación.",
+        "ja": "サービス管理、クライアント登録(RFC 7591/7592)、トークン操作、JWK 管理、イントロスペクションを網羅する包括的な REST Web API。すべての機能をプログラムから利用できます。",
+        "de": "Umfassende REST-Web-API für Service-Verwaltung, Client-Registrierung (RFC 7591/7592), Token-Operationen, JWK-Verwaltung und Introspektion. Alle Funktionen sind programmatisch verfügbar.",
+        "pt": "API Web REST abrangente que cobre gerenciamento de serviços, registro de clientes (RFC 7591/7592), operações de tokens, gerenciamento de JWK e introspecção. Todos os recursos estão disponíveis programaticamente.",
+        "zh": "全面的 REST Web API，涵盖服务管理、客户端注册（RFC 7591/7592）、令牌操作、JWK 管理和内省。所有功能均可通过编程方式使用。"
+      },
       "links": ["https://docs.authlete.com"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "authentication_api_rate_limits",
       "status": "supported",
-      "description": "API rate limits apply per service. Business plan pricing is usage-based on Monthly Active Tokens (MAT), with documented limits on services and client applications per plan.",
+      "description": {
+        "en": "API rate limits apply per service. Business plan pricing is usage-based on Monthly Active Tokens (MAT), with documented limits on services and client applications per plan.",
+        "es": "Los límites de tasa de la API se aplican por servicio. El precio del plan Business se basa en el uso de Monthly Active Tokens (MAT), con límites documentados de servicios y aplicaciones cliente por plan.",
+        "ja": "API のレート制限はサービスごとに適用されます。Business プランの料金は Monthly Active Tokens(MAT)に基づく従量制で、プランごとのサービス数とクライアントアプリケーション数の制限が文書化されています。",
+        "de": "API-Ratenlimits gelten pro Service. Die Preise im Business-Tarif sind nutzungsbasiert nach Monthly Active Tokens (MAT), mit dokumentierten Limits für Services und Client-Anwendungen pro Tarif.",
+        "pt": "Os limites de taxa da API se aplicam por serviço. O preço do plano Business é baseado em uso por Monthly Active Tokens (MAT), com limites documentados de serviços e aplicativos cliente por plano.",
+        "zh": "API 速率限制按服务应用。Business 方案定价按月活跃令牌（MAT）用量计费，各方案对服务和客户端应用数量有文档说明的限制。"
+      },
       "links": ["https://authlete.webflow.io/pricing"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "actions_extensibility",
       "status": "not_supported",
-      "description": "No event-driven extensibility pipeline. Authlete is API-driven: customers implement all custom logic in their own authorization server code that calls Authlete's Web APIs.",
+      "description": {
+        "en": "No event-driven extensibility pipeline. Authlete is API-driven: customers implement all custom logic in their own authorization server code that calls Authlete's Web APIs.",
+        "es": "No hay una canalización de extensibilidad basada en eventos. Authlete está orientado a la API: los clientes implementan toda la lógica personalizada en el código de su propio servidor de autorización, que llama a las API web de Authlete.",
+        "ja": "イベント駆動の拡張パイプラインはありません。Authlete は API 駆動で、顧客は Authlete の Web API を呼び出す自身の認可サーバーコードに、すべてのカスタムロジックを実装します。",
+        "de": "Keine ereignisgesteuerte Erweiterungs-Pipeline. Authlete ist API-gesteuert: Kunden implementieren die gesamte benutzerdefinierte Logik in ihrem eigenen Autorisierungsserver-Code, der die Web-APIs von Authlete aufruft.",
+        "pt": "Sem pipeline de extensibilidade orientado a eventos. A Authlete é orientada por API: os clientes implementam toda a lógica personalizada no código do seu próprio servidor de autorização, que chama as Web APIs da Authlete.",
+        "zh": "没有事件驱动的扩展管道。Authlete 以 API 驱动：客户在调用 Authlete Web API 的自有授权服务器代码中实现所有自定义逻辑。"
+      },
       "plans": []
     },
     {
       "identifier": "typescript_in_actions",
       "status": "not_supported",
-      "description": "No server-side extensibility scripting in Authlete. Custom logic is implemented in the customer's own authorization server in any language.",
+      "description": {
+        "en": "No server-side extensibility scripting in Authlete. Custom logic is implemented in the customer's own authorization server in any language.",
+        "es": "No hay scripting de extensibilidad en el servidor en Authlete. La lógica personalizada se implementa en el propio servidor de autorización del cliente, en cualquier lenguaje.",
+        "ja": "Authlete にサーバーサイドの拡張スクリプト機能はありません。カスタムロジックは、顧客自身の認可サーバーで、任意の言語で実装します。",
+        "de": "Keine serverseitigen Erweiterungsskripte in Authlete. Benutzerdefinierte Logik wird im eigenen Autorisierungsserver des Kunden in beliebiger Sprache implementiert.",
+        "pt": "Sem scripts de extensibilidade no servidor na Authlete. A lógica personalizada é implementada no servidor de autorização do próprio cliente, em qualquer linguagem.",
+        "zh": "Authlete 中没有服务端扩展脚本。自定义逻辑由客户在自己的授权服务器中以任意语言实现。"
+      },
       "plans": []
     },
     {
       "identifier": "custom_domain",
       "status": "supported",
-      "description": "Authorization endpoints are hosted in the customer's own environment, so any custom domain is inherently supported. The Authlete API backend is accessed internally.",
+      "description": {
+        "en": "Authorization endpoints are hosted in the customer's own environment, so any custom domain is inherently supported. The Authlete API backend is accessed internally.",
+        "es": "Los endpoints de autorización están alojados en el entorno del cliente, por lo que cualquier dominio personalizado es compatible de forma inherente. El backend de la API de Authlete se utiliza internamente.",
+        "ja": "認可エンドポイントは顧客自身の環境でホストされるため、任意のカスタムドメインを本質的にサポートします。Authlete の API バックエンドには内部からアクセスします。",
+        "de": "Die Autorisierungsendpunkte werden in der eigenen Umgebung des Kunden gehostet, daher wird jede benutzerdefinierte Domain inhärent unterstützt. Auf das Authlete-API-Backend wird intern zugegriffen.",
+        "pt": "Os endpoints de autorização são hospedados no ambiente do próprio cliente, portanto qualquer domínio personalizado é inerentemente compatível. O backend da API Authlete é acessado internamente.",
+        "zh": "授权端点托管在客户自己的环境中，因此天然支持任何自定义域名。Authlete API 后端在内部访问。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "deploy_cli",
       "status": "partial",
-      "description": "No official deploy CLI. Service and client configuration can be managed programmatically via the management REST API, enabling CI/CD automation.",
+      "description": {
+        "en": "No official deploy CLI. Service and client configuration can be managed programmatically via the management REST API, enabling CI/CD automation.",
+        "es": "No hay una CLI de despliegue oficial. La configuración de servicios y clientes se puede gestionar mediante programación con la API REST de gestión, lo que permite la automatización de CI/CD.",
+        "ja": "公式のデプロイ CLI はありません。サービスとクライアントの設定は管理用 REST API でプログラム的に管理でき、CI/CD の自動化が可能です。",
+        "de": "Keine offizielle Deploy-CLI. Service- und Client-Konfiguration können programmatisch über die Management-REST-API verwaltet werden, was CI/CD-Automatisierung ermöglicht.",
+        "pt": "Sem CLI de implantação oficial. A configuração de serviços e clientes pode ser gerenciada programaticamente pela API REST de gerenciamento, permitindo automação de CI/CD.",
+        "zh": "没有官方部署 CLI。服务和客户端配置可通过管理 REST API 以编程方式管理，从而实现 CI/CD 自动化。"
+      },
       "links": ["https://docs.authlete.com"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "terraform_provider",
       "status": "unknown",
-      "description": "No official Terraform provider is documented. Infrastructure management relies on the management REST API.",
+      "description": {
+        "en": "No official Terraform provider is documented. Infrastructure management relies on the management REST API.",
+        "es": "No hay documentación de un proveedor oficial de Terraform. La gestión de la infraestructura se basa en la API REST de gestión.",
+        "ja": "公式の Terraform プロバイダーはドキュメントに記載されていません。インフラ管理は管理用 REST API に依存します。",
+        "de": "Es ist kein offizieller Terraform-Provider dokumentiert. Die Infrastrukturverwaltung stützt sich auf die Management-REST-API.",
+        "pt": "Nenhum provider Terraform oficial está documentado. O gerenciamento de infraestrutura depende da API REST de gerenciamento.",
+        "zh": "没有文档记载的官方 Terraform provider。基础设施管理依赖管理 REST API。"
+      },
       "plans": []
     },
     {
       "identifier": "custom_database_connections",
       "status": "not_supported",
-      "description": "Authlete does not connect to user databases. The customer's authentication layer handles all user lookups against any database or directory.",
+      "description": {
+        "en": "Authlete does not connect to user databases. The customer's authentication layer handles all user lookups against any database or directory.",
+        "es": "Authlete no se conecta a bases de datos de usuarios. La capa de autenticación del cliente gestiona todas las búsquedas de usuarios en cualquier base de datos o directorio.",
+        "ja": "Authlete はユーザーデータベースに接続しません。顧客の認証レイヤーが、任意のデータベースやディレクトリに対するすべてのユーザー検索を処理します。",
+        "de": "Authlete verbindet sich nicht mit Benutzerdatenbanken. Die Authentifizierungsschicht des Kunden übernimmt alle Benutzerabfragen gegen beliebige Datenbanken oder Verzeichnisse.",
+        "pt": "A Authlete não se conecta a bancos de dados de usuários. A camada de autenticação do cliente trata todas as consultas de usuários em qualquer banco de dados ou diretório.",
+        "zh": "Authlete 不连接用户数据库。客户的认证层负责针对任意数据库或目录的所有用户查找。"
+      },
       "plans": []
     },
     {
       "identifier": "native_webhooks",
       "status": "unknown",
-      "description": "Native webhook/event push support is not explicitly documented in public materials.",
+      "description": {
+        "en": "Native webhook/event push support is not explicitly documented in public materials.",
+        "es": "La compatibilidad nativa con webhooks y envío de eventos no está documentada de forma explícita en los materiales públicos.",
+        "ja": "ネイティブの Webhook/イベントプッシュのサポートは、公開資料に明示されていません。",
+        "de": "Native Webhook-/Event-Push-Unterstützung ist in öffentlichen Materialien nicht ausdrücklich dokumentiert.",
+        "pt": "O suporte nativo a webhooks/push de eventos não está explicitamente documentado nos materiais públicos.",
+        "zh": "公开资料中没有明确记载原生 Webhook/事件推送支持。"
+      },
       "plans": []
     },
     {
       "identifier": "universal_login_customization",
       "status": "not_supported",
-      "description": "No hosted login page to customize. Authorization endpoints are fully customer-implemented.",
+      "description": {
+        "en": "No hosted login page to customize. Authorization endpoints are fully customer-implemented.",
+        "es": "No hay página de inicio de sesión alojada que personalizar. Los endpoints de autorización los implementa por completo el cliente.",
+        "ja": "カスタマイズ対象となるホスト型のログインページはありません。認可エンドポイントは完全に顧客が実装します。",
+        "de": "Keine gehostete Login-Seite zum Anpassen. Die Autorisierungsendpunkte werden vollständig vom Kunden implementiert.",
+        "pt": "Sem página de login hospedada para personalizar. Os endpoints de autorização são totalmente implementados pelo cliente.",
+        "zh": "没有可自定义的托管登录页面。授权端点完全由客户实现。"
+      },
       "plans": []
     },
     {
       "identifier": "custom_email_provider",
       "status": "not_supported",
-      "description": "Authlete does not send emails. All email communication (verification, OTP, notifications) is handled by the customer's own systems.",
+      "description": {
+        "en": "Authlete does not send emails. All email communication (verification, OTP, notifications) is handled by the customer's own systems.",
+        "es": "Authlete no envía correos electrónicos. Toda la comunicación por correo (verificación, OTP, notificaciones) la gestionan los sistemas del propio cliente.",
+        "ja": "Authlete はメールを送信しません。すべてのメール通信(確認、OTP、通知)は、顧客自身のシステムが処理します。",
+        "de": "Authlete versendet keine E-Mails. Die gesamte E-Mail-Kommunikation (Verifizierung, OTP, Benachrichtigungen) wird von den eigenen Systemen des Kunden abgewickelt.",
+        "pt": "A Authlete não envia e-mails. Toda a comunicação por e-mail (verificação, OTP, notificações) é tratada pelos sistemas do próprio cliente.",
+        "zh": "Authlete 不发送邮件。所有邮件通信（验证、OTP、通知）均由客户自己的系统处理。"
+      },
       "plans": []
     },
     {
       "identifier": "email_templates",
       "status": "not_supported",
-      "description": "No email functionality in Authlete.",
       "plans": []
     },
     {
       "identifier": "custom_oidc_claims",
       "status": "supported",
-      "description": "Custom claims injected into access tokens and ID tokens via 'extra properties' and scope attributes at token issuance time. The customer's auth server provides claim values when calling Authlete APIs.",
+      "description": {
+        "en": "Custom claims injected into access tokens and ID tokens via 'extra properties' and scope attributes at token issuance time. The customer's auth server provides claim values when calling Authlete APIs.",
+        "es": "Claims personalizados inyectados en access tokens e ID tokens mediante \"propiedades extra\" y atributos de scope en el momento de la emisión. El servidor de autenticación del cliente proporciona los valores de los claims al llamar a las API de Authlete.",
+        "ja": "カスタムクレームは、トークン発行時に「extra properties」とスコープ属性を介して、アクセストークンと ID トークンに注入されます。顧客の認証サーバーが、Authlete の API を呼び出す際にクレーム値を提供します。",
+        "de": "Benutzerdefinierte Claims werden bei der Token-Ausstellung über „Extra Properties“ und Scope-Attribute in Access-Tokens und ID-Tokens eingefügt. Der Auth-Server des Kunden liefert die Claim-Werte beim Aufruf der Authlete-APIs.",
+        "pt": "Claims personalizadas injetadas em access tokens e ID tokens por 'extra properties' e atributos de escopo no momento da emissão do token. O servidor de autenticação do cliente fornece os valores das claims ao chamar as APIs da Authlete.",
+        "zh": "在令牌签发时，通过“额外属性”和作用域属性将自定义声明注入访问令牌和 ID 令牌。客户的认证服务器在调用 Authlete API 时提供声明值。"
+      },
       "links": ["https://developers.authlete.com/get-started/introduction-to-authlete/overview"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
     {
       "identifier": "nocode_flow_builder",
       "status": "not_supported",
-      "description": "No visual flow builder. Authlete is a developer-oriented API-first product requiring code to implement authentication flows.",
+      "description": {
+        "en": "No visual flow builder. Authlete is a developer-oriented API-first product requiring code to implement authentication flows.",
+        "es": "No hay constructor visual de flujos. Authlete es un producto orientado a desarrolladores y centrado en la API que requiere código para implementar los flujos de autenticación.",
+        "ja": "ビジュアルなフロービルダーはありません。Authlete は開発者向けの API ファーストの製品で、認証フローの実装にはコードが必要です。",
+        "de": "Kein visueller Flow-Builder. Authlete ist ein entwicklerorientiertes, API-first-Produkt, das Code zur Umsetzung von Authentifizierungsabläufen erfordert.",
+        "pt": "Sem construtor visual de fluxos. A Authlete é um produto API-first voltado a desenvolvedores, que exige código para implementar os fluxos de autenticação.",
+        "zh": "没有可视化流程构建器。Authlete 是面向开发者的 API 优先产品，需要通过代码实现认证流程。"
+      },
       "plans": []
     },
     {
       "identifier": "identity_proofing",
       "status": "not_supported",
-      "description": "No document verification or identity proofing built in. OpenID Connect Identity Assurance 1.0 (IDA) protocol is supported for conveying identity assurance data in tokens issued by the customer's verified auth system.",
+      "description": {
+        "en": "No document verification or identity proofing built in. OpenID Connect Identity Assurance 1.0 (IDA) protocol is supported for conveying identity assurance data in tokens issued by the customer's verified auth system.",
+        "es": "No incluye verificación de documentos ni comprobación de identidad. El protocolo OpenID Connect Identity Assurance 1.0 (IDA) es compatible para transmitir datos de garantía de identidad en los tokens emitidos por el sistema de autenticación verificado del cliente.",
+        "ja": "ドキュメント検証や本人確認は組み込まれていません。顧客の検証済み認証システムが発行するトークンで、本人確認の保証データを伝達するための OpenID Connect Identity Assurance 1.0(IDA)プロトコルをサポートしています。",
+        "de": "Keine integrierte Dokumentenverifizierung oder Identitätsprüfung. Das Protokoll OpenID Connect Identity Assurance 1.0 (IDA) wird unterstützt, um Identity-Assurance-Daten in Tokens zu übermitteln, die vom verifizierten Auth-System des Kunden ausgestellt werden.",
+        "pt": "Sem verificação de documentos nem prova de identidade integradas. O protocolo OpenID Connect Identity Assurance 1.0 (IDA) é compatível para transmitir dados de garantia de identidade em tokens emitidos pelo sistema de autenticação verificado do cliente.",
+        "zh": "没有内置的证件核验或身份核验。支持 OpenID Connect Identity Assurance 1.0（IDA）协议，用于在客户已验证的认证系统所签发的令牌中传递身份保证数据。"
+      },
       "links": ["https://authlete.webflow.io/product#conformance"],
       "plans": []
     },
     {
       "identifier": "decentralized_identity",
       "status": "supported",
-      "description": "OpenID for Verifiable Credential Issuance (OID4VCI), SD-JWT VC, and ISO/IEC 18013-5:2021 (mobile Driver's License, mDL) supported for decentralized and verifiable credential use cases.",
+      "description": {
+        "en": "OpenID for Verifiable Credential Issuance (OID4VCI), SD-JWT VC, and ISO/IEC 18013-5:2021 (mobile Driver's License, mDL) supported for decentralized and verifiable credential use cases.",
+        "es": "OpenID for Verifiable Credential Issuance (OID4VCI), SD-JWT VC e ISO/IEC 18013-5:2021 (licencia de conducir móvil, mDL) son compatibles para casos de uso de identidad descentralizada y credenciales verificables.",
+        "ja": "OpenID for Verifiable Credential Issuance(OID4VCI)、SD-JWT VC、ISO/IEC 18013-5:2021(モバイル運転免許証、mDL)に対応しており、分散型 ID および検証可能な資格情報のユースケースで利用できます。",
+        "de": "OpenID for Verifiable Credential Issuance (OID4VCI), SD-JWT VC und ISO/IEC 18013-5:2021 (mobiler Führerschein, mDL) werden für dezentrale und verifizierbare Credential-Anwendungsfälle unterstützt.",
+        "pt": "OpenID for Verifiable Credential Issuance (OID4VCI), SD-JWT VC e ISO/IEC 18013-5:2021 (carteira de motorista móvel, mDL) são compatíveis para casos de uso de credenciais descentralizadas e verificáveis.",
+        "zh": "支持 OpenID for Verifiable Credential Issuance（OID4VCI）、SD-JWT VC 和 ISO/IEC 18013-5:2021（移动驾驶证，mDL），适用于去中心化和可验证凭证场景。"
+      },
       "links": ["https://authlete.webflow.io/product#conformance"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
@@ -759,7 +1405,14 @@
     {
       "identifier": "agentic_identity",
       "status": "partial",
-      "description": "Strong foundation for AI agent authentication: OAuth 2.0 Client Credentials, DPoP sender-constraining, mTLS certificate-bound tokens, and Token Exchange (RFC 8693) support autonomous agent identity patterns. No dedicated agentic identity product.",
+      "description": {
+        "en": "Strong foundation for AI agent authentication: OAuth 2.0 Client Credentials, DPoP sender-constraining, mTLS certificate-bound tokens, and Token Exchange (RFC 8693) support autonomous agent identity patterns. No dedicated agentic identity product.",
+        "es": "Base sólida para la autenticación de agentes de IA: la concesión de credenciales de cliente de OAuth 2.0, la restricción de emisor con DPoP, los tokens vinculados a certificados mTLS y el intercambio de tokens (RFC 8693) admiten patrones de identidad de agentes autónomos. No hay un producto específico de identidad agéntica.",
+        "ja": "AI エージェント認証の強力な基盤を備えています。OAuth 2.0 Client Credentials、DPoP による送信者制約、mTLS 証明書にバインドされたトークン、Token Exchange(RFC 8693)が、自律エージェントの ID パターンをサポートします。専用のエージェント ID 製品はありません。",
+        "de": "Starke Grundlage für die Authentifizierung von KI-Agenten: OAuth 2.0 Client Credentials, DPoP-Sender-Constraining, mTLS-zertifikatsgebundene Tokens und Token Exchange (RFC 8693) unterstützen Muster für autonome Agentenidentitäten. Kein dediziertes Produkt für agentische Identität.",
+        "pt": "Base sólida para a autenticação de agentes de IA: OAuth 2.0 Client Credentials, DPoP como sender-constraining, tokens vinculados a certificados mTLS e Token Exchange (RFC 8693) oferecem suporte a padrões de identidade de agentes autônomos. Sem produto dedicado de identidade agêntica.",
+        "zh": "为 AI 智能体认证提供了坚实基础：OAuth 2.0 客户端凭证、DPoP 发送方约束、mTLS 证书绑定令牌和令牌交换（RFC 8693）支持自主智能体身份模式。没有专用的智能体身份产品。"
+      },
       "links": ["https://authlete.webflow.io/product"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },
@@ -767,42 +1420,52 @@
       "identifier": "pq_hybrid_key_exchange",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "Authlete is a hosted/cloud OAuth 2.0/OIDC backend service; no public documentation, blog post, or announcement addressing TLS-layer post-quantum hybrid key exchange was found on authlete.com or in press materials.",
+      "description": {
+        "en": "Authlete is a hosted/cloud OAuth 2.0/OIDC backend service; no public documentation, blog post, or announcement addressing TLS-layer post-quantum hybrid key exchange was found on authlete.com or in press materials.",
+        "es": "Authlete es un servicio backend OAuth 2.0/OIDC alojado/en la nube; no se encontró documentación pública, entrada de blog ni anuncio sobre el intercambio de claves híbrido poscuántico en la capa TLS en authlete.com ni en materiales de prensa.",
+        "ja": "Authlete はホスト型/クラウドの OAuth 2.0/OIDC バックエンドサービスです。authlete.com やプレスリリースで、TLS 層のポスト量子ハイブリッド鍵交換に言及した公開ドキュメント、ブログ記事、発表は見つかりませんでした。",
+        "de": "Authlete ist ein gehosteter/Cloud-basierter OAuth-2.0-/OIDC-Backend-Dienst; auf authlete.com oder in Pressematerialien wurde keine Dokumentation, kein Blogbeitrag und keine Ankündigung zum hybriden Post-Quanten-Schlüsselaustausch auf TLS-Ebene gefunden.",
+        "pt": "A Authlete é um serviço de backend OAuth 2.0/OIDC hospedado/em nuvem; nenhuma documentação, post de blog ou anúncio sobre troca de chaves híbrida pós-quântica na camada TLS foi encontrado em authlete.com ou em materiais de imprensa.",
+        "zh": "Authlete 是托管/云端的 OAuth 2.0/OIDC 后端服务；在 authlete.com 或新闻资料中未找到涉及 TLS 层后量子混合密钥交换的公开文档、博客文章或公告。"
+      },
       "plans": []
     },
     {
       "identifier": "pq_signature_algorithms",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of ML-DSA, SLH-DSA, or Falcon support for JWT/ID token signing in Authlete's knowledge base, API docs, or blog.",
       "plans": []
     },
     {
       "identifier": "pq_migration_roadmap",
       "status": "unknown",
       "category": "post_quantum_cryptography",
-      "description": "No public PQC roadmap, whitepaper, or statement located for Authlete.",
+      "description": {
+        "en": "No public PQC roadmap, whitepaper, or statement located for Authlete.",
+        "es": "No se localizó ninguna hoja de ruta, informe técnico ni declaración pública sobre criptografía poscuántica para Authlete.",
+        "ja": "Authlete の公開された PQC ロードマップ、ホワイトペーパー、声明は見つかりませんでした。",
+        "de": "Für Authlete wurde keine öffentliche PQC-Roadmap, kein Whitepaper und keine Stellungnahme gefunden.",
+        "pt": "Nenhum roteiro, whitepaper ou declaração pública sobre PQC foi localizado para a Authlete.",
+        "zh": "未找到 Authlete 公开的后量子密码路线图、白皮书或声明。"
+      },
       "plans": []
     },
     {
       "identifier": "pq_token_encryption",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found that the provider supports ML-KEM or HPKE (RFC 9180) for encrypting JWE tokens, SAML assertions, or user secrets.",
       "plans": []
     },
     {
       "identifier": "pq_mtls_certificates",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of post-quantum or hybrid X.509 digital certificate support for mTLS client authentication or federation endpoints.",
       "plans": []
     },
     {
       "identifier": "pq_stateful_hash_signatures",
       "status": "not_supported",
       "category": "post_quantum_cryptography",
-      "description": "No public evidence found of NIST SP 800-208 stateful hash-based signature scheme support (LMS/HSS, XMSS).",
       "plans": []
     },
     {
@@ -821,7 +1484,14 @@
       "identifier": "cwt_cose_tokens",
       "status": "supported",
       "category": "token_formats",
-      "description": "Authlete supports CBOR Web Tokens (CWT - RFC 8392) and CBOR Object Signing and Encryption (COSE - RFC 9052) via the authlete/cbor library, including CWT-based key proofs for OpenID for Verifiable Credential Issuance (OID4VCI) and ISO/IEC 18013-5 mdoc mobile credentials.",
+      "description": {
+        "en": "Authlete supports CBOR Web Tokens (CWT - RFC 8392) and CBOR Object Signing and Encryption (COSE - RFC 9052) via the authlete/cbor library, including CWT-based key proofs for OpenID for Verifiable Credential Issuance (OID4VCI) and ISO/IEC 18013-5 mdoc mobile credentials.",
+        "es": "Authlete es compatible con CBOR Web Tokens (CWT - RFC 8392) y CBOR Object Signing and Encryption (COSE - RFC 9052) mediante la biblioteca authlete/cbor, incluidas las pruebas de clave basadas en CWT para OpenID for Verifiable Credential Issuance (OID4VCI) y las credenciales móviles mdoc de ISO/IEC 18013-5.",
+        "ja": "Authlete は、authlete/cbor ライブラリを通じて CBOR Web Tokens(CWT - RFC 8392)と CBOR Object Signing and Encryption(COSE - RFC 9052)をサポートしており、OpenID for Verifiable Credential Issuance(OID4VCI)および ISO/IEC 18013-5 mdoc モバイル資格情報向けの CWT ベースのキー証明も含まれます。",
+        "de": "Authlete unterstützt CBOR Web Tokens (CWT – RFC 8392) und CBOR Object Signing and Encryption (COSE – RFC 9052) über die Bibliothek authlete/cbor, einschließlich CWT-basierter Key Proofs für OpenID for Verifiable Credential Issuance (OID4VCI) und mdoc-Mobile-Credentials nach ISO/IEC 18013-5.",
+        "pt": "A Authlete oferece suporte a CBOR Web Tokens (CWT - RFC 8392) e CBOR Object Signing and Encryption (COSE - RFC 9052) pela biblioteca authlete/cbor, incluindo provas de chave baseadas em CWT para OpenID for Verifiable Credential Issuance (OID4VCI) e credenciais móveis mdoc ISO/IEC 18013-5.",
+        "zh": "Authlete 通过 authlete/cbor 库支持 CBOR Web 令牌（CWT - RFC 8392）以及 CBOR 对象签名与加密（COSE - RFC 9052），包括用于 OpenID for Verifiable Credential Issuance（OID4VCI）和 ISO/IEC 18013-5 mdoc 移动凭证的基于 CWT 的密钥证明。"
+      },
       "links": ["https://www.authlete.com/developers/articles/oid4vci-key-proofs/", "https://github.com/authlete/cbor"],
       "plans": ["Trial", "Business", "Enterprise (Managed)", "Enterprise (Self-Managed)"]
     },

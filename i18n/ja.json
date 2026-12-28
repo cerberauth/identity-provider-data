@@ -1,0 +1,663 @@
+{
+  "iam": {
+    "categories": {
+      "authentication_methods": "認証方式",
+      "mfa": "多要素認証（MFA）",
+      "integration_protocols": "統合プロトコル",
+      "identity_federation": "IDフェデレーション",
+      "user_management": "ユーザー管理",
+      "access_control": "アクセス制御と認可",
+      "security": "セキュリティ",
+      "multi_tenancy": "マルチテナンシー / 組織",
+      "branding_ux": "ブランディングとUX",
+      "analytics": "分析と監査",
+      "compliance": "コンプライアンス",
+      "developer_integration": "開発者向け統合",
+      "advanced": "高度な機能 / 差別化要素",
+      "post_quantum_cryptography": "ポスト量子暗号",
+      "token_formats": "トークン形式とJWTの代替"
+    },
+    "features": {
+      "username_and_password_authentication": {
+        "name": "ユーザー名とパスワード",
+        "description": "ユーザー名とパスワードによる認証方式は、ユーザーが既知のユーザー名とパスワードで認証する際に使用されます。"
+      },
+      "social_sign_in_authentication": {
+        "name": "ソーシャルサインイン",
+        "description": "ソーシャルサインインによる認証方式は、ユーザーがソーシャルメディアのアカウントで認証する際に使用されます。"
+      },
+      "passkey_authentication": {
+        "name": "パスキー",
+        "description": "パスキーによる認証方式は、ユーザーがパスキー（FIDO2/WebAuthn）で認証する際に使用されます。"
+      },
+      "email_passwordless_authentication": {
+        "name": "メールによるパスワードレス",
+        "description": "メールによるパスワードレス認証方式は、ユーザーがメールアドレスに送信されたワンタイムコードで認証する際に使用されます。"
+      },
+      "phone_passwordless_authentication": {
+        "name": "電話によるパスワードレス",
+        "description": "電話によるパスワードレス認証方式は、ユーザーがSMSで電話番号に送信されたワンタイムコードで認証する際に使用されます。"
+      },
+      "magic_link_authentication": {
+        "name": "マジックリンク",
+        "description": "マジックリンクによる認証方式は、ユーザーがメールアドレスに送信されたワンタイムリンクをクリックして認証する際に使用されます。"
+      },
+      "anonymous_authentication": {
+        "name": "匿名 / ゲスト",
+        "description": "ユーザーがアカウントを作成せずにアプリケーションにアクセスできるようにし、後から正式なアカウントにリンクするオプションも提供します。"
+      },
+      "totp_mfa": {
+        "name": "Time-based One-Time Password（TOTP）",
+        "description": "Time-based One-Time Password（TOTP）によるMFA方式は、ユーザーが認証アプリで生成したTOTPコードで認証する際に使用されます。"
+      },
+      "hotp_mfa": {
+        "name": "HMAC-based One-Time Password（HOTP）",
+        "description": "HMAC-based One-Time Password（HOTP）によるMFA方式は、ユーザーがカウンターベースのOTPコードで認証する際に使用されます。"
+      },
+      "u2f_mfa": {
+        "name": "Universal 2nd Factor（U2F）",
+        "description": "Universal 2nd Factor (U2F) MFA 方式は、ユーザーがハードウェアセキュリティキーで認証するために使用されます。"
+      },
+      "webauthn_mfa": {
+        "name": "WebAuthn",
+        "description": "WebAuthn MFA 方式は、ユーザーがプラットフォーム認証器およびローミング認証器を介して、生体認証またはハードウェアセキュリティキーで認証するために使用されます。"
+      },
+      "email_code_mfa": {
+        "name": "メールコード",
+        "description": "メールコード MFA 方式は、ユーザーが第2要素として、メールアドレスに送信されるワンタイムコードで認証するために使用されます。"
+      },
+      "phone_code_mfa": {
+        "name": "電話コード",
+        "description": "電話コード MFA 方式は、ユーザーが第2要素として、SMS で送信されるワンタイムコードで認証するために使用されます。"
+      },
+      "recovery_code_mfa": {
+        "name": "リカバリーコード",
+        "description": "リカバリーコード MFA 方式は、ユーザーが MFA 登録時に生成されたワンタイムのバックアップコードを使用して、アカウントへのアクセスを回復するために使用されます。"
+      },
+      "push_notification_mfa": {
+        "name": "プッシュ通知",
+        "description": "プッシュ通知 MFA 方式は、ユーザーがモバイルデバイスに送信されたプッシュ通知を承認して認証するために使用されます。"
+      },
+      "adaptive_mfa": {
+        "name": "アダプティブ / リスクベース MFA",
+        "description": "アダプティブ MFA は、デバイス、場所、IP レピュテーションなどのリスクシグナルに基づいて、追加の認証要素を動的に要求します。"
+      },
+      "cisco_duo_mfa": {
+        "name": "Cisco Duo",
+        "description": "多要素認証プロバイダーとしての Cisco Duo との連携。"
+      },
+      "step_up_authentication": {
+        "name": "ステップアップ認証",
+        "description": "ステップアップ認証では、機密性の高いリソースにアクセスする前に、ユーザーに再認証または追加の検証を求めます。"
+      },
+      "oidc_protocol": {
+        "name": "OpenID Connect (OIDC)",
+        "description": "OpenID Connect プロトコルは、認証およびアイデンティティフェデレーションのために、アイデンティティプロバイダーによってサポートされています。"
+      },
+      "saml2_protocol": {
+        "name": "SAML 2.0",
+        "description": "SAML 2.0 プロトコルは、アイデンティティプロバイダーおよびサービスプロバイダーの両方として、エンタープライズ SSO のためにアイデンティティプロバイダーによってサポートされています。"
+      },
+      "ws_federation_protocol": {
+        "name": "WS-Federation",
+        "description": "WS-Federation プロトコルは、エンタープライズ SSO フェデレーションのために、アイデンティティプロバイダーによってサポートされています。"
+      },
+      "machine_to_machine": {
+        "name": "マシン間 (M2M) 認証",
+        "description": "サービス間およびマシン間の認証フローのための OAuth 2.0 クライアントクレデンシャルグラント。"
+      },
+      "oidc_federation": {
+        "name": "OpenID Connect (OIDC) フェデレーション",
+        "description": "エンタープライズ SSO のために、顧客ごとまたは組織ごとの OIDC アイデンティティフェデレーション接続を構成するためのサポート。"
+      },
+      "saml_federation": {
+        "name": "SAML 2.0 フェデレーション",
+        "description": "エンタープライズ SSO のために、顧客ごとまたは組織ごとの SAML 2.0 アイデンティティフェデレーション接続を構成するためのサポート。"
+      },
+      "active_directory_ldap": {
+        "name": "Active Directory / LDAP",
+        "description": "エンタープライズのアイデンティティフェデレーションのための、オンプレミスの Active Directory または LDAP ディレクトリとの連携。"
+      },
+      "azure_ad_integration": {
+        "name": "Azure Active Directory (Entra ID)",
+        "description": "エンタープライズのアイデンティティフェデレーションのための、Microsoft Entra ID (旧 Azure AD) とのネイティブ連携。"
+      },
+      "bulk_user_import": {
+        "name": "ユーザーの一括インポート",
+        "description": "ファイルアップロードまたは API を介して、外部ソースから大量のユーザーをインポートします。"
+      },
+      "password_hash_import": {
+        "name": "パスワードハッシュのインポート (複数形式)",
+        "description": "パスワードのリセットを強制せずに済むよう、様々な形式 (bcrypt、argon2、PBKDF2、scrypt、SHA、MD5 など) の既存のパスワードハッシュを持つユーザーをインポートします。"
+      },
+      "bulk_user_export": {
+        "name": "ユーザーの一括エクスポート",
+        "description": "外部システムへの連携や移行を目的として、ユーザーデータを一括でエクスポートします。"
+      },
+      "bulk_user_update_delete": {
+        "name": "ユーザーの一括更新 / 削除",
+        "description": "API またはツールを使用して、複数のユーザーに対する一括更新または一括削除の操作を同時に実行します。"
+      },
+      "upsert_on_import": {
+        "name": "インポート時のアップサート",
+        "description": "一括インポート処理中に、既存のユーザーを更新するか、新しいユーザーを挿入します。"
+      },
+      "legacy_username_import": {
+        "name": "レガシーユーザー名のインポート (使用不可文字)",
+        "description": "特殊文字または非標準の文字を含むレガシーユーザー名をインポートするためのサポート。"
+      },
+      "mfa_enrollment_import": {
+        "name": "MFA 登録情報のインポート",
+        "description": "一括移行時に、ユーザーアカウントとあわせて既存の MFA 登録情報 (TOTP、SMS、メール) をインポートします。"
+      },
+      "inbound_scim_provisioning": {
+        "name": "インバウンド SCIM プロビジョニング",
+        "description": "SCIM 2.0 インバウンドプロビジョニングにより、外部のアイデンティティプロバイダーがユーザーを自動的に作成、更新、無効化できます。"
+      },
+      "outbound_scim_provisioning": {
+        "name": "アウトバウンド SCIM プロビジョニング",
+        "description": "SCIM 2.0 アウトバウンドプロビジョニングにより、アイデンティティプロバイダーがユーザーの変更を接続済みのサードパーティアプリケーションにプッシュできます。"
+      },
+      "scim_groups": {
+        "name": "SCIM グループプロビジョニング",
+        "description": "接続されたアプリケーション全体のアクセス制御のために、SCIM 2.0 でグループメンバーシップを同期します。"
+      },
+      "jit_provisioning": {
+        "name": "ジャストインタイム (JIT) ユーザープロビジョニング",
+        "description": "事前プロビジョニングなしで、エンタープライズ SSO による初回ログイン時にユーザーアカウントを自動的に作成します。"
+      },
+      "lazy_migration": {
+        "name": "レガシーデータベースからの遅延 / 段階的移行",
+        "description": "パスワードのリセットを強制せずに、初回ログイン時にレガシーのアイデンティティストアからユーザーを移行します。"
+      },
+      "self_service_profile_management": {
+        "name": "セルフサービスのプロファイル管理ポータル",
+        "description": "プロフィール情報、連携アカウント、セキュリティ設定を管理するための、組み込みのエンドユーザー向けポータル。"
+      },
+      "account_linking": {
+        "name": "ユーザーアカウントのリンク",
+        "description": "複数の認証 ID (ソーシャル、エンタープライズ、ローカル) を 1 つのユーザーアカウントにリンクします。"
+      },
+      "user_blocking": {
+        "name": "ユーザーのブロック / 禁止",
+        "description": "特定のユーザーアカウントをブロックまたは禁止して、認証を防止します。"
+      },
+      "user_metadata": {
+        "name": "ユーザーメタデータ",
+        "description": "ユーザー自身が編集可能なカスタム属性を、ユーザープロファイルとあわせて保存します。"
+      },
+      "app_metadata": {
+        "name": "アプリケーションメタデータ",
+        "description": "エンドユーザーが編集できない、管理者専用のカスタム属性をユーザープロファイルに保存します。"
+      },
+      "metadata_size_limits": {
+        "name": "メタデータのサイズ制限",
+        "description": "ユーザーメタデータおよびアプリケーションメタデータの保存サイズに対する、設定可能な、または十分に文書化された制限。"
+      },
+      "user_search": {
+        "name": "ユーザー検索",
+        "description": "API またはダッシュボードを使用して、プロファイル属性、メタデータ、その他のフィールドでユーザーを検索およびフィルタリングします。"
+      },
+      "rbac": {
+        "name": "ロールベースアクセス制御 (RBAC)",
+        "description": "ユーザーにロールと権限を割り当てて、リソースや API へのアクセスを制御します。"
+      },
+      "organizations_multitenancy": {
+        "name": "組織 (マルチテナント B2B)",
+        "description": "組織単位の分離、ブランディング、アクセス制御を備えた、マルチテナント B2B のユースケースに対するサポート。"
+      },
+      "password_strength_policy": {
+        "name": "パスワード強度ポリシー",
+        "description": "ユーザーアカウントのパスワード複雑性要件を構成し、適用します。"
+      },
+      "username_restrictions": {
+        "name": "ユーザー名の制限",
+        "description": "ユーザー名に使用できる文字セット、長さの制限、形式のルールを定義します。"
+      },
+      "progressive_profiling": {
+        "name": "プログレッシブプロファイリング / フォーム",
+        "description": "フォームまたは条件付きロジックを使用して、認証フローの中で追加のユーザー情報を段階的に収集します。"
+      },
+      "abac": {
+        "name": "属性ベースアクセス制御 (ABAC)",
+        "description": "ポリシー評価を使用して、ユーザー、リソース、環境の属性に基づいてリソースへのアクセスを制御します。"
+      },
+      "fine_grained_authorization": {
+        "name": "きめ細かな認可 (FGA / ReBAC)",
+        "description": "Google Zanzibar に似た、きめ細かなオブジェクト単位の権限のための、リレーションシップベースのアクセス制御 (ReBAC)。"
+      },
+      "api_authorization": {
+        "name": "API 認可 (スコープ / 権限)",
+        "description": "API アクセス制御のための OAuth 2.0 スコープと権限を定義し、適用します。"
+      },
+      "soc2_type2": {
+        "name": "SOC 2 Type II 認証",
+        "description": "アイデンティティプロバイダーは、セキュリティ、可用性、およびこれらに関連するトラストサービス基準を対象とする SOC 2 Type II 認証を維持しています。"
+      },
+      "iso_27001": {
+        "name": "ISO 27001 / 27017 / 27018 認証",
+        "description": "アイデンティティプロバイダーは、ISO 27001 (情報セキュリティ)、27017 (クラウドセキュリティ)、および/または 27018 (クラウドプライバシー) の認証を維持しています。"
+      },
+      "hipaa_baa": {
+        "name": "HIPAA 事業提携契約 (BAA)",
+        "description": "アイデンティティプロバイダーは、保護対象保健情報を取り扱う顧客向けに HIPAA 事業提携契約を提供しています。"
+      },
+      "pci_dss": {
+        "name": "PCI DSS 準拠",
+        "description": "アイデンティティプロバイダーは、決済処理環境向けに PCI DSS に準拠したデプロイオプションをサポートしています。"
+      },
+      "csa_star": {
+        "name": "CSA STAR 認証",
+        "description": "アイデンティティプロバイダーは、クラウドセキュリティの取り組みに対する Cloud Security Alliance (CSA) の STAR 認証を保有しています。"
+      },
+      "fedramp": {
+        "name": "FedRAMP 認可",
+        "description": "アイデンティティプロバイダーは、米国連邦政府のユースケース向けに FedRAMP 認可 (Moderate または High) を保有しています。"
+      },
+      "gdpr_data_export": {
+        "name": "GDPR: データエクスポート (ポータビリティ)",
+        "description": "GDPR 第 20 条のデータポータビリティの権利を満たすためのユーザーデータエクスポート機能。"
+      },
+      "gdpr_right_to_erasure": {
+        "name": "GDPR: 忘れられる権利 (ユーザー削除)",
+        "description": "GDPR 第 17 条の消去の権利を満たすためのユーザー削除機能。"
+      },
+      "consent_management": {
+        "name": "同意管理",
+        "description": "データ処理、利用規約、OAuth スコープに対するユーザーの同意を取得および管理するための組み込みサポート。"
+      },
+      "region_deployment": {
+        "name": "リージョンへのデプロイ",
+        "description": "データレジデンシー要件を満たすために、アイデンティティプロバイダーをデプロイできる利用可能な地理的リージョン。"
+      },
+      "private_cloud_deployment": {
+        "name": "プライベートクラウドへのデプロイ",
+        "description": "分離とコンプライアンスを強化するための、サポート対象のクラウドプロバイダー上のシングルテナントのプライベートクラウドデプロイ。"
+      },
+      "audit_log_retention": {
+        "name": "監査ログの保持",
+        "description": "認証および管理の監査ログに対する、構成可能な保持期間。"
+      },
+      "audit_log_streaming": {
+        "name": "監査ログのストリーミング",
+        "description": "監査ログを外部の SIEM またはオブザーバビリティプラットフォームにリアルタイムでストリーミングします。"
+      },
+      "security_center": {
+        "name": "セキュリティセンター (脅威監視ダッシュボード)",
+        "description": "認証に対する脅威、異常、セキュリティイベントを監視するための組み込みダッシュボード。"
+      },
+      "encryption_at_rest": {
+        "name": "保存時の暗号化",
+        "description": "保存されるすべてのユーザーデータと資格情報は、強力な暗号化アルゴリズムを使用して保存時に暗号化されます。"
+      },
+      "encryption_in_transit": {
+        "name": "転送中の暗号化",
+        "description": "転送中のすべてのデータは、TLS 1.2 以上を使用して暗号化されます。"
+      },
+      "customer_managed_keys": {
+        "name": "顧客管理キー (BYOK)",
+        "description": "顧客が独自の暗号化キーを管理する、独自キー持ち込み (BYOK) 方式の暗号化のサポート。"
+      },
+      "bot_detection": {
+        "name": "ボット検出",
+        "description": "CAPTCHA または機械学習ベースの検出を使用して、認証フロー中の自動化されたボットの活動を検出し、チャレンジを行います。"
+      },
+      "brute_force_protection": {
+        "name": "ブルートフォース攻撃対策",
+        "description": "ブルートフォース攻撃を防ぐため、設定可能な失敗回数を超えたログイン試行を自動的にブロックまたは制限します。"
+      },
+      "suspicious_ip_throttling": {
+        "name": "不審な IP のスロットリング",
+        "description": "単一の IP アドレスからの短時間に集中した、または不審なログインおよびサインアップの試行を検出し、スロットリングします。"
+      },
+      "breached_password_detection": {
+        "name": "漏洩パスワードの検出",
+        "description": "ユーザーの資格情報を既知の公開された漏洩データベースと照合し、侵害されたパスワードをブロックまたは警告します。"
+      },
+      "credential_guard": {
+        "name": "Credential Guard (ダークウェブ監視)",
+        "description": "テナントのユーザーに関連する侵害された資格情報を、ダークウェブ上で事前に監視します。"
+      },
+      "tenant_acl": {
+        "name": "テナントのアクセス制御リスト (IP ACL)",
+        "description": "IP アドレス、地理的な場所、または TLS フィンガープリントに基づいて、アイデンティティプロバイダーへのアクセスを制限します。"
+      },
+      "device_fingerprinting": {
+        "name": "デバイスフィンガープリンティング",
+        "description": "デバイスの特性を追跡および評価して、異常なログインパターンを検出し、アカウント乗っ取りを防止します。"
+      },
+      "per_org_branding": {
+        "name": "組織ごとのブランディング",
+        "description": "B2B の組織またはテナントごとに、ログインページの外観 (ロゴ、色、ドメイン) を個別にカスタマイズします。"
+      },
+      "per_org_mfa_policy": {
+        "name": "組織ごとの MFA ポリシー",
+        "description": "組織ごとまたはテナントごとに、異なる MFA 要件を定義して適用します。"
+      },
+      "hosted_login_page": {
+        "name": "ホスト型 / ユニバーサルログインページ",
+        "description": "アイデンティティプロバイダーが管理する、一元的にホストされるログインページ。安全で一貫性のある認証 UX を確保します。"
+      },
+      "embedded_login": {
+        "name": "組み込み型 / ネイティブのログインコンポーネント",
+        "description": "リダイレクトなしで、ログインエクスペリエンスをアプリに直接組み込める、構築済みの UI コンポーネント (React、React Native、iOS、Android)。"
+      },
+      "white_label": {
+        "name": "ホワイトラベル / ブランド表示の完全削除",
+        "description": "完全にホワイトラベル化された製品とするため、ログインエクスペリエンスからアイデンティティプロバイダーのブランド表示をすべて削除します。"
+      },
+      "localization": {
+        "name": "ローカライズ / i18n",
+        "description": "ログインおよびアカウント管理 UI における、複数言語とロケール固有の書式のサポート。"
+      },
+      "prebuilt_ui_components": {
+        "name": "構築済み UI コンポーネント (SDK)",
+        "description": "認証フローを Web アプリやモバイルアプリに素早く統合するための、SDK で提供される公式の UI コンポーネント。"
+      },
+      "login_analytics": {
+        "name": "ログイン / 認証アナリティクスダッシュボード",
+        "description": "認証の成功率、アクティブユーザー、エラーの傾向、ファネル指標を表示する組み込みのアナリティクス。"
+      },
+      "sdk_coverage": {
+        "name": "SDK の対応範囲",
+        "description": "複数のプログラミング言語とフレームワーク向けに提供される公式 SDK。"
+      },
+      "management_api": {
+        "name": "Management API",
+        "description": "アイデンティティプロバイダーのすべてのリソースをプログラムで管理するための、包括的な REST API。"
+      },
+      "authentication_api_rate_limits": {
+        "name": "認証 API のレート制限",
+        "description": "認証 API エンドポイントに対する、文書化された、構成可能なレート制限。"
+      },
+      "actions_extensibility": {
+        "name": "アクション / 拡張パイプライン",
+        "description": "認証フローの主要なポイントでカスタムコードを実行できる、イベント駆動型の拡張フック。"
+      },
+      "typescript_in_actions": {
+        "name": "拡張機能での TypeScript サポート",
+        "description": "拡張スクリプト、アクション、またはフックでの TypeScript のサポート。"
+      },
+      "custom_domain": {
+        "name": "カスタムドメイン",
+        "description": "アイデンティティプロバイダーの認証エンドポイントとログインページに、カスタムドメインを使用します。"
+      },
+      "deploy_cli": {
+        "name": "Deploy CLI (Infrastructure as Code)",
+        "description": "infrastructure-as-code や CI/CD ワークフローをサポートするために、テナント構成のエクスポートとインポートを行う CLI ツール。"
+      },
+      "terraform_provider": {
+        "name": "Terraform プロバイダー",
+        "description": "アイデンティティプロバイダーの構成をコードとして管理するための、公式の Terraform プロバイダー。"
+      },
+      "custom_database_connections": {
+        "name": "カスタムデータベース接続",
+        "description": "認証とユーザー管理のために、構成可能なスクリプトを介してカスタムまたはレガシーのユーザーデータベースに接続します。"
+      },
+      "native_webhooks": {
+        "name": "ネイティブ Webhook サポート",
+        "description": "Webhook を介して、リアルタイムのイベント通知を外部システムにプッシュします。"
+      },
+      "universal_login_customization": {
+        "name": "ユニバーサルログイン / ホスト型ログインページのカスタマイズ",
+        "description": "テーマ、テンプレート、またはカスタム HTML/CSS を使用して、ホスト型ログインページの見た目や操作感をカスタマイズします。"
+      },
+      "custom_email_provider": {
+        "name": "カスタムメールプロバイダー (SMTP)",
+        "description": "認証関連のメールを送信するために、外部の SMTP サーバーまたはメールプロバイダーを構成します。"
+      },
+      "email_templates": {
+        "name": "メールテンプレート",
+        "description": "トランザクションメール (確認、パスワードリセット、MFA など) の内容とデザインをカスタマイズします。"
+      },
+      "custom_oidc_claims": {
+        "name": "カスタム OIDC クレーム / トークンの拡張",
+        "description": "拡張フックまたは設定を介して、アクセストークンと ID トークンにカスタムクレームを追加します。"
+      },
+      "nocode_flow_builder": {
+        "name": "ノーコード認証フロービルダー / オーケストレーション",
+        "description": "コードを書かずに認証ジャーニーを構築およびカスタマイズできる、ビジュアルなドラッグ＆ドロップのインターフェース。"
+      },
+      "identity_proofing": {
+        "name": "本人確認 / 書類による身元確認",
+        "description": "政府発行の書類、生体のライブネス検出、またはサードパーティの本人確認サービスを使用して、ユーザーの身元を確認します。"
+      },
+      "decentralized_identity": {
+        "name": "分散型 / 検証可能な資格情報",
+        "description": "W3C Verifiable Credentials と分散型アイデンティティ標準 (DID、ウォレットベースの認証) のサポート。"
+      },
+      "billing_integration": {
+        "name": "組み込みの課金 / サブスクリプション管理",
+        "description": "アイデンティティプラットフォーム内から、アプリケーションへのアクセスを収益化するための、ネイティブな課金連携 (例: Stripe)。"
+      },
+      "agentic_identity": {
+        "name": "エージェント型 AI / MCP サーバー認証",
+        "description": "MCP (Model Context Protocol) サーバー認証や、自動化されたエージェント向けの OAuth 2.0 を含む、AI エージェントの認証サポート。"
+      },
+      "pq_hybrid_key_exchange": {
+        "name": "ポスト量子ハイブリッド TLS 鍵交換",
+        "description": "公開認証エンドポイントにおける、NIST 標準化されたポスト量子ハイブリッド鍵交換 (ML-KEM/Kyber、例: X25519MLKEM768) のサポート。「harvest now, decrypt later (今収集し、後で復号する)」攻撃から保護します。"
+      },
+      "pq_signature_algorithms": {
+        "name": "ポスト量子デジタル署名アルゴリズム",
+        "description": "トークン (JWT)、SAML アサーション、または証明書に署名するための、NIST 標準化されたポスト量子デジタル署名アルゴリズム (ML-DSA/Dilithium、SLH-DSA/SPHINCS+) のサポート。"
+      },
+      "pq_migration_roadmap": {
+        "name": "ポスト量子移行ロードマップ",
+        "description": "NIST のポスト量子暗号標準へ移行するベンダーの計画を説明する、公開されたロードマップ、声明、または暗号アジリティのフレームワーク。"
+      },
+      "pq_token_encryption": {
+        "name": "ポスト量子トークン & データ暗号化",
+        "description": "JSON Web Encryption (JWE) のペイロード、SAML アサーション本体、またはユーザーシークレットを暗号化するための、NIST 標準化されたポスト量子鍵カプセル化メカニズム (ML-KEM/Kyber) または HPKE (RFC 9180) のサポート。"
+      },
+      "pq_mtls_certificates": {
+        "name": "ポスト量子証明書 & mTLS サポート",
+        "description": "Mutual TLS (mTLS) クライアント認証とアイデンティティプロバイダーのフェデレーションエンドポイントにおける、ポスト量子またはハイブリッドの X.509 証明書 (ML-DSA / Dilithium) のサポート。"
+      },
+      "pq_stateful_hash_signatures": {
+        "name": "ポスト量子ステートフルハッシュ署名",
+        "description": "高セキュリティのファームウェア、ソフトウェア更新、またはルートオブトラスト認証における、NIST SP 800-208 のステートフルなハッシュベース署名方式 (LMS/HSS、XMSS/XMSS^MT) のサポート。"
+      },
+      "macaroon_tokens": {
+        "name": "Macaroon トークン",
+        "description": "JWT に代わるベアラー資格情報としての Macaroon トークンのサポート。コンテキストに応じたカベアットとオフラインでの権限の減衰により、分散型の認可を提供します。"
+      },
+      "paseto_tokens": {
+        "name": "Platform-Agnostic Security Tokens (PASETO)",
+        "description": "JWT/JOSE に代わる安全な選択肢としての Platform-Agnostic Security Tokens (PASETO) のサポート。強力な暗号のデフォルト設定により改ざん防止トークンを提供し、アルゴリズムアジリティに起因する脆弱性を回避します。"
+      },
+      "cwt_cose_tokens": {
+        "name": "CBOR Web Token (CWT) と COSE",
+        "description": "JSON Web Token (JWT) と JOSE に代わる、コンパクトなバイナリシリアライズとしての CBOR Web Token (CWT - RFC 8392) および CBOR Object Signing and Encryption (COSE - RFC 9052) のサポート。"
+      },
+      "biscuit_tokens": {
+        "name": "Biscuit トークン",
+        "description": "JWT に代わる Biscuit 認可トークンのサポート。分散型のケイパビリティベース認可、オフラインでの暗号的な減衰、組み込みの Datalog ベースのポリシー検証を特長とします。"
+      }
+    }
+  },
+  "oidc": {
+    "categories": {
+      "grant_types": "グラントタイプ",
+      "extensions": "拡張機能",
+      "endpoints": "エンドポイント",
+      "token_endpoint_authentication_methods": "トークンエンドポイント認証方式",
+      "prompts": "プロンプト",
+      "features": "機能",
+      "fapi": "Financial-grade API (FAPI)"
+    },
+    "features": {
+      "authorization_code_grant": {
+        "name": "Authorization Code",
+        "description": "Authorization Code グラントタイプは、機密クライアントおよびパブリッククライアントが、認可コードをアクセストークンと交換するために使用されます。"
+      },
+      "refresh_token_grant": {
+        "name": "Refresh Token",
+        "description": "Refresh Token グラントタイプは、アクセストークンの有効期限が切れたときに、クライアントがリフレッシュトークンをアクセストークンと交換するために使用されます。"
+      },
+      "client_credentials_grant": {
+        "name": "Client Credentials",
+        "description": "Client Credentials グラントタイプは、クライアントがユーザーのコンテキスト外でアクセストークンを取得するために使用されます。"
+      },
+      "implicit_grant": {
+        "name": "Implicit",
+        "description": "Implicit グラントタイプは、クライアントが認可エンドポイントから直接アクセストークンを取得するために使用されます。"
+      },
+      "urn:ietf:params:oauth:grant-type:token-exchange": {
+        "name": "トークン交換",
+        "description": "Token Exchange グラントタイプは、クライアントがあるトークンを別のトークンと交換するために使用されます。"
+      },
+      "urn:openid:params:grant-type:ciba": {
+        "name": "Client Initiated BackChannel Authentication",
+        "description": "Client Initiated BackChannel Authentication グラントタイプは、クライアントがバックチャネルを使用してユーザーを認証するために使用されます。"
+      },
+      "urn:ietf:params:oauth:grant-type:device_code": {
+        "name": "Device Authorization Grant",
+        "description": "Device Authorization Grant は、入力機能が限られたデバイス上で、クライアントがアクセストークンを取得するために使用されます。"
+      },
+      "urn:ietf:params:oauth:grant-type:jwt-bearer": {
+        "name": "JWT Bearer Token",
+        "description": "JWT Bearer Token グラントタイプは、クライアントが JWT をアクセストークンと交換するために使用されます。"
+      },
+      "urn:ietf:params:oauth:grant-type:saml2-bearer": {
+        "name": "SAML 2.0 Bearer Assertion",
+        "description": "SAML 2.0 Bearer Assertion グラントタイプは、クライアントが SAML 2.0 アサーションをアクセストークンと交換するために使用されます。"
+      },
+      "password_grant": {
+        "name": "Resource Owner Password Credentials",
+        "description": "Resource Owner Password Credentials グラントタイプは、クライアントがユーザーの資格情報をアクセストークンと交換するために使用されます。"
+      },
+      "rp_initiated_logout": {
+        "name": "RP-initiated Logout",
+        "description": "RP-initiated Logout は、クライアントが認可サーバーからユーザーをログアウトさせるために使用されます。"
+      },
+      "pkce_extension": {
+        "name": "PKCE",
+        "description": "Proof Key for Code Exchange (PKCE) は、認可コードを保護する OAuth 2.0 のセキュリティ拡張です。"
+      },
+      "par_extension": {
+        "name": "PAR",
+        "description": "Pushed Authorization Requests (PAR) は、クライアントが認可リクエストを認可サーバーにプッシュできるようにする OAuth 2.0 のセキュリティ拡張です。"
+      },
+      "rar_extension": {
+        "name": "RAR",
+        "description": "Rich Authorization Requests (RAR) は、クライアントが追加の認可情報をリクエストできるようにする OAuth 2.0 のセキュリティ拡張です。"
+      },
+      "jar_extension": {
+        "name": "JAR",
+        "description": "JWT Secured Authorization Requests (JAR) は、クライアントが認可リクエストに署名できるようにする OAuth 2.0 のセキュリティ拡張です。"
+      },
+      "authorization_endpoint": {
+        "name": "認可エンドポイント",
+        "description": "認可エンドポイントは、クライアントがリソースオーナーから認可を取得するために使用されます。"
+      },
+      "token_endpoint": {
+        "name": "トークンエンドポイント",
+        "description": "トークンエンドポイントは、クライアントがアクセストークンとリフレッシュトークンを取得するために使用されます。"
+      },
+      "userinfo_endpoint": {
+        "name": "UserInfo エンドポイント",
+        "description": "UserInfo エンドポイントは、クライアントがユーザー情報を取得するために使用されます。"
+      },
+      "token_revocation_endpoint": {
+        "name": "トークン失効",
+        "description": "OAuth 2.0 Token Revocation は、クライアントがアクセストークンとリフレッシュトークンを失効させることができるセキュリティ機能です。"
+      },
+      "token_introspection_endpoint": {
+        "name": "トークンイントロスペクション",
+        "description": "OAuth 2.0 Token Introspection は、クライアントがアクセストークンとリフレッシュトークンをイントロスペクションできるセキュリティ機能です。"
+      },
+      "device_authorization_endpoint": {
+        "name": "デバイス認可エンドポイント",
+        "description": "デバイス認可エンドポイントは、デバイスクライアントが認可コードを取得するために使用されます。この認可コードは、アクセストークンとリフレッシュトークンと交換できます。"
+      },
+      "openid_connect_discovery_endpoint": {
+        "name": "OpenID Connect Discovery エンドポイント",
+        "description": "OpenID Connect Relying Party が OpenID Provider を検出し、やり取りに必要な情報を取得するためのメカニズム。"
+      },
+      "oauth_authorization_server_metadata_endpoint": {
+        "name": "OAuth 2.0 認可サーバーメタデータエンドポイント",
+        "description": "OAuth 2.0 クライアントが、OAuth 2.0 認可サーバーとやり取りするために必要な情報を取得するために使用できるメタデータ形式。"
+      },
+      "none_prompt": {
+        "name": "none",
+        "description": "none プロンプトは、認可サーバーにユーザーインターフェースを一切表示しないよう要求するために使用されます。"
+      },
+      "login_prompt": {
+        "name": "login",
+        "description": "login プロンプトは、認可サーバーにログインのユーザーインターフェースを表示するよう要求するために使用されます。"
+      },
+      "consent_prompt": {
+        "name": "consent",
+        "description": "consent プロンプトは、認可サーバーに同意のユーザーインターフェースを表示するよう要求するために使用されます。"
+      },
+      "select_account_prompt": {
+        "name": "select_account",
+        "description": "select_account プロンプトは、認可サーバーにアカウント選択のユーザーインターフェースを表示するよう要求するために使用されます。"
+      },
+      "create_prompt": {
+        "name": "create",
+        "description": "create プロンプトは、認可サーバーに新しいアカウントを作成するためのユーザーインターフェースを表示するよう要求するために使用されます。"
+      },
+      "none_token_endpoint_auth": {
+        "name": "none",
+        "description": "none トークンエンドポイント認証方式は、クライアントがトークンエンドポイントに対して認証を行わないよう要求するために使用されます。"
+      },
+      "client_secret_basic_token_endpoint_auth": {
+        "name": "client_secret_basic",
+        "description": "client_secret_basic は、クライアント ID とクライアントシークレットを使用した HTTP Basic 認証で、トークンエンドポイントに対して認証を行います。"
+      },
+      "client_secret_post_token_endpoint_auth": {
+        "name": "client_secret_post",
+        "description": "client_secret_post は、リクエストボディ内のクライアント ID とクライアントシークレットを使用して、トークンエンドポイントに対して認証を行います。"
+      },
+      "client_secret_jwt_token_endpoint_auth": {
+        "name": "client_secret_jwt",
+        "description": "client_secret_jwt は、クライアントシークレットで署名された JWT を使用して、トークンエンドポイントに対して認証を行います。"
+      },
+      "private_key_jwt_token_endpoint_auth": {
+        "name": "private_key_jwt",
+        "description": "private_key_jwt は、クライアントの秘密鍵で署名された JWT を使用して、トークンエンドポイントに対して認証を行います。"
+      },
+      "tls_client_auth_token_endpoint_auth": {
+        "name": "tls_client_auth",
+        "description": "tls_client_auth は、TLS クライアント認証を使用して、トークンエンドポイントに対して認証を行います。"
+      },
+      "dynamic_client_registration": {
+        "name": "Dynamic Client Registration プロトコル",
+        "description": "Dynamic Client Registration により、クライアントが認可サーバーに登録できるようになります。"
+      },
+      "dynamic_client_registration_management": {
+        "name": "Dynamic Client Registration Management プロトコル",
+        "description": "Dynamic Client Registration Management により、クライアントが認可サーバーへのクライアント登録を管理できるようになります。"
+      },
+      "refresh_token_rotation": {
+        "name": "リフレッシュトークンローテーション",
+        "description": "リフレッシュトークンローテーションは、認可サーバーがアクセストークンのリクエストごとに新しいリフレッシュトークンを発行できるようにするセキュリティ機能です。"
+      },
+      "refresh_token_rotation_grace_period": {
+        "name": "リフレッシュトークンローテーションの猶予期間",
+        "description": "リフレッシュトークンローテーションの猶予期間 (または許容 / 重複ウィンドウ) は、使用済みのリフレッシュトークンを短時間だけ有効なままにして、競合状態やネットワークの再試行を緩和する設定です。"
+      },
+      "dpop": {
+        "name": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+        "description": "Demonstrating Proof of Possession (DPoP) は、OAuth のアクセストークンとリフレッシュトークンを送信者に制約するための、アプリケーションレベルのメカニズムです。クライアントは、HTTP リクエストに DPoP ヘッダーを含めることで、公開鍵と秘密鍵のペアを所持していることを証明できます。"
+      },
+      "fapi_1_0_baseline": {
+        "name": "FAPI 1.0 セキュリティプロファイル - パート 1: Baseline"
+      },
+      "fapi_1_0_advanced": {
+        "name": "FAPI 1.0 セキュリティプロファイル - パート 2: Advanced"
+      },
+      "fapi_2_0_security_profile": {
+        "name": "FAPI 2.0 セキュリティプロファイル"
+      },
+      "fapi_2_0_message_signing": {
+        "name": "FAPI 2.0 メッセージ署名"
+      },
+      "jarm": {
+        "name": "JARM"
+      }
+    }
+  }
+}
