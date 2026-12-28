@@ -217,7 +217,7 @@
         "zh": "Keycloak 不原生支持匿名或访客用户认证会话。用户必须使用凭证或外部身份提供方进行认证。"
       },
       "links": [
-        "https://www.keycloak.org/docs/latest/server_admin/index.html#user-sessions",
+        "https://www.keycloak.org/docs/latest/server_admin/index.html#managing-user-sessions",
         "https://github.com/keycloak/keycloak/discussions"
       ],
       "plans": []
@@ -350,13 +350,13 @@
     {
       "identifier": "oidc_protocol",
       "status": "supported",
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#oidc-clients"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#oidc_clients"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
       "identifier": "saml2_protocol",
       "status": "supported",
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#saml-clients"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_client-saml-configuration"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -384,7 +384,7 @@
         "pt": "A concessão client credentials do OAuth 2.0 é compatível nativamente.",
         "zh": "原生支持 OAuth 2.0 客户端凭证授权。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_client-credentials"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_client_credentials_grant"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -508,7 +508,7 @@
         "pt": "O Keycloak permite personalizar a regex de validação de nomes de usuário pelo recurso declarativo User Profile, mas nomes de usuário legados com caracteres especiais fora do padrão ou espaços podem exigir uma configuração personalizada de validador.",
         "zh": "Keycloak 允许通过声明式 User Profile 功能自定义用户名验证正则表达式，但包含非标准特殊字符或空格的旧版用户名可能需要自定义验证器配置。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_user_profile"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-profile"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -618,7 +618,7 @@
         "pt": "Keycloak Account Console para autoatendimento de perfil, MFA e gerenciamento de sessões.",
         "zh": "Keycloak 账号控制台，用于自助个人资料、MFA 和会话管理。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#using-the-account-console"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#account-service"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -632,7 +632,7 @@
         "pt": "Vincule vários provedores de identidade a uma única conta do Keycloak.",
         "zh": "将多个身份提供方关联到同一个 Keycloak 账号。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_account-linking"],
+      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_client-initiated-account-linking"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -690,13 +690,15 @@
         "pt": "Os tamanhos dos valores dos atributos de usuário no Keycloak são limitados pelas definições de colunas do banco de dados subjacente (padrão de 2048 caracteres para atributos não gerenciados), e não por políticas configuráveis por tenant.",
         "zh": "Keycloak 中用户属性值的长度受底层数据库列定义限制（非托管属性默认为 2048 个字符），而不是可按租户配置的策略。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-attributes"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-profile"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
       "identifier": "user_search",
       "status": "supported",
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#searching-for-users"],
+      "links": [
+        "https://www.keycloak.org/docs/latest/server_admin/index.html#proc-searching-user_server_administration_guide"
+      ],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -711,7 +713,7 @@
         "zh": "Realm 角色和客户端角色，支持复合角色。"
       },
       "links": [
-        "https://www.keycloak.org/docs/latest/server_admin/index.html#assigning-permissions-and-roles-to-users"
+        "https://www.keycloak.org/docs/latest/server_admin/index.html#assigning-permissions-using-roles-and-groups"
       ],
       "plans": ["Open Source", "Red Hat SSO"]
     },
@@ -894,7 +896,7 @@
         "pt": "Exporte dados de usuários pela API REST de administração.",
         "zh": "通过 Admin REST API 导出用户数据。"
       },
-      "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html#UsersResource"],
+      "links": ["https://www.keycloak.org/docs-api/latest/rest-api/index.html#_users"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -924,7 +926,7 @@
         "pt": "Tela de consentimento OAuth 2.0 e gerenciamento de escopos integrados.",
         "zh": "内置 OAuth 2.0 同意界面和作用域管理。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#openid-connect-scopes"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_client_scopes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -987,7 +989,7 @@
         "pt": "O Keycloak não tem SIEM nem painel de segurança de monitoramento de ameaças integrado. Eventos de segurança e de login podem ser registrados e encaminhados a sistemas externos de monitoramento (ELK, Splunk, Grafana) pelo Event Listener SPI.",
         "zh": "Keycloak 没有内置的 SIEM 或威胁监控安全仪表板。安全和登录事件可通过事件监听器 SPI 记录并转发到外部监控系统（ELK、Splunk、Grafana）。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_events"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#configuring-auditing-to-track-events"],
       "plans": []
     },
     {
@@ -1029,7 +1031,7 @@
         "pt": "Gerencie as suas próprias chaves de criptografia pela infraestrutura de implantação.",
         "zh": "通过部署基础设施管理您自己的加密密钥。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_keys"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#realm_keys"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1043,7 +1045,9 @@
         "pt": "Suporte integrado ao Google reCAPTCHA nos fluxos de cadastro (v2 e v3, incluindo o reCAPTCHA Enterprise). O CAPTCHA no fluxo de login exige uma extensão da comunidade. Provedores de CAPTCHA de terceiros com foco em privacidade (Friendly Captcha, ALTCHA) estão disponíveis por extensões.",
         "zh": "内置对注册流程的 Google reCAPTCHA 支持（v2 和 v3，包括 reCAPTCHA Enterprise）。登录流程的 CAPTCHA 需要社区扩展。可通过扩展使用注重隐私的第三方 CAPTCHA 提供方（Friendly Captcha、ALTCHA）。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#enabling-recaptcha"],
+      "links": [
+        "https://www.keycloak.org/docs/latest/server_admin/index.html#proc-enabling-recaptcha_server_administration_guide"
+      ],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1122,7 +1126,7 @@
         "pt": "O Keycloak não oferece device fingerprinting nativo nem pontuação de risco comportamental. As sessões de usuário registram o endereço IP do cliente e a string de user agent.",
         "zh": "Keycloak 不提供原生的设备指纹或行为风险评分。用户会话会记录客户端 IP 地址和 user-agent 字符串。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#user-sessions"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#managing-user-sessions"],
       "plans": []
     },
     {
@@ -1136,7 +1140,7 @@
         "pt": "Temas FreeMarker por realm (tenant) para marca personalizada.",
         "zh": "按 realm（租户）的 FreeMarker 主题，用于自定义品牌。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1156,7 +1160,7 @@
     {
       "identifier": "hosted_login_page",
       "status": "supported",
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1170,9 +1174,7 @@
         "pt": "A Direct Grant API permite fluxos baseados em credenciais para autenticação incorporada. O fluxo de redirecionamento hospedado é o padrão.",
         "zh": "Direct grant API 允许基于凭证的流程用于嵌入式认证。托管重定向流程是标准做法。"
       },
-      "links": [
-        "https://www.keycloak.org/docs/latest/server_admin/index.html#resource-owner-password-credentials-grant-legacy"
-      ],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#_oidc-auth-flows-direct"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1186,7 +1188,7 @@
         "pt": "O tema FreeMarker completo permite a personalização total da marca.",
         "zh": "完整的 FreeMarker 主题支持实现完整的品牌定制。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1200,7 +1202,7 @@
         "pt": "Mais de 20 pacotes de idiomas integrados, com suporte a traduções personalizadas.",
         "zh": "20 种以上内置语言包，支持自定义翻译。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1214,7 +1216,7 @@
         "pt": "Account Console e tema de login configurável servidos pelo Keycloak.",
         "zh": "由 Keycloak 提供的账号控制台和可配置的登录主题。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#using-the-account-console"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#account-service"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1321,7 +1323,7 @@
         "pt": "CLI kcadm.sh para gerenciamento de configuração e pipelines de CI/CD.",
         "zh": "用于配置管理和 CI/CD 流水线的 kcadm.sh CLI。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#the-admin-cli"],
+      "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#admin-cli"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1377,7 +1379,7 @@
         "pt": "Templates FreeMarker completos para toda a personalização da página de login.",
         "zh": "完整的 FreeMarker 模板，用于所有登录页面的自定义。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1405,7 +1407,7 @@
         "pt": "Modelos de e-mail FreeMarker para todos os e-mails transacionais.",
         "zh": "适用于所有事务性邮件的 FreeMarker 邮件模板。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_themes"],
+      "links": ["https://www.keycloak.org/ui-customization/themes"],
       "plans": ["Open Source", "Red Hat SSO"]
     },
     {
@@ -1447,7 +1449,7 @@
         "pt": "O Keycloak não oferece verificação de documentos de identidade nem prova biométrica de vivacidade integradas. Provedores de verificação de identidade de terceiros precisam ser integrados por SPIs de autenticador personalizados.",
         "zh": "Keycloak 不提供内置的证件核验或生物特征活体检测。第三方身份核验提供方必须通过自定义认证器 SPI 集成。"
       },
-      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#_auth_spi"],
+      "links": ["https://www.keycloak.org/docs/latest/server_development/index.html#auth_spi"],
       "plans": []
     },
     {
@@ -1559,7 +1561,7 @@
         "zh": "Keycloak 支持标准的 JWE 加密算法（RSA-OAEP、AES-GCM），但不支持后量子 KEM（如 ML-KEM）或 HPKE（RFC 9180）。"
       },
       "links": [
-        "https://www.keycloak.org/docs/latest/server_admin/index.html#_keys",
+        "https://www.keycloak.org/docs/latest/server_admin/index.html#realm_keys",
         "https://github.com/keycloak/keycloak/issues/43690"
       ],
       "plans": []
@@ -1875,7 +1877,7 @@
       {
         "identifier": "refresh_token_rotation",
         "status": "supported",
-        "links": ["https://www.keycloak.org/docs/latest/server_admin/#_offline-access"],
+        "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#offline-access"],
         "plans": ["Open Source", "Red Hat SSO"]
       },
       {
@@ -1895,13 +1897,13 @@
       {
         "identifier": "rp_initiated_logout",
         "status": "supported",
-        "links": ["https://www.keycloak.org/securing-apps/oidc-layers#_logout"],
+        "links": ["https://www.keycloak.org/securing-apps/oidc-layers#_logout_endpoint"],
         "plans": ["Open Source", "Red Hat SSO"]
       },
       {
         "identifier": "dpop",
         "status": "supported",
-        "links": ["https://www.keycloak.org/docs/latest/server_admin/#_dpop-bound-tokens"],
+        "links": ["https://www.keycloak.org/docs/latest/server_admin/index.html#dpop-bound-tokens"],
         "plans": ["Open Source", "Red Hat SSO"]
       },
       {

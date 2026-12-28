@@ -1018,7 +1018,7 @@
         "zh": "没有内置的个人资料管理门户。开发者必须自行构建自定义 UI。My Account API（/me 端点）处于有限抢先体验阶段。Management API 可在服务端使用。"
       },
       "links": [
-        "https://auth0.com/docs/api/myaccount/",
+        "https://auth0.com/docs/api/myaccount",
         "https://auth0.com/docs/get-started/architecture-scenarios/business-to-consumer/profile-management"
       ],
       "betaStatus": "preview",
@@ -1165,10 +1165,7 @@
         "pt": "5 níveis predefinidos de força de senha alinhados ao OWASP. Não é possível exigir 4 de 4 tipos de caracteres (máximo de 3 de 4). Não dá para personalizar totalmente além dos níveis predefinidos sem código próprio. As senhas existentes não são reavaliadas retroativamente quando a política muda. O tamanho máximo efetivo é limitado pelo teto de processamento de 72 bytes do bcrypt.",
         "zh": "5 个预设的、符合 OWASP 的密码强度级别。无法强制要求四类字符全部包含（最多四选三）。没有自定义代码则无法在预设级别之外完全自定义。策略变更时不会追溯重新评估已有密码。有效最大长度受 bcrypt 72 字节处理上限限制。"
       },
-      "links": [
-        "https://auth0.com/docs/authenticate/database-connections/password-strength",
-        "https://community.auth0.com/t/feature-request-password-policy-require-4-of-4-requirements/68992"
-      ],
+      "links": ["https://auth0.com/docs/authenticate/database-connections/password-options"],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
     },
     {
@@ -1629,7 +1626,7 @@
         "zh": "事件驱动的扩展机制，包含 8 个以上触发器（Post-Login、Pre/Post-Registration、M2M、Post-Change Password、Send Phone Message、Custom Token Exchange、Custom Email Provider）。仅支持 Node.js——不支持 TypeScript。每个 Action 执行时限 20 秒。每个 Action 代码最大 100 KB。缓存：20 个条目，值 4 KB，持久保留 24 小时。密钥：键 128 个字符，值 4,096 个字符。可完整访问 npm 注册表。并发：5（Free）、25（自助服务）、500（Enterprise）。"
       },
       "links": [
-        "https://auth0.com/docs/customize/actions/flows-and-triggers",
+        "https://auth0.com/docs/customize/actions/explore-triggers",
         "https://auth0.com/docs/customize/actions/limitations"
       ],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
@@ -1749,7 +1746,7 @@
         "pt": "Conecte o Auth0 a qualquer repositório de usuários legado por meio de 5 scripts configuráveis (Login, Create, Verify, Change Password, Get User). Limite de execução de 20 segundos por script, máximo recomendado de 100 KB. Modelos integrados para MySQL, PostgreSQL, SQL Server e MongoDB. Os intervalos de IP do Auth0 precisam ser liberados. Exige o plano Professional ou superior.",
         "zh": "通过 5 个可配置的脚本（Login、Create、Verify、Change Password、Get User）将 Auth0 连接到任何旧版用户存储。脚本执行时限 20 秒，建议最大 100 KB。内置 MySQL、PostgreSQL、SQL Server 和 MongoDB 模板。必须将 Auth0 的 IP 范围加入允许列表。需要 Professional 方案或以上。"
       },
-      "links": ["https://auth0.com/docs/best-practices/custom-database-connection-and-action-script-best-practices"],
+      "links": ["https://auth0.com/docs/authenticate/database-connections/custom-db/action-script-best-practices"],
       "plans": ["B2C Professional", "B2B Professional", "Enterprise"]
     },
     {
@@ -2131,7 +2128,7 @@
         "zh": "Auth0 Auth for MCP 已正式发布（2026 年 5 月）。为 MCP 服务器和 AI 智能体提供基于 OAuth 2.1 的认证与授权。支持代表（OBO）令牌交换、客户端 ID 元数据文档（CIMD）注册、符合 MCP 规范的资源标识符支持，以及用于管理第三方 API 凭证（Google、Microsoft、Jira）的 Token Vault。用户通过现有 IdP 进行认证，并将限定范围的权限委托给智能体。"
       },
       "links": [
-        "https://auth0.com/ai/docs/auth-for-mcp",
+        "https://auth0.com/ai/docs/mcp/overview",
         "https://auth0.com/blog/auth0-auth-for-mcp-servers-generally-available/"
       ],
       "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
@@ -2150,7 +2147,7 @@
       },
       "links": [
         "https://auth0.com/blog/auth0-architecture-running-in-multiple-cloud-providers-and-regions/",
-        "https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls"
+        "https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls/"
       ],
       "plans": []
     },
@@ -2199,7 +2196,7 @@
         "zh": "Auth0 对令牌和静态数据支持经典加密算法（AES-GCM、RSA-OAEP），但不支持后量子 KEM（如 ML-KEM / Kyber）或混合 HPKE（RFC 9180）。"
       },
       "links": [
-        "https://auth0.com/docs/secure/security-guidance/data-security",
+        "https://auth0.com/docs/secure/tokens/access-tokens/json-web-encryption",
         "https://auth0.com/blog/post-quantum-cryptography/"
       ],
       "plans": []
@@ -2267,13 +2264,15 @@
       {
         "identifier": "implicit_grant",
         "status": "supported",
-        "links": ["https://auth0.com/docs/flows/implicit-flow-with-form-post"],
+        "links": [
+          "https://auth0.com/docs/get-started/authentication-and-authorization-flow/implicit-flow-with-form-post"
+        ],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "authorization_code_grant",
         "status": "supported",
-        "links": ["https://auth0.com/docs/flows/authorization-code-flow"],
+        "links": ["https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2287,7 +2286,7 @@
       {
         "identifier": "jar_extension",
         "status": "supported",
-        "links": ["https://auth0.com/docs/secure/application-credentials#jwt-secured-authorization-request-jar-"],
+        "links": ["https://auth0.com/docs/secure/application-credentials#jwt-secured-authorization-request-jar"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2309,25 +2308,27 @@
       {
         "identifier": "client_credentials_grant",
         "status": "supported",
-        "links": ["https://auth0.com/docs/flows/client-credentials-flow"],
+        "links": ["https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-credentials-flow"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "password_grant",
         "status": "supported",
-        "links": ["https://auth0.com/docs/flows/resource-owner-password-flow"],
+        "links": [
+          "https://auth0.com/docs/get-started/authentication-and-authorization-flow/resource-owner-password-flow"
+        ],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "refresh_token_grant",
         "status": "supported",
-        "links": ["https://auth0.com/docs/tokens/refresh-tokens/use-refresh-tokens"],
+        "links": ["https://auth0.com/docs/secure/tokens/refresh-tokens/use-refresh-tokens"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "urn:ietf:params:oauth:grant-type:device_code",
         "status": "supported",
-        "links": ["https://auth0.com/docs/flows/device-authorization-flow"],
+        "links": ["https://auth0.com/docs/get-started/authentication-and-authorization-flow/device-authorization-flow"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2357,19 +2358,19 @@
       {
         "identifier": "authorization_endpoint",
         "status": "supported",
-        "links": ["https://auth0.com/docs/api/authentication#authorize-endpoint"],
+        "links": ["https://auth0.com/docs/api/authentication/authorization-code-flow/authorize-application"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "token_endpoint",
         "status": "supported",
-        "links": ["https://auth0.com/docs/api/authentication#-post-oauth-token-"],
+        "links": ["https://auth0.com/docs/api/authentication/authorization-code-flow/get-token"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "userinfo_endpoint",
         "status": "supported",
-        "links": ["https://auth0.com/docs/api/authentication#get-user-info"],
+        "links": ["https://auth0.com/docs/api/authentication/user-profile/get-user-info"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2383,7 +2384,7 @@
           "pt": "O Auth0 oferece suporte apenas à revogação de refresh tokens",
           "zh": "Auth0 仅支持撤销刷新令牌"
         },
-        "links": ["https://auth0.com/docs/api/authentication#revoke-refresh-token"],
+        "links": ["https://auth0.com/docs/api/authentication/revoke-refresh-token/revoke-refresh-token"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2420,13 +2421,13 @@
       {
         "identifier": "none_prompt",
         "status": "supported",
-        "links": ["https://auth0.com/docs/api/authentication#authorize"],
+        "links": ["https://auth0.com/docs/api/authentication/authorization-code-flow/authorize-application"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
         "identifier": "login_prompt",
         "status": "supported",
-        "links": ["https://auth0.com/docs/api/authentication#authorize"],
+        "links": ["https://auth0.com/docs/api/authentication/authorization-code-flow/authorize-application"],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {
@@ -2500,7 +2501,9 @@
       {
         "identifier": "refresh_token_rotation_grace_period",
         "status": "supported",
-        "links": ["https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation#rotation-overlap-period"],
+        "links": [
+          "https://auth0.com/docs/secure/tokens/refresh-tokens/configure-refresh-token-rotation#configure-in-the-dashboard"
+        ],
         "plans": ["Free", "B2C Essentials", "B2C Professional", "B2B Essentials", "B2B Professional", "Enterprise"]
       },
       {

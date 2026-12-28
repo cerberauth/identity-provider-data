@@ -21,10 +21,10 @@
     "en": "https://stytch.com"
   },
   "documentationUrl": {
-    "en": "https://stytch.com/docs"
+    "en": "https://stytch.com/docs/get-started/overview"
   },
   "changelogUrl": {
-    "en": "https://stytch.com/docs/changelog"
+    "en": "https://stytch.com/docs/api-reference/b2b/frontend-sdks/react/changelog"
   },
   "statusPageUrl": {
     "en": "https://status.stytch.com"
@@ -125,11 +125,11 @@
   "migrationTools": [
     {
       "from": "Auth0",
-      "url": "https://stytch.com/docs/guides/migrations/auth0"
+      "url": "https://stytch.com/docs/resources/migrations/overview"
     },
     {
       "from": "Firebase",
-      "url": "https://stytch.com/docs/guides/migrations/firebase"
+      "url": "https://stytch.com/docs/resources/migrations/overview"
     }
   ],
   "sla": {
@@ -211,7 +211,10 @@
         "pt": "Autenticação por e-mail e senha pela Stytch Passwords API. Usa o zxcvbn (pontuação de força de 0 a 4) para verificar a qualidade da senha, com força mínima configurável. Oferece suporte à validação síncrona de força e à verificação assíncrona de vazamentos pelo HaveIBeenPwned no cadastro. Redefinição de senha por magic link de e-mail ou OTP. Hash bcrypt internamente. Mínimo de 8 caracteres por padrão.",
         "zh": "通过 Stytch Passwords API 实现邮箱和密码认证。使用 zxcvbn（强度评分 0–4）检查密码质量，最低强度可配置。支持同步强度验证和注册时的异步 HaveIBeenPwned 泄露检查。通过邮件魔法链接或 OTP 重置密码。内部使用 bcrypt 哈希。默认要求最少 8 个字符。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/passwords/overview", "https://stytch.com/docs/api/passwords"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/authentication/passwords/api",
+        "https://stytch.com/docs/api-reference/consumer/api/passwords/create"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -226,7 +229,10 @@
         "pt": "Login social OAuth 2.0 com mais de 15 provedores integrados: Google, Apple, Facebook, GitHub, Microsoft, Discord, Slack, GitLab, LinkedIn, Spotify, TikTok, Twitter/X, Amazon, Coinbase e Salesforce. Provedores OAuth personalizados podem ser adicionados pelo fluxo Generic OAuth. As contas sociais são vinculadas automaticamente a um perfil de usuário existente quando o e-mail coincide. Todos os provedores sociais estão incluídos em todos os planos.",
         "zh": "OAuth 2.0 社交登录，内置 15 个以上提供方：Google、Apple、Facebook、GitHub、Microsoft、Discord、Slack、GitLab、LinkedIn、Spotify、TikTok、Twitter/X、Amazon、Coinbase 和 Salesforce。可通过 Generic OAuth 流程添加自定义 OAuth 提供方。如果邮箱匹配，社交账号会自动关联到现有用户资料。所有方案均包含所有社交提供方。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/oauth/overview", "https://stytch.com/docs/api/oauth-overview"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/authentication/oauth/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/oauth/overview"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -242,8 +248,8 @@
         "zh": "支持将 FIDO2/WebAuthn 通行密钥作为主要认证因素。同时支持平台认证器（Touch ID、Face ID、Windows Hello）和漫游认证器（YubiKey）。每个用户支持多个通行密钥。需要为依赖方 ID 配置自定义域名。所有方案均提供通行密钥。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/webauthn/overview",
-        "https://stytch.com/docs/api/webauthn-register"
+        "https://stytch.com/docs/consumer-auth/authentication/passkeys/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/passkeys-webauthn/register/register"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -260,8 +266,8 @@
         "zh": "6 位 OTP 验证码发送到用户的邮箱地址。有效期可配置（默认 10 分钟）。验证码为一次性使用。与魔法链接一同作为互补的无密码方式。支持通过自定义 SMTP 或邮件提供方进行白标邮件发送。所有方案均可用。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/email-otp/overview",
-        "https://stytch.com/docs/api/otps-email-send"
+        "https://stytch.com/docs/consumer-auth/authentication/otps/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/otp/via-email/send"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -278,8 +284,8 @@
         "zh": "通过短信发送的 6 位 OTP 验证码。也支持 WhatsApp OTP 作为替代投递渠道。默认使用 Stytch 内置的短信发送（由 Twilio 支持）。可配置自定义短信提供方。支持国际手机号码。按手机号码应用速率限制以防止滥用。所有方案均可用。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/sms-otp/overview",
-        "https://stytch.com/docs/api/otps-sms-send"
+        "https://stytch.com/docs/consumer-auth/authentication/otps/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/otp/via-sms/send"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -296,8 +302,8 @@
         "zh": "一键邮件魔法链接——Stytch 的标志性功能。令牌嵌入在带有可配置重定向 URI 的 URL 中。有效期可配置（默认 1 小时）。支持登录、注册、邀请和密码重置流程。跨设备使用需要浏览器连续性。登录和令牌获取通过 /authenticate 端点在服务端完成。所有方案均可用。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/magic-links/overview",
-        "https://stytch.com/docs/api/magic-links-email-send"
+        "https://stytch.com/docs/consumer-auth/authentication/magic-links/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/magic-links/via-email/send-magic-link"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -328,7 +334,10 @@
         "pt": "MFA TOTP (RFC 6238) com aplicativos autenticadores (Google Authenticator, Authy, 1Password, Microsoft Authenticator). QR code e segredo manual fornecidos no cadastro. Janela de tempo de 30 segundos com tolerância de uma janela de variação de relógio. No cadastro, 10 códigos de backup de uso único são gerados automaticamente. A semente TOTP tem 160 bits (HMAC SHA-1 conforme o padrão). Disponível em todos os planos.",
         "zh": "使用验证器应用（Google Authenticator、Authy、1Password、Microsoft Authenticator）的 TOTP（RFC 6238）MFA。注册时提供二维码和手动密钥。30 秒时间窗口，容忍 1 个窗口的时钟漂移。注册后会自动生成 10 个一次性备用码。TOTP 种子为 160 位（按标准使用 SHA-1 HMAC）。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/mfa/totp", "https://stytch.com/docs/api/totp-create"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/authentication/totps/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/totp/create"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -359,8 +368,8 @@
         "zh": "通过 Stytch 的 WebAuthn 实现支持 U2F 硬件安全密钥（YubiKey、Titan Key）（FIDO2 取代了原始的 U2F 规范，但对已注册 U2F 的设备保持向后兼容）。生物识别认证器和硬件令牌均支持作为 MFA 因素。所有方案均可用。"
       },
       "links": [
-        "https://stytch.com/docs/api/webauthn-register",
-        "https://stytch.com/docs/consumer/guides/webauthn/overview"
+        "https://stytch.com/docs/api-reference/consumer/api/passkeys-webauthn/register/register",
+        "https://stytch.com/docs/consumer-auth/authentication/passkeys/overview"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -377,8 +386,8 @@
         "zh": "WebAuthn / FIDO2 既支持作为主要认证因素，也支持作为 MFA 第二因素。支持平台认证器（Touch ID、Face ID、Windows Hello）和漫游认证器（硬件安全密钥）。每个用户可注册多个认证器。通行密钥和 WebAuthn 通过同一个统一 API 实现。所有方案均可用。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/webauthn/overview",
-        "https://stytch.com/docs/api/webauthn-register"
+        "https://stytch.com/docs/consumer-auth/authentication/passkeys/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/passkeys-webauthn/register/register"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -394,7 +403,10 @@
         "pt": "OTP por e-mail como segundo fator. Código de 6 dígitos enviado ao endereço de e-mail verificado do usuário. Validade configurável (padrão de 10 minutos). Não é possível usar simultaneamente o OTP por e-mail como fator principal e como fator de MFA no mesmo fluxo de sessão sem um gerenciamento cuidadoso da sessão. Disponível em todos os planos.",
         "zh": "邮箱 OTP 作为第二因素。6 位验证码发送到用户已验证的邮箱地址。有效期可配置（默认 10 分钟）。如果不仔细管理会话，无法在同一会话流程中同时将邮箱 OTP 用作主要因素和 MFA 因素。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/mfa/overview", "https://stytch.com/docs/api/otps-email-send"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/authentication/mfa/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/otp/via-email/send"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -409,7 +421,10 @@
         "pt": "OTP por SMS como segundo fator. Código de 6 dígitos enviado ao número de telefone verificado do usuário. Entrega por WhatsApp também disponível. Validade configurável. Limitação de taxa aplicada por número de telefone. Usar o mesmo número de telefone para a autenticação principal sem senha e para o MFA é tecnicamente possível, mas exige um desenho do fluxo de sessão para evitar confusão. Disponível em todos os planos.",
         "zh": "短信 OTP 作为第二因素。6 位验证码发送到用户已验证的手机号码。也提供 WhatsApp 投递。有效期可配置。按手机号码应用速率限制。将同一手机号码同时用于主要无密码认证和 MFA 在技术上可行，但需要设计会话流程以避免混淆。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/mfa/sms", "https://stytch.com/docs/api/otps-sms-send"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/authentication/otps/overview",
+        "https://stytch.com/docs/api-reference/consumer/api/otp/via-sms/send"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -424,7 +439,10 @@
         "pt": "10 códigos de backup de uso único gerados automaticamente quando um usuário se cadastra no MFA TOTP. Cada código é uma string alfanumérica de 12 caracteres. Os códigos são exibidos uma vez e precisam ser salvos pelo usuário. Códigos individuais podem ser usados para recuperar o acesso. Novos códigos podem ser regenerados (invalidando todos os anteriores) pelo endpoint /backup_codes/rotate.",
         "zh": "当用户注册 TOTP MFA 时会自动生成 10 个一次性备用码。每个码是 12 个字符的字母数字字符串。验证码只显示一次，用户必须保存。可使用单个码恢复访问。可通过 /backup_codes/rotate 端点重新生成新的验证码（会使所有之前的验证码失效）。"
       },
-      "links": ["https://stytch.com/docs/api/backup-codes-create", "https://stytch.com/docs/api/backup-codes-recover"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/totp/get-recovery-codes",
+        "https://stytch.com/docs/api-reference/consumer/api/totp/recover"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -439,7 +457,7 @@
         "pt": "A Stytch não tem aplicativo ou SDK nativo de MFA por notificação push. O MFA por push pode ser obtido configurando o Cisco Duo ou outro provedor de MFA por push como provedor de identidade SAML ou OIDC upstream no fluxo de SSO B2B da Stytch, permitindo que o Duo trate o desafio de push antes de emitir uma asserção SAML para a Stytch. É um padrão de integração, e não um fator de MFA integrado da Stytch.",
         "zh": "Stytch 没有原生的推送通知 MFA 应用或 SDK。可通过在 Stytch 的 B2B SSO 流程中将 Cisco Duo 或其他推送 MFA 提供方配置为上游 SAML 或 OIDC 身份提供方来实现基于推送的 MFA，让 Duo 在向 Stytch 签发 SAML 断言之前处理推送质询。这是一种集成模式，而不是内置的 Stytch MFA 因素。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/saml/overview"],
+      "links": ["https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -455,8 +473,8 @@
         "zh": "自适应 MFA 由 Stytch Device Intelligence 提供支持。风险信号包括设备指纹（新设备与已知设备）、IP 信誉、不可能旅行检测和机器人概率评分。当 Device Intelligence 风险评分超过配置的阈值时，开发者在应用逻辑中触发升级 MFA 要求。Device Intelligence API 返回结构化的结论和风险因素。包含 10,000 次免费 Device Intelligence 查询；之后每次查询 $0.005。"
       },
       "links": [
-        "https://stytch.com/docs/device-intelligence/overview",
-        "https://stytch.com/docs/consumer/guides/mfa/step-up-auth"
+        "https://stytch.com/docs/fraud-risk/device-fingerprinting/overview",
+        "https://stytch.com/docs/multi-tenant-auth/manage-sessions/intermediate-sessions/step-up"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -472,7 +490,7 @@
         "pt": "O Cisco Duo pode ser integrado à Stytch por federação SAML ou OIDC no produto B2B, em que o Duo atua como provedor de identidade upstream e trata os desafios de MFA (incluindo o Duo Push) antes de devolver uma asserção SAML assinada à Stytch. É um padrão de integração por federação, e não uma integração nativa pela API do Duo. A Stytch não chama a API do Duo diretamente; o usuário é redirecionado para a página de autenticação hospedada do Duo.",
         "zh": "Cisco Duo 可通过 B2B 产品中的 SAML 或 OIDC 联合与 Stytch 集成，其中 Duo 作为上游身份提供方，在向 Stytch 返回已签名的 SAML 断言之前处理 MFA 质询（包括 Duo Push）。这是一种联合集成模式，而不是原生的 Duo API 集成。Stytch 不会直接调用 Duo API；用户会被重定向到 Duo 的托管认证页面。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/saml/overview"],
+      "links": ["https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -488,8 +506,8 @@
         "zh": "通过会话因素检查原生支持升级认证。初始登录后，开发者调用 /sessions/authenticate 端点并检查返回的 authentication_factors 数组。如果缺少必需的因素或上一次 MFA 事件太旧，应用会将用户重定向以完成所需的因素。基于令牌的会话管理意味着升级重新认证会更新现有会话，而不是创建新会话。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/mfa/step-up-auth",
-        "https://stytch.com/docs/api/sessions-authenticate"
+        "https://stytch.com/docs/multi-tenant-auth/manage-sessions/intermediate-sessions/step-up",
+        "https://stytch.com/docs/api-reference/consumer/api/sessions/authenticate-session"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -505,7 +523,10 @@
         "pt": "A Stytch atua como servidor de autorização OAuth 2.0 e provedor de identidade OpenID Connect. Oferece suporte ao fluxo Authorization Code (com PKCE), Client Credentials (M2M) e renovação de tokens. Emite JWTs assinados para access tokens e ID tokens. O documento de descoberta OIDC está disponível no endpoint /.well-known/openid-configuration do tenant. Oferece suporte ao enriquecimento de claims personalizadas. Disponível em todos os planos.",
         "zh": "Stytch 作为 OAuth 2.0 授权服务器和 OpenID Connect 身份提供方。支持授权码流程（带 PKCE）、客户端凭证（M2M）和令牌刷新。为访问令牌和 ID 令牌签发已签名的 JWT。OIDC 发现文档位于租户的 /.well-known/openid-configuration 端点。支持自定义声明扩充。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/oidc/overview", "https://stytch.com/docs/api/oauth-overview"],
+      "links": [
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/oauth/overview"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -521,8 +542,8 @@
         "zh": "SAML 2.0 同时支持作为服务提供方（SP）和身份提供方（IdP）。在 B2B 中，每个组织都可以有自己的 SAML SSO 连接。Free 方案包含 5 个 SAML 连接（跨 B2B 组织）。支持自定义属性映射。同时支持 SP 发起和 IdP 发起的流程。可根据 IdP 元数据 URL 自动配置元数据。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/saml/overview",
-        "https://stytch.com/docs/api/saml-create-connection"
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/sso/saml/create-saml-connection"
       ],
       "plans": ["Enterprise"],
       "addOn": {
@@ -568,7 +589,10 @@
         "pt": "Tokens M2M pela concessão client credentials do OAuth 2.0. Os clientes M2M recebem um client ID e um secret e podem solicitar access tokens com escopos específicos. A API M2M da Stytch oferece suporte a escopos personalizados, TTL de token configurável e vários clientes por projeto. Os tokens são JWTs assinados, verificáveis localmente ou pelo endpoint /m2m/authenticate. Disponível em todos os planos.",
         "zh": "通过 OAuth 2.0 客户端凭证授权实现 M2M 令牌。M2M 客户端会获得客户端 ID 和密钥，并可请求带有特定作用域的访问令牌。Stytch 的 M2M API 支持自定义作用域、可配置的令牌 TTL 以及每个项目多个客户端。令牌是已签名的 JWT，可本地验证或通过 /m2m/authenticate 端点验证。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/api/m2m-client", "https://stytch.com/docs/api/m2m-access-token"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/m2m/m2m-client-object",
+        "https://stytch.com/docs/api-reference/consumer/api/m2m/token/get-access-token"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -584,8 +608,8 @@
         "zh": "B2B 产品中按组织的 OIDC SSO 连接。每个 B2B 组织都可以配置自己的 OIDC 身份提供方（Google Workspace、Microsoft Entra ID、Okta 等）。从上游 ID 令牌到 Stytch 用户资料字段的属性映射可配置。支持根据提供方的 well-known 端点进行 OIDC 发现自动配置。JIT 预配会在首次 SSO 登录时创建 Stytch 用户。Free 方案总共包含 5 个 SSO 连接（与 SAML 共享）。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/oidc/overview",
-        "https://stytch.com/docs/api/oidc-create-connection"
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/sso/oidc/create-oidc-connection"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -602,8 +626,8 @@
         "zh": "B2B 产品中按组织的 SAML 2.0 SSO 连接。支持 SP 发起的登录，并可选支持 IdP 发起的登录。来自上游 IdP 的自定义属性声明会映射到 Stytch 用户资料字段和 RBAC 角色。证书轮换和元数据刷新由 Stytch 处理。Free 方案总共包含 5 个 SSO 连接（与 OIDC 共享）。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/saml/overview",
-        "https://stytch.com/docs/api/saml-create-connection"
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/sso/saml/create-saml-connection"
       ],
       "plans": ["Enterprise"],
       "addOn": {
@@ -649,7 +673,10 @@
         "pt": "O Microsoft Entra ID (Azure AD) é compatível como provedor de SSO upstream por conexões OIDC e SAML 2.0. No produto B2B, cada organização pode vincular o seu tenant do Entra ID como conexão de SSO. O mapeamento de atributos das claims do Entra ID para os campos do perfil da Stytch é configurável. O provisionamento SCIM a partir do Entra ID também é compatível para o gerenciamento automático do ciclo de vida de usuários.",
         "zh": "Microsoft Entra ID（Azure AD）通过 OIDC 和 SAML 2.0 连接均支持作为上游 SSO 提供方。在 B2B 产品中，每个组织都可以将其 Entra ID 租户关联为 SSO 连接。从 Entra ID 声明到 Stytch 资料字段的属性映射可配置。还支持来自 Entra ID 的 SCIM 预配，用于自动用户生命周期管理。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/saml/overview", "https://stytch.com/docs/b2b/guides/scim/overview"],
+      "links": [
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview",
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/scim/overview"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -664,10 +691,7 @@
         "pt": "Os usuários podem ser importados pela Management API (/users/import ou endpoints de migração). A importação aceita e-mail, telefone, nome, campos de metadados e, opcionalmente, um hash de senha existente. Cada usuário é criado individualmente pela API — não há interface de job em lote por upload de arquivo. Para migrações em grande escala, a abordagem de migração gradual (endpoint migrate) é recomendada como caminho principal, com importação em massa para usuários sem senha.",
         "zh": "可通过 Management API（/users/import 或迁移端点）导入用户。导入接受邮箱、手机、姓名、元数据字段，以及可选的现有密码哈希。每个用户通过 API 单独创建——没有文件上传式的批处理作业界面。对于大规模迁移，建议将延迟迁移（migrate 端点）方式作为主要路径，批量导入用于非基于密码的用户。"
       },
-      "links": [
-        "https://stytch.com/docs/api/migrate-user",
-        "https://stytch.com/docs/consumer/guides/passwords/migration"
-      ],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -682,10 +706,7 @@
         "pt": "Hashes de senha existentes podem ser importados pelo endpoint /passwords/migrate. Formatos de hash compatíveis: bcrypt ($2a$, $2b$, $2y$), scrypt, argon2i, argon2id, MD5, SHA-1, SHA-256, SHA-512 e o formato de string PHC. Os parâmetros do hash (salt, iterações, memória) precisam ser fornecidos junto com o hash. No próximo login, a Stytch verifica o hash importado e o re-hasheia de forma transparente para o seu formato interno.",
         "zh": "可通过 /passwords/migrate 端点导入现有密码哈希。支持的哈希格式：bcrypt（$2a$、$2b$、$2y$）、scrypt、argon2i、argon2id、MD5、SHA-1、SHA-256、SHA-512 以及 PHC 字符串格式。必须随哈希一并提供哈希参数（盐、迭代次数、内存）。下次登录时，Stytch 会验证导入的哈希并透明地重新哈希为其内部格式。"
       },
-      "links": [
-        "https://stytch.com/docs/api/migrate-user",
-        "https://stytch.com/docs/consumer/guides/passwords/migration"
-      ],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -700,7 +721,7 @@
         "pt": "Os dados dos usuários podem ser exportados pela Search Users API (/users/search), que oferece suporte à recuperação paginada de todos os usuários com filtros por e-mail, telefone, nome, data de criação e campos de metadados. Sem interface de exportação com um clique nem geração de arquivo — os desenvolvedores precisam percorrer os resultados usando o cursor retornado na resposta. Somente formato JSON.",
         "zh": "可通过 Search Users API（/users/search）导出用户数据，该 API 支持对所有用户进行分页检索，并可按邮箱、手机、姓名、创建日期和元数据字段过滤。没有专用的一键导出界面或文件生成功能——开发者必须使用响应中返回的游标分页浏览结果。仅支持 JSON 格式。"
       },
-      "links": ["https://stytch.com/docs/api/user-search"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/users/search-users"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -715,7 +736,10 @@
         "pt": "As operações de atualização e exclusão de usuários individuais são totalmente compatíveis pela Management API (PUT /users/{user_id} e DELETE /users/{user_id}). Não há endpoint nativo de lote ou massa para atualização/exclusão — cada operação precisa ser chamada por usuário. Operações de alto volume precisam ser executadas por script com chamadas individuais à API, sujeitas à limitação de taxa. Os metadados do usuário podem ser atualizados parcialmente (semântica PATCH para campos de metadados).",
         "zh": "通过 Management API（PUT /users/{user_id} 和 DELETE /users/{user_id}）完整支持对单个用户的更新和删除操作。没有原生的批量更新/删除端点——每个操作都必须按用户调用。大批量操作必须针对单个 API 调用编写脚本，并受速率限制约束。用户元数据可以部分更新（元数据字段采用 PATCH 语义）。"
       },
-      "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/api/delete-user"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/users/update-user",
+        "https://stytch.com/docs/api-reference/consumer/api/users/delete/delete-user"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -730,7 +754,7 @@
         "pt": "Os endpoints /passwords/migrate e de criação de usuários oferecem suporte à semântica de upsert: se um usuário com o e-mail informado já existe na Stytch, a requisição vincula o novo fator de autenticação (ou atualiza o hash da senha) ao usuário existente, em vez de criar um duplicado. Os metadados informados no upsert são mesclados por padrão com os metadados existentes.",
         "zh": "/passwords/migrate 和用户创建端点支持 upsert 语义：如果 Stytch 中已存在具有给定邮箱的用户，请求会将新的认证因素关联（或更新密码哈希）到现有用户，而不是创建重复用户。upsert 期间提供的元数据默认与现有元数据合并。"
       },
-      "links": ["https://stytch.com/docs/api/migrate-user"],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -745,7 +769,7 @@
         "pt": "O identificador principal do usuário na Stytch é o endereço de e-mail; o nome de usuário como identificador não é um conceito de primeira classe. A autenticação por nome de usuário existe pela Passwords API, em que um e-mail é sempre necessário. Usuários com nomes de usuário legados que não são endereços de e-mail válidos precisam ser mapeados para um identificador no formato de e-mail ou usar um método de autenticação alternativo. Caracteres especiais geralmente não são problema, pois o identificador costuma ser um e-mail.",
         "zh": "Stytch 的主要用户标识符是邮箱地址；将用户名作为标识符并不是一等概念。用户名认证通过 Passwords API 存在，但邮箱始终是必需的。使用不是有效邮箱地址的旧版用户名的用户，必须映射到邮箱格式的标识符，或使用其他认证方式。由于标识符通常是邮箱，特殊字符一般不是问题。"
       },
-      "links": ["https://stytch.com/docs/api/migrate-user"],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -760,7 +784,7 @@
         "pt": "As sementes TOTP podem ser importadas junto com as contas de usuário durante a migração pelo endpoint /totps/migrate, que permite informar o segredo TOTP existente para que os usuários não precisem recadastrar o aplicativo autenticador. Números de telefone (para MFA por SMS) são importados como parte da importação do perfil do usuário. A importação de cadastros de autenticadores WebAuthn preexistentes não é compatível — os usuários precisam recadastrar o WebAuthn após a migração.",
         "zh": "迁移期间可使用 /totps/migrate 端点随用户账号一起导入 TOTP 种子，该端点允许提供现有的 TOTP 密钥，使用户无需重新注册其验证器应用。手机号码（用于短信 MFA）作为用户资料导入的一部分导入。不支持导入已有的 WebAuthn 认证器注册——用户必须在迁移后重新注册 WebAuthn。"
       },
-      "links": ["https://stytch.com/docs/api/totp-migrate"],
+      "links": ["https://stytch.com/docs/api-reference/b2b/api/mfa/totp/migrate-totp"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -776,8 +800,8 @@
         "zh": "来自企业 IdP（Okta、Microsoft Entra ID、Google Workspace 等）的 SCIM 2.0 入站预配，进入 Stytch B2B 组织。支持用户创建、更新、停用（暂停）和删除生命周期事件。SCIM 令牌按组织生成。Free 方案包含 5 个 SCIM 连接。SCIM 预配通过群组到角色映射对应到 Stytch 组织成员角色。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/scim/overview",
-        "https://stytch.com/docs/api/scim-create-connection"
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/scim/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/scim/connection-management/create-scim-connection"
       ],
       "plans": ["Enterprise"],
       "addOn": {
@@ -823,7 +847,7 @@
         "pt": "Os grupos SCIM são compatíveis no produto B2B. Os grupos sincronizados do IdP corporativo por SCIM são mapeados para funções de membro da organização na Stytch por regras configuráveis de mapeamento de grupo para função. Adicionar um usuário a um grupo ou removê-lo no IdP upstream atualiza automaticamente a sua atribuição de função na organização da Stytch.",
         "zh": "B2B 产品支持 SCIM 群组。通过 SCIM 从企业 IdP 同步的群组使用可配置的群组到角色映射规则映射到 Stytch 组织成员角色。在上游 IdP 中将用户添加到群组或从群组中移除，会自动更新其在 Stytch 组织中的角色分配。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/scim/overview"],
+      "links": ["https://stytch.com/docs/multi-tenant-auth/enterprise-ready/scim/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -839,8 +863,8 @@
         "zh": "B2B 产品中的 SAML 和 OIDC SSO 连接均支持即时预配。首次 SSO 登录时，如果不存在与 SSO 邮箱匹配的 Stytch 成员，则会在组织中自动创建新成员，其角色为该连接所配置的角色（默认：member）。JIT 预配默认启用，如果倾向于预先预配，可按 SSO 连接禁用。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/saml/jit-provisioning",
-        "https://stytch.com/docs/b2b/guides/oidc/overview"
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/org-management/jit-provision-members",
+        "https://stytch.com/docs/multi-tenant-auth/authentication/sso/overview"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -856,10 +880,7 @@
         "pt": "O endpoint /passwords/migrate da Stytch permite a migração gradual (lazy/trickle) a partir de um repositório de identidade legado. No login, o backend do desenvolvedor chama o endpoint de migração com o e-mail e a senha em texto claro do usuário; a Stytch chama um webhook configurado pelo desenvolvedor para verificar as credenciais no sistema legado. Em caso de sucesso, a Stytch cria o usuário (ou vincula a senha a uma conta existente) e retorna uma sessão. O sistema legado precisa permanecer online e acessível até a conclusão da migração. Os logins seguintes usam a Stytch nativamente, sem tocar no sistema legado.",
         "zh": "Stytch 的 /passwords/migrate 端点支持从旧身份存储进行延迟（涓流式）迁移。登录时，开发者的后端使用用户的邮箱和明文密码调用 migrate 端点；Stytch 调用开发者配置的 Webhook，针对旧系统验证凭证。成功后，Stytch 创建用户（或将密码关联到现有账号）并返回会话。在迁移完成之前，旧系统必须保持在线且可访问。之后的登录原生使用 Stytch，无需访问旧系统。"
       },
-      "links": [
-        "https://stytch.com/docs/consumer/guides/passwords/migration",
-        "https://stytch.com/docs/api/migrate-user"
-      ],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -874,7 +895,7 @@
         "pt": "O produto B2B inclui um Admin Portal incorporável pronto, em que os administradores da organização podem gerenciar membros, configurar SSO e atualizar as configurações da organização sem esforço de desenvolvimento. Não há um portal de perfil de autoatendimento equivalente para o usuário final no B2C — os desenvolvedores precisam criar a sua própria interface de gerenciamento de perfil com a Stytch Management API (atualizar usuário, gerenciar fatores de MFA etc.).",
         "zh": "B2B 产品包含预构建的可嵌入管理门户，组织管理员无需开发者介入即可管理成员、配置 SSO 和更新组织设置。B2C 没有等效的终端用户自助个人资料门户——开发者必须使用 Stytch Management API 自行构建个人资料管理 UI（更新用户、管理 MFA 因素等）。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/admin-portal/overview"],
+      "links": ["https://stytch.com/docs/multi-tenant-auth/enterprise-ready/admin-portal"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -890,8 +911,8 @@
         "zh": "当邮箱地址匹配时，多个认证因素和身份来源（社交 OAuth、邮箱、手机、通行密钥）会自动关联到同一个 Stytch 用户。也支持通过 API 显式关联账号：可将一个用户的现有认证方式合并到另一个用户。默认情况下，使用匹配邮箱的 OAuth 登录会关联到现有用户，而不是创建重复用户。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/oauth/account-linking",
-        "https://stytch.com/docs/api/update-user"
+        "https://stytch.com/docs/consumer-auth/authentication/oauth/email-behavior",
+        "https://stytch.com/docs/api-reference/consumer/api/users/update-user"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -907,7 +928,10 @@
         "pt": "Os usuários podem ser bloqueados (revogados) pela Management API. Um usuário revogado não consegue se autenticar e todas as sessões ativas dele são invalidadas. O registro do usuário e os dados associados permanecem intactos para fins de auditoria. A revogação tem efeito imediato e é refletida em todas as chamadas de validação de sessão. Os usuários podem ser reativados pela API.",
         "zh": "可通过 Management API 封锁（撤销）用户。被撤销的用户无法认证，且该用户的所有活跃会话都会失效。用户记录和相关数据会保留以供审计。撤销立即生效，并反映在所有会话验证调用中。可通过 API 重新激活用户。"
       },
-      "links": ["https://stytch.com/docs/api/revoke-user", "https://stytch.com/docs/api/delete-user"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/sessions/revoke-session",
+        "https://stytch.com/docs/api-reference/consumer/api/users/delete/delete-user"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -922,7 +946,10 @@
         "pt": "A Stytch distingue dois tipos de metadados: untrusted_metadata (editável pelo usuário, adequado para preferências não sensíveis) e trusted_metadata (exclusivo de administradores, nunca gravável pelos SDKs de cliente). Ambos são armazenados como objetos JSON arbitrários no perfil do usuário. Os metadados são retornados nas respostas GET de sessão e de usuário. Os campos de metadados podem ser usados em consultas de busca de usuários.",
         "zh": "Stytch 区分两种元数据类型：untrusted_metadata（用户可编辑，适合非敏感偏好）和 trusted_metadata（仅管理员可写，永远不能通过客户端 SDK 写入）。两者都作为任意 JSON 对象存储在用户资料上。元数据会在会话和用户 GET 响应中返回。用户搜索查询可以针对元数据字段。"
       },
-      "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/consumer/guides/users/metadata"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/users/update-user",
+        "https://stytch.com/docs/consumer-auth/data-model"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -937,7 +964,10 @@
         "pt": "O campo trusted_metadata da Stytch é o equivalente aos metadados do aplicativo — é exclusivo de administradores e não pode ser gravado por chamadas de SDK no cliente nem pelo usuário. É definido exclusivamente pela Management API de backend (exige uma chave de API secreta). Os casos de uso incluem flags internas do usuário, nível de assinatura, feature flags e atributos de conformidade.",
         "zh": "Stytch 的 trusted_metadata 字段相当于应用元数据——它仅限管理员，无法通过客户端 SDK 调用或由用户写入。只能通过后端 Management API 设置（需要密钥 API key）。使用场景包括内部用户标志、订阅层级、功能开关和合规属性。"
       },
-      "links": ["https://stytch.com/docs/api/update-user", "https://stytch.com/docs/consumer/guides/users/metadata"],
+      "links": [
+        "https://stytch.com/docs/api-reference/consumer/api/users/update-user",
+        "https://stytch.com/docs/consumer-auth/data-model"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -952,7 +982,7 @@
         "pt": "A Stytch armazena trusted_metadata e untrusted_metadata como objetos JSON. Ambos os campos aceitam JSON arbitrário. Limites específicos de tamanho por campo ou no total não estão documentados de forma destacada na documentação pública em meados de 2025. Objetos de metadados muito grandes podem causar problemas com o tamanho das claims do JWT se os metadados forem incorporados nos tokens. Os desenvolvedores devem manter os metadados enxutos por razões de desempenho da sessão.",
         "zh": "Stytch 将 trusted_metadata 和 untrusted_metadata 都存储为 JSON 对象。两个字段都接受任意 JSON。截至 2025 年年中，公开文档中没有突出说明具体的按字段或总计大小限制。如果元数据嵌入令牌中，过大的元数据对象可能会导致 JWT 声明大小问题。出于会话性能原因，开发者应保持元数据精简。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/users/metadata"],
+      "links": ["https://stytch.com/docs/consumer-auth/data-model"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -967,7 +997,7 @@
         "pt": "O endpoint /users/search oferece suporte à busca paginada de texto completo e por campo específico. Os operadores incluem correspondência exata, contains e filtros de intervalo nos campos: e-mail, número de telefone, nome, data de criação e chaves de metadados arbitrárias. Os resultados são paginados por cursor (100 usuários por página por padrão). Adequado para ferramentas de administração e painéis de gerenciamento de usuários; não se destina a ser usado nos caminhos críticos da autenticação.",
         "zh": "/users/search 端点支持分页的全文和特定字段搜索。运算符包括对以下字段的精确匹配、包含和范围过滤：邮箱、手机号码、姓名、创建日期和任意元数据键。结果采用游标分页（默认每页 100 个用户）。适用于管理工具和用户管理仪表板；不适合用于认证的关键路径。"
       },
-      "links": ["https://stytch.com/docs/api/user-search"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/users/search-users"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -982,7 +1012,10 @@
         "pt": "RBAC completo disponível no produto B2B pela Stytch RBAC API. Funções personalizadas com conjuntos arbitrários de permissões podem ser criadas por projeto. Os membros recebem uma ou mais funções dentro de uma organização. O mapeamento de grupo SCIM para função é compatível para o provisionamento baseado em SSO. As permissões são incorporadas nos JWTs de sessão e podem ser impostas no servidor pelo endpoint /sessions/authenticate, que retorna a lista de permissões efetivas. O RBAC B2C pela API de RBAC personalizado também está disponível.",
         "zh": "B2B 产品通过 Stytch RBAC API 提供完整的 RBAC。可按项目创建带有任意权限集的自定义角色。成员在组织内被分配一个或多个角色。SSO 预配支持 SCIM 群组到角色映射。权限嵌入会话 JWT 中，可通过返回有效权限列表的 /sessions/authenticate 端点在服务端强制执行。也提供通过自定义 RBAC API 的 B2C RBAC。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/rbac/overview", "https://stytch.com/docs/api/rbac-policy-get"],
+      "links": [
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/rbac/create-rbac-policy",
+        "https://stytch.com/docs/api-reference/b2b/api/rbac/get-policy"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -998,8 +1031,8 @@
         "zh": "Stytch B2B 基于组织优先的数据模型构建。每个组织都是独立的租户，拥有自己的成员、SSO 连接、SCIM 连接、MFA 策略和品牌。组织具有可配置的认证方式（每个组织允许哪些登录方式）、JIT 预配设置、会话令牌有效期和角色默认值。每个项目的组织数量可扩展以满足企业需求。Organizations API 支持完整的 CRUD。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/organizations/overview",
-        "https://stytch.com/docs/api/b2b-organizations-create"
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/org-management/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/organizations/create-organization"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1016,8 +1049,8 @@
         "zh": "使用 zxcvbn 库（评分 0–4）强制执行密码强度。所需的最低强度评分可在项目级别配置（对安全关键型应用建议评分 3 或 4）。此外，在注册和登录时会对照 HaveIBeenPwned 泄露数据库检查密码；此检查可配置为阻止或警告。最小密码长度可配置（默认 8 个字符）。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/passwords/strength-policy",
-        "https://stytch.com/docs/api/passwords-strength-check"
+        "https://stytch.com/docs/consumer-auth/authentication/passwords/strength-policy",
+        "https://stytch.com/docs/api-reference/consumer/api/passwords/strength-check"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1033,7 +1066,7 @@
         "pt": "O identificador principal da Stytch é o endereço de e-mail, e não um nome de usuário tradicional. A Passwords API exige um endereço de e-mail válido como identificador do usuário. Não há campo separado de nome de usuário no esquema principal do usuário. Os desenvolvedores podem armazenar um nome de usuário de exibição em user_metadata, mas a autenticação sempre usa o e-mail. Isso significa que organizações que exigem nomes de usuário que não sejam e-mail (por exemplo, handles alfanuméricos) precisam implementar o mapeamento de identificador para e-mail na camada do aplicativo.",
         "zh": "Stytch 的主要标识符是邮箱地址，而不是传统的用户名。Passwords API 要求有效的邮箱地址格式作为用户标识符。核心用户架构中没有单独的用户名字段。开发者可以在 user_metadata 中存储显示用户名，但认证始终使用邮箱。这意味着需要非邮箱用户名（例如字母数字的账号名）的组织必须在应用层实现标识符到邮箱的映射。"
       },
-      "links": ["https://stytch.com/docs/api/passwords"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/passwords/create"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1048,7 +1081,10 @@
         "pt": "A Stytch não tem um construtor de formulários de progressive profiling sem código integrado. Os desenvolvedores implementam a coleta progressiva de dados atualizando a untrusted_metadata ou a trusted_metadata do usuário pela Management API após cada login ou em etapas dedicadas de complementação do perfil no aplicativo. O design API-first significa que qualquer lógica de formulário e coleta condicional precisa ser implementada no frontend e no backend do aplicativo.",
         "zh": "Stytch 没有内置的无代码渐进式资料收集表单构建器。开发者通过在每次登录后或应用中专门的资料完善步骤中，经由 Management API 更新用户的 untrusted_metadata 或 trusted_metadata 来实现渐进式数据收集。API 优先的设计意味着任何表单逻辑和条件收集都必须在应用前端和后端实现。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/users/metadata", "https://stytch.com/docs/api/update-user"],
+      "links": [
+        "https://stytch.com/docs/consumer-auth/data-model",
+        "https://stytch.com/docs/api-reference/consumer/api/users/update-user"
+      ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1094,8 +1130,8 @@
         "zh": "支持用于 API 授权的 OAuth 2.0 作用域和权限。M2M 客户端可以请求特定作用域。B2B RBAC 权限嵌入会话令牌中，并通过 /sessions/authenticate 端点的 authorization_check 参数公开，该参数评估已认证用户是否拥有所需的资源-操作权限。可按项目定义自定义作用域。"
       },
       "links": [
-        "https://stytch.com/docs/api/sessions-authenticate",
-        "https://stytch.com/docs/b2b/guides/rbac/overview"
+        "https://stytch.com/docs/api-reference/consumer/api/sessions/authenticate-session",
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/rbac/create-rbac-policy"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1197,7 +1233,7 @@
         "pt": "A exportação de dados de usuários para atender ao Artigo 20 do GDPR (direito à portabilidade de dados) é compatível pela Management API. O endpoint GET /users/{user_id} retorna o perfil completo do usuário, incluindo todos os metadados, fatores de autenticação vinculados e carimbos de data/hora de criação/atualização em formato JSON. Os desenvolvedores são responsáveis por agregar dados de sistemas externos se os dados do usuário estiverem armazenados em vários locais.",
         "zh": "通过 Management API 支持用户数据导出，以满足 GDPR 第 20 条（数据可携带权）。/users/{user_id} GET 端点以 JSON 格式返回完整的用户资料，包括所有元数据、已关联的认证因素以及创建/更新时间戳。如果用户数据存储在多个位置，开发者负责聚合来自外部系统的数据。"
       },
-      "links": ["https://stytch.com/docs/api/get-user"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/users/get-user"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1212,7 +1248,7 @@
         "pt": "A exclusão de usuários (direito ao apagamento, Artigo 17 do GDPR) é compatível pelo endpoint DELETE /users/{user_id}. A exclusão remove permanentemente o perfil do usuário, todos os fatores de autenticação vinculados e as sessões ativas do sistema da Stytch. Entradas do log de auditoria que referenciam o identificador do usuário podem ser retidas por um período conforme a política de retenção de dados da Stytch. Os desenvolvedores são responsáveis por excluir os dados do usuário em sistemas downstream.",
         "zh": "通过 DELETE /users/{user_id} 端点支持用户删除（删除权，GDPR 第 17 条）。删除会从 Stytch 系统中永久移除用户资料、所有已关联的认证因素和活跃会话。引用用户标识符的审计日志条目可能会根据 Stytch 的数据保留政策保留一段时间。开发者负责删除下游系统中的用户数据。"
       },
-      "links": ["https://stytch.com/docs/api/delete-user"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/users/delete/delete-user"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1271,7 +1307,7 @@
         "pt": "Os logs de eventos de autenticação (login, cadastro, MFA, criação/revogação de sessão etc.) são retidos e acessíveis pelo painel e pela API da Stytch. A janela de retenção específica varia conforme o plano. Clientes Enterprise podem configurar retenção estendida ou enviar logs por streaming para plataformas SIEM externas. Os eventos de log incluem endereço IP, user agent, localização geográfica e método de autenticação.",
         "zh": "认证事件日志（登录、注册、MFA、会话创建/撤销等）会被保留，并可通过 Stytch 控制台和 API 访问。具体保留窗口因方案而异。企业客户可以配置更长的保留期，或将日志流式传输到外部 SIEM 平台。日志事件包括 IP 地址、user agent、地理位置和认证方式。"
       },
-      "links": ["https://stytch.com/docs/api/logs-search"],
+      "links": ["https://stytch.com/docs/resources/workspace-management/event-logs"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1301,7 +1337,7 @@
         "pt": "A Stytch oferece um painel do Device Intelligence que mostra sinais de fraude, atividade de bots, tendências de device fingerprint e eventos de login de risco. Não há um produto dedicado de 'Security Center' de monitoramento de ameaças comparável ao feed de eventos de segurança do Auth0 ou do Okta. As análises de autenticação e as métricas do Device Intelligence podem ser vistas no painel da Stytch. Um monitoramento de segurança completo exige enviar os logs por streaming a um SIEM externo.",
         "zh": "Stytch 提供 Device Intelligence 仪表板，显示欺诈信号、机器人活动、设备指纹趋势和有风险的登录事件。没有可与 Auth0 或 Okta 的安全事件源相比的专用“Security Center”威胁监控产品。认证分析和 Device Intelligence 指标可在 Stytch 控制台中查看。完整的安全监控需要将日志流式传输到外部 SIEM。"
       },
-      "links": ["https://stytch.com/docs/device-intelligence/overview"],
+      "links": ["https://stytch.com/docs/fraud-risk/device-fingerprinting/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1330,7 +1366,7 @@
         "pt": "Toda a comunicação com a API da Stytch exige HTTPS com TLS 1.2 ou superior. O TLS 1.3 é compatível e preferido. Os JWTs emitidos pela Stytch para sessões e access tokens usam assinatura RS256 (RSA-SHA256). Endpoints JWKS públicos permitem a verificação local de tokens sem chamar a Stytch a cada requisição.",
         "zh": "所有与 Stytch 的 API 通信都要求使用 TLS 1.2 或更高版本的 HTTPS。支持并优先使用 TLS 1.3。Stytch 为会话和访问令牌签发的 JWT 使用 RS256（RSA-SHA256）签名。公开的 JWKS 端点允许在本地验证令牌，而无需在每次请求时回调 Stytch。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/sessions/jwts"],
+      "links": ["https://stytch.com/docs/consumer-auth/manage-sessions/jwts-and-tokens"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1360,7 +1396,7 @@
         "pt": "O Stytch Device Intelligence inclui uma detecção de bots invisível baseada em ML, que não exige desafios CAPTCHA. A pontuação de probabilidade de bot (0,0–1,0) é retornada junto com os dados de device fingerprint na resposta da API do Device Intelligence. Os desenvolvedores podem condicionar ações de autenticação a essa pontuação. A detecção de bots analisa sinais comportamentais, características do navegador e padrões de rede. As primeiras 10.000 consultas do Device Intelligence são gratuitas; US$ 0,005 por consulta depois disso.",
         "zh": "Stytch Device Intelligence 包含无需 CAPTCHA 质询的隐形机器学习机器人检测。机器人概率评分（0.0–1.0）与设备指纹数据一同在 Device Intelligence API 响应中返回。开发者可以基于此评分控制认证操作。机器人检测分析行为信号、浏览器特征和网络模式。前 10,000 次 Device Intelligence 查询免费；之后每次查询 $0.005。"
       },
-      "links": ["https://stytch.com/docs/device-intelligence/overview", "https://stytch.com/pricing"],
+      "links": ["https://stytch.com/docs/fraud-risk/device-fingerprinting/overview", "https://stytch.com/pricing"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1375,7 +1411,7 @@
         "pt": "A proteção contra força bruta está integrada em todos os endpoints de autenticação da Stytch. Tentativas de autenticação falhas repetidas do mesmo IP ou para o mesmo endereço de e-mail acionam limitação de taxa e bloqueios. Para senhas especificamente, a Stytch aplica atrasos progressivos e bloqueios temporários após falhas repetidas. Os códigos OTP de e-mail e SMS expiram (padrão de 10 minutos) e são de uso único, o que limita inerentemente a superfície de força bruta. Disponível em todos os planos.",
         "zh": "暴力破解防护内置于所有 Stytch 认证端点。来自同一 IP 或针对同一邮箱地址的重复失败认证尝试会触发速率限制和锁定。对于密码，Stytch 在重复失败后应用渐进延迟和临时锁定。邮箱和短信 OTP 验证码会过期（默认 10 分钟）且为一次性使用，本质上限制了暴力破解的攻击面。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/passwords/overview"],
+      "links": ["https://stytch.com/docs/consumer-auth/authentication/passwords/api"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1390,7 +1426,7 @@
         "pt": "A Stytch aplica limitação de IPs suspeitos nos endpoints de autenticação. IPs que geram volumes de requisições anormalmente altos (tentativas de login, envios de OTP etc.) têm a taxa limitada. A camada do Device Intelligence também sinaliza, na pontuação de risco, IPs associados a proxies, VPNs e infraestrutura maliciosa conhecida. Os desenvolvedores podem usar o sinal de risco de IP do Device Intelligence para aplicar verificação adicional a IPs suspeitos.",
         "zh": "Stytch 对认证端点应用可疑 IP 限流。生成异常高请求量（登录尝试、OTP 发送等）的 IP 会受到速率限制。Device Intelligence 层还会在风险评分中标记与代理、VPN 和已知恶意基础设施相关联的 IP。开发者可以使用 Device Intelligence 的 IP 风险信号对可疑 IP 应用额外验证。"
       },
-      "links": ["https://stytch.com/docs/device-intelligence/overview"],
+      "links": ["https://stytch.com/docs/fraud-risk/device-fingerprinting/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1406,8 +1442,8 @@
         "zh": "在创建和重置密码时集成了通过 HaveIBeenPwned（HIBP）的密码泄露检测。使用 k-匿名哈希前缀查询（完整密码从不会发送给 HIBP）。行为可配置：如果密码出现在泄露事件中则阻止注册/重置，或警告用户。也包含在 /passwords/strength_check 端点中，以便开发者在输入密码时实时展示泄露状态。"
       },
       "links": [
-        "https://stytch.com/docs/api/passwords-strength-check",
-        "https://stytch.com/docs/consumer/guides/passwords/strength-policy"
+        "https://stytch.com/docs/api-reference/consumer/api/passwords/strength-check",
+        "https://stytch.com/docs/consumer-auth/authentication/passwords/strength-policy"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1438,7 +1474,7 @@
         "pt": "A restrição de acesso baseada em IP está disponível no nível da organização no produto B2B: as organizações podem ser configuradas para restringir quais domínios permitidos e padrões de e-mail os membros podem usar. A lista de IPs permitidos no nível do projeto para o acesso à API está disponível nos planos Enterprise. A Stytch atualmente não oferece bloqueio geográfico nem ACLs baseadas em fingerprint TLS como recurso de produto padrão.",
         "zh": "B2B 产品中的组织级别提供基于 IP 的访问限制：可以配置组织限制成员可以使用哪些允许的域名和邮箱模式。Enterprise 方案提供针对 API 访问的项目级 IP 允许列表。Stytch 目前不将地理封锁或基于 TLS 指纹的 ACL 作为标准产品功能提供。"
       },
-      "links": ["https://stytch.com/docs/b2b/guides/organizations/overview"],
+      "links": ["https://stytch.com/docs/multi-tenant-auth/enterprise-ready/org-management/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1453,7 +1489,7 @@
         "pt": "O device fingerprinting é um produto central da Stytch vendido como Device Intelligence (antigo Stytch Device Fingerprinting). Cada consulta de dispositivo gera um device_id persistente e um veredito estruturado que inclui: sinais do fingerprint do navegador, probabilidade de bot, nível de risco do IP, status de dispositivo novo/conhecido e detecção de viagem impossível. Os fingerprints persistem entre sessões do navegador. As primeiras 10.000 consultas por mês são gratuitas; US$ 0,005 por consulta depois disso, cobradas separadamente dos MAU.",
         "zh": "设备指纹是 Stytch 的核心产品，以 Device Intelligence（前身为 Stytch Device Fingerprinting）销售。每次设备查询都会生成持久的 device_id 和结构化结论，包括：浏览器指纹信号、机器人概率、IP 风险级别、新/已知设备状态以及不可能旅行检测。指纹会跨浏览器会话持久保存。每月前 10,000 次查询免费；之后每次查询 $0.005，与 MAU 分开计费。"
       },
-      "links": ["https://stytch.com/docs/device-intelligence/overview", "https://stytch.com/pricing"],
+      "links": ["https://stytch.com/docs/fraud-risk/device-fingerprinting/overview", "https://stytch.com/pricing"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1469,8 +1505,8 @@
         "zh": "每个 B2B 组织都可以配置自己的显示名称、徽标 URL 和 slug。使用 Stytch 的预构建 UI（StytchB2BUI 组件或管理门户）时，品牌会按组织自动应用。不原生支持按组织的自定义域名——所有组织共享项目的自定义域名，并按 slug 进行特定于组织的路由。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/organizations/overview",
-        "https://stytch.com/docs/api/b2b-organizations-update"
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/org-management/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/organizations/update-organization"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1487,8 +1523,8 @@
         "zh": "B2B 产品中可按组织配置 MFA 强制策略。选项包括：OPTIONAL（用户可选择加入）、REQUIRED_FOR_ALL（所有成员必须在每个会话中完成 MFA）和 REQUIRED_FOR_ADMINS（管理员角色必须完成 MFA）。MFA 方式允许列表（允许哪些因素）也可按组织配置。策略强制在会话创建和认证时执行。"
       },
       "links": [
-        "https://stytch.com/docs/b2b/guides/mfa/overview",
-        "https://stytch.com/docs/api/b2b-organizations-update"
+        "https://stytch.com/docs/multi-tenant-auth/authentication/mfa/overview",
+        "https://stytch.com/docs/api-reference/b2b/api/organizations/update-organization"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1504,10 +1540,7 @@
         "pt": "A Stytch oferece uma interface de login hospedada pelo StytchUI (a opção de página hospedada da Stytch). A página hospedada pode ser configurada com logotipo, cores e métodos de autenticação habilitados. Domínio personalizado é compatível. A interface hospedada está disponível como alternativa à abordagem de SDK headless para equipes que preferem uma interface gerenciada sem escrever componentes de autenticação de frontend.",
         "zh": "Stytch 通过 StytchUI（Stytch 的托管页面选项）提供托管登录 UI。托管页面可以配置徽标、颜色和启用的认证方式。支持自定义域名。对于希望使用托管 UI 而不编写前端认证组件的团队，托管 UI 可作为无头 SDK 方式的替代方案。"
       },
-      "links": [
-        "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
-        "https://stytch.com/docs/consumer/guides/ui"
-      ],
+      "links": ["https://stytch.com/docs/consumer-auth/build-auth/theming"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1523,8 +1556,8 @@
         "zh": "Stytch 的核心模型是无头的、API 优先的，可实现完全嵌入式的认证，无需任何重定向。预构建的 UI 组件（React、React Native）可直接嵌入应用。B2B 产品包含用于组织管理的可嵌入管理门户。无头方式让开发者完全控制认证体验，而 Stytch 处理后端逻辑。"
       },
       "links": [
-        "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
-        "https://stytch.com/docs/b2b/guides/admin-portal/overview"
+        "https://stytch.com/docs/consumer-auth/build-auth/theming",
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/admin-portal"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1555,7 +1588,7 @@
         "pt": "Os SDKs de frontend da Stytch (JavaScript/React, React Native, iOS, Android) oferecem suporte à internacionalização (i18n) com substituições de strings configuráveis para todo o texto da interface de autenticação. Os desenvolvedores podem fornecer mapas de strings específicos de cada locale. Vários idiomas são compatíveis nos componentes de UI prontos. Os modelos de e-mail do servidor também oferecem suporte à localização por conteúdo de modelo personalizável.",
         "zh": "Stytch 的前端 SDK（JavaScript/React、React Native、iOS、Android）支持国际化（i18n），可为所有认证 UI 文本配置字符串覆盖。开发者可以提供特定语言环境的字符串映射。预构建的 UI 组件支持多种语言。服务端邮件模板也通过可自定义的模板内容支持本地化。"
       },
-      "links": ["https://stytch.com/docs/sdks/javascript-sdk/ui-components"],
+      "links": ["https://stytch.com/docs/consumer-auth/build-auth/theming"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1571,8 +1604,8 @@
         "zh": "StytchUI 提供用于登录/注册流程（魔法链接、OTP、OAuth、密码、通行密钥）的预构建 React 和 React Native 组件。B2B 产品增加了预构建的可嵌入管理门户（基于 iFrame），供组织管理员无需开发者介入即可管理 SSO、SCIM、成员和 MFA 策略。iOS（Swift）和 Android（Kotlin）SDK 提供原生 UI 组件。所有组件均可通过主题配置自定义。"
       },
       "links": [
-        "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
-        "https://stytch.com/docs/b2b/guides/admin-portal/overview"
+        "https://stytch.com/docs/consumer-auth/build-auth/theming",
+        "https://stytch.com/docs/multi-tenant-auth/enterprise-ready/admin-portal"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1588,7 +1621,7 @@
         "pt": "O painel da Stytch inclui análises de autenticação: contagens diárias/semanais/mensais de usuários ativos, taxas de sucesso e falha da autenticação por método, tendências de novos cadastros e taxas de cadastro de MFA. A Logs API (/logs) oferece suporte à consulta programática de eventos de autenticação para pipelines de análise personalizados. O Device Intelligence adiciona à visão de análises as tendências de sinais de fraude e risco.",
         "zh": "Stytch 控制台包含认证分析：每日/每周/每月活跃用户数、按方式的认证成功和失败率、新注册趋势以及 MFA 注册率。Logs API（/logs）支持以编程方式查询认证事件，用于自定义分析管道。Device Intelligence 在分析视图中增加了欺诈和风险信号趋势。"
       },
-      "links": ["https://stytch.com/docs/api/logs-search"],
+      "links": ["https://stytch.com/docs/resources/workspace-management/event-logs"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1603,7 +1636,7 @@
         "pt": "SDKs oficiais da Stytch disponíveis para: JavaScript (vanilla, React, React Native, Next.js), iOS (Swift), Android (Kotlin), Node.js, Python, Ruby, Go, Java e .NET (C#). SDKs de frontend separados para navegador/móvel e SDKs de backend para o gerenciamento no servidor. O SDK JavaScript de frontend trata o gerenciamento de session tokens, a verificação local de JWT e a renovação de tokens automaticamente. A Stytch também oferece uma variante específica para B2B de cada SDK.",
         "zh": "官方 Stytch SDK 适用于：JavaScript（原生、React、React Native、Next.js）、iOS（Swift）、Android（Kotlin）、Node.js、Python、Ruby、Go、Java 和 .NET（C#）。浏览器/移动端的前端 SDK 与服务端管理的后端 SDK 是分开的。前端 JavaScript SDK 自动处理会话令牌管理、本地 JWT 验证和令牌刷新。Stytch 还为每个 SDK 提供 B2B 专用变体。"
       },
-      "links": ["https://stytch.com/docs/sdks"],
+      "links": ["https://stytch.com/docs/consumer-auth/build-auth/custom/via-sdk"],
       "values": [
         "JavaScript",
         "TypeScript",
@@ -1633,7 +1666,7 @@
         "pt": "A Stytch oferece uma Management API REST abrangente que cobre todos os recursos de identidade: usuários, sessões, fatores de autenticação, organizações, RBAC, conexões SSO, conexões SCIM e clientes M2M. A API usa autenticação por par de chaves secreta/pública. Limites de taxa se aplicam por projeto. Todos os endpoints retornam respostas JSON estruturadas com códigos de erro consistentes.",
         "zh": "Stytch 提供全面的 REST Management API，涵盖所有身份资源：用户、会话、认证因素、组织、RBAC、SSO 连接、SCIM 连接和 M2M 客户端。API 使用密钥/公钥对认证。速率限制按项目应用。所有端点均返回结构化的 JSON 响应，错误代码一致。"
       },
-      "links": ["https://stytch.com/docs/api"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1648,7 +1681,7 @@
         "pt": "A Stytch impõe limites de taxa em todos os endpoints da API. Os endpoints de autenticação (envio de OTP, envio de magic link, authenticate) têm limite de taxa por usuário e por IP para evitar abusos. Os limites exatos variam conforme o tipo de endpoint e o nível do plano. Os planos Enterprise têm limites de taxa mais altos. As respostas de limite de taxa retornam HTTP 429 com um cabeçalho Retry-After. Os limites específicos por endpoint estão documentados na referência da API.",
         "zh": "Stytch 对所有 API 端点强制执行速率限制。认证端点（OTP 发送、魔法链接发送、authenticate）按用户和按 IP 进行速率限制，以防止滥用。具体的速率限制阈值因端点类型和方案层级而异。Enterprise 方案有更高的速率限制。速率限制响应返回带有 Retry-After 标头的 HTTP 429。具体的按端点限制记载于 API 参考中。"
       },
-      "links": ["https://stytch.com/docs/api"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/overview"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1663,7 +1696,7 @@
         "pt": "A Stytch é API-first e não tem um runtime de extensibilidade hospedado (sem 'Actions' no estilo Auth0, em que a Stytch executa o seu código). A extensibilidade é obtida por: (1) webhooks para fluxos de trabalho orientados a eventos pós-autenticação, (2) combinação de chamadas à API da Stytch com lógica de backend personalizada antes/depois da autenticação e (3) uso da Stytch como provedor OIDC/SAML no qual uma camada de orquestração downstream pode se conectar. Não há construtor visual de fluxos nem ambiente de execução de código em sandbox.",
         "zh": "Stytch 以 API 优先，没有托管的扩展运行时（没有 Auth0 风格的由 Stytch 执行您的代码的“Actions”）。扩展通过以下方式实现：（1）用于事件驱动的认证后工作流的 Webhook，（2）在认证前后将 Stytch API 调用与自定义后端逻辑组合，以及（3）将 Stytch 用作下游编排层可接入的 OIDC/SAML 提供方。没有可视化流程构建器或沙箱代码执行环境。"
       },
-      "links": ["https://stytch.com/docs/api/webhooks-overview"],
+      "links": ["https://stytch.com/docs/resources/workspace-management/webhooks"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1678,7 +1711,7 @@
         "pt": "A Stytch não tem um runtime de extensibilidade hospedado em que o código do desenvolvedor seja executado (sem sistema de Actions). O TypeScript é totalmente compatível com todo o código de SDK de cliente e de servidor que os desenvolvedores escrevem e hospedam — os SDKs vêm com tipos TypeScript nativos. No entanto, o conceito de 'TypeScript em Actions' (scripts de extensibilidade hospedados) não se aplica, pois a Stytch não tem esse ambiente de execução hospedado.",
         "zh": "Stytch 没有执行开发者代码的托管扩展运行时（没有 Actions 系统）。对于开发者自己编写和托管的所有客户端和服务端 Stytch SDK 代码，完全支持 TypeScript——SDK 附带原生 TypeScript 类型。但是，“Actions 中的 TypeScript”（托管扩展脚本）这一概念并不适用，因为 Stytch 没有此类托管执行环境。"
       },
-      "links": ["https://stytch.com/docs/sdks"],
+      "links": ["https://stytch.com/docs/consumer-auth/build-auth/custom/via-sdk"],
       "plans": []
     },
     {
@@ -1693,7 +1726,7 @@
         "pt": "Domínios personalizados são compatíveis para todos os endpoints de API e páginas de login hospedadas. Um domínio personalizado é necessário para a configuração do relying party ID do WebAuthn/passkey (que precisa corresponder ao domínio de origem). Os certificados TLS de domínios personalizados são gerenciados pela Stytch por provisionamento automatizado de certificados. Disponível em todos os planos.",
         "zh": "所有 API 端点和托管登录页面均支持自定义域名。设置自定义域名是配置 WebAuthn/通行密钥依赖方 ID（必须与来源域名匹配）所必需的。自定义域名的 TLS 证书由 Stytch 通过自动证书预配管理。所有方案均可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/custom-domain"],
+      "links": ["https://stytch.com/docs/resources/branding/custom-domains"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1738,7 +1771,7 @@
         "pt": "A Stytch não oferece suporte a conexões de banco de dados personalizadas (scripts no estilo Auth0 que encaminham a autenticação a um banco de dados legado). A capacidade equivalente é o fluxo de migração gradual (lazy) da Stytch pelo endpoint /passwords/migrate, que chama um webhook gerenciado pelo desenvolvedor para verificar as credenciais no sistema legado no primeiro login. Isso alcança o mesmo resultado de migração, mas a Stytch não executa scripts dentro da plataforma.",
         "zh": "Stytch 不支持自定义数据库连接（Auth0 风格的将认证代理到旧数据库的脚本）。等效的能力是 Stytch 通过 /passwords/migrate 端点的延迟迁移流程，该流程会调用开发者管理的 Webhook，在首次登录时针对旧系统验证凭证。这实现了相同的迁移结果，但 Stytch 不在平台内运行脚本。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/passwords/migration"],
+      "links": ["https://stytch.com/docs/resources/migrations/migrating-user-data"],
       "plans": []
     },
     {
@@ -1753,7 +1786,7 @@
         "pt": "A Stytch oferece suporte nativo a webhooks para os principais eventos de autenticação e de ciclo de vida: login, cadastro, conclusão de MFA, criação de sessão, exclusão de usuário, eventos de conexão SSO, eventos de provisionamento SCIM e mais. Os endpoints de webhook são registrados pelo painel da Stytch. Os payloads são assinados com uma assinatura HMAC-SHA256 para verificação. Uma lógica de nova tentativa com backoff exponencial é aplicada em respostas não 2xx.",
         "zh": "Stytch 原生支持针对关键认证和生命周期事件的 Webhook：登录、注册、MFA 完成、会话创建、用户删除、SSO 连接事件、SCIM 预配事件等。Webhook 端点通过 Stytch 控制台注册。载荷使用 HMAC-SHA256 签名以便验证。对非 2xx 响应应用带指数退避的重试逻辑。"
       },
-      "links": ["https://stytch.com/docs/api/webhooks-overview"],
+      "links": ["https://stytch.com/docs/resources/workspace-management/webhooks"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1768,10 +1801,7 @@
         "pt": "A interface de login hospedada e os componentes StytchUI prontos da Stytch oferecem suporte à personalização por um objeto de configuração de tema (URL do logotipo, cor primária, estilos de botão, família de fonte). A abordagem de SDK headless permite HTML/CSS 100% personalizado para equipes que preferem construir do zero. Os modelos de e-mail são personalizáveis separadamente com HTML e variáveis de modelo.",
         "zh": "Stytch 的托管登录 UI 和预构建的 StytchUI 组件支持通过主题配置对象（徽标 URL、主色、按钮样式、字体系列）进行自定义。无头 SDK 方式允许倾向于从头构建的团队使用 100% 自定义的 HTML/CSS。邮件模板可使用 HTML 和模板变量单独自定义。"
       },
-      "links": [
-        "https://stytch.com/docs/sdks/javascript-sdk/ui-components",
-        "https://stytch.com/docs/consumer/guides/ui"
-      ],
+      "links": ["https://stytch.com/docs/consumer-auth/build-auth/theming"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1786,7 +1816,7 @@
         "pt": "A configuração de SMTP personalizado e de provedor de e-mail de terceiros é compatível. A Stytch pode encaminhar e-mails transacionais de autenticação (magic links, códigos OTP, e-mails de convite) por um servidor SendGrid, Postmark, Mailgun ou SMTP personalizado configurado. Usar um domínio de remetente próprio permite e-mails totalmente com a sua marca, de um endereço de remetente personalizado. Disponível nos planos Growth e Enterprise.",
         "zh": "支持自定义 SMTP 和第三方邮件提供方配置。Stytch 可以通过已配置的 SendGrid、Postmark、Mailgun 或自定义 SMTP 服务器路由事务性认证邮件（魔法链接、OTP 验证码、邀请邮件）。使用自定义发件人域名可以从自定义发件地址发送完全品牌化的邮件。Growth 和 Enterprise 方案可用。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/emails/custom-smtp"],
+      "links": ["https://stytch.com/docs/resources/branding/custom-email-domains"],
       "plans": ["Growth", "Enterprise"]
     },
     {
@@ -1801,7 +1831,7 @@
         "pt": "A Stytch oferece modelos de e-mail HTML personalizáveis para todos os e-mails de autenticação: magic links, códigos OTP por e-mail, redefinição de senha e convites. Os modelos oferecem suporte à substituição de variáveis para nome do usuário, código OTP e tempo de expiração. Os modelos personalizados são configurados pelo painel da Stytch. Várias variantes de modelo por tipo de e-mail permitem testes A/B ou conteúdo específico por locale.",
         "zh": "Stytch 为所有认证邮件提供可自定义的 HTML 邮件模板：魔法链接、邮箱 OTP 验证码、密码重置和邀请。模板支持用户名、OTP 验证码和有效期的变量替换。自定义模板通过 Stytch 控制台配置。每种邮件类型可有多个模板变体，用于 A/B 测试或特定语言环境的内容。"
       },
-      "links": ["https://stytch.com/docs/consumer/guides/emails/custom-templates"],
+      "links": ["https://stytch.com/docs/resources/branding/custom-email-templates"],
       "plans": ["Free", "Growth", "Enterprise"]
     },
     {
@@ -1817,8 +1847,8 @@
         "zh": "可通过 trusted_metadata 和 untrusted_metadata 字段向 Stytch 会话 JWT 和 OIDC 令牌添加自定义声明。用户资料中的元数据字段可在令牌载荷中访问。此外，Stytch OIDC 配置支持自定义声明映射。Stytch 会话 JWT 默认包含认证因素、会话时间戳和用户元数据。"
       },
       "links": [
-        "https://stytch.com/docs/consumer/guides/sessions/jwts",
-        "https://stytch.com/docs/api/sessions-authenticate"
+        "https://stytch.com/docs/consumer-auth/manage-sessions/jwts-and-tokens",
+        "https://stytch.com/docs/api-reference/consumer/api/sessions/authenticate-session"
       ],
       "plans": ["Free", "Growth", "Enterprise"]
     },
@@ -1894,7 +1924,7 @@
         "pt": "A Stytch não lançou, em meados de 2025, suporte dedicado de autenticação para agentes de IA ou servidores MCP (Model Context Protocol). Tokens M2M (Client Credentials) estão disponíveis para a autenticação de serviço a serviço e podem ser usados em contextos agênticos, mas não há produto de autenticação específico para MCP, troca de tokens para permissões delegadas de agentes nem primitivo de identidade de agente.",
         "zh": "截至 2025 年年中，Stytch 尚未发布针对 AI 智能体或 MCP（Model Context Protocol）服务器的专用认证支持。M2M 令牌（客户端凭证）可用于服务对服务认证，并可用于智能体场景，但没有 MCP 专用的认证产品、用于委托智能体权限的令牌交换，或智能体身份原语。"
       },
-      "links": ["https://stytch.com/docs/api/m2m-client"],
+      "links": ["https://stytch.com/docs/api-reference/consumer/api/m2m/m2m-client-object"],
       "plans": []
     },
     {
@@ -1911,7 +1941,7 @@
       },
       "links": [
         "https://stytch.com/blog/remote-mcp-stytch-cloudflare/",
-        "https://stytch.com/docs/resources/security-and-trust/security"
+        "https://www.twilio.com/en-us/legal/security-overview"
       ],
       "plans": []
     },
@@ -1933,7 +1963,7 @@
         "pt": "Nenhum roteiro público de PQC, whitepaper nem declaração do trust center foi encontrado para a Stytch. A documentação de segurança/confiança descreve a conformidade com SOC 2 Tipo II, ISO 27001 e HIPAA, mas não menciona prontidão quântica.",
         "zh": "未找到 Stytch 的公开后量子路线图、白皮书或信任中心声明。其安全/信任文档描述了 SOC 2 Type II、ISO 27001 和 HIPAA 合规，但没有提及量子就绪。"
       },
-      "links": ["https://stytch.com/docs/resources/security-and-trust/compliance"],
+      "links": ["https://stytch.com/docs/resources/policies/security-and-trust/compliance/overview"],
       "plans": []
     },
     {
