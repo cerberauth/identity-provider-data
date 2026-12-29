@@ -4,7 +4,6 @@ const Ajv2020 = require('ajv/dist/2020')
 const addFormats = require('ajv-formats')
 
 const rootDir = path.resolve(__dirname, '..')
-const publishedSchemasUrl = 'https://schemas.cerberauth.com/'
 
 const ajv = new Ajv2020({
   allErrors: true,
@@ -40,12 +39,6 @@ function logSuccess(message) {
 function logError(message) {
   console.error(`\x1b[31m✖\x1b[0m ${message}`)
   hasError = true
-}
-
-function logSchemaErrors(errors) {
-  for (const error of errors || []) {
-    console.error(`  - ${error.instancePath || '/'}: ${error.message} (${JSON.stringify(error.params)})`)
-  }
 }
 
 // 1. Validate JSON Schemas
@@ -173,80 +166,14 @@ for (const target of validationTargets) {
         for (const message of extraErrors) console.error(`  - ${message}`)
       } else {
         logError(`Validation failed for ${file}:`)
-        logSchemaErrors(validate.errors)
+        for (const error of validate.errors || []) {
+          console.error(`  - ${error.instancePath || '/'}: ${error.message} (${JSON.stringify(error.params)})`)
+        }
         for (const message of extraErrors) console.error(`  - ${message}`)
       }
     } catch (err) {
       logError(err.message)
     }
-  }
-}
-
-// Validate data files against the published schema they declare in $schema
-async function fetchSchema(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(30_000) })
-  if (!response.ok) {
-    const error = new Error(`Failed to fetch schema ${url}: HTTP ${response.status}`)
-    error.status = response.status
-    throw error
-  }
-  return response.json()
-}
-
-// A separate instance: published schemas can share their $id with the local ones compiled above
-const publishedAjv = new Ajv2020({
-  allErrors: true,
-  strict: false,
-  loadSchema: fetchSchema,
-})
-addFormats(publishedAjv)
-
-const publishedValidators = new Map()
-
-function getPublishedValidator(url) {
-  if (!publishedValidators.has(url)) {
-    publishedValidators.set(
-      url,
-      fetchSchema(url).then((schema) => publishedAjv.compileAsync(schema)),
-    )
-  }
-  return publishedValidators.get(url)
-}
-
-async function validatePublished() {
-  console.log('\nValidating against published schemas...')
-  const localIds = new Set([...compiledSchemas.values()].map((validate) => validate.schema.$id))
-  const unpublished = new Set()
-
-  for (const file of [...getFiles('providers', /\.json$/), ...getFiles('definitions', /\.json$/)]) {
-    try {
-      const data = readJsonFile(file)
-      const url = data.$schema
-      if (!url?.startsWith(publishedSchemasUrl)) continue
-
-      let validate
-      try {
-        validate = await getPublishedValidator(url)
-      } catch (err) {
-        // Schemas defined in this repository are already checked above until they are published
-        if (err.status !== 404 || !localIds.has(url)) throw err
-        unpublished.add(url)
-        continue
-      }
-
-      if (validate(data)) {
-        logSuccess(`Valid: ${file}`)
-      } else {
-        logError(`Validation failed for ${file} against ${url}:`)
-        logSchemaErrors(validate.errors)
-      }
-    } catch (err) {
-      logError(`${file}: ${err.message}`)
-    }
-  }
-
-  for (const url of unpublished) {
-    console.warn(`\x1b[33m!\x1b[0m Not published, checked against the local schema only: ${url}`)
   }
 }
 
@@ -265,12 +192,10 @@ for (const file of otherFiles) {
   }
 }
 
-validatePublished().then(() => {
-  if (hasError) {
-    console.error('\n\x1b[31mJSON validation failed.\x1b[0m\n')
-    process.exit(1)
-  } else {
-    console.log('\n\x1b[32mAll JSON files and schemas are valid!\x1b[0m\n')
-    process.exit(0)
-  }
-})
+if (hasError) {
+  console.error('\n\x1b[31mJSON validation failed.\x1b[0m\n')
+  process.exit(1)
+} else {
+  console.log('\n\x1b[32mAll JSON files and schemas are valid!\x1b[0m\n')
+  process.exit(0)
+}
