@@ -1,0 +1,1185 @@
+{
+  "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
+  "name": "Uni-ID Libra",
+  "abstract": {
+    "en": "Japanese customer identity and access management (CIAM) product developed by Nomura Research Institute (NRI) for consumer-facing services. It covers customer ID consolidation, single sign-on with OpenID Connect and SAML 2.0, passkeys and one-time passwords, consent management, SCIM provisioning, risk-based authentication and My Number Card integration, and is certified for OpenID Connect, FAPI 1.0 and FAPI 2.0. Offered as on-premises software or as a cloud service, with quote-based pricing. The Uni-ID range also includes Uni-ID Libra FIDO, Uni-ID MFA and Uni-ID Wallet Connector.",
+    "es": "Producto japonés de gestión de identidades y accesos de clientes (CIAM) desarrollado por Nomura Research Institute (NRI) para servicios orientados al consumidor. Cubre la unificación de identidades de clientes, el inicio de sesión único con OpenID Connect y SAML 2.0, passkeys y contraseñas de un solo uso, la gestión de consentimientos, el aprovisionamiento SCIM, la autenticación basada en el riesgo y la integración con la tarjeta My Number, y está certificado para OpenID Connect, FAPI 1.0 y FAPI 2.0. Se ofrece como software local o como servicio en la nube, con precios bajo presupuesto. La gama Uni-ID incluye además Uni-ID Libra FIDO, Uni-ID MFA y Uni-ID Wallet Connector.",
+    "ja": "野村総合研究所（NRI）が消費者向けサービス用に開発した、日本の顧客 ID 管理・認証（CIAM）製品。顧客 ID の統合、OpenID Connect と SAML 2.0 によるシングルサインオン、パスキーとワンタイムパスワード、同意管理、SCIM プロビジョニング、リスクベース認証、マイナンバーカード連携に対応し、OpenID Connect、FAPI 1.0、FAPI 2.0 の認定を取得しています。オンプレミス向けソフトウェアまたはクラウドサービスとして提供され、料金は個別見積もりです。Uni-ID シリーズには Uni-ID Libra FIDO、Uni-ID MFA、Uni-ID Wallet Connector もあります。",
+    "de": "Japanisches Produkt für Customer Identity and Access Management (CIAM), von Nomura Research Institute (NRI) für verbraucherorientierte Dienste entwickelt. Es deckt die Zusammenführung von Kunden-IDs, Single Sign-on mit OpenID Connect und SAML 2.0, Passkeys und Einmalpasswörter, Einwilligungsverwaltung, SCIM-Provisionierung, risikobasierte Authentifizierung und die Anbindung der My-Number-Karte ab und ist für OpenID Connect, FAPI 1.0 und FAPI 2.0 zertifiziert. Erhältlich als On-Premises-Software oder Cloud-Dienst, Preise auf Anfrage. Zur Uni-ID-Reihe gehören außerdem Uni-ID Libra FIDO, Uni-ID MFA und Uni-ID Wallet Connector.",
+    "pt": "Produto japonês de gerenciamento de identidade e acesso de clientes (CIAM) desenvolvido pela Nomura Research Institute (NRI) para serviços voltados ao consumidor. Abrange a unificação de identidades de clientes, single sign-on com OpenID Connect e SAML 2.0, passkeys e senhas de uso único, gestão de consentimento, provisionamento SCIM, autenticação baseada em risco e integração com o cartão My Number, e é certificado para OpenID Connect, FAPI 1.0 e FAPI 2.0. Oferecido como software on-premises ou serviço em nuvem, com preço sob orçamento. A linha Uni-ID inclui também Uni-ID Libra FIDO, Uni-ID MFA e Uni-ID Wallet Connector.",
+    "zh": "野村综合研究所（NRI）面向消费者服务开发的日本客户身份与访问管理（CIAM）产品。涵盖客户 ID 整合、基于 OpenID Connect 和 SAML 2.0 的单点登录、通行密钥与一次性密码、同意管理、SCIM 账号供应、基于风险的认证以及个人编号卡对接，并通过了 OpenID Connect、FAPI 1.0 和 FAPI 2.0 认证。提供本地部署软件和云服务两种形式，价格需询价。Uni-ID 系列还包括 Uni-ID Libra FIDO、Uni-ID MFA 和 Uni-ID Wallet Connector。"
+  },
+  "identifier": "uni-id-libra",
+  "aliases": ["Uni-ID"],
+  "status": "active",
+  "deploymentModels": ["saas", "self_hosted"],
+  "targetAudience": ["ciam", "b2c"],
+  "tags": ["japanese", "ciam", "open-banking"],
+  "icon": {
+    "contentUrl": "https://nacho.cerberauth.com/logos/uni-id-libra.svg"
+  },
+  "website": {
+    "en": "https://uni-id.nri.co.jp/"
+  },
+  "license": "Proprietary",
+  "openSource": {
+    "isOpenSource": false
+  },
+  "governance": "vendor_led",
+  "nationality": "Japan",
+  "vendor": {
+    "name": "Nomura Research Institute",
+    "url": {
+      "en": "https://www.nri.com/en",
+      "ja": "https://www.nri.com/jp"
+    }
+  },
+  "foundedYear": 2008,
+  "headquarters": {
+    "country": "JP",
+    "city": "Tokyo"
+  },
+  "pricing": {
+    "hasFreeTier": false,
+    "pricingModel": "custom",
+    "pricingUrl": {
+      "en": "https://uni-id.nri.co.jp/service/libra"
+    },
+    "hasEnterprisePlan": true,
+    "contactSalesRequired": true,
+    "pricingLastVerified": "2026-12-29",
+    "plans": [
+      {
+        "name": "Software",
+        "price": {
+          "en": "Contact sales",
+          "es": "Contactar con ventas",
+          "ja": "営業へお問い合わせください",
+          "de": "Vertrieb kontaktieren",
+          "pt": "Fale com vendas",
+          "zh": "联系销售"
+        },
+        "deployment": "self_hosted"
+      },
+      {
+        "name": "Cloud Service",
+        "price": {
+          "en": "Contact sales",
+          "es": "Contactar con ventas",
+          "ja": "営業へお問い合わせください",
+          "de": "Vertrieb kontaktieren",
+          "pt": "Fale com vendas",
+          "zh": "联系销售"
+        },
+        "deployment": "saas"
+      }
+    ]
+  },
+  "lastVerified": "2026-12-29",
+  "features": [
+    {
+      "identifier": "username_and_password_authentication",
+      "status": "supported",
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "social_sign_in_authentication",
+      "status": "supported",
+      "description": {
+        "en": "Login with external accounts, including social providers such as Google, LINE and Yahoo! JAPAN.",
+        "es": "Inicio de sesión con cuentas externas, incluidos proveedores sociales como Google, LINE y Yahoo! JAPAN.",
+        "ja": "Google、LINE、Yahoo! JAPAN などのソーシャルアカウントを含む外部アカウントでのログインに対応します。",
+        "de": "Anmeldung mit externen Konten, darunter soziale Anbieter wie Google, LINE und Yahoo! JAPAN.",
+        "pt": "Login com contas externas, incluindo provedores sociais como Google, LINE e Yahoo! JAPAN.",
+        "zh": "支持使用外部账号登录，包括 Google、LINE、Yahoo! JAPAN 等社交账号。"
+      },
+      "links": [
+        "https://uni-id.nri.co.jp/service/libra",
+        "https://www.kuppingercole.com/research/ev80161/nri-secure-technologies-uni-id-libra-2-4"
+      ],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "passkey_authentication",
+      "status": "supported",
+      "description": {
+        "en": "FIDO passwordless authentication with passkeys, certified as a FIDO Universal Server.",
+        "es": "Autenticación FIDO sin contraseña con passkeys, certificada como servidor FIDO universal.",
+        "ja": "パスキーによる FIDO パスワードレス認証。FIDO ユニバーサルサーバーとして認定されています。",
+        "de": "Passwortlose FIDO-Authentifizierung mit Passkeys, als FIDO Universal Server zertifiziert.",
+        "pt": "Autenticação FIDO sem senha com passkeys, certificada como servidor FIDO universal.",
+        "zh": "基于通行密钥的 FIDO 无密码认证，已获得 FIDO 通用服务器认证。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "email_passwordless_authentication",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "phone_passwordless_authentication",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "magic_link_authentication",
+      "status": "supported",
+      "description": {
+        "en": "Single-use login link sent by email, added in version 2.2.",
+        "es": "Enlace de inicio de sesión de un solo uso enviado por correo, añadido en la versión 2.2.",
+        "ja": "メールで送る使い捨てのログインリンク。バージョン 2.2 で追加されました。",
+        "de": "Einmal verwendbarer Anmeldelink per E-Mail, seit Version 2.2.",
+        "pt": "Link de login de uso único enviado por e-mail, adicionado na versão 2.2.",
+        "zh": "通过邮件发送的一次性登录链接，自 2.2 版起提供。"
+      },
+      "links": ["https://www.nri-secure.co.jp/news/2019/0919"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "anonymous_authentication",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "totp_mfa",
+      "status": "supported",
+      "description": {
+        "en": "OATH TOTP with software and hardware tokens.",
+        "es": "OATH TOTP con tokens de software y hardware.",
+        "ja": "ソフトウェアトークンとハードウェアトークンによる OATH TOTP。",
+        "de": "OATH TOTP mit Software- und Hardware-Token.",
+        "pt": "OATH TOTP com tokens de software e hardware.",
+        "zh": "使用软件和硬件令牌的 OATH TOTP。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "hotp_mfa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "u2f_mfa",
+      "status": "supported",
+      "links": ["https://www.nri-secure.co.jp/news/2019/0919"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "webauthn_mfa",
+      "status": "supported",
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "email_code_mfa",
+      "status": "supported",
+      "description": {
+        "en": "One-time passwords by email.",
+        "es": "Contraseñas de un solo uso por correo electrónico.",
+        "ja": "メールによるワンタイムパスワードに対応します。",
+        "de": "Einmalpasswörter per E-Mail.",
+        "pt": "Senhas de uso único por e-mail.",
+        "zh": "支持通过邮件发送一次性密码。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev80161/nri-secure-technologies-uni-id-libra-2-4"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "phone_code_mfa",
+      "status": "supported",
+      "description": {
+        "en": "One-time passwords by SMS or voice call, which need a separate telecom service.",
+        "es": "Contraseñas de un solo uso por SMS o llamada de voz, que requieren un servicio de telecomunicaciones aparte.",
+        "ja": "SMS や音声通話によるワンタイムパスワード。別途通信サービスが必要です。",
+        "de": "Einmalpasswörter per SMS oder Sprachanruf; dafür ist ein separater Telekommunikationsdienst nötig.",
+        "pt": "Senhas de uso único por SMS ou chamada de voz, que exigem um serviço de telecomunicações à parte.",
+        "zh": "通过短信或语音电话发送一次性密码，需另行使用电信服务。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "recovery_code_mfa",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "push_notification_mfa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "adaptive_mfa",
+      "status": "supported",
+      "description": {
+        "en": "Risk-based additional authentication, for example on logins from an unfamiliar device.",
+        "es": "Autenticación adicional basada en el riesgo, por ejemplo al iniciar sesión desde un dispositivo desconocido.",
+        "ja": "普段と異なる端末からのログイン時などに追加認証を要求するリスクベース認証。",
+        "de": "Risikobasierte Zusatzauthentifizierung, etwa bei Anmeldungen von unbekannten Geräten.",
+        "pt": "Autenticação adicional baseada em risco, por exemplo em logins de um dispositivo desconhecido.",
+        "zh": "基于风险的附加认证，例如从陌生设备登录时。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "cisco_duo_mfa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "step_up_authentication",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "oidc_protocol",
+      "status": "supported",
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "saml2_protocol",
+      "status": "supported",
+      "links": ["https://www.nri-secure.co.jp/news/2019/0919"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "ws_federation_protocol",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "machine_to_machine",
+      "status": "supported",
+      "description": {
+        "en": "OAuth 2.0 client credentials grant.",
+        "es": "Flujo client credentials de OAuth 2.0.",
+        "ja": "OAuth 2.0 のクライアントクレデンシャルグラントに対応します。",
+        "de": "OAuth-2.0-Client-Credentials-Grant.",
+        "pt": "Fluxo client credentials do OAuth 2.0.",
+        "zh": "支持 OAuth 2.0 客户端凭据授权。"
+      },
+      "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "oidc_federation",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "saml_federation",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "active_directory_ldap",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "azure_ad_integration",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "bulk_user_import",
+      "status": "supported",
+      "description": {
+        "en": "User data import through SCIM 2.0 APIs.",
+        "es": "Importación de datos de usuario mediante las API SCIM 2.0.",
+        "ja": "SCIM 2.0 API によるユーザーデータのインポート。",
+        "de": "Import von Benutzerdaten über SCIM-2.0-APIs.",
+        "pt": "Importação de dados de usuários pelas APIs SCIM 2.0.",
+        "zh": "通过 SCIM 2.0 API 导入用户数据。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev81343/nri-secure-uni-id-libra-2-7"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "password_hash_import",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "bulk_user_export",
+      "status": "supported",
+      "description": {
+        "en": "User data export through SCIM 2.0 APIs.",
+        "es": "Exportación de datos de usuario mediante las API SCIM 2.0.",
+        "ja": "SCIM 2.0 API によるユーザーデータのエクスポート。",
+        "de": "Export von Benutzerdaten über SCIM-2.0-APIs.",
+        "pt": "Exportação de dados de usuários pelas APIs SCIM 2.0.",
+        "zh": "通过 SCIM 2.0 API 导出用户数据。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev81343/nri-secure-uni-id-libra-2-7"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "bulk_user_update_delete",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "upsert_on_import",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "legacy_username_import",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "mfa_enrollment_import",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "inbound_scim_provisioning",
+      "status": "supported",
+      "description": {
+        "en": "SCIM API for related systems to create, update and delete accounts.",
+        "es": "API SCIM para que los sistemas relacionados creen, actualicen y eliminen cuentas.",
+        "ja": "関連システムからアカウントを作成・更新・削除できる SCIM API。",
+        "de": "SCIM-API, über die angebundene Systeme Konten anlegen, ändern und löschen.",
+        "pt": "API SCIM para que sistemas relacionados criem, atualizem e excluam contas.",
+        "zh": "供关联系统创建、更新和删除账号的 SCIM API。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "outbound_scim_provisioning",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "scim_groups",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "jit_provisioning",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "lazy_migration",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "self_service_profile_management",
+      "status": "supported",
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "account_linking",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "user_blocking",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "user_metadata",
+      "status": "supported",
+      "description": {
+        "en": "User attributes follow an extensible JSON schema.",
+        "es": "Los atributos de usuario siguen un esquema JSON ampliable.",
+        "ja": "ユーザー属性は拡張可能な JSON スキーマで定義されます。",
+        "de": "Benutzerattribute folgen einem erweiterbaren JSON-Schema.",
+        "pt": "Os atributos de usuário seguem um esquema JSON extensível.",
+        "zh": "用户属性采用可扩展的 JSON 模式。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "app_metadata",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "metadata_size_limits",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "user_search",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "rbac",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "organizations_multitenancy",
+      "status": "partial",
+      "description": {
+        "en": "Group accounts manage several users together, such as a household. No B2B organization model is documented.",
+        "es": "Las cuentas de grupo gestionan varios usuarios juntos, como un hogar. No se documenta un modelo de organizaciones B2B.",
+        "ja": "世帯などの複数ユーザーをグループアカウントとしてまとめて管理できます。B2B 向けの組織モデルは公開情報にありません。",
+        "de": "Gruppenkonten verwalten mehrere Benutzer gemeinsam, etwa einen Haushalt. Ein B2B-Organisationsmodell ist nicht dokumentiert.",
+        "pt": "Contas de grupo gerenciam vários usuários em conjunto, como uma família. Não há modelo de organizações B2B documentado.",
+        "zh": "群组账号可将多名用户（如一个家庭）统一管理。公开资料未提及 B2B 组织模型。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "password_strength_policy",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "username_restrictions",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "progressive_profiling",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "abac",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "fine_grained_authorization",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "api_authorization",
+      "status": "supported",
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "soc2_type2",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "iso_27001",
+      "status": "supported",
+      "description": {
+        "en": "The Uni-ID Libra Cloud Service is certified to ISO/IEC 27001 and ISO/IEC 27017.",
+        "es": "Uni-ID Libra Cloud Service cuenta con las certificaciones ISO/IEC 27001 e ISO/IEC 27017.",
+        "ja": "Uni-ID Libra クラウドサービスは ISO/IEC 27001 と ISO/IEC 27017 の認証を取得しています。",
+        "de": "Der Uni-ID Libra Cloud Service ist nach ISO/IEC 27001 und ISO/IEC 27017 zertifiziert.",
+        "pt": "O Uni-ID Libra Cloud Service é certificado pelas normas ISO/IEC 27001 e ISO/IEC 27017.",
+        "zh": "Uni-ID Libra 云服务已通过 ISO/IEC 27001 和 ISO/IEC 27017 认证。"
+      },
+      "links": ["https://uni-id.nri.co.jp/news/20261116"],
+      "plans": ["Cloud Service"]
+    },
+    {
+      "identifier": "hipaa_baa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pci_dss",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "csa_star",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "fedramp",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "gdpr_data_export",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "gdpr_right_to_erasure",
+      "status": "supported",
+      "description": {
+        "en": "Users can delete their data. Some restrictions need administrator action.",
+        "es": "Los usuarios pueden eliminar sus datos. Algunas restricciones requieren la intervención de un administrador.",
+        "ja": "ユーザーは自身のデータを削除できます。一部の制限は管理者の操作が必要です。",
+        "de": "Benutzer können ihre Daten löschen. Einige Einschränkungen erfordern einen Administrator.",
+        "pt": "Os usuários podem excluir seus dados. Algumas restrições exigem ação de um administrador.",
+        "zh": "用户可以删除自己的数据，部分限制需要管理员操作。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "consent_management",
+      "status": "supported",
+      "description": {
+        "en": "Terms and attribute-sharing consent, per-purpose consent, consent status display and parental consent.",
+        "es": "Consentimiento de condiciones y de intercambio de atributos, consentimiento por finalidad, consulta del estado y consentimiento parental.",
+        "ja": "規約同意と属性連携の同意管理、目的ごとの同意取得、同意状態の可視化、親権者同意に対応します。",
+        "de": "Einwilligung in Bedingungen und Attributweitergabe, zweckbezogene Einwilligung, Statusanzeige und elterliche Zustimmung.",
+        "pt": "Consentimento de termos e de compartilhamento de atributos, consentimento por finalidade, visualização do status e consentimento dos pais.",
+        "zh": "支持条款与属性共享同意、按目的征得同意、同意状态可视化以及监护人同意。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "region_deployment",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "private_cloud_deployment",
+      "status": "supported",
+      "description": {
+        "en": "Single-tenant hosting or deployment on the customer's own IaaS.",
+        "es": "Alojamiento monoinquilino o despliegue en la IaaS del cliente.",
+        "ja": "シングルテナントのホスティング、または顧客の IaaS への導入。",
+        "de": "Single-Tenant-Hosting oder Betrieb auf der IaaS des Kunden.",
+        "pt": "Hospedagem single-tenant ou implantação na IaaS do cliente.",
+        "zh": "单租户托管，或部署在客户自有的 IaaS 上。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "audit_log_retention",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "audit_log_streaming",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "security_center",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "encryption_at_rest",
+      "status": "supported",
+      "description": {
+        "en": "Identity data is encrypted with MySQL Transparent Data Encryption.",
+        "es": "Los datos de identidad se cifran con MySQL Transparent Data Encryption.",
+        "ja": "ID データは MySQL の透過的データ暗号化で暗号化されます。",
+        "de": "Identitätsdaten werden mit MySQL Transparent Data Encryption verschlüsselt.",
+        "pt": "Os dados de identidade são criptografados com MySQL Transparent Data Encryption.",
+        "zh": "身份数据使用 MySQL 透明数据加密进行加密。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "encryption_in_transit",
+      "status": "supported",
+      "description": {
+        "en": "Certified against FAPI 2.0, which requires TLS 1.2 or later.",
+        "es": "Certificado conforme a FAPI 2.0, que exige TLS 1.2 o superior.",
+        "ja": "TLS 1.2 以上を必須とする FAPI 2.0 の認定を取得しています。",
+        "de": "Nach FAPI 2.0 zertifiziert, das TLS 1.2 oder höher vorschreibt.",
+        "pt": "Certificado conforme o FAPI 2.0, que exige TLS 1.2 ou superior.",
+        "zh": "已通过要求 TLS 1.2 及以上版本的 FAPI 2.0 认证。"
+      },
+      "links": ["https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "customer_managed_keys",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "bot_detection",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "brute_force_protection",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "suspicious_ip_throttling",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "breached_password_detection",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "credential_guard",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "tenant_acl",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "device_fingerprinting",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "per_org_branding",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "per_org_mfa_policy",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "hosted_login_page",
+      "status": "supported",
+      "description": {
+        "en": "Libra serves the consumer-facing web screens, which the customer can restyle.",
+        "es": "Libra sirve las pantallas web para el consumidor, cuyo diseño puede adaptar el cliente.",
+        "ja": "消費者向けの Web 画面を Libra が提供し、顧客はデザインを調整できます。",
+        "de": "Libra liefert die Weboberflächen für Endkunden aus, die der Kunde anpassen kann.",
+        "pt": "O Libra fornece as telas web para o consumidor, que o cliente pode personalizar.",
+        "zh": "Libra 提供面向消费者的网页界面，客户可调整其样式。"
+      },
+      "links": ["https://uni-id.nri.co.jp/case/uni-id-libra_tbs"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "embedded_login",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "white_label",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "localization",
+      "status": "partial",
+      "description": {
+        "en": "The email language follows the user's preference or browser locale. The scope of UI localization is not documented.",
+        "es": "El idioma de los correos sigue la preferencia del usuario o la configuración del navegador. No se documenta el alcance de la localización de la interfaz.",
+        "ja": "メールの言語はユーザーの設定またはブラウザのロケールに従います。画面の多言語対応の範囲は公開されていません。",
+        "de": "Die E-Mail-Sprache richtet sich nach der Benutzereinstellung oder dem Browser. Der Umfang der UI-Lokalisierung ist nicht dokumentiert.",
+        "pt": "O idioma dos e-mails segue a preferência do usuário ou o navegador. O alcance da localização da interface não é documentado.",
+        "zh": "邮件语言取决于用户偏好或浏览器区域设置。界面本地化范围未公开。"
+      },
+      "links": ["https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "prebuilt_ui_components",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "login_analytics",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "sdk_coverage",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "management_api",
+      "status": "supported",
+      "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "authentication_api_rate_limits",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "actions_extensibility",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "typescript_in_actions",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "custom_domain",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "deploy_cli",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "terraform_provider",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "custom_database_connections",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "native_webhooks",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "universal_login_customization",
+      "status": "supported",
+      "description": {
+        "en": "Screen templates, fonts and spacing can be adapted to brand guidelines.",
+        "es": "Las plantillas de pantalla, las tipografías y los espaciados pueden adaptarse a las guías de marca.",
+        "ja": "画面テンプレート、フォント、余白をブランドガイドラインに合わせて調整できます。",
+        "de": "Seitenvorlagen, Schriften und Abstände lassen sich an Markenrichtlinien anpassen.",
+        "pt": "Modelos de tela, fontes e espaçamentos podem ser adaptados às diretrizes da marca.",
+        "zh": "页面模板、字体和留白可按品牌规范调整。"
+      },
+      "links": ["https://uni-id.nri.co.jp/case/uni-id-libra_tbs", "https://uni-id.nri.co.jp/case/uni-id-libra_sst"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "custom_email_provider",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "email_templates",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "custom_oidc_claims",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "nocode_flow_builder",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "identity_proofing",
+      "status": "supported",
+      "description": {
+        "en": "Identity verification with the My Number Card through the Digital Agency's authentication app, and an eKYC connector.",
+        "es": "Verificación de identidad con la tarjeta My Number mediante la aplicación de autenticación de la Agencia Digital, y un conector eKYC.",
+        "ja": "デジタル庁の認証アプリを使ったマイナンバーカードによる身元確認と、eKYC コネクターに対応します。",
+        "de": "Identitätsprüfung mit der My-Number-Karte über die Authentifizierungs-App der Digitalbehörde sowie ein eKYC-Konnektor.",
+        "pt": "Verificação de identidade com o cartão My Number pelo aplicativo de autenticação da Agência Digital, além de um conector eKYC.",
+        "zh": "通过数字厅认证应用使用个人编号卡进行身份核验，并提供 eKYC 连接器。"
+      },
+      "links": ["https://prtimes.com/main/html/rd/p/000000152.000052432.html"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "decentralized_identity",
+      "status": "partial",
+      "description": {
+        "en": "Verifiable credential issuance and verification through Uni-ID Wallet Connector, a separate product from the same vendor.",
+        "es": "Emisión y verificación de credenciales verificables mediante Uni-ID Wallet Connector, un producto independiente del mismo proveedor.",
+        "ja": "同社の別製品 Uni-ID Wallet Connector により、検証可能クレデンシャルの発行と検証が可能です。",
+        "de": "Ausstellung und Prüfung verifizierbarer Nachweise über Uni-ID Wallet Connector, ein separates Produkt desselben Anbieters.",
+        "pt": "Emissão e verificação de credenciais verificáveis pelo Uni-ID Wallet Connector, um produto separado do mesmo fornecedor.",
+        "zh": "通过同一厂商的独立产品 Uni-ID Wallet Connector 签发和验证可验证凭证。"
+      },
+      "links": ["https://uni-id.nri.co.jp/service/wallet-connector"],
+      "plans": ["Software", "Cloud Service"]
+    },
+    {
+      "identifier": "billing_integration",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "agentic_identity",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_hybrid_key_exchange",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_signature_algorithms",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_migration_roadmap",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_token_encryption",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_mtls_certificates",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "pq_stateful_hash_signatures",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "macaroon_tokens",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "paseto_tokens",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "cwt_cose_tokens",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "biscuit_tokens",
+      "status": "unknown",
+      "plans": []
+    }
+  ],
+  "oidc": {
+    "certified": {
+      "profile": "Basic, Implicit, Hybrid, Config",
+      "version": "1.0",
+      "certificationUrl": "https://openid.net/certification/certified-openid-providers-profiles/"
+    },
+    "features": [
+      {
+        "identifier": "authorization_code_grant",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "refresh_token_grant",
+        "status": "supported",
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "client_credentials_grant",
+        "status": "supported",
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "implicit_grant",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "urn:openid:params:grant-type:ciba",
+        "status": "supported",
+        "links": [
+          "https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR",
+          "https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:device_code",
+        "status": "supported",
+        "links": [
+          "https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR",
+          "https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "password_grant",
+        "status": "supported",
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "rp_initiated_logout",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "pkce_extension",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "par_extension",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "rar_extension",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "jar_extension",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "authorization_endpoint",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "token_endpoint",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "userinfo_endpoint",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "token_revocation_endpoint",
+        "status": "supported",
+        "links": [
+          "https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR",
+          "https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "token_introspection_endpoint",
+        "status": "supported",
+        "links": [
+          "https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR",
+          "https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "device_authorization_endpoint",
+        "status": "supported",
+        "links": [
+          "https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR",
+          "https://www.kuppingercole.com/research/ev80562/nri-securetechnologies-uni-id-libra-2-6"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "openid_connect_discovery_endpoint",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "oauth_authorization_server_metadata_endpoint",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "none_prompt",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "login_prompt",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "consent_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "select_account_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "create_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "none_token_endpoint_auth",
+        "status": "supported",
+        "description": {
+          "en": "Listed in the server metadata of the FAPI 1.0 certification test of version 2.7 (2023), but not in that of version 2.12.",
+          "es": "Figura en los metadatos del servidor de la prueba de certificación FAPI 1.0 de la versión 2.7 (2023), pero no en los de la versión 2.12.",
+          "ja": "バージョン 2.7 の FAPI 1.0 認定テスト（2023 年）のサーバーメタデータには記載がありますが、バージョン 2.12 のものにはありません。",
+          "de": "In den Servermetadaten des FAPI-1.0-Zertifizierungstests von Version 2.7 (2023) aufgeführt, nicht aber in denen von Version 2.12.",
+          "pt": "Consta nos metadados do servidor do teste de certificação FAPI 1.0 da versão 2.7 (2023), mas não nos da versão 2.12.",
+          "zh": "2.7 版 FAPI 1.0 认证测试（2023 年）的服务器元数据中列有该方式，2.12 版的元数据中则没有。"
+        },
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=S9tlgCjqv8wqN"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "client_secret_basic_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "client_secret_post_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "client_secret_jwt_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://www.certification.openid.net/plan-detail.html?public=true&plan=ZqwjviStmt3oR"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "private_key_jwt_token_endpoint_auth",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "tls_client_auth_token_endpoint_auth",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "dynamic_client_registration",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "dynamic_client_registration_management",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "refresh_token_rotation",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "refresh_token_rotation_grace_period",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "dpop",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "fapi_1_0_baseline",
+        "status": "supported",
+        "links": ["https://www.kuppingercole.com/research/ev81432/nri-secure-uni-id-libra"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "fapi_1_0_advanced",
+        "status": "supported",
+        "links": ["https://openid.net/certification/certified-fapi1-adv-openid-providers-profiles/"],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "fapi_2_0_security_profile",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "fapi_2_0_message_signing",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      },
+      {
+        "identifier": "jarm",
+        "status": "supported",
+        "links": [
+          "https://openid.net/certification/certified-fapi-2-0-op-security-profile-final-message-signing-final/"
+        ],
+        "plans": ["Software", "Cloud Service"]
+      }
+    ]
+  }
+}
