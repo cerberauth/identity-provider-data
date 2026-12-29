@@ -1,0 +1,2262 @@
+{
+  "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
+  "name": "GMO TrustLogin",
+  "abstract": {
+    "en": "Japanese cloud identity service (IDaaS) from GMO GlobalSign for workforce identity. It covers single sign-on with SAML, OpenID Connect, form-based and Basic authentication, passkeys and multi-factor authentication, Active Directory and Microsoft Entra ID sync, account provisioning and SaaS management. Cloud only, priced per user per month, with data stored in Japan and ISO/IEC 27001 and 27017 certification.",
+    "es": "Servicio japonés de identidad en la nube (IDaaS) de GMO GlobalSign para la identidad de empleados. Cubre el inicio de sesión único con SAML, OpenID Connect, formularios y autenticación Basic, passkeys y autenticación multifactor, sincronización con Active Directory y Microsoft Entra ID, aprovisionamiento de cuentas y gestión de SaaS. Solo en la nube, con precio por usuario y mes, datos almacenados en Japón y certificaciones ISO/IEC 27001 y 27017.",
+    "ja": "GMO グローバルサインが提供する、従業員向けの日本のクラウド ID 管理サービス（IDaaS）。SAML、OpenID Connect、フォームベース認証、Basic 認証によるシングルサインオン、パスキーと多要素認証、Active Directory と Microsoft Entra ID の連携、ID プロビジョニング、SaaS 管理に対応します。クラウド専用で料金はユーザーごとの月額制。データは日本国内に保存され、ISO/IEC 27001 と 27017 を取得しています。",
+    "de": "Japanischer Cloud-Identitätsdienst (IDaaS) von GMO GlobalSign für Mitarbeiteridentitäten. Er bietet Single Sign-on mit SAML, OpenID Connect, Formular- und Basic-Authentifizierung, Passkeys und Multi-Faktor-Authentifizierung, Synchronisation mit Active Directory und Microsoft Entra ID, Konto-Provisionierung und SaaS-Management. Nur als Cloud-Dienst, Abrechnung pro Benutzer und Monat, Datenspeicherung in Japan, zertifiziert nach ISO/IEC 27001 und 27017.",
+    "pt": "Serviço japonês de identidade em nuvem (IDaaS) da GMO GlobalSign para identidade de colaboradores. Abrange single sign-on com SAML, OpenID Connect, formulários e autenticação Basic, passkeys e autenticação multifator, sincronização com Active Directory e Microsoft Entra ID, provisionamento de contas e gestão de SaaS. Somente em nuvem, com preço por usuário por mês, dados armazenados no Japão e certificações ISO/IEC 27001 e 27017.",
+    "zh": "GMO GlobalSign 推出的日本云身份服务（IDaaS），面向企业员工身份管理。支持基于 SAML、OpenID Connect、表单认证和 Basic 认证的单点登录，通行密钥与多因素认证，Active Directory 和 Microsoft Entra ID 同步，账号供应以及 SaaS 管理。仅提供云服务，按用户按月计费，数据存储在日本，并通过 ISO/IEC 27001 和 27017 认证。"
+  },
+  "identifier": "gmo-trustlogin",
+  "aliases": ["TrustLogin", "GMOトラスト・ログイン", "SKUID"],
+  "status": "active",
+  "deploymentModels": ["saas"],
+  "targetAudience": ["workforce", "b2b"],
+  "tags": ["japanese", "idaas", "saas-management"],
+  "icon": {
+    "contentUrl": "https://nacho.cerberauth.com/logos/gmo-trustlogin.svg"
+  },
+  "website": {
+    "en": "https://trustlogin.com/"
+  },
+  "documentationUrl": {
+    "en": "https://support.trustlogin.com/hc/ja"
+  },
+  "changelogUrl": {
+    "en": "https://news.trustlogin.com/index.php/release"
+  },
+  "statusPageUrl": {
+    "en": "https://trustlogin.com/stability/"
+  },
+  "license": "Proprietary",
+  "openSource": {
+    "isOpenSource": false
+  },
+  "governance": "vendor_led",
+  "nationality": "Japan",
+  "vendor": {
+    "name": "GMO GlobalSign K.K.",
+    "url": {
+      "en": "https://www.globalsign.com/en",
+      "ja": "https://www.globalsign.co.jp/"
+    }
+  },
+  "foundedYear": 2016,
+  "headquarters": {
+    "country": "JP",
+    "city": "Tokyo"
+  },
+  "supportChannels": ["email", "chat", "phone"],
+  "hosting": {
+    "regions": ["JP"]
+  },
+  "sla": {
+    "uptimePercent": 99.9,
+    "url": {
+      "en": "https://trustlogin.com/sla/"
+    },
+    "scope": {
+      "en": "Monthly uptime for Pro and Enterprise contracts or the SLA refund option; 10% of the monthly fee is refunded on request if missed.",
+      "es": "Disponibilidad mensual para contratos Pro y Enterprise o con la opción de reembolso SLA; si no se cumple, se reembolsa el 10 % de la cuota mensual previa solicitud.",
+      "ja": "PRO・Enterprise プランまたは SLA 返金保証オプションの契約者が対象の月間稼働率。下回った場合は申請により当月利用料の 10% を返金します。",
+      "de": "Monatliche Verfügbarkeit für Pro- und Enterprise-Verträge oder mit SLA-Erstattungsoption; bei Unterschreitung werden auf Antrag 10 % der Monatsgebühr erstattet.",
+      "pt": "Disponibilidade mensal para contratos Pro e Enterprise ou com a opção de reembolso de SLA; se não for cumprida, 10% da mensalidade é reembolsado mediante solicitação.",
+      "zh": "面向 Pro、Enterprise 合同或购买 SLA 退款选项的客户的月度可用率；未达标时可申请退还当月费用的 10%。"
+    }
+  },
+  "pricing": {
+    "hasFreeTier": false,
+    "pricingModel": "per_user",
+    "pricingUrl": {
+      "en": "https://trustlogin.com/price/"
+    },
+    "hasEnterprisePlan": false,
+    "contactSalesRequired": false,
+    "currency": "JPY",
+    "pricingLastVerified": "2026-12-29",
+    "plans": [
+      {
+        "name": "SSO Pro + SaaS Management",
+        "price": {
+          "en": "¥500 per user per month, excl. tax (30 users minimum, 12-month contract)",
+          "es": "500 ¥ por usuario al mes, sin impuestos (mínimo 30 usuarios, contrato de 12 meses)",
+          "ja": "月額 500 円/ユーザー（税抜、30 名以上、12 か月契約）",
+          "de": "500 ¥ pro Benutzer und Monat, zzgl. Steuer (mindestens 30 Benutzer, 12 Monate Laufzeit)",
+          "pt": "¥ 500 por usuário por mês, sem impostos (mínimo de 30 usuários, contrato de 12 meses)",
+          "zh": "每用户每月 500 日元（不含税，30 人起，签约 12 个月）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 30,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 500
+            }
+          ]
+        }
+      },
+      {
+        "name": "SSO Pro",
+        "price": {
+          "en": "¥300 per user per month, excl. tax (30 users minimum, 12-month contract)",
+          "es": "300 ¥ por usuario al mes, sin impuestos (mínimo 30 usuarios, contrato de 12 meses)",
+          "ja": "月額 300 円/ユーザー（税抜、30 名以上、12 か月契約）",
+          "de": "300 ¥ pro Benutzer und Monat, zzgl. Steuer (mindestens 30 Benutzer, 12 Monate Laufzeit)",
+          "pt": "¥ 300 por usuário por mês, sem impostos (mínimo de 30 usuários, contrato de 12 meses)",
+          "zh": "每用户每月 300 日元（不含税，30 人起，签约 12 个月）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 30,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 300
+            }
+          ]
+        }
+      },
+      {
+        "name": "SaaS Management",
+        "price": {
+          "en": "¥290 per user per month, excl. tax (30 users minimum, 12-month contract)",
+          "es": "290 ¥ por usuario al mes, sin impuestos (mínimo 30 usuarios, contrato de 12 meses)",
+          "ja": "月額 290 円/ユーザー（税抜、30 名以上、12 か月契約）",
+          "de": "290 ¥ pro Benutzer und Monat, zzgl. Steuer (mindestens 30 Benutzer, 12 Monate Laufzeit)",
+          "pt": "¥ 290 por usuário por mês, sem impostos (mínimo de 30 usuários, contrato de 12 meses)",
+          "zh": "每用户每月 290 日元（不含税，30 人起，签约 12 个月）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 30,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 290
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lastVerified": "2026-12-29",
+  "features": [
+    {
+      "identifier": "username_and_password_authentication",
+      "status": "supported",
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000669602"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "social_sign_in_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "External identity providers are limited to SAML.",
+        "es": "Los proveedores de identidad externos se limitan a SAML.",
+        "ja": "外部 IdP 連携は SAML のみに対応しています。",
+        "de": "Externe Identity-Provider werden nur über SAML angebunden.",
+        "pt": "Os provedores de identidade externos se limitam a SAML.",
+        "zh": "外部身份提供方仅支持 SAML。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://support.trustlogin.com/hc/ja/articles/360000298521"],
+      "plans": []
+    },
+    {
+      "identifier": "passkey_authentication",
+      "status": "supported",
+      "description": {
+        "en": "Passwordless sign-in with passkeys and FIDO2 security keys, up to 10 authenticators per user.",
+        "es": "Inicio de sesión sin contraseña con passkeys y llaves de seguridad FIDO2, hasta 10 autenticadores por usuario.",
+        "ja": "パスキーや FIDO2 セキュリティキーによるパスワードレスログイン。1 ユーザーあたり認証器を最大 10 台登録できます。",
+        "de": "Passwortlose Anmeldung mit Passkeys und FIDO2-Sicherheitsschlüsseln, bis zu 10 Authentifikatoren pro Benutzer.",
+        "pt": "Login sem senha com passkeys e chaves de segurança FIDO2, até 10 autenticadores por usuário.",
+        "zh": "使用通行密钥和 FIDO2 安全密钥进行无密码登录，每位用户最多可注册 10 个认证器。"
+      },
+      "links": [
+        "https://trustlogin.com/functions/fido_auth.html",
+        "https://support.trustlogin.com/hc/ja/articles/25789958680089"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "email_passwordless_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "Not among the passwordless options, which are passkeys, push notifications and desktop SSO.",
+        "es": "No figura entre las opciones sin contraseña: passkeys, notificaciones push y SSO de escritorio.",
+        "ja": "パスワードレスの選択肢はパスキー、プッシュ通知、デスクトップ SSO のみです。",
+        "de": "Gehört nicht zu den passwortlosen Verfahren: Passkeys, Push-Benachrichtigungen und Desktop-SSO.",
+        "pt": "Não está entre as opções sem senha: passkeys, notificações push e SSO de desktop.",
+        "zh": "无密码方式仅有通行密钥、推送通知和桌面 SSO。"
+      },
+      "links": ["https://trustlogin.com/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "phone_passwordless_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "Not among the passwordless options, which are passkeys, push notifications and desktop SSO.",
+        "es": "No figura entre las opciones sin contraseña: passkeys, notificaciones push y SSO de escritorio.",
+        "ja": "パスワードレスの選択肢はパスキー、プッシュ通知、デスクトップ SSO のみです。",
+        "de": "Gehört nicht zu den passwortlosen Verfahren: Passkeys, Push-Benachrichtigungen und Desktop-SSO.",
+        "pt": "Não está entre as opções sem senha: passkeys, notificações push e SSO de desktop.",
+        "zh": "无密码方式仅有通行密钥、推送通知和桌面 SSO。"
+      },
+      "links": ["https://trustlogin.com/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "magic_link_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "Not among the passwordless options, which are passkeys, push notifications and desktop SSO.",
+        "es": "No figura entre las opciones sin contraseña: passkeys, notificaciones push y SSO de escritorio.",
+        "ja": "パスワードレスの選択肢はパスキー、プッシュ通知、デスクトップ SSO のみです。",
+        "de": "Gehört nicht zu den passwortlosen Verfahren: Passkeys, Push-Benachrichtigungen und Desktop-SSO.",
+        "pt": "Não está entre as opções sem senha: passkeys, notificações push e SSO de desktop.",
+        "zh": "无密码方式仅有通行密钥、推送通知和桌面 SSO。"
+      },
+      "links": ["https://trustlogin.com/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "anonymous_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "Every user is a member account registered by an administrator or synced from a directory.",
+        "es": "Cada usuario es una cuenta de miembro registrada por un administrador o sincronizada desde un directorio.",
+        "ja": "すべての利用者は、管理者が登録するかディレクトリから同期したメンバーアカウントです。",
+        "de": "Jeder Benutzer ist ein Mitgliedskonto, das ein Administrator anlegt oder das aus einem Verzeichnis synchronisiert wird.",
+        "pt": "Todo usuário é uma conta de membro cadastrada por um administrador ou sincronizada de um diretório.",
+        "zh": "所有用户都是由管理员注册或从目录同步的成员账号。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000037826"],
+      "plans": []
+    },
+    {
+      "identifier": "totp_mfa",
+      "status": "supported",
+      "description": {
+        "en": "One-time passwords from Google Authenticator, Microsoft Authenticator, Authy or Duo.",
+        "es": "Contraseñas de un solo uso con Google Authenticator, Microsoft Authenticator, Authy o Duo.",
+        "ja": "Google Authenticator、Microsoft Authenticator、Authy、Duo によるワンタイムパスワード。",
+        "de": "Einmalpasswörter mit Google Authenticator, Microsoft Authenticator, Authy oder Duo.",
+        "pt": "Senhas de uso único com Google Authenticator, Microsoft Authenticator, Authy ou Duo.",
+        "zh": "支持通过 Google Authenticator、Microsoft Authenticator、Authy 或 Duo 生成一次性密码。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000446982"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "hotp_mfa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "u2f_mfa",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "webauthn_mfa",
+      "status": "partial",
+      "description": {
+        "en": "Passkeys and security keys replace the password at sign-in. Their use as a second factor after a password is not documented.",
+        "es": "Las passkeys y llaves de seguridad sustituyen la contraseña al iniciar sesión. No se documenta su uso como segundo factor tras la contraseña.",
+        "ja": "パスキーとセキュリティキーはログイン時のパスワードの代わりになります。パスワード後の第 2 要素としての利用は記載がありません。",
+        "de": "Passkeys und Sicherheitsschlüssel ersetzen bei der Anmeldung das Passwort. Eine Nutzung als zweiter Faktor nach dem Passwort ist nicht dokumentiert.",
+        "pt": "Passkeys e chaves de segurança substituem a senha no login. O uso como segundo fator após a senha não é documentado.",
+        "zh": "通行密钥和安全密钥在登录时替代密码。未见其作为密码之后第二因素的文档说明。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/25789958680089"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "email_code_mfa",
+      "status": "supported",
+      "description": {
+        "en": "One-time password sent by email, with configurable validity and lockout.",
+        "es": "Contraseña de un solo uso enviada por correo, con validez y bloqueo configurables.",
+        "ja": "メールで送るワンタイムパスワード。有効期間とロック回数を設定できます。",
+        "de": "Einmalpasswort per E-Mail mit einstellbarer Gültigkeit und Sperre.",
+        "pt": "Senha de uso único enviada por e-mail, com validade e bloqueio configuráveis.",
+        "zh": "通过邮件发送一次性密码，有效期和锁定次数可配置。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/50225663779993"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "phone_code_mfa",
+      "status": "not_supported",
+      "description": {
+        "en": "One-time passwords come from an authenticator app or email; SMS is not offered.",
+        "es": "Las contraseñas de un solo uso llegan por app de autenticación o correo; no hay SMS.",
+        "ja": "ワンタイムパスワードは認証アプリかメールのみで、SMS には対応していません。",
+        "de": "Einmalpasswörter kommen aus einer Authenticator-App oder per E-Mail; SMS wird nicht angeboten.",
+        "pt": "As senhas de uso único vêm de um app autenticador ou por e-mail; não há SMS.",
+        "zh": "一次性密码仅通过认证应用或邮件提供，不支持短信。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://support.trustlogin.com/hc/ja/articles/360000446982"],
+      "plans": []
+    },
+    {
+      "identifier": "recovery_code_mfa",
+      "status": "not_supported",
+      "description": {
+        "en": "A lost authenticator is handled by re-assigning the one-time password option; no backup codes are described.",
+        "es": "La pérdida del autenticador se resuelve reasignando la opción de contraseña de un solo uso; no se describen códigos de respaldo.",
+        "ja": "認証アプリを利用できなくなった場合はワンタイムパスワードの再割り当てで対応します。バックアップコードの記載はありません。",
+        "de": "Bei Verlust des Authentifikators wird die Einmalpasswort-Option neu zugewiesen; Backup-Codes sind nicht beschrieben.",
+        "pt": "A perda do autenticador é resolvida reatribuindo a opção de senha de uso único; não há códigos de backup descritos.",
+        "zh": "认证器丢失时需重新分配一次性密码功能，未提及备用恢复码。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/14946930670617"],
+      "plans": []
+    },
+    {
+      "identifier": "push_notification_mfa",
+      "status": "supported",
+      "description": {
+        "en": "Approval in the TrustLogin mobile app replaces password entry and can be combined with one-time passwords and IP restrictions.",
+        "es": "La aprobación en la app móvil TrustLogin sustituye la contraseña y puede combinarse con contraseñas de un solo uso y restricciones de IP.",
+        "ja": "TrustLogin モバイルアプリでの承認がパスワード入力の代わりになり、ワンタイムパスワードや IP アドレス制限と併用できます。",
+        "de": "Die Bestätigung in der TrustLogin-App ersetzt die Passworteingabe und lässt sich mit Einmalpasswörtern und IP-Beschränkungen kombinieren.",
+        "pt": "A aprovação no app TrustLogin substitui a digitação da senha e pode ser combinada com senhas de uso único e restrições de IP.",
+        "zh": "在 TrustLogin 手机应用中批准即可代替输入密码，并可与一次性密码和 IP 限制组合使用。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4404154127641"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "adaptive_mfa",
+      "status": "partial",
+      "description": {
+        "en": "Extra factors are required only from outside the allowed IP addresses. There is no risk scoring.",
+        "es": "Solo se exigen factores adicionales fuera de las direcciones IP permitidas. No hay puntuación de riesgo.",
+        "ja": "許可された IP アドレス以外からのアクセスにのみ追加認証を求めます。リスクスコアリングはありません。",
+        "de": "Zusätzliche Faktoren werden nur außerhalb der erlaubten IP-Adressen verlangt. Es gibt keine Risikobewertung.",
+        "pt": "Fatores adicionais são exigidos apenas fora dos endereços IP permitidos. Não há pontuação de risco.",
+        "zh": "仅当访问来自允许的 IP 地址之外时要求额外认证因素，不提供风险评分。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000440721"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "cisco_duo_mfa",
+      "status": "not_supported",
+      "description": {
+        "en": "No Duo integration for sign-in; the Duo Mobile app can be used as a generic TOTP authenticator.",
+        "es": "Sin integración de Duo para el inicio de sesión; la app Duo Mobile sirve como autenticador TOTP genérico.",
+        "ja": "ログイン用の Duo 連携はありません。Duo のアプリは汎用の TOTP 認証アプリとして利用できます。",
+        "de": "Keine Duo-Integration für die Anmeldung; die Duo-App lässt sich als normaler TOTP-Authentifikator nutzen.",
+        "pt": "Sem integração com o Duo no login; o app Duo pode ser usado como autenticador TOTP comum.",
+        "zh": "登录环节不集成 Duo；Duo 应用可作为通用 TOTP 认证器使用。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://support.trustlogin.com/hc/ja/articles/360000446982"],
+      "plans": []
+    },
+    {
+      "identifier": "step_up_authentication",
+      "status": "partial",
+      "description": {
+        "en": "Network-based step-up at sign-in: a client certificate, device certificate, one-time password or cookie check outside the allowed IP addresses.",
+        "es": "Refuerzo basado en la red al iniciar sesión: certificado de cliente o de dispositivo, contraseña de un solo uso o cookie fuera de las IP permitidas.",
+        "ja": "ログイン時のネットワークに応じた追加認証。許可 IP アドレス外ではクライアント証明書、デバイス証明書、ワンタイムパスワード、Cookie 認証を求めます。",
+        "de": "Netzwerkabhängige Zusatzprüfung bei der Anmeldung: außerhalb der erlaubten IPs Client- oder Gerätezertifikat, Einmalpasswort oder Cookie-Prüfung.",
+        "pt": "Verificação extra no login conforme a rede: certificado de cliente ou de dispositivo, senha de uso único ou cookie fora dos IPs permitidos.",
+        "zh": "登录时基于网络的增强认证：在允许的 IP 之外需要客户端证书、设备证书、一次性密码或 Cookie 验证。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000440721"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "oidc_protocol",
+      "status": "supported",
+      "description": {
+        "en": "OpenID Provider since August 2026, using the authorization code flow with mandatory PKCE.",
+        "es": "Proveedor OpenID desde agosto de 2026, con el flujo de código de autorización y PKCE obligatorio.",
+        "ja": "2026 年 8 月から OpenID プロバイダーに対応。PKCE 必須の認可コードフローを使用します。",
+        "de": "OpenID-Provider seit August 2026, mit Authorization-Code-Flow und verpflichtendem PKCE.",
+        "pt": "Provedor OpenID desde agosto de 2026, com fluxo de código de autorização e PKCE obrigatório.",
+        "zh": "自 2026 年 8 月起支持作为 OpenID 提供方，使用强制 PKCE 的授权码流程。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/61548432377497",
+        "https://portal.trustlogin.com/.well-known/openid-configuration"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+      "addOn": {
+        "name": "OIDC authentication",
+        "price": {
+          "en": "¥100 per ID per month, excl. tax",
+          "es": "100 ¥ por ID al mes, sin impuestos",
+          "ja": "月額 100 円/ID（税抜）",
+          "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+          "pt": "¥ 100 por ID por mês, sem impostos",
+          "zh": "每个 ID 每月 100 日元（不含税）"
+        },
+        "amount": 100,
+        "period": "month",
+        "unit": "user",
+        "plans": ["SaaS Management"]
+      }
+    },
+    {
+      "identifier": "saml2_protocol",
+      "status": "supported",
+      "description": {
+        "en": "SAML identity provider on every plan. Sign-in through an external SAML identity provider (SP-initiated only) needs an SSO plan.",
+        "es": "Proveedor de identidad SAML en todos los planes. El inicio de sesión con un proveedor SAML externo (solo iniciado por el SP) requiere un plan SSO.",
+        "ja": "すべてのプランで SAML の IdP として動作します。外部 SAML IdP によるログイン（SP Initiated のみ）には SSO プランが必要です。",
+        "de": "SAML-Identity-Provider in allen Tarifen. Die Anmeldung über einen externen SAML-Provider (nur SP-initiiert) erfordert einen SSO-Tarif.",
+        "pt": "Provedor de identidade SAML em todos os planos. O login por um provedor SAML externo (apenas iniciado pelo SP) exige um plano SSO.",
+        "zh": "所有套餐均可作为 SAML 身份提供方。通过外部 SAML 身份提供方登录（仅支持 SP 发起）需要 SSO 套餐。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://support.trustlogin.com/hc/ja/articles/360000298521"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "ws_federation_protocol",
+      "status": "not_supported",
+      "description": {
+        "en": "Not among the single sign-on methods: SAML, OpenID Connect, form-based and Basic authentication.",
+        "es": "No figura entre los métodos de inicio de sesión único: SAML, OpenID Connect, formularios y autenticación Basic.",
+        "ja": "シングルサインオンの方式は SAML、OpenID Connect、フォームベース認証、Basic 認証です。",
+        "de": "Gehört nicht zu den SSO-Verfahren: SAML, OpenID Connect, Formular- und Basic-Authentifizierung.",
+        "pt": "Não está entre os métodos de SSO: SAML, OpenID Connect, formulários e autenticação Basic.",
+        "zh": "单点登录方式仅包括 SAML、OpenID Connect、表单认证和 Basic 认证。"
+      },
+      "links": ["https://trustlogin.com/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "machine_to_machine",
+      "status": "not_supported",
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "oidc_federation",
+      "status": "not_supported",
+      "description": {
+        "en": "External identity providers are limited to SAML.",
+        "es": "Los proveedores de identidad externos se limitan a SAML.",
+        "ja": "外部 IdP 連携は SAML のみに対応しています。",
+        "de": "Externe Identity-Provider werden nur über SAML angebunden.",
+        "pt": "Os provedores de identidade externos se limitam a SAML.",
+        "zh": "外部身份提供方仅支持 SAML。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://support.trustlogin.com/hc/ja/articles/360000298521"],
+      "plans": []
+    },
+    {
+      "identifier": "saml_federation",
+      "status": "supported",
+      "description": {
+        "en": "External SAML identity providers such as Salesforce or Microsoft Entra ID, SP-initiated only.",
+        "es": "Proveedores de identidad SAML externos como Salesforce o Microsoft Entra ID, solo iniciado por el SP.",
+        "ja": "Salesforce や Microsoft Entra ID などの外部 SAML IdP に対応（SP Initiated のみ）。",
+        "de": "Externe SAML-Identity-Provider wie Salesforce oder Microsoft Entra ID, nur SP-initiiert.",
+        "pt": "Provedores de identidade SAML externos, como Salesforce ou Microsoft Entra ID, apenas iniciado pelo SP.",
+        "zh": "支持 Salesforce、Microsoft Entra ID 等外部 SAML 身份提供方，仅支持 SP 发起。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000298521", "https://trustlogin.com/price/"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "active_directory_ldap",
+      "status": "supported",
+      "description": {
+        "en": "Active Directory sync and authentication through a connector, desktop SSO with Integrated Windows Authentication, and LDAP directories through LDAP Manager.",
+        "es": "Sincronización y autenticación con Active Directory mediante un conector, SSO de escritorio con autenticación integrada de Windows y directorios LDAP mediante LDAP Manager.",
+        "ja": "コネクターによる Active Directory の同期と認証、統合 Windows 認証によるデスクトップ SSO、LDAP Manager 経由の LDAP ディレクトリ連携。",
+        "de": "Synchronisation und Authentifizierung mit Active Directory über einen Connector, Desktop-SSO mit integrierter Windows-Authentifizierung und LDAP-Verzeichnisse über LDAP Manager.",
+        "pt": "Sincronização e autenticação com Active Directory por um conector, SSO de desktop com Autenticação Integrada do Windows e diretórios LDAP via LDAP Manager.",
+        "zh": "通过连接器实现 Active Directory 同步与认证，使用集成 Windows 身份验证的桌面 SSO，并通过 LDAP Manager 对接 LDAP 目录。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/10236737527321",
+        "https://support.trustlogin.com/hc/ja/articles/360000668322",
+        "https://trustlogin.com/price/"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "azure_ad_integration",
+      "status": "supported",
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4409171935385", "https://trustlogin.com/price/"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "bulk_user_import",
+      "status": "supported",
+      "description": {
+        "en": "CSV upload of members.",
+        "es": "Carga de miembros mediante CSV.",
+        "ja": "CSV によるメンバーの一括登録。",
+        "de": "Upload von Mitgliedern per CSV.",
+        "pt": "Upload de membros por CSV.",
+        "zh": "通过 CSV 批量导入成员。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/4409702618137",
+        "https://support.trustlogin.com/hc/ja/articles/360000345421"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "password_hash_import",
+      "status": "not_supported",
+      "description": {
+        "en": "CSV import takes plain-text passwords, which must meet the complexity rules.",
+        "es": "La importación CSV admite contraseñas en texto plano que cumplan las reglas de complejidad.",
+        "ja": "CSV 一括登録で指定できるのは、複雑さの条件を満たす平文のパスワードです。",
+        "de": "Der CSV-Import erwartet Klartext-Passwörter, die die Komplexitätsregeln erfüllen.",
+        "pt": "A importação CSV recebe senhas em texto simples que atendam às regras de complexidade.",
+        "zh": "CSV 导入使用明文密码，且须满足复杂度要求。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000037826"],
+      "plans": []
+    },
+    {
+      "identifier": "bulk_user_export",
+      "status": "supported",
+      "description": {
+        "en": "CSV export of all members.",
+        "es": "Exportación en CSV de todos los miembros.",
+        "ja": "全メンバーを CSV でエクスポートできます。",
+        "de": "CSV-Export aller Mitglieder.",
+        "pt": "Exportação em CSV de todos os membros.",
+        "zh": "可将全部成员导出为 CSV。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4409702618137"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "bulk_user_update_delete",
+      "status": "supported",
+      "description": {
+        "en": "Bulk update and deletion by CSV or from the admin console.",
+        "es": "Actualización y eliminación masivas por CSV o desde la consola de administración.",
+        "ja": "CSV または管理ページから一括で更新・削除できます。",
+        "de": "Massenaktualisierung und -löschung per CSV oder in der Verwaltungskonsole.",
+        "pt": "Atualização e exclusão em massa por CSV ou pelo console de administração.",
+        "zh": "可通过 CSV 或管理控制台批量更新和删除。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/4409702618137",
+        "https://support.trustlogin.com/hc/ja/articles/900000267986"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "upsert_on_import",
+      "status": "partial",
+      "description": {
+        "en": "One CSV file can mix CREATE, UPDATE and DELETE rows, but each row states its action.",
+        "es": "Un mismo CSV puede mezclar filas CREATE, UPDATE y DELETE, pero cada fila indica su acción.",
+        "ja": "1 つの CSV に CREATE・UPDATE・DELETE の行を混在できますが、行ごとに操作の指定が必要です。",
+        "de": "Eine CSV-Datei kann CREATE-, UPDATE- und DELETE-Zeilen mischen, jede Zeile gibt aber ihre Aktion an.",
+        "pt": "Um CSV pode combinar linhas CREATE, UPDATE e DELETE, mas cada linha informa sua ação.",
+        "zh": "同一 CSV 可混合 CREATE、UPDATE 和 DELETE 行，但每行需指定操作。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4409702618137"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "legacy_username_import",
+      "status": "partial",
+      "description": {
+        "en": "A login ID other than the email address, up to 320 half-width letters, digits and symbols.",
+        "es": "Un ID de inicio de sesión distinto del correo, de hasta 320 letras, dígitos y símbolos de ancho medio.",
+        "ja": "メールアドレス以外のログイン ID を半角英数記号 320 文字以内で登録できます。",
+        "de": "Eine von der E-Mail-Adresse abweichende Login-ID mit bis zu 320 Buchstaben, Ziffern und Symbolen (halbe Breite).",
+        "pt": "Um ID de login diferente do e-mail, com até 320 letras, números e símbolos de meia largura.",
+        "zh": "可设置不同于邮箱地址的登录 ID，最多 320 个半角字母、数字和符号。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000037826"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "mfa_enrollment_import",
+      "status": "not_supported",
+      "description": {
+        "en": "Member CSV files carry no MFA data; each member enrolls their own authenticator.",
+        "es": "Los CSV de miembros no incluyen datos de MFA; cada miembro registra su autenticador.",
+        "ja": "メンバー CSV に多要素認証の情報は含まれず、各メンバーが認証アプリを登録します。",
+        "de": "Mitglieder-CSVs enthalten keine MFA-Daten; jedes Mitglied registriert seinen Authentifikator selbst.",
+        "pt": "Os CSVs de membros não trazem dados de MFA; cada membro cadastra o próprio autenticador.",
+        "zh": "成员 CSV 不含多因素认证数据，每位成员需自行注册认证器。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/4409702618137",
+        "https://support.trustlogin.com/hc/ja/articles/360000446982"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "inbound_scim_provisioning",
+      "status": "supported",
+      "description": {
+        "en": "SCIM 2.0 from Microsoft Entra ID, Bundle, LDAP Manager and other sources.",
+        "es": "SCIM 2.0 desde Microsoft Entra ID, Bundle, LDAP Manager y otras fuentes.",
+        "ja": "Microsoft Entra ID、Bundle、LDAP Manager などから SCIM 2.0 で同期します。",
+        "de": "SCIM 2.0 aus Microsoft Entra ID, Bundle, LDAP Manager und weiteren Quellen.",
+        "pt": "SCIM 2.0 a partir do Microsoft Entra ID, Bundle, LDAP Manager e outras fontes.",
+        "zh": "支持从 Microsoft Entra ID、Bundle、LDAP Manager 等来源进行 SCIM 2.0 同步。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4409171935385", "https://trustlogin.com/price/"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "outbound_scim_provisioning",
+      "status": "supported",
+      "description": {
+        "en": "ID provisioning to supported SaaS applications, over SCIM or application APIs.",
+        "es": "Aprovisionamiento de identidades en las aplicaciones SaaS compatibles, mediante SCIM o las API de las aplicaciones.",
+        "ja": "対応 SaaS アプリへ SCIM または各アプリの API で ID プロビジョニングします。",
+        "de": "ID-Provisionierung in unterstützte SaaS-Anwendungen über SCIM oder deren APIs.",
+        "pt": "Provisionamento de identidades nos aplicativos SaaS compatíveis, via SCIM ou APIs dos aplicativos.",
+        "zh": "通过 SCIM 或应用 API 向受支持的 SaaS 应用进行账号供应。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/52580617376153", "https://trustlogin.com/price/"],
+      "plans": ["SSO Pro + SaaS Management", "SaaS Management"]
+    },
+    {
+      "identifier": "scim_groups",
+      "status": "partial",
+      "description": {
+        "en": "Group provisioning is available for some of the supported applications.",
+        "es": "El aprovisionamiento de grupos está disponible en algunas de las aplicaciones compatibles.",
+        "ja": "グループのプロビジョニングは一部の対応アプリで利用できます。",
+        "de": "Gruppen-Provisionierung ist für einige der unterstützten Anwendungen verfügbar.",
+        "pt": "O provisionamento de grupos está disponível para alguns dos aplicativos compatíveis.",
+        "zh": "部分受支持的应用提供用户组供应。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/61233936162457",
+        "https://support.trustlogin.com/hc/ja/articles/52580617376153"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SaaS Management"]
+    },
+    {
+      "identifier": "jit_provisioning",
+      "status": "not_supported",
+      "description": {
+        "en": "Accounts must already exist in TrustLogin before signing in through an external SAML identity provider.",
+        "es": "Las cuentas deben existir en TrustLogin antes de iniciar sesión con un proveedor SAML externo.",
+        "ja": "外部 SAML IdP でログインするには、事前に TrustLogin のアカウントが必要です。",
+        "de": "Konten müssen vor der Anmeldung über einen externen SAML-Provider bereits in TrustLogin existieren.",
+        "pt": "As contas precisam existir no TrustLogin antes do login por um provedor SAML externo.",
+        "zh": "通过外部 SAML 身份提供方登录前，账号必须已存在于 TrustLogin 中。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000298521"],
+      "plans": []
+    },
+    {
+      "identifier": "lazy_migration",
+      "status": "not_supported",
+      "description": {
+        "en": "Accounts must be registered or synced before the first sign-in.",
+        "es": "Las cuentas deben registrarse o sincronizarse antes del primer inicio de sesión.",
+        "ja": "初回ログインの前にアカウントの登録か同期が必要です。",
+        "de": "Konten müssen vor der ersten Anmeldung angelegt oder synchronisiert sein.",
+        "pt": "As contas precisam ser cadastradas ou sincronizadas antes do primeiro login.",
+        "zh": "账号必须在首次登录前完成注册或同步。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/900000037826",
+        "https://support.trustlogin.com/hc/ja/articles/360000298521"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "self_service_profile_management",
+      "status": "supported",
+      "description": {
+        "en": "My Page portal for profile, password and registered devices; administrators choose which fields members can edit.",
+        "es": "Portal Mi página para perfil, contraseña y dispositivos registrados; los administradores eligen qué campos pueden editar los miembros.",
+        "ja": "マイページでプロフィール、パスワード、登録デバイスを管理できます。編集できる項目は管理者が指定します。",
+        "de": "Portal „My Page“ für Profil, Passwort und registrierte Geräte; Administratoren legen die editierbaren Felder fest.",
+        "pt": "Portal Minha Página para perfil, senha e dispositivos registrados; os administradores definem os campos editáveis.",
+        "zh": "通过“我的页面”门户管理个人资料、密码和已注册设备；可编辑字段由管理员决定。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/900001547666",
+        "https://support.trustlogin.com/hc/ja/articles/4887703588761"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "account_linking",
+      "status": "partial",
+      "description": {
+        "en": "Active Directory and external SAML sign-in attach to an existing member, matched by email or login ID, alongside the TrustLogin password. Members do not link social accounts themselves.",
+        "es": "Active Directory y SAML externo se asocian a un miembro existente, por correo o ID de inicio de sesión, junto a la contraseña de TrustLogin. Los miembros no vinculan cuentas sociales.",
+        "ja": "Active Directory や外部 SAML のログインは、メールアドレスまたはログイン ID で既存メンバーに紐づき、TrustLogin のパスワードと併用できます。メンバー自身によるソーシャルアカウント連携はありません。",
+        "de": "Active Directory und externes SAML werden per E-Mail oder Login-ID einem bestehenden Mitglied zugeordnet, neben dem TrustLogin-Passwort. Soziale Konten verknüpfen Mitglieder nicht selbst.",
+        "pt": "Active Directory e SAML externo são vinculados a um membro existente, por e-mail ou ID de login, junto com a senha do TrustLogin. Os membros não vinculam contas sociais.",
+        "zh": "Active Directory 和外部 SAML 登录按邮箱或登录 ID 关联到已有成员，可与 TrustLogin 密码并用。成员不能自行绑定社交账号。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360007829973",
+        "https://support.trustlogin.com/hc/ja/articles/4409933261849"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "user_blocking",
+      "status": "supported",
+      "description": {
+        "en": "Administrators can suspend member accounts.",
+        "es": "Los administradores pueden suspender cuentas de miembros.",
+        "ja": "管理者はメンバーのアカウントを停止できます。",
+        "de": "Administratoren können Mitgliedskonten sperren.",
+        "pt": "Os administradores podem suspender contas de membros.",
+        "zh": "管理员可停用成员账号。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000267986"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "user_metadata",
+      "status": "partial",
+      "description": {
+        "en": "Members can edit standard profile fields when allowed; custom attributes are managed by administrators.",
+        "es": "Los miembros pueden editar los campos estándar del perfil si se les permite; los atributos personalizados los gestionan los administradores.",
+        "ja": "許可されたメンバーは標準のプロフィール項目を編集できます。カスタム属性は管理者が管理します。",
+        "de": "Mitglieder können bei Freigabe die Standardprofilfelder bearbeiten; benutzerdefinierte Attribute verwalten Administratoren.",
+        "pt": "Os membros editam os campos padrão do perfil quando permitido; atributos personalizados são geridos por administradores.",
+        "zh": "获准的成员可编辑标准资料字段，自定义属性由管理员管理。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/900001547666",
+        "https://support.trustlogin.com/hc/ja/articles/900000183506"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "app_metadata",
+      "status": "supported",
+      "description": {
+        "en": "Custom attributes set by administrators, individually or by CSV.",
+        "es": "Atributos personalizados definidos por los administradores, uno a uno o por CSV.",
+        "ja": "管理者が個別または CSV で設定するカスタム属性。",
+        "de": "Benutzerdefinierte Attribute, von Administratoren einzeln oder per CSV gesetzt.",
+        "pt": "Atributos personalizados definidos pelos administradores, individualmente ou por CSV.",
+        "zh": "管理员可逐个或通过 CSV 设置自定义属性。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000637102"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "metadata_size_limits",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "user_search",
+      "status": "supported",
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000119383"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "rbac",
+      "status": "partial",
+      "description": {
+        "en": "Delegated administrator permissions by area, and application assignment by member or group. No custom roles for application access.",
+        "es": "Permisos de administrador delegados por área y asignación de aplicaciones por miembro o grupo. Sin roles personalizados de acceso a aplicaciones.",
+        "ja": "領域ごとの管理者権限の委任と、メンバーやグループ単位のアプリ割り当て。アプリ利用のカスタムロールはありません。",
+        "de": "Delegierte Administratorrechte je Bereich und App-Zuweisung nach Mitglied oder Gruppe. Keine eigenen Rollen für den App-Zugriff.",
+        "pt": "Permissões de administrador delegadas por área e atribuição de aplicativos por membro ou grupo. Sem funções personalizadas de acesso a aplicativos.",
+        "zh": "按功能领域委派管理员权限，并按成员或用户组分配应用。不支持自定义应用访问角色。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360005506073",
+        "https://support.trustlogin.com/hc/ja/articles/900001155623"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "organizations_multitenancy",
+      "status": "partial",
+      "description": {
+        "en": "Paid add-on that lets a parent company manage SSO settings and share them with group companies.",
+        "es": "Complemento de pago que permite a una empresa matriz gestionar la configuración de SSO y compartirla con las empresas del grupo.",
+        "ja": "有料オプションで、代表会社が SSO 設定を一元管理し、グループ各社に共有できます。",
+        "de": "Kostenpflichtiges Add-on, mit dem eine Muttergesellschaft SSO-Einstellungen verwaltet und mit Konzerngesellschaften teilt.",
+        "pt": "Complemento pago que permite à empresa controladora gerenciar as configurações de SSO e compartilhá-las com as empresas do grupo.",
+        "zh": "付费附加功能，母公司可统一管理 SSO 设置并共享给集团各公司。"
+      },
+      "links": ["https://trustlogin.com/functions/", "https://trustlogin.com/price/"],
+      "plans": [],
+      "addOn": {
+        "name": "Inter-organization Federation",
+        "price": {
+          "en": "¥200 per ID per month, excl. tax",
+          "es": "200 ¥ por ID al mes, sin impuestos",
+          "ja": "月額 200 円/ID（税抜）",
+          "de": "200 ¥ pro ID und Monat, zzgl. Steuer",
+          "pt": "¥ 200 por ID por mês, sem impostos",
+          "zh": "每个 ID 每月 200 日元（不含税）"
+        },
+        "amount": 200,
+        "period": "month",
+        "unit": "user"
+      }
+    },
+    {
+      "identifier": "password_strength_policy",
+      "status": "supported",
+      "description": {
+        "en": "Length, character classes, expiry and password history.",
+        "es": "Longitud, tipos de caracteres, caducidad e historial de contraseñas.",
+        "ja": "文字数、文字種、有効期限、パスワード履歴を設定できます。",
+        "de": "Länge, Zeichenklassen, Ablauf und Passworthistorie.",
+        "pt": "Comprimento, tipos de caracteres, expiração e histórico de senhas.",
+        "zh": "可设置长度、字符类型、有效期和密码历史。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000669602"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "username_restrictions",
+      "status": "partial",
+      "description": {
+        "en": "Fixed format for login IDs (half-width letters, digits and symbols, 320 characters at most); not configurable.",
+        "es": "Formato fijo para los ID de inicio de sesión (letras, dígitos y símbolos de ancho medio, máximo 320); no configurable.",
+        "ja": "ログイン ID の形式は固定（半角英数記号、320 文字以内）で、変更できません。",
+        "de": "Festes Format für Login-IDs (Buchstaben, Ziffern und Symbole halber Breite, höchstens 320 Zeichen); nicht konfigurierbar.",
+        "pt": "Formato fixo para IDs de login (letras, números e símbolos de meia largura, até 320 caracteres); não configurável.",
+        "zh": "登录 ID 格式固定（半角字母、数字和符号，最多 320 个字符），不可配置。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900000037826"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "progressive_profiling",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "abac",
+      "status": "partial",
+      "description": {
+        "en": "Rules on user attributes assign members to groups, which grant applications. There is no policy engine.",
+        "es": "Reglas sobre atributos asignan miembros a grupos, que conceden aplicaciones. No hay motor de políticas.",
+        "ja": "属性に基づく自動割当ルールでメンバーをグループに割り当て、グループ経由でアプリを付与します。ポリシーエンジンはありません。",
+        "de": "Regeln auf Benutzerattributen weisen Mitglieder Gruppen zu, die Anwendungen freigeben. Keine Policy-Engine.",
+        "pt": "Regras sobre atributos atribuem membros a grupos, que concedem aplicativos. Não há mecanismo de políticas.",
+        "zh": "按用户属性的规则将成员分配到用户组，再由用户组授予应用。不提供策略引擎。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/900001155623"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "fine_grained_authorization",
+      "status": "not_supported",
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360005506073",
+        "https://support.trustlogin.com/hc/ja/articles/900001155623"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "api_authorization",
+      "status": "not_supported",
+      "description": {
+        "en": "OIDC applications are limited to the standard openid, profile and email scopes; custom API scopes are not available.",
+        "es": "Las aplicaciones OIDC se limitan a los ámbitos estándar openid, profile y email; no hay ámbitos de API personalizados.",
+        "ja": "OIDC アプリで使えるのは標準の openid・profile・email スコープのみで、独自の API スコープは定義できません。",
+        "de": "OIDC-Anwendungen sind auf die Standard-Scopes openid, profile und email beschränkt; eigene API-Scopes gibt es nicht.",
+        "pt": "Os aplicativos OIDC ficam limitados aos escopos padrão openid, profile e email; não há escopos de API personalizados.",
+        "zh": "OIDC 应用仅限标准的 openid、profile 和 email 范围，不支持自定义 API 范围。"
+      },
+      "links": [
+        "https://portal.trustlogin.com/.well-known/openid-configuration",
+        "https://support.trustlogin.com/hc/ja/articles/61569203507865"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "soc2_type2",
+      "status": "not_supported",
+      "description": {
+        "en": "The security checklist states that no SAS 70 Type II or equivalent audit report is provided.",
+        "es": "La lista de comprobación de seguridad indica que no se facilita ningún informe SAS 70 Tipo II o equivalente.",
+        "ja": "セキュリティチェックリストでは、SAS70 Type2 や同等の監査報告書の提供は「無」とされています。",
+        "de": "Laut Sicherheitscheckliste wird kein SAS-70-Typ-II- oder gleichwertiger Prüfbericht bereitgestellt.",
+        "pt": "A lista de verificação de segurança informa que não é fornecido relatório SAS 70 Tipo II ou equivalente.",
+        "zh": "安全检查清单注明不提供 SAS 70 Type II 或同等审计报告。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "iso_27001",
+      "status": "supported",
+      "description": {
+        "en": "ISO/IEC 27001 and ISO/IEC 27017.",
+        "es": "ISO/IEC 27001 e ISO/IEC 27017.",
+        "ja": "ISO/IEC 27001 と ISO/IEC 27017 を取得しています。",
+        "de": "ISO/IEC 27001 und ISO/IEC 27017.",
+        "pt": "ISO/IEC 27001 e ISO/IEC 27017.",
+        "zh": "已通过 ISO/IEC 27001 和 ISO/IEC 27017 认证。"
+      },
+      "links": [
+        "https://trustlogin.com/security/",
+        "https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "hipaa_baa",
+      "status": "not_supported",
+      "description": {
+        "en": "Not listed; the published certifications are ISO/IEC 27001 and 27017.",
+        "es": "No figura; las certificaciones publicadas son ISO/IEC 27001 y 27017.",
+        "ja": "記載はありません。公表されている認証は ISO/IEC 27001 と 27017 です。",
+        "de": "Nicht aufgeführt; veröffentlicht sind die Zertifizierungen ISO/IEC 27001 und 27017.",
+        "pt": "Não listado; as certificações publicadas são ISO/IEC 27001 e 27017.",
+        "zh": "未列出；公开的认证为 ISO/IEC 27001 和 27017。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "pci_dss",
+      "status": "not_supported",
+      "description": {
+        "en": "Not listed; the published certifications are ISO/IEC 27001 and 27017.",
+        "es": "No figura; las certificaciones publicadas son ISO/IEC 27001 y 27017.",
+        "ja": "記載はありません。公表されている認証は ISO/IEC 27001 と 27017 です。",
+        "de": "Nicht aufgeführt; veröffentlicht sind die Zertifizierungen ISO/IEC 27001 und 27017.",
+        "pt": "Não listado; as certificações publicadas são ISO/IEC 27001 e 27017.",
+        "zh": "未列出；公开的认证为 ISO/IEC 27001 和 27017。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "csa_star",
+      "status": "not_supported",
+      "description": {
+        "en": "Not listed; the published certifications are ISO/IEC 27001 and 27017.",
+        "es": "No figura; las certificaciones publicadas son ISO/IEC 27001 y 27017.",
+        "ja": "記載はありません。公表されている認証は ISO/IEC 27001 と 27017 です。",
+        "de": "Nicht aufgeführt; veröffentlicht sind die Zertifizierungen ISO/IEC 27001 und 27017.",
+        "pt": "Não listado; as certificações publicadas são ISO/IEC 27001 e 27017.",
+        "zh": "未列出；公开的认证为 ISO/IEC 27001 和 27017。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "fedramp",
+      "status": "not_supported",
+      "description": {
+        "en": "Not listed; the published certifications are ISO/IEC 27001 and 27017.",
+        "es": "No figura; las certificaciones publicadas son ISO/IEC 27001 y 27017.",
+        "ja": "記載はありません。公表されている認証は ISO/IEC 27001 と 27017 です。",
+        "de": "Nicht aufgeführt; veröffentlicht sind die Zertifizierungen ISO/IEC 27001 und 27017.",
+        "pt": "Não listado; as certificações publicadas são ISO/IEC 27001 e 27017.",
+        "zh": "未列出；公开的认证为 ISO/IEC 27001 和 27017。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "gdpr_data_export",
+      "status": "supported",
+      "description": {
+        "en": "Administrators export member data as CSV.",
+        "es": "Los administradores exportan los datos de los miembros en CSV.",
+        "ja": "管理者がメンバー情報を CSV でエクスポートできます。",
+        "de": "Administratoren exportieren Mitgliederdaten als CSV.",
+        "pt": "Os administradores exportam os dados dos membros em CSV.",
+        "zh": "管理员可将成员数据导出为 CSV。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/4409702618137"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "gdpr_right_to_erasure",
+      "status": "supported",
+      "description": {
+        "en": "Administrators delete suspended member accounts; all customer data is deleted on request when the contract ends.",
+        "es": "Los administradores eliminan las cuentas suspendidas; al terminar el contrato, todos los datos del cliente se borran a petición.",
+        "ja": "管理者は停止したアカウントを削除できます。解約時には依頼に応じて全データを削除します。",
+        "de": "Administratoren löschen gesperrte Konten; bei Vertragsende werden auf Wunsch alle Kundendaten gelöscht.",
+        "pt": "Os administradores excluem contas suspensas; no fim do contrato, todos os dados do cliente são apagados a pedido.",
+        "zh": "管理员可删除已停用的账号；合同终止时可应要求删除全部客户数据。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/900000267986",
+        "https://trustlogin.com/terms/GMO_TrustLogin_ASP_SaaS_Ver4.pdf"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "consent_management",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "region_deployment",
+      "status": "partial",
+      "description": {
+        "en": "Service data is stored in Japan (AWS domestic region); some supporting services process data abroad. No choice of region.",
+        "es": "Los datos del servicio se almacenan en Japón (región nacional de AWS); algunos servicios auxiliares tratan datos en el extranjero. No se puede elegir región.",
+        "ja": "サービスのデータは日本国内（AWS の国内リージョン）に保存されます。一部の外部サービスは国外でデータを扱います。リージョンは選択できません。",
+        "de": "Dienstdaten werden in Japan gespeichert (inländische AWS-Region); einige Hilfsdienste verarbeiten Daten im Ausland. Keine Regionswahl.",
+        "pt": "Os dados do serviço ficam no Japão (região local da AWS); alguns serviços auxiliares processam dados no exterior. Não há escolha de região.",
+        "zh": "服务数据存储在日本（AWS 日本区域），部分辅助服务在境外处理数据。不可选择区域。"
+      },
+      "links": [
+        "https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf",
+        "https://trustlogin.com/terms/GMO_TrustLogin_ASP_SaaS_Ver4.pdf"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "private_cloud_deployment",
+      "status": "not_supported",
+      "description": {
+        "en": "Multi-tenant service with logical separation between customers; no dedicated deployment is offered.",
+        "es": "Servicio multiinquilino con separación lógica entre clientes; no hay despliegue dedicado.",
+        "ja": "顧客データを論理的に分離するマルチテナント型サービスで、専用環境の提供はありません。",
+        "de": "Mandantenfähiger Dienst mit logischer Trennung der Kunden; keine dedizierte Bereitstellung.",
+        "pt": "Serviço multilocatário com separação lógica entre clientes; não há implantação dedicada.",
+        "zh": "多租户服务，客户数据逻辑隔离，不提供专属部署。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "audit_log_retention",
+      "status": "partial",
+      "description": {
+        "en": "Fixed retention: 5 years on the SSO plans, 1 year on SaaS Management.",
+        "es": "Retención fija: 5 años en los planes SSO y 1 año en SaaS Management.",
+        "ja": "保管期間は固定で、SSO プランは 5 年、SaaS 管理プランは 1 年です。",
+        "de": "Feste Aufbewahrung: 5 Jahre in den SSO-Tarifen, 1 Jahr bei SaaS Management.",
+        "pt": "Retenção fixa: 5 anos nos planos SSO e 1 ano no SaaS Management.",
+        "zh": "固定保留期：SSO 套餐 5 年，SaaS Management 套餐 1 年。"
+      },
+      "links": ["https://trustlogin.com/price/"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "audit_log_streaming",
+      "status": "supported",
+      "description": {
+        "en": "SIEM integration with Splunk, Sumo Logic, CrowdStrike Falcon Next-Gen SIEM and ALog.",
+        "es": "Integración SIEM con Splunk, Sumo Logic, CrowdStrike Falcon Next-Gen SIEM y ALog.",
+        "ja": "Splunk、Sumo Logic、CrowdStrike Falcon Next-Gen SIEM、ALog との SIEM 連携。",
+        "de": "SIEM-Integration mit Splunk, Sumo Logic, CrowdStrike Falcon Next-Gen SIEM und ALog.",
+        "pt": "Integração SIEM com Splunk, Sumo Logic, CrowdStrike Falcon Next-Gen SIEM e ALog.",
+        "zh": "支持与 Splunk、Sumo Logic、CrowdStrike Falcon Next-Gen SIEM 和 ALog 的 SIEM 集成。"
+      },
+      "links": [
+        "https://trustlogin.com/functions/siem_int.html",
+        "https://support.trustlogin.com/hc/ja/articles/36595922342297"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "security_center",
+      "status": "partial",
+      "description": {
+        "en": "The paid Password Leak Check add-on adds a leak summary to the admin dashboard.",
+        "es": "El complemento de pago de detección de filtraciones añade un resumen al panel de administración.",
+        "ja": "有料のパスワード漏洩検知オプションで、ダッシュボードに検知結果の集計が追加されます。",
+        "de": "Das kostenpflichtige Add-on zur Leak-Prüfung ergänzt das Dashboard um eine Übersicht der Funde.",
+        "pt": "O complemento pago de verificação de vazamentos adiciona um resumo ao painel de administração.",
+        "zh": "付费的密码泄露检测附加功能会在管理仪表板中显示泄露汇总。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/48694199825049"],
+      "plans": [],
+      "addOn": {
+        "name": "Password Leak Check",
+        "price": {
+          "en": "¥200 per ID per month, excl. tax",
+          "es": "200 ¥ por ID al mes, sin impuestos",
+          "ja": "月額 200 円/ID（税抜）",
+          "de": "200 ¥ pro ID und Monat, zzgl. Steuer",
+          "pt": "¥ 200 por ID por mês, sem impostos",
+          "zh": "每个 ID 每月 200 日元（不含税）"
+        },
+        "amount": 200,
+        "period": "month",
+        "unit": "user"
+      }
+    },
+    {
+      "identifier": "encryption_at_rest",
+      "status": "supported",
+      "links": ["https://trustlogin.com/security/", "https://trustlogin.com/terms/GMO_TrustLogin_ASP_SaaS_Ver4.pdf"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "encryption_in_transit",
+      "status": "supported",
+      "description": {
+        "en": "TLS 1.2 or later.",
+        "es": "TLS 1.2 o posterior.",
+        "ja": "TLS 1.2 以上を使用します。",
+        "de": "TLS 1.2 oder höher.",
+        "pt": "TLS 1.2 ou superior.",
+        "zh": "使用 TLS 1.2 及以上版本。"
+      },
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "customer_managed_keys",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "bot_detection",
+      "status": "supported",
+      "description": {
+        "en": "Google reCAPTCHA on sign-in.",
+        "es": "Google reCAPTCHA al iniciar sesión.",
+        "ja": "ログイン時に Google reCAPTCHA を使用します。",
+        "de": "Google reCAPTCHA bei der Anmeldung.",
+        "pt": "Google reCAPTCHA no login.",
+        "zh": "登录时使用 Google reCAPTCHA。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/5664856787353"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "brute_force_protection",
+      "status": "supported",
+      "description": {
+        "en": "Accounts lock after 4 failed passwords by default; the SSO plans can set the threshold (1 to 10) and lock duration.",
+        "es": "Las cuentas se bloquean tras 4 contraseñas erróneas por defecto; los planes SSO permiten ajustar el umbral (1 a 10) y la duración.",
+        "ja": "既定ではパスワードを 4 回間違えるとアカウントがロックされます。SSO プランでは回数（1〜10）とロック時間を設定できます。",
+        "de": "Standardmäßig wird ein Konto nach 4 Fehlversuchen gesperrt; in den SSO-Tarifen sind Schwelle (1 bis 10) und Dauer einstellbar.",
+        "pt": "Por padrão, a conta é bloqueada após 4 senhas erradas; nos planos SSO é possível ajustar o limite (1 a 10) e a duração.",
+        "zh": "默认输错密码 4 次后锁定账号；SSO 套餐可设置次数（1 至 10）和锁定时长。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360000669602",
+        "https://support.trustlogin.com/hc/ja/articles/115000481527"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "suspicious_ip_throttling",
+      "status": "not_supported",
+      "description": {
+        "en": "In May 2026 the product owner said country-based blocking and behaviour or risk-based detection were still being considered.",
+        "es": "En mayo de 2026, el responsable de producto indicó que el bloqueo por país y la detección por comportamiento o riesgo seguían en estudio.",
+        "ja": "2026 年 5 月時点でプロダクトオーナーは、国単位の遮断とふるまい検知・リスクベース認証は検討中と回答しています。",
+        "de": "Im Mai 2026 erklärte der Product Owner, dass Ländersperren und verhaltens- oder risikobasierte Erkennung noch geprüft werden.",
+        "pt": "Em maio de 2026, o responsável pelo produto disse que o bloqueio por país e a detecção por comportamento ou risco ainda estavam em avaliação.",
+        "zh": "2026 年 5 月产品负责人表示，按国家/地区拦截以及行为或风险检测仍在研究中。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/community/posts/58300714650393"],
+      "plans": []
+    },
+    {
+      "identifier": "breached_password_detection",
+      "status": "partial",
+      "description": {
+        "en": "Paid add-on. Checks the passwords stored for form-based and Basic authentication apps against Have I Been Pwned every day and alerts administrators. It does not block sign-ins.",
+        "es": "Complemento de pago. Comprueba a diario en Have I Been Pwned las contraseñas guardadas para las aplicaciones con autenticación por formulario y Basic, y avisa a los administradores. No bloquea inicios de sesión.",
+        "ja": "有料オプション。フォームベース認証と Basic 認証のアプリに保存されたパスワードを毎日 Have I Been Pwned と照合し、管理者に通知します。ログインのブロックは行いません。",
+        "de": "Kostenpflichtiges Add-on. Prüft täglich die für Formular- und Basic-Authentifizierung gespeicherten App-Passwörter gegen Have I Been Pwned und benachrichtigt Administratoren. Anmeldungen werden nicht blockiert.",
+        "pt": "Complemento pago. Verifica diariamente no Have I Been Pwned as senhas armazenadas para aplicativos com autenticação por formulário e Basic e alerta os administradores. Não bloqueia logins.",
+        "zh": "付费附加功能。每天将表单认证和 Basic 认证应用中保存的密码与 Have I Been Pwned 比对，并通知管理员。不会阻止登录。"
+      },
+      "links": [
+        "https://trustlogin.com/functions/password_leak_detection.html",
+        "https://support.trustlogin.com/hc/ja/articles/48694199825049"
+      ],
+      "plans": [],
+      "addOn": {
+        "name": "Password Leak Check",
+        "price": {
+          "en": "¥200 per ID per month, excl. tax",
+          "es": "200 ¥ por ID al mes, sin impuestos",
+          "ja": "月額 200 円/ID（税抜）",
+          "de": "200 ¥ pro ID und Monat, zzgl. Steuer",
+          "pt": "¥ 200 por ID por mês, sem impostos",
+          "zh": "每个 ID 每月 200 日元（不含税）"
+        },
+        "amount": 200,
+        "period": "month",
+        "unit": "user"
+      }
+    },
+    {
+      "identifier": "credential_guard",
+      "status": "partial",
+      "description": {
+        "en": "Paid add-on. Checks the passwords stored for form-based and Basic authentication apps against Have I Been Pwned every day and alerts administrators. It does not block sign-ins.",
+        "es": "Complemento de pago. Comprueba a diario en Have I Been Pwned las contraseñas guardadas para las aplicaciones con autenticación por formulario y Basic, y avisa a los administradores. No bloquea inicios de sesión.",
+        "ja": "有料オプション。フォームベース認証と Basic 認証のアプリに保存されたパスワードを毎日 Have I Been Pwned と照合し、管理者に通知します。ログインのブロックは行いません。",
+        "de": "Kostenpflichtiges Add-on. Prüft täglich die für Formular- und Basic-Authentifizierung gespeicherten App-Passwörter gegen Have I Been Pwned und benachrichtigt Administratoren. Anmeldungen werden nicht blockiert.",
+        "pt": "Complemento pago. Verifica diariamente no Have I Been Pwned as senhas armazenadas para aplicativos com autenticação por formulário e Basic e alerta os administradores. Não bloqueia logins.",
+        "zh": "付费附加功能。每天将表单认证和 Basic 认证应用中保存的密码与 Have I Been Pwned 比对，并通知管理员。不会阻止登录。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/48694199825049"],
+      "plans": [],
+      "addOn": {
+        "name": "Password Leak Check",
+        "price": {
+          "en": "¥200 per ID per month, excl. tax",
+          "es": "200 ¥ por ID al mes, sin impuestos",
+          "ja": "月額 200 円/ID（税抜）",
+          "de": "200 ¥ pro ID und Monat, zzgl. Steuer",
+          "pt": "¥ 200 por ID por mês, sem impostos",
+          "zh": "每个 ID 每月 200 日元（不含税）"
+        },
+        "amount": 200,
+        "period": "month",
+        "unit": "user"
+      }
+    },
+    {
+      "identifier": "tenant_acl",
+      "status": "partial",
+      "description": {
+        "en": "IP address allow-lists per member or group. No geographic or TLS fingerprint rules.",
+        "es": "Listas de direcciones IP permitidas por miembro o grupo. Sin reglas geográficas ni de huella TLS.",
+        "ja": "メンバーやグループ単位の IP アドレス制限。地域や TLS フィンガープリントによる制限はありません。",
+        "de": "IP-Positivlisten je Mitglied oder Gruppe. Keine Regeln nach Region oder TLS-Fingerprint.",
+        "pt": "Listas de IPs permitidos por membro ou grupo. Sem regras geográficas ou de impressão digital TLS.",
+        "zh": "按成员或用户组设置 IP 地址白名单，不支持地理位置或 TLS 指纹规则。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/360000302481"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "device_fingerprinting",
+      "status": "partial",
+      "description": {
+        "en": "Restricts sign-in to registered browsers (cookie authentication) or devices holding a certificate. No anomaly detection.",
+        "es": "Limita el inicio de sesión a navegadores registrados (autenticación por cookie) o dispositivos con certificado. Sin detección de anomalías.",
+        "ja": "登録済みブラウザ（Cookie 認証）や証明書を持つデバイスにログインを限定できます。異常検知はありません。",
+        "de": "Beschränkt die Anmeldung auf registrierte Browser (Cookie-Authentifizierung) oder Geräte mit Zertifikat. Keine Anomalieerkennung.",
+        "pt": "Restringe o login a navegadores registrados (autenticação por cookie) ou dispositivos com certificado. Sem detecção de anomalias.",
+        "zh": "可将登录限制为已注册的浏览器（Cookie 认证）或持有证书的设备，不含异常检测。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360000556661",
+        "https://trustlogin.com/functions/device_restriction.html"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "per_org_branding",
+      "status": "not_supported",
+      "description": {
+        "en": "One logo per tenant; different branding per organization is not possible.",
+        "es": "Un solo logotipo por inquilino; no es posible una marca distinta por organización.",
+        "ja": "ロゴは 1 テナントにつき 1 種類で、組織ごとの使い分けはできません。",
+        "de": "Ein Logo pro Mandant; unterschiedliches Branding je Organisation ist nicht möglich.",
+        "pt": "Um logotipo por locatário; não é possível usar marcas diferentes por organização.",
+        "zh": "每个租户只能设置一种徽标，无法按组织区分品牌。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/56628663738777"],
+      "plans": []
+    },
+    {
+      "identifier": "per_org_mfa_policy",
+      "status": "partial",
+      "description": {
+        "en": "Authentication options are assigned to members or groups within one tenant.",
+        "es": "Las opciones de autenticación se asignan a miembros o grupos dentro de un mismo inquilino.",
+        "ja": "認証オプションはテナント内のメンバーやグループに割り当てます。",
+        "de": "Authentifizierungsoptionen werden innerhalb eines Mandanten Mitgliedern oder Gruppen zugewiesen.",
+        "pt": "As opções de autenticação são atribuídas a membros ou grupos dentro de um locatário.",
+        "zh": "认证选项按租户内的成员或用户组分配。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360000446982",
+        "https://support.trustlogin.com/hc/ja/articles/360000440721"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "hosted_login_page",
+      "status": "supported",
+      "links": ["https://portal.trustlogin.com/users/sign_in"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "embedded_login",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "white_label",
+      "status": "partial",
+      "description": {
+        "en": "The Supply Chain ID Protect plan replaces logos, the service name in system emails and help links; GMO applies the settings.",
+        "es": "El plan Supply Chain ID Protect sustituye logotipos, el nombre del servicio en los correos y los enlaces de ayuda; GMO aplica la configuración.",
+        "ja": "サプライチェーン ID プロテクトでは、ロゴ、システムメールのサービス名、ヘルプのリンク先を変更できます。設定は GMO 側で行います。",
+        "de": "Der Tarif Supply Chain ID Protect ersetzt Logos, den Dienstnamen in System-E-Mails und Hilfelinks; GMO nimmt die Einrichtung vor.",
+        "pt": "O plano Supply Chain ID Protect substitui logotipos, o nome do serviço nos e-mails e os links de ajuda; a configuração é feita pela GMO.",
+        "zh": "Supply Chain ID Protect 套餐可替换徽标、系统邮件中的服务名称和帮助链接，由 GMO 代为设置。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/56628663738777"],
+      "plans": [],
+      "addOn": {
+        "name": "Supply Chain ID Protect",
+        "price": {
+          "en": "From ¥300 per ID per month, volume discounts",
+          "es": "Desde 300 ¥ por ID al mes, con descuentos por volumen",
+          "ja": "月額 300 円/ID から（ボリュームディスカウントあり）",
+          "de": "Ab 300 ¥ pro ID und Monat, mit Mengenrabatt",
+          "pt": "A partir de ¥ 300 por ID por mês, com desconto por volume",
+          "zh": "每个 ID 每月 300 日元起，可享批量折扣"
+        }
+      }
+    },
+    {
+      "identifier": "localization",
+      "status": "supported",
+      "description": {
+        "en": "Japanese and English sign-in pages.",
+        "es": "Páginas de inicio de sesión en japonés e inglés.",
+        "ja": "ログイン画面は日本語と英語に対応します。",
+        "de": "Anmeldeseiten auf Japanisch und Englisch.",
+        "pt": "Páginas de login em japonês e inglês.",
+        "zh": "登录页面支持日语和英语。"
+      },
+      "links": ["https://portal.trustlogin.com/users/sign_in"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "prebuilt_ui_components",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "login_analytics",
+      "status": "partial",
+      "description": {
+        "en": "Searchable sign-in and operation logs with Excel export, not funnel or success-rate analytics.",
+        "es": "Registros de inicio de sesión y de operaciones con búsqueda y exportación a Excel, sin analítica de embudo ni de tasas de éxito.",
+        "ja": "ログインや操作のログを検索し Excel 出力できます。ファネルや成功率の分析はありません。",
+        "de": "Durchsuchbare Anmelde- und Aktivitätsprotokolle mit Excel-Export, keine Funnel- oder Erfolgsquotenanalyse.",
+        "pt": "Registros de login e operações pesquisáveis com exportação para Excel, sem análise de funil ou taxa de sucesso.",
+        "zh": "可搜索并导出 Excel 的登录与操作日志，不提供漏斗或成功率分析。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/36665485186457"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "sdk_coverage",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "management_api",
+      "status": "partial",
+      "description": {
+        "en": "No general management REST API: SCIM 2.0 for inbound user sync, and a read-only MCP server for apps, accounts and access logs.",
+        "es": "Sin API REST general de gestión: SCIM 2.0 para sincronizar usuarios entrantes y un servidor MCP de solo lectura para aplicaciones, cuentas y registros de acceso.",
+        "ja": "汎用の管理 REST API はありません。ユーザー同期用の SCIM 2.0 と、アプリ・アカウント・アクセスログを参照する読み取り専用の MCP サーバーがあります。",
+        "de": "Keine allgemeine Verwaltungs-REST-API: SCIM 2.0 für die eingehende Benutzersynchronisation und ein schreibgeschützter MCP-Server für Apps, Konten und Zugriffsprotokolle.",
+        "pt": "Sem API REST geral de gerenciamento: SCIM 2.0 para sincronização de entrada e um servidor MCP somente leitura para aplicativos, contas e logs de acesso.",
+        "zh": "没有通用管理 REST API：提供用于用户同步的 SCIM 2.0，以及可读取应用、账号和访问日志的只读 MCP 服务器。"
+      },
+      "links": [
+        "https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf",
+        "https://support.trustlogin.com/hc/ja/articles/57280325782681"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "authentication_api_rate_limits",
+      "status": "unknown",
+      "plans": []
+    },
+    {
+      "identifier": "actions_extensibility",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "typescript_in_actions",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "custom_domain",
+      "status": "not_supported",
+      "description": {
+        "en": "All customers share portal.trustlogin.com for sign-in and as the OIDC issuer.",
+        "es": "Todos los clientes comparten portal.trustlogin.com para iniciar sesión y como emisor OIDC.",
+        "ja": "ログインと OIDC の issuer には全顧客共通の portal.trustlogin.com を使用します。",
+        "de": "Alle Kunden nutzen portal.trustlogin.com für die Anmeldung und als OIDC-Issuer.",
+        "pt": "Todos os clientes compartilham portal.trustlogin.com no login e como emissor OIDC.",
+        "zh": "所有客户共用 portal.trustlogin.com 进行登录并作为 OIDC 颁发者。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/61569203507865"],
+      "plans": []
+    },
+    {
+      "identifier": "deploy_cli",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "terraform_provider",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "custom_database_connections",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "native_webhooks",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "universal_login_customization",
+      "status": "partial",
+      "description": {
+        "en": "Company logo and header colors on My Page and the browser extension.",
+        "es": "Logotipo y colores de cabecera de la empresa en Mi página y en la extensión del navegador.",
+        "ja": "マイページとブラウザ拡張機能のロゴとヘッダー色を自社仕様に変更できます。",
+        "de": "Firmenlogo und Kopfzeilenfarben in „My Page“ und in der Browsererweiterung.",
+        "pt": "Logotipo e cores de cabeçalho da empresa na Minha Página e na extensão do navegador.",
+        "zh": "可在“我的页面”和浏览器扩展中设置公司徽标和页眉颜色。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/360000320122",
+        "https://trustlogin.com/terms/GMO_TrustLogin_security_checksheet_Ver4.pdf"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "custom_email_provider",
+      "status": "not_supported",
+      "description": {
+        "en": "System emails are sent from noreply@trustlogin.com; no SMTP setting is offered.",
+        "es": "Los correos del sistema salen de noreply@trustlogin.com; no hay configuración SMTP.",
+        "ja": "システムメールは noreply@trustlogin.com から送信され、SMTP の設定はありません。",
+        "de": "System-E-Mails kommen von noreply@trustlogin.com; eine SMTP-Einstellung gibt es nicht.",
+        "pt": "Os e-mails do sistema são enviados por noreply@trustlogin.com; não há configuração de SMTP.",
+        "zh": "系统邮件由 noreply@trustlogin.com 发送，不支持配置 SMTP。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/48840652468249"],
+      "plans": []
+    },
+    {
+      "identifier": "email_templates",
+      "status": "partial",
+      "description": {
+        "en": "The subject of the password registration email can be changed. The service name and footer of system emails can only be changed with Supply Chain ID Protect.",
+        "es": "Se puede cambiar el asunto del correo de registro de contraseña. El nombre del servicio y el pie de los correos solo con Supply Chain ID Protect.",
+        "ja": "パスワード登録メールの件名を変更できます。システムメールのサービス名とフッターの変更はサプライチェーン ID プロテクトのみです。",
+        "de": "Der Betreff der E-Mail zur Passwortregistrierung ist änderbar. Dienstname und Fußzeile nur mit Supply Chain ID Protect.",
+        "pt": "O assunto do e-mail de cadastro de senha pode ser alterado. Nome do serviço e rodapé só com o Supply Chain ID Protect.",
+        "zh": "可修改密码注册邮件的主题。系统邮件的服务名称和页脚仅可通过 Supply Chain ID Protect 修改。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/900000166046",
+        "https://support.trustlogin.com/hc/ja/articles/56628663738777"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro", "SaaS Management"]
+    },
+    {
+      "identifier": "custom_oidc_claims",
+      "status": "partial",
+      "description": {
+        "en": "A fixed set of claims (email, preferred_username, name, given_name, family_name, groups) can be mapped to member attributes.",
+        "es": "Un conjunto fijo de claims (email, preferred_username, name, given_name, family_name, groups) se puede asignar a atributos de los miembros.",
+        "ja": "固定のクレーム（email、preferred_username、name、given_name、family_name、groups）にメンバー属性を割り当てられます。",
+        "de": "Ein fester Satz von Claims (email, preferred_username, name, given_name, family_name, groups) lässt sich Mitgliedsattributen zuordnen.",
+        "pt": "Um conjunto fixo de claims (email, preferred_username, name, given_name, family_name, groups) pode ser mapeado a atributos dos membros.",
+        "zh": "固定的声明（email、preferred_username、name、given_name、family_name、groups）可映射到成员属性。"
+      },
+      "links": ["https://support.trustlogin.com/hc/ja/articles/61569203507865"],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "nocode_flow_builder",
+      "status": "not_supported",
+      "description": {
+        "en": "No developer SDKs, UI components or extension points are published.",
+        "es": "No se publican SDK, componentes de interfaz ni puntos de extensión para desarrolladores.",
+        "ja": "開発者向けの SDK、UI コンポーネント、拡張ポイントは公開されていません。",
+        "de": "Es werden keine Entwickler-SDKs, UI-Komponenten oder Erweiterungspunkte veröffentlicht.",
+        "pt": "Não há SDKs, componentes de interface ou pontos de extensão publicados para desenvolvedores.",
+        "zh": "未提供面向开发者的 SDK、UI 组件或扩展点。"
+      },
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "identity_proofing",
+      "status": "not_supported",
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "decentralized_identity",
+      "status": "not_supported",
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "billing_integration",
+      "status": "not_supported",
+      "links": ["https://trustlogin.com/price/", "https://trustlogin.com/functions/"],
+      "plans": []
+    },
+    {
+      "identifier": "agentic_identity",
+      "status": "partial",
+      "description": {
+        "en": "OAuth authorization for AI clients connecting to TrustLogin’s own MCP server, read-only and for administrators. It does not protect customers’ MCP servers.",
+        "es": "Autorización OAuth para clientes de IA que se conectan al servidor MCP propio de TrustLogin, de solo lectura y para administradores. No protege servidores MCP de los clientes.",
+        "ja": "TrustLogin 自身の MCP サーバーに接続する AI クライアントを OAuth で認可します（管理者向け、読み取り専用）。顧客の MCP サーバーの保護には使えません。",
+        "de": "OAuth-Autorisierung für KI-Clients am eigenen MCP-Server von TrustLogin, schreibgeschützt und für Administratoren. Schützt keine MCP-Server der Kunden.",
+        "pt": "Autorização OAuth para clientes de IA no servidor MCP do próprio TrustLogin, somente leitura e para administradores. Não protege servidores MCP dos clientes.",
+        "zh": "对连接 TrustLogin 自身 MCP 服务器的 AI 客户端进行 OAuth 授权（仅限管理员，只读），不能用于保护客户的 MCP 服务器。"
+      },
+      "links": [
+        "https://support.trustlogin.com/hc/ja/articles/57280325782681",
+        "https://portal.trustlogin.com/.well-known/oauth-authorization-server"
+      ],
+      "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+    },
+    {
+      "identifier": "pq_hybrid_key_exchange",
+      "status": "not_supported",
+      "description": {
+        "en": "The sign-in host negotiates TLS 1.2 only, so no hybrid post-quantum key exchange (checked 2026-12-29).",
+        "es": "El host de inicio de sesión solo negocia TLS 1.2, por lo que no hay intercambio de claves híbrido poscuántico (comprobado el 29-12-2026).",
+        "ja": "ログインホストは TLS 1.2 のみのため、ハイブリッド耐量子鍵交換は利用できません（2026-12-29 確認）。",
+        "de": "Der Anmeldehost handelt nur TLS 1.2 aus, daher kein hybrider Post-Quanten-Schlüsselaustausch (geprüft am 29.12.2026).",
+        "pt": "O host de login negocia apenas TLS 1.2, portanto não há troca de chaves híbrida pós-quântica (verificado em 29/12/2026).",
+        "zh": "登录主机仅支持 TLS 1.2，因此不支持后量子混合密钥交换（2026-12-29 检查）。"
+      },
+      "links": ["https://portal.trustlogin.com/users/sign_in"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_signature_algorithms",
+      "status": "not_supported",
+      "description": {
+        "en": "Only JWT tokens signed with RS256 are issued.",
+        "es": "Solo se emiten tokens JWT firmados con RS256.",
+        "ja": "発行されるのは RS256 で署名された JWT のみです。",
+        "de": "Es werden nur mit RS256 signierte JWT-Token ausgestellt.",
+        "pt": "Apenas tokens JWT assinados com RS256 são emitidos.",
+        "zh": "仅签发使用 RS256 签名的 JWT 令牌。"
+      },
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_migration_roadmap",
+      "status": "not_supported",
+      "links": ["https://support.trustlogin.com/hc/ja/articles/8362436040601"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_token_encryption",
+      "status": "not_supported",
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_mtls_certificates",
+      "status": "not_supported",
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_stateful_hash_signatures",
+      "status": "not_supported",
+      "links": ["https://trustlogin.com/terms/GMO_TrustLogin_ASP_SaaS_Ver4.pdf"],
+      "plans": []
+    },
+    {
+      "identifier": "macaroon_tokens",
+      "status": "not_supported",
+      "description": {
+        "en": "Only JWT tokens signed with RS256 are issued.",
+        "es": "Solo se emiten tokens JWT firmados con RS256.",
+        "ja": "発行されるのは RS256 で署名された JWT のみです。",
+        "de": "Es werden nur mit RS256 signierte JWT-Token ausgestellt.",
+        "pt": "Apenas tokens JWT assinados com RS256 são emitidos.",
+        "zh": "仅签发使用 RS256 签名的 JWT 令牌。"
+      },
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "paseto_tokens",
+      "status": "not_supported",
+      "description": {
+        "en": "Only JWT tokens signed with RS256 are issued.",
+        "es": "Solo se emiten tokens JWT firmados con RS256.",
+        "ja": "発行されるのは RS256 で署名された JWT のみです。",
+        "de": "Es werden nur mit RS256 signierte JWT-Token ausgestellt.",
+        "pt": "Apenas tokens JWT assinados com RS256 são emitidos.",
+        "zh": "仅签发使用 RS256 签名的 JWT 令牌。"
+      },
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "cwt_cose_tokens",
+      "status": "not_supported",
+      "description": {
+        "en": "Only JWT tokens signed with RS256 are issued.",
+        "es": "Solo se emiten tokens JWT firmados con RS256.",
+        "ja": "発行されるのは RS256 で署名された JWT のみです。",
+        "de": "Es werden nur mit RS256 signierte JWT-Token ausgestellt.",
+        "pt": "Apenas tokens JWT assinados com RS256 são emitidos.",
+        "zh": "仅签发使用 RS256 签名的 JWT 令牌。"
+      },
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "biscuit_tokens",
+      "status": "not_supported",
+      "description": {
+        "en": "Only JWT tokens signed with RS256 are issued.",
+        "es": "Solo se emiten tokens JWT firmados con RS256.",
+        "ja": "発行されるのは RS256 で署名された JWT のみです。",
+        "de": "Es werden nur mit RS256 signierte JWT-Token ausgestellt.",
+        "pt": "Apenas tokens JWT assinados com RS256 são emitidos.",
+        "zh": "仅签发使用 RS256 签名的 JWT 令牌。"
+      },
+      "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+      "plans": []
+    }
+  ],
+  "oidc": {
+    "discoveryUrl": "https://portal.trustlogin.com/.well-known/openid-configuration",
+    "features": [
+      {
+        "identifier": "authorization_code_grant",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "refresh_token_grant",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "client_credentials_grant",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "implicit_grant",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:openid:params:grant-type:ciba",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:device_code",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "password_grant",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "rp_initiated_logout",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "pkce_extension",
+        "status": "supported",
+        "description": {
+          "en": "Required for every OIDC application.",
+          "es": "Obligatorio en todas las aplicaciones OIDC.",
+          "ja": "すべての OIDC アプリで必須です。",
+          "de": "Für jede OIDC-Anwendung verpflichtend.",
+          "pt": "Obrigatório em todos os aplicativos OIDC.",
+          "zh": "所有 OIDC 应用均强制要求。"
+        },
+        "links": [
+          "https://support.trustlogin.com/hc/ja/articles/61548432377497",
+          "https://portal.trustlogin.com/.well-known/openid-configuration"
+        ],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        },
+        "values": ["S256", "plain"]
+      },
+      {
+        "identifier": "par_extension",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "rar_extension",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "jar_extension",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "authorization_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "token_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "userinfo_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "token_revocation_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "token_introspection_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "device_authorization_endpoint",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "openid_connect_discovery_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "oauth_authorization_server_metadata_endpoint",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/oauth-authorization-server"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "none_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "login_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "consent_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "select_account_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "create_prompt",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "none_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "client_secret_basic_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "client_secret_post_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "client_secret_jwt_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "private_key_jwt_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "tls_client_auth_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "dynamic_client_registration",
+        "status": "partial",
+        "description": {
+          "en": "A registration endpoint appears only in the OAuth server metadata, which covers MCP scopes. OIDC applications are registered in the admin console.",
+          "es": "El endpoint de registro solo aparece en los metadatos del servidor OAuth, que incluyen los ámbitos MCP. Las aplicaciones OIDC se registran en la consola de administración.",
+          "ja": "登録エンドポイントは MCP スコープを含む OAuth サーバーメタデータにのみ記載されています。OIDC アプリは管理ページで登録します。",
+          "de": "Ein Registrierungsendpunkt steht nur in den OAuth-Server-Metadaten, die die MCP-Scopes umfassen. OIDC-Anwendungen werden in der Verwaltungskonsole angelegt.",
+          "pt": "O endpoint de registro aparece apenas nos metadados do servidor OAuth, que incluem os escopos MCP. Os aplicativos OIDC são registrados no console de administração.",
+          "zh": "注册端点仅出现在包含 MCP 范围的 OAuth 服务器元数据中。OIDC 应用需在管理控制台注册。"
+        },
+        "links": ["https://portal.trustlogin.com/.well-known/oauth-authorization-server"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"]
+      },
+      {
+        "identifier": "dynamic_client_registration_management",
+        "status": "unknown",
+        "plans": []
+      },
+      {
+        "identifier": "refresh_token_rotation",
+        "status": "supported",
+        "description": {
+          "en": "Refresh tokens can be used only once and have no expiry.",
+          "es": "Los refresh tokens solo pueden usarse una vez y no caducan.",
+          "ja": "リフレッシュトークンは 1 回のみ使用でき、有効期限はありません。",
+          "de": "Refresh-Token sind nur einmal verwendbar und laufen nicht ab.",
+          "pt": "Os refresh tokens só podem ser usados uma vez e não expiram.",
+          "zh": "刷新令牌仅可使用一次，且无有效期限制。"
+        },
+        "links": ["https://support.trustlogin.com/hc/ja/articles/61569203507865"],
+        "plans": ["SSO Pro + SaaS Management", "SSO Pro"],
+        "addOn": {
+          "name": "OIDC authentication",
+          "price": {
+            "en": "¥100 per ID per month, excl. tax",
+            "es": "100 ¥ por ID al mes, sin impuestos",
+            "ja": "月額 100 円/ID（税抜）",
+            "de": "100 ¥ pro ID und Monat, zzgl. Steuer",
+            "pt": "¥ 100 por ID por mês, sem impostos",
+            "zh": "每个 ID 每月 100 日元（不含税）"
+          },
+          "amount": 100,
+          "period": "month",
+          "unit": "user",
+          "plans": ["SaaS Management"]
+        }
+      },
+      {
+        "identifier": "refresh_token_rotation_grace_period",
+        "status": "not_supported",
+        "description": {
+          "en": "Each refresh token is accepted once; no overlap window is documented.",
+          "es": "Cada refresh token se acepta una sola vez; no se documenta ningún periodo de gracia.",
+          "ja": "リフレッシュトークンは 1 回のみ有効で、猶予期間の記載はありません。",
+          "de": "Jedes Refresh-Token wird nur einmal akzeptiert; eine Übergangsfrist ist nicht dokumentiert.",
+          "pt": "Cada refresh token é aceito uma única vez; não há período de tolerância documentado.",
+          "zh": "每个刷新令牌仅接受一次，未见宽限期说明。"
+        },
+        "links": ["https://support.trustlogin.com/hc/ja/articles/61569203507865"],
+        "plans": []
+      },
+      {
+        "identifier": "dpop",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_1_0_baseline",
+        "status": "not_supported",
+        "description": {
+          "en": "Lacks prerequisites of the profile: no private_key_jwt or mutual TLS client authentication and no pushed authorization requests.",
+          "es": "Faltan requisitos del perfil: no hay autenticación de cliente private_key_jwt ni mutual TLS, ni pushed authorization requests.",
+          "ja": "private_key_jwt や相互 TLS によるクライアント認証、PAR がなく、プロファイルの前提を満たしません。",
+          "de": "Voraussetzungen des Profils fehlen: keine Client-Authentifizierung mit private_key_jwt oder Mutual TLS und keine Pushed Authorization Requests.",
+          "pt": "Faltam pré-requisitos do perfil: sem autenticação de cliente private_key_jwt ou TLS mútuo e sem pushed authorization requests.",
+          "zh": "缺少该规范的前提条件：不支持 private_key_jwt 或双向 TLS 客户端认证，也不支持 PAR。"
+        },
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_1_0_advanced",
+        "status": "not_supported",
+        "description": {
+          "en": "Lacks prerequisites of the profile: no private_key_jwt or mutual TLS client authentication and no pushed authorization requests.",
+          "es": "Faltan requisitos del perfil: no hay autenticación de cliente private_key_jwt ni mutual TLS, ni pushed authorization requests.",
+          "ja": "private_key_jwt や相互 TLS によるクライアント認証、PAR がなく、プロファイルの前提を満たしません。",
+          "de": "Voraussetzungen des Profils fehlen: keine Client-Authentifizierung mit private_key_jwt oder Mutual TLS und keine Pushed Authorization Requests.",
+          "pt": "Faltam pré-requisitos do perfil: sem autenticação de cliente private_key_jwt ou TLS mútuo e sem pushed authorization requests.",
+          "zh": "缺少该规范的前提条件：不支持 private_key_jwt 或双向 TLS 客户端认证，也不支持 PAR。"
+        },
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_2_0_security_profile",
+        "status": "not_supported",
+        "description": {
+          "en": "Lacks prerequisites of the profile: no private_key_jwt or mutual TLS client authentication and no pushed authorization requests.",
+          "es": "Faltan requisitos del perfil: no hay autenticación de cliente private_key_jwt ni mutual TLS, ni pushed authorization requests.",
+          "ja": "private_key_jwt や相互 TLS によるクライアント認証、PAR がなく、プロファイルの前提を満たしません。",
+          "de": "Voraussetzungen des Profils fehlen: keine Client-Authentifizierung mit private_key_jwt oder Mutual TLS und keine Pushed Authorization Requests.",
+          "pt": "Faltam pré-requisitos do perfil: sem autenticação de cliente private_key_jwt ou TLS mútuo e sem pushed authorization requests.",
+          "zh": "缺少该规范的前提条件：不支持 private_key_jwt 或双向 TLS 客户端认证，也不支持 PAR。"
+        },
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_2_0_message_signing",
+        "status": "not_supported",
+        "description": {
+          "en": "Lacks prerequisites of the profile: no private_key_jwt or mutual TLS client authentication and no pushed authorization requests.",
+          "es": "Faltan requisitos del perfil: no hay autenticación de cliente private_key_jwt ni mutual TLS, ni pushed authorization requests.",
+          "ja": "private_key_jwt や相互 TLS によるクライアント認証、PAR がなく、プロファイルの前提を満たしません。",
+          "de": "Voraussetzungen des Profils fehlen: keine Client-Authentifizierung mit private_key_jwt oder Mutual TLS und keine Pushed Authorization Requests.",
+          "pt": "Faltam pré-requisitos do perfil: sem autenticação de cliente private_key_jwt ou TLS mútuo e sem pushed authorization requests.",
+          "zh": "缺少该规范的前提条件：不支持 private_key_jwt 或双向 TLS 客户端认证，也不支持 PAR。"
+        },
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "jarm",
+        "status": "not_supported",
+        "links": ["https://portal.trustlogin.com/.well-known/openid-configuration"],
+        "plans": []
+      }
+    ]
+  }
+}
