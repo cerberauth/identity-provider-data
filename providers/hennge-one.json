@@ -1,0 +1,1904 @@
+{
+  "$schema": "https://schemas.cerberauth.com/identity-provider/draft/2024-09/provider.schema.json",
+  "name": "HENNGE One",
+  "abstract": {
+    "en": "Japanese cloud security suite from HENNGE whose Access Control service handles workforce identity: SAML and OpenID Connect single sign-on, one-time passwords, device certificates, IP-based access policies, Active Directory and Microsoft Entra ID sync and Microsoft 365 and Google Workspace integration. The wider suite adds email DLP and cybersecurity. Cloud only, priced per user per month in yen.",
+    "es": "Suite japonesa de seguridad en la nube de HENNGE cuyo servicio Access Control gestiona la identidad de empleados: inicio de sesión único con SAML y OpenID Connect, contraseñas de un solo uso, certificados de dispositivo, políticas de acceso por IP, sincronización con Active Directory y Microsoft Entra ID e integración con Microsoft 365 y Google Workspace. La suite añade DLP de correo y ciberseguridad. Solo en la nube, con precio en yenes por usuario y mes.",
+    "ja": "HENNGE が提供する日本のクラウドセキュリティサービス。HENNGE Access Control が従業員の ID 管理を担い、SAML と OpenID Connect によるシングルサインオン、ワンタイムパスワード、デバイス証明書、IP アドレスによるアクセス制御、Active Directory と Microsoft Entra ID の同期、Microsoft 365 と Google Workspace の連携に対応します。メール DLP やサイバーセキュリティも提供します。クラウド専用で、料金はユーザーごとの月額制（円建て）です。",
+    "de": "Japanische Cloud-Sicherheitssuite von HENNGE, deren Dienst Access Control die Mitarbeiteridentität verwaltet: Single Sign-on mit SAML und OpenID Connect, Einmalpasswörter, Gerätezertifikate, IP-basierte Zugriffsrichtlinien, Synchronisation mit Active Directory und Microsoft Entra ID sowie Integration von Microsoft 365 und Google Workspace. Die Suite umfasst außerdem E-Mail-DLP und Cybersicherheit. Nur als Cloud-Dienst, Abrechnung in Yen pro Benutzer und Monat.",
+    "pt": "Suíte japonesa de segurança em nuvem da HENNGE cujo serviço Access Control cuida da identidade de colaboradores: single sign-on com SAML e OpenID Connect, senhas de uso único, certificados de dispositivo, políticas de acesso por IP, sincronização com Active Directory e Microsoft Entra ID e integração com Microsoft 365 e Google Workspace. A suíte inclui ainda DLP de e-mail e cibersegurança. Somente em nuvem, com preço em ienes por usuário por mês.",
+    "zh": "HENNGE 推出的日本云安全套件，其中 Access Control 服务负责员工身份管理：基于 SAML 和 OpenID Connect 的单点登录、一次性密码、设备证书、基于 IP 的访问策略、Active Directory 与 Microsoft Entra ID 同步，以及 Microsoft 365 和 Google Workspace 集成。套件还包含邮件 DLP 和网络安全。仅提供云服务，按用户按月以日元计费。"
+  },
+  "identifier": "hennge-one",
+  "aliases": ["HENNGE Access Control", "HDE One"],
+  "status": "active",
+  "deploymentModels": ["saas"],
+  "targetAudience": ["workforce"],
+  "tags": ["japanese", "idaas", "email-security"],
+  "icon": {
+    "contentUrl": "https://nacho.cerberauth.com/logos/hennge-one.svg"
+  },
+  "website": {
+    "en": "https://hennge.com/global/service/one/",
+    "ja": "https://hennge.com/jp/service/one/",
+    "zh-TW": "https://hennge.com/tw/service/one/"
+  },
+  "documentationUrl": {
+    "en": "https://support.hdeone.com/hc/en-us",
+    "ja": "https://support.hdeone.com/hc/ja"
+  },
+  "changelogUrl": {
+    "en": "https://support.hdeone.com/hc/en-us/sections/360001514754-Release-Information",
+    "ja": "https://support.hdeone.com/hc/ja/sections/360001514754"
+  },
+  "statusPageUrl": {
+    "en": "https://status.hdeone.com/"
+  },
+  "license": "Proprietary",
+  "openSource": {
+    "isOpenSource": false
+  },
+  "governance": "vendor_led",
+  "nationality": "Japan",
+  "vendor": {
+    "name": "HENNGE K.K.",
+    "url": {
+      "en": "https://hennge.com/global/",
+      "ja": "https://hennge.com/jp/"
+    }
+  },
+  "foundedYear": 1996,
+  "headquarters": {
+    "country": "JP",
+    "city": "Tokyo"
+  },
+  "hosting": {
+    "regions": ["JP", "US"]
+  },
+  "sla": {
+    "uptimePercent": 99.9,
+    "url": {
+      "en": "https://hennge.com/global/service/one/"
+    },
+    "scope": {
+      "en": "If monthly uptime falls below 99.9%, the fee for the following contract year is reduced.",
+      "es": "Si la disponibilidad mensual baja del 99,9 %, se reduce la cuota del siguiente año de contrato.",
+      "ja": "月間稼働率が 99.9% を下回った場合、翌契約年度の利用料金が減額されます。",
+      "de": "Fällt die monatliche Verfügbarkeit unter 99,9 %, wird die Gebühr des folgenden Vertragsjahres reduziert.",
+      "pt": "Se a disponibilidade mensal ficar abaixo de 99,9%, a taxa do ano contratual seguinte é reduzida.",
+      "zh": "月度可用率低于 99.9% 时，下一合同年度的费用相应减免。"
+    }
+  },
+  "pricing": {
+    "hasFreeTier": false,
+    "pricingModel": "per_user",
+    "pricingUrl": {
+      "en": "https://hennge.com/global/service/one/price/",
+      "ja": "https://hennge.com/jp/service/one/price/"
+    },
+    "hasEnterprisePlan": false,
+    "contactSalesRequired": false,
+    "currency": "JPY",
+    "pricingLastVerified": "2026-12-29",
+    "plans": [
+      {
+        "name": "HENNGE One Ultra",
+        "price": {
+          "en": "¥2,500 per user per month (200 users minimum)",
+          "es": "2500 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 2,500 円/ID（200 ID 以上）",
+          "de": "2500 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 2500 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 2,500 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 2500
+            }
+          ]
+        }
+      },
+      {
+        "name": "HENNGE One Pro",
+        "price": {
+          "en": "¥1,500 per user per month (200 users minimum)",
+          "es": "1500 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 1,500 円/ID（200 ID 以上）",
+          "de": "1500 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 1500 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 1,500 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 1500
+            }
+          ]
+        }
+      },
+      {
+        "name": "HENNGE One Basic",
+        "price": {
+          "en": "¥1,000 per user per month (200 users minimum)",
+          "es": "1000 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 1,000 円/ID（200 ID 以上）",
+          "de": "1000 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 1000 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 1,000 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 1000
+            }
+          ]
+        }
+      },
+      {
+        "name": "HENNGE IdP Ultra",
+        "price": {
+          "en": "¥1,000 per user per month (200 users minimum)",
+          "es": "1000 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 1,000 円/ID（200 ID 以上）",
+          "de": "1000 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 1000 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 1,000 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 1000
+            }
+          ]
+        }
+      },
+      {
+        "name": "HENNGE IdP Pro",
+        "price": {
+          "en": "¥600 per user per month (200 users minimum)",
+          "es": "600 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 600 円/ID（200 ID 以上）",
+          "de": "600 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 600 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 600 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "name": "HENNGE IdP",
+        "price": {
+          "en": "¥400 per user per month (200 users minimum)",
+          "es": "400 ¥ por usuario al mes (mínimo 200 usuarios)",
+          "ja": "月額 400 円/ID（200 ID 以上）",
+          "de": "400 ¥ pro Benutzer und Monat (mindestens 200 Benutzer)",
+          "pt": "¥ 400 por usuário por mês (mínimo de 200 usuários)",
+          "zh": "每用户每月 400 日元（200 人起）"
+        },
+        "deployment": "saas",
+        "amount": 0,
+        "usage": {
+          "metric": "user",
+          "min": 200,
+          "period": "month",
+          "rates": [
+            {
+              "amount": 400
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lastVerified": "2026-12-29",
+  "features": [
+    {
+      "identifier": "username_and_password_authentication",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "social_sign_in_authentication",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "passkey_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "No passkey sign-in to HENNGE Access Control is documented. HENNGE's guides have Microsoft 365 passkeys disabled so they cannot bypass its access policies.",
+        "es": "No se documenta el inicio de sesión con passkeys en HENNGE Access Control. Las guías de HENNGE indican desactivar las passkeys de Microsoft 365 para que no eludan sus políticas de acceso.",
+        "ja": "HENNGE Access Control へのパスキーログインは文書化されていません。アクセスポリシーが回避されないよう、Microsoft 365 のパスキーを無効化する手順が案内されています。",
+        "de": "Eine Passkey-Anmeldung an HENNGE Access Control ist nicht dokumentiert. Laut Anleitung sollen Microsoft-365-Passkeys deaktiviert werden, damit sie die Zugriffsrichtlinien nicht umgehen.",
+        "pt": "Não há documentação de login com passkey no HENNGE Access Control. Os guias da HENNGE mandam desativar as passkeys do Microsoft 365 para que não contornem as políticas de acesso.",
+        "zh": "未见 HENNGE Access Control 支持通行密钥登录的文档。HENNGE 指南要求停用 Microsoft 365 通行密钥，以免绕过访问策略。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/65366390823705"],
+      "plans": []
+    },
+    {
+      "identifier": "email_passwordless_authentication",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "phone_passwordless_authentication",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "magic_link_authentication",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "anonymous_authentication",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "totp_mfa",
+      "status": "supported",
+      "description": {
+        "en": "One-time passwords from the HENNGE Lock app or Google Authenticator.",
+        "es": "Contraseñas de un solo uso con la app HENNGE Lock o Google Authenticator.",
+        "ja": "HENNGE Lock アプリや Google Authenticator によるワンタイムパスワード。",
+        "de": "Einmalpasswörter aus der App HENNGE Lock oder Google Authenticator.",
+        "pt": "Senhas de uso único pelo app HENNGE Lock ou Google Authenticator.",
+        "zh": "通过 HENNGE Lock 应用或 Google Authenticator 生成一次性密码。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "hotp_mfa",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": []
+    },
+    {
+      "identifier": "u2f_mfa",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": []
+    },
+    {
+      "identifier": "webauthn_mfa",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": []
+    },
+    {
+      "identifier": "email_code_mfa",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/360020007713"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "phone_code_mfa",
+      "status": "not_supported",
+      "description": {
+        "en": "One-time passwords come from an authenticator app or email, not SMS.",
+        "es": "Las contraseñas de un solo uso llegan por app de autenticación o correo, no por SMS.",
+        "ja": "ワンタイムパスワードは認証アプリまたはメールで受け取ります。SMS には対応していません。",
+        "de": "Einmalpasswörter kommen per Authenticator-App oder E-Mail, nicht per SMS.",
+        "pt": "As senhas de uso único vêm de um app autenticador ou e-mail, não por SMS.",
+        "zh": "一次性密码通过验证器应用或邮件获取，不支持短信。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": []
+    },
+    {
+      "identifier": "recovery_code_mfa",
+      "status": "partial",
+      "description": {
+        "en": "Administrators can issue emergency one-time passwords; users have no backup codes of their own.",
+        "es": "Los administradores pueden emitir contraseñas de un solo uso de emergencia; los usuarios no tienen códigos de respaldo propios.",
+        "ja": "管理者が緊急用ワンタイムパスワードを発行できます。ユーザー自身のバックアップコードはありません。",
+        "de": "Administratoren können Notfall-Einmalpasswörter ausstellen; eigene Backup-Codes für Benutzer gibt es nicht.",
+        "pt": "Administradores podem emitir senhas de uso único de emergência; os usuários não têm códigos de backup próprios.",
+        "zh": "管理员可签发应急一次性密码；用户没有自己的备用码。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/115002094928"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "push_notification_mfa",
+      "status": "supported",
+      "description": {
+        "en": "Sign-in approval by push notification in the HENNGE Lock app.",
+        "es": "Aprobación del inicio de sesión mediante notificación push en la app HENNGE Lock.",
+        "ja": "HENNGE Lock アプリのプッシュ通知でログインを承認できます。",
+        "de": "Anmeldefreigabe per Push-Benachrichtigung in der App HENNGE Lock.",
+        "pt": "Aprovação de login por notificação push no app HENNGE Lock.",
+        "zh": "在 HENNGE Lock 应用中通过推送通知批准登录。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/54715757955609"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "adaptive_mfa",
+      "status": "partial",
+      "description": {
+        "en": "One-time passwords can be required or skipped by rules on IP address and certificate; there is no risk scoring.",
+        "es": "Las contraseñas de un solo uso se exigen u omiten según reglas de dirección IP y certificado; no hay puntuación de riesgo.",
+        "ja": "IP アドレスや証明書の条件でワンタイムパスワードの要否を設定できます。リスクスコアリングはありません。",
+        "de": "Einmalpasswörter lassen sich per Regel nach IP-Adresse und Zertifikat verlangen oder überspringen; eine Risikobewertung gibt es nicht.",
+        "pt": "Senhas de uso único podem ser exigidas ou dispensadas por regras de IP e certificado; não há pontuação de risco.",
+        "zh": "可按 IP 地址和证书规则要求或跳过一次性密码；没有风险评分。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/22397876848153",
+        "https://support.hdeone.com/hc/en-us/articles/29932140442137"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "cisco_duo_mfa",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "step_up_authentication",
+      "status": "not_supported",
+      "description": {
+        "en": "Per-service access conditions allow or deny access; they do not prompt for an extra factor.",
+        "es": "Las condiciones por servicio permiten o deniegan el acceso; no piden un factor adicional.",
+        "ja": "サービスごとのアクセス条件は許可か拒否を判定するもので、追加の認証は要求しません。",
+        "de": "Bedingungen pro Dienst erlauben oder verweigern den Zugriff; einen zusätzlichen Faktor fordern sie nicht an.",
+        "pt": "As condições por serviço permitem ou negam o acesso; não pedem um fator adicional.",
+        "zh": "按服务设置的访问条件只决定允许或拒绝，不会要求额外的认证因素。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/41557187632921"],
+      "plans": []
+    },
+    {
+      "identifier": "oidc_protocol",
+      "status": "supported",
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/4410294552345",
+        "https://ap.ssso.hdems.com/.well-known/openid-configuration"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "saml2_protocol",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/58758156006937"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "ws_federation_protocol",
+      "status": "partial",
+      "description": {
+        "en": "Used for Microsoft 365 federation; other services connect with SAML or OpenID Connect.",
+        "es": "Se usa para la federación con Microsoft 365; los demás servicios se conectan con SAML u OpenID Connect.",
+        "ja": "Microsoft 365 のフェデレーションで使用します。その他のサービスは SAML または OpenID Connect で連携します。",
+        "de": "Wird für die Microsoft-365-Föderation genutzt; andere Dienste werden per SAML oder OpenID Connect angebunden.",
+        "pt": "Usado na federação com o Microsoft 365; os demais serviços se conectam por SAML ou OpenID Connect.",
+        "zh": "用于 Microsoft 365 联合认证；其他服务通过 SAML 或 OpenID Connect 连接。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/11374378879641"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "machine_to_machine",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "oidc_federation",
+      "status": "not_supported",
+      "description": {
+        "en": "HENNGE acts as the identity provider; sign-in through external identity providers is not documented.",
+        "es": "HENNGE actúa como proveedor de identidad; no se documenta el inicio de sesión mediante proveedores externos.",
+        "ja": "HENNGE は IdP として動作します。外部 IdP 経由のログインは文書化されていません。",
+        "de": "HENNGE arbeitet als Identity-Provider; die Anmeldung über externe Identity-Provider ist nicht dokumentiert.",
+        "pt": "A HENNGE atua como provedor de identidade; não há documentação de login por provedores externos.",
+        "zh": "HENNGE 作为身份提供方；未见通过外部身份提供方登录的文档。"
+      },
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "saml_federation",
+      "status": "not_supported",
+      "description": {
+        "en": "HENNGE acts as the identity provider; sign-in through external identity providers is not documented.",
+        "es": "HENNGE actúa como proveedor de identidad; no se documenta el inicio de sesión mediante proveedores externos.",
+        "ja": "HENNGE は IdP として動作します。外部 IdP 経由のログインは文書化されていません。",
+        "de": "HENNGE arbeitet als Identity-Provider; die Anmeldung über externe Identity-Provider ist nicht dokumentiert.",
+        "pt": "A HENNGE atua como provedor de identidade; não há documentação de login por provedores externos.",
+        "zh": "HENNGE 作为身份提供方；未见通过外部身份提供方登录的文档。"
+      },
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "active_directory_ldap",
+      "status": "supported",
+      "description": {
+        "en": "HENNGE Directory Sync Tool syncs users and, optionally, passwords from on-premises Active Directory.",
+        "es": "HENNGE Directory Sync Tool sincroniza usuarios y, opcionalmente, contraseñas desde Active Directory local.",
+        "ja": "HENNGE Directory Sync Tool でオンプレミスの Active Directory からユーザーと、任意でパスワードを同期します。",
+        "de": "Das HENNGE Directory Sync Tool synchronisiert Benutzer und optional Passwörter aus dem lokalen Active Directory.",
+        "pt": "O HENNGE Directory Sync Tool sincroniza usuários e, opcionalmente, senhas do Active Directory local.",
+        "zh": "HENNGE Directory Sync Tool 从本地 Active Directory 同步用户，并可选同步密码。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/24483332199449"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "azure_ad_integration",
+      "status": "supported",
+      "description": {
+        "en": "Federates Microsoft 365 sign-in and syncs users from Entra ID every hour; Entra ID passwords are not synced.",
+        "es": "Federa el inicio de sesión de Microsoft 365 y sincroniza usuarios desde Entra ID cada hora; no se sincronizan las contraseñas.",
+        "ja": "Microsoft 365 のログインをフェデレーションし、Entra ID からユーザーを 1 時間ごとに同期します。パスワードは同期されません。",
+        "de": "Föderiert die Microsoft-365-Anmeldung und synchronisiert Benutzer stündlich aus Entra ID; Passwörter werden nicht übernommen.",
+        "pt": "Federa o login do Microsoft 365 e sincroniza usuários do Entra ID a cada hora; as senhas não são sincronizadas.",
+        "zh": "提供 Microsoft 365 联合登录，并每小时从 Entra ID 同步用户；不同步密码。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/44039737712537",
+        "https://support.hdeone.com/hc/en-us/articles/51403378888601"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "bulk_user_import",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "password_hash_import",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": []
+    },
+    {
+      "identifier": "bulk_user_export",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/16780013124889"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "bulk_user_update_delete",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "upsert_on_import",
+      "status": "partial",
+      "description": {
+        "en": "CSV registration and CSV update are separate operations.",
+        "es": "El alta y la actualización por CSV son operaciones separadas.",
+        "ja": "CSV の一括登録と一括更新は別々の操作です。",
+        "de": "Anlegen und Aktualisieren per CSV sind getrennte Vorgänge.",
+        "pt": "Cadastro e atualização por CSV são operações separadas.",
+        "zh": "CSV 批量注册与批量更新是两项独立操作。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "legacy_username_import",
+      "status": "partial",
+      "description": {
+        "en": "Usernames are up to 64 letters, digits, underscores, hyphens, periods and at signs, and cannot be changed.",
+        "es": "Los nombres de usuario admiten hasta 64 letras, dígitos, guiones bajos, guiones, puntos y arrobas, y no se pueden cambiar.",
+        "ja": "ユーザー名は英数字、アンダースコア、ハイフン、ピリオド、@ で 64 文字以内。作成後は変更できません。",
+        "de": "Benutzernamen haben bis zu 64 Buchstaben, Ziffern, Unterstriche, Bindestriche, Punkte und @-Zeichen und sind unveränderlich.",
+        "pt": "Nomes de usuário têm até 64 letras, dígitos, sublinhados, hifens, pontos e arrobas, e não podem ser alterados.",
+        "zh": "用户名最长 64 个字符，可含字母、数字、下划线、连字符、句点和 @，创建后不可修改。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9579702991001"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "mfa_enrollment_import",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": []
+    },
+    {
+      "identifier": "inbound_scim_provisioning",
+      "status": "not_supported",
+      "description": {
+        "en": "Users arrive through Directory Sync, Entra ID or Google Workspace sync, CSV or the API; no SCIM endpoint is documented.",
+        "es": "Los usuarios llegan por Directory Sync, sincronización con Entra ID o Google Workspace, CSV o la API; no se documenta ningún endpoint SCIM.",
+        "ja": "ユーザーは Directory Sync、Entra ID や Google Workspace との同期、CSV、API で登録します。SCIM エンドポイントは文書化されていません。",
+        "de": "Benutzer kommen über Directory Sync, Entra-ID- oder Google-Workspace-Synchronisation, CSV oder API; ein SCIM-Endpunkt ist nicht dokumentiert.",
+        "pt": "Os usuários chegam via Directory Sync, sincronização com Entra ID ou Google Workspace, CSV ou API; não há endpoint SCIM documentado.",
+        "zh": "用户通过 Directory Sync、Entra ID 或 Google Workspace 同步、CSV 或 API 导入；未见 SCIM 端点文档。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/44039737712537",
+        "https://support.hdeone.com/hc/en-us/articles/24483332199449"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "outbound_scim_provisioning",
+      "status": "partial",
+      "description": {
+        "en": "Provisions Microsoft 365 and Google Workspace, plus Salesforce and Cybozu (SCIM) on Pro and Ultra plans.",
+        "es": "Aprovisiona Microsoft 365 y Google Workspace, además de Salesforce y Cybozu (SCIM) en los planes Pro y Ultra.",
+        "ja": "Microsoft 365 と Google Workspace に加え、Pro・Ultra プランでは Salesforce と Cybozu（SCIM）へプロビジョニングできます。",
+        "de": "Provisioniert Microsoft 365 und Google Workspace, in Pro- und Ultra-Plänen auch Salesforce und Cybozu (SCIM).",
+        "pt": "Provisiona Microsoft 365 e Google Workspace, além de Salesforce e Cybozu (SCIM) nos planos Pro e Ultra.",
+        "zh": "可向 Microsoft 365 和 Google Workspace 供应账号，Pro 和 Ultra 套餐还支持 Salesforce 和 Cybozu（SCIM）。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/29023095102489",
+        "https://support.hdeone.com/hc/en-us/articles/29500054362905"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "scim_groups",
+      "status": "unknown",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/29500054362905"],
+      "plans": []
+    },
+    {
+      "identifier": "jit_provisioning",
+      "status": "not_supported",
+      "description": {
+        "en": "Just-in-time provisioning in HENNGE's material means connected services creating accounts from its SAML assertions.",
+        "es": "El aprovisionamiento just-in-time que menciona HENNGE es el de los servicios conectados, que crean cuentas a partir de sus aserciones SAML.",
+        "ja": "HENNGE の資料にある JIT プロビジョニングは、SAML アサーションを基に連携先サービス側でアカウントを作成するものです。",
+        "de": "Mit Just-in-Time-Provisionierung meint HENNGE, dass angebundene Dienste Konten aus seinen SAML-Assertions anlegen.",
+        "pt": "O provisionamento just-in-time citado pela HENNGE é o dos serviços conectados, que criam contas a partir das asserções SAML.",
+        "zh": "HENNGE 资料中的即时供应是指关联服务根据其 SAML 断言创建账号。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9824376865049"],
+      "plans": []
+    },
+    {
+      "identifier": "lazy_migration",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": []
+    },
+    {
+      "identifier": "self_service_profile_management",
+      "status": "partial",
+      "description": {
+        "en": "The user portal covers password reset and one-time password setup, subject to administrator settings.",
+        "es": "El portal de usuario cubre el restablecimiento de contraseña y la configuración de contraseñas de un solo uso, según lo que permita el administrador.",
+        "ja": "ユーザーポータルでパスワードリセットやワンタイムパスワードの設定ができます（管理者の設定に従います）。",
+        "de": "Das Benutzerportal bietet Passwort-Reset und Einrichtung von Einmalpasswörtern, abhängig von den Admin-Einstellungen.",
+        "pt": "O portal do usuário permite redefinir a senha e configurar senhas de uso único, conforme as definições do administrador.",
+        "zh": "用户门户支持重置密码和设置一次性密码，具体取决于管理员配置。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/26947436283673",
+        "https://support.hdeone.com/hc/en-us/articles/22397876848153"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "account_linking",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9579702991001"],
+      "plans": []
+    },
+    {
+      "identifier": "user_blocking",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9579702991001"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "user_metadata",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9824376865049"],
+      "plans": []
+    },
+    {
+      "identifier": "app_metadata",
+      "status": "supported",
+      "description": {
+        "en": "Up to 15 custom user attributes of 256 characters each, set by administrators.",
+        "es": "Hasta 15 atributos de usuario personalizados de 256 caracteres cada uno, definidos por administradores.",
+        "ja": "管理者が設定するカスタムユーザー属性を最大 15 個（各 256 文字まで）利用できます。",
+        "de": "Bis zu 15 benutzerdefinierte Attribute mit je 256 Zeichen, von Administratoren gepflegt.",
+        "pt": "Até 15 atributos de usuário personalizados de 256 caracteres cada, definidos por administradores.",
+        "zh": "最多 15 个自定义用户属性，每个 256 个字符，由管理员设置。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/9824376865049",
+        "https://support.hdeone.com/hc/en-us/articles/60032666855193"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "metadata_size_limits",
+      "status": "supported",
+      "description": {
+        "en": "Up to 15 custom user attributes of 256 characters each, set by administrators.",
+        "es": "Hasta 15 atributos de usuario personalizados de 256 caracteres cada uno, definidos por administradores.",
+        "ja": "管理者が設定するカスタムユーザー属性を最大 15 個（各 256 文字まで）利用できます。",
+        "de": "Bis zu 15 benutzerdefinierte Attribute mit je 256 Zeichen, von Administratoren gepflegt.",
+        "pt": "Até 15 atributos de usuário personalizados de 256 caracteres cada, definidos por administradores.",
+        "zh": "最多 15 个自定义用户属性，每个 256 个字符，由管理员设置。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/9579702991001",
+        "https://support.hdeone.com/hc/en-us/articles/60032666855193"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "user_search",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9353711671449"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "rbac",
+      "status": "partial",
+      "description": {
+        "en": "Five fixed administrator roles; no custom roles or permissions for application users.",
+        "es": "Cinco roles de administrador fijos; sin roles ni permisos personalizados para usuarios de aplicaciones.",
+        "ja": "固定の管理者ロールが 5 種類あります。利用者向けのカスタムロールや権限はありません。",
+        "de": "Fünf feste Administratorrollen; keine eigenen Rollen oder Berechtigungen für Anwendungsbenutzer.",
+        "pt": "Cinco funções de administrador fixas; sem funções ou permissões personalizadas para usuários de aplicações.",
+        "zh": "提供 5 种固定管理员角色；不支持为应用用户自定义角色或权限。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/42600813421977"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "organizations_multitenancy",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "password_strength_policy",
+      "status": "supported",
+      "description": {
+        "en": "Character rules, a minimum length of 4 to 256 and optional expiry; not applied to passwords synced from Active Directory.",
+        "es": "Reglas de caracteres, longitud mínima de 4 a 256 y caducidad opcional; no se aplica a las contraseñas sincronizadas desde Active Directory.",
+        "ja": "文字種ルール、4～256 文字の最小長、有効期限を設定できます。Active Directory から同期したパスワードには適用されません。",
+        "de": "Zeichenregeln, Mindestlänge von 4 bis 256 und optionaler Ablauf; gilt nicht für aus Active Directory synchronisierte Passwörter.",
+        "pt": "Regras de caracteres, tamanho mínimo de 4 a 256 e expiração opcional; não se aplica a senhas sincronizadas do Active Directory.",
+        "zh": "支持字符规则、4 至 256 位最小长度和可选有效期；不适用于从 Active Directory 同步的密码。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22397735023001"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "username_restrictions",
+      "status": "partial",
+      "description": {
+        "en": "Usernames are up to 64 letters, digits, underscores, hyphens, periods and at signs, and cannot be changed.",
+        "es": "Los nombres de usuario admiten hasta 64 letras, dígitos, guiones bajos, guiones, puntos y arrobas, y no se pueden cambiar.",
+        "ja": "ユーザー名は英数字、アンダースコア、ハイフン、ピリオド、@ で 64 文字以内。作成後は変更できません。",
+        "de": "Benutzernamen haben bis zu 64 Buchstaben, Ziffern, Unterstriche, Bindestriche, Punkte und @-Zeichen und sind unveränderlich.",
+        "pt": "Nomes de usuário têm até 64 letras, dígitos, sublinhados, hifens, pontos e arrobas, e não podem ser alterados.",
+        "zh": "用户名最长 64 个字符，可含字母、数字、下划线、连字符、句点和 @，创建后不可修改。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9579702991001"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "progressive_profiling",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9579702991001"],
+      "plans": []
+    },
+    {
+      "identifier": "abac",
+      "status": "partial",
+      "description": {
+        "en": "Access condition expressions evaluate source IP address and certificate type, not user attributes.",
+        "es": "Las expresiones de acceso evalúan la IP de origen y el tipo de certificado, no los atributos del usuario.",
+        "ja": "アクセス条件式は接続元 IP アドレスと証明書の種類を評価します。ユーザー属性は評価しません。",
+        "de": "Zugriffsbedingungen prüfen Quell-IP und Zertifikatstyp, nicht Benutzerattribute.",
+        "pt": "As expressões de acesso avaliam IP de origem e tipo de certificado, não atributos do usuário.",
+        "zh": "访问条件表达式只判断来源 IP 和证书类型，不判断用户属性。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/29932140442137"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "fine_grained_authorization",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "api_authorization",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "soc2_type2",
+      "status": "not_supported",
+      "description": {
+        "en": "HENNGE's certification page lists ISO/IEC 27001 and 27018 only.",
+        "es": "La página de certificaciones de HENNGE solo recoge ISO/IEC 27001 y 27018.",
+        "ja": "HENNGE の認証ページに掲載されているのは ISO/IEC 27001 と 27018 のみです。",
+        "de": "Die Zertifizierungsseite von HENNGE nennt nur ISO/IEC 27001 und 27018.",
+        "pt": "A página de certificações da HENNGE cita apenas ISO/IEC 27001 e 27018.",
+        "zh": "HENNGE 认证页面仅列出 ISO/IEC 27001 和 27018。"
+      },
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": []
+    },
+    {
+      "identifier": "iso_27001",
+      "status": "supported",
+      "description": {
+        "en": "Certified to ISO/IEC 27001:2022 and ISO/IEC 27018:2019.",
+        "es": "Certificado en ISO/IEC 27001:2022 e ISO/IEC 27018:2019.",
+        "ja": "ISO/IEC 27001:2022 と ISO/IEC 27018:2019 の認証を取得しています。",
+        "de": "Zertifiziert nach ISO/IEC 27001:2022 und ISO/IEC 27018:2019.",
+        "pt": "Certificado em ISO/IEC 27001:2022 e ISO/IEC 27018:2019.",
+        "zh": "已通过 ISO/IEC 27001:2022 和 ISO/IEC 27018:2019 认证。"
+      },
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "hipaa_baa",
+      "status": "not_supported",
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": []
+    },
+    {
+      "identifier": "pci_dss",
+      "status": "not_supported",
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": []
+    },
+    {
+      "identifier": "csa_star",
+      "status": "not_supported",
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": []
+    },
+    {
+      "identifier": "fedramp",
+      "status": "not_supported",
+      "links": ["https://hennge.com/global/isms/"],
+      "plans": []
+    },
+    {
+      "identifier": "gdpr_data_export",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/16780013124889"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "gdpr_right_to_erasure",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/9648211922201"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "consent_management",
+      "status": "unknown",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/4410294552345"],
+      "plans": []
+    },
+    {
+      "identifier": "region_deployment",
+      "status": "partial",
+      "description": {
+        "en": "HENNGE lists AWS data centres in Japan and the United States for Access Control; no region choice is documented.",
+        "es": "HENNGE indica centros de datos de AWS en Japón y Estados Unidos para Access Control; no se documenta elección de región.",
+        "ja": "Access Control の AWS データ保存先は日本と米国と公表されています。リージョンの選択は文書化されていません。",
+        "de": "HENNGE nennt für Access Control AWS-Rechenzentren in Japan und den USA; eine Regionswahl ist nicht dokumentiert.",
+        "pt": "A HENNGE informa data centers da AWS no Japão e nos Estados Unidos para o Access Control; não há escolha de região documentada.",
+        "zh": "HENNGE 公布 Access Control 使用位于日本和美国的 AWS 数据中心；未见可选择区域的文档。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/360011391194"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "private_cloud_deployment",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "audit_log_retention",
+      "status": "supported",
+      "description": {
+        "en": "Access, administrator, user operation and sync logs do not expire during the contract.",
+        "es": "Los registros de acceso, administración, operaciones de usuario y sincronización no caducan durante el contrato.",
+        "ja": "アクセスログ、管理者操作ログ、ユーザー操作ログ、同期ログは契約期間中無期限で保存されます。",
+        "de": "Zugriffs-, Admin-, Benutzeraktions- und Synchronisationsprotokolle verfallen während der Vertragslaufzeit nicht.",
+        "pt": "Logs de acesso, administração, operações de usuário e sincronização não expiram durante o contrato.",
+        "zh": "访问、管理员操作、用户操作和同步日志在合同期内不过期。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/900000222903"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "audit_log_streaming",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/26940051722137"],
+      "plans": []
+    },
+    {
+      "identifier": "security_center",
+      "status": "partial",
+      "description": {
+        "en": "Admin console notifications for user lockouts and registration or sync errors.",
+        "es": "Notificaciones en la consola de administración sobre bloqueos de usuarios y errores de alta o sincronización.",
+        "ja": "ユーザーのロックアウトや登録・同期エラーを管理画面の通知で確認できます。",
+        "de": "Benachrichtigungen in der Admin-Konsole zu Kontosperren sowie Registrierungs- und Synchronisationsfehlern.",
+        "pt": "Notificações no console de administração sobre bloqueios de usuários e erros de cadastro ou sincronização.",
+        "zh": "管理控制台会通知用户锁定以及注册或同步错误。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/50535706566297"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "encryption_at_rest",
+      "status": "unknown",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/49607780332953"],
+      "plans": []
+    },
+    {
+      "identifier": "encryption_in_transit",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/49607780332953"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "customer_managed_keys",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/49607780332953"],
+      "plans": []
+    },
+    {
+      "identifier": "bot_detection",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "brute_force_protection",
+      "status": "supported",
+      "description": {
+        "en": "Accounts lock after a configurable 1 to 99 failed password or one-time password attempts.",
+        "es": "Las cuentas se bloquean tras un número configurable (1 a 99) de intentos fallidos de contraseña o código.",
+        "ja": "パスワードやワンタイムパスワードの失敗が設定回数（1～99）に達するとアカウントがロックされます。",
+        "de": "Konten werden nach einstellbar 1 bis 99 Fehlversuchen bei Passwort oder Einmalpasswort gesperrt.",
+        "pt": "As contas são bloqueadas após um número configurável (1 a 99) de tentativas falhas de senha ou código.",
+        "zh": "密码或一次性密码输错达到设定次数（1 至 99）后锁定账号。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/22183077413273",
+        "https://support.hdeone.com/hc/en-us/articles/28711993269145"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "suspicious_ip_throttling",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22183077413273"],
+      "plans": []
+    },
+    {
+      "identifier": "breached_password_detection",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22183077413273"],
+      "plans": []
+    },
+    {
+      "identifier": "credential_guard",
+      "status": "partial",
+      "description": {
+        "en": "Cloud Protection, in Suite Pro and Ultra, flags connected Microsoft 365 accounts whose address appears in leaked data.",
+        "es": "Cloud Protection, en Suite Pro y Ultra, señala las cuentas de Microsoft 365 conectadas cuya dirección aparece en datos filtrados.",
+        "ja": "Suite の Pro・Ultra に含まれる Cloud Protection が、漏洩データに含まれる連携 Microsoft 365 アカウントを通知します。",
+        "de": "Cloud Protection (Suite Pro und Ultra) meldet verbundene Microsoft-365-Konten, deren Adresse in geleakten Daten auftaucht.",
+        "pt": "O Cloud Protection, nos planos Suite Pro e Ultra, sinaliza contas Microsoft 365 conectadas cujo endereço aparece em vazamentos.",
+        "zh": "Suite Pro 和 Ultra 中的 Cloud Protection 会提示邮箱出现在泄露数据中的关联 Microsoft 365 账号。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/4404821958681",
+        "https://hennge.com/jp/service/one/price/"
+      ],
+      "plans": ["HENNGE One Ultra", "HENNGE One Pro"]
+    },
+    {
+      "identifier": "tenant_acl",
+      "status": "supported",
+      "description": {
+        "en": "IPv4 address rules and reusable IP sets per access policy group; no geographic rules or IPv6.",
+        "es": "Reglas de direcciones IPv4 y conjuntos de IP reutilizables por grupo de políticas; sin reglas geográficas ni IPv6.",
+        "ja": "アクセスポリシーグループごとに IPv4 条件と IP セットを設定できます。地域条件と IPv6 には対応していません。",
+        "de": "IPv4-Regeln und wiederverwendbare IP-Sets je Richtliniengruppe; keine Geo-Regeln und kein IPv6.",
+        "pt": "Regras de IPv4 e conjuntos de IP reutilizáveis por grupo de políticas; sem regras geográficas nem IPv6.",
+        "zh": "按访问策略组设置 IPv4 规则和可复用的 IP 集合；不支持地理位置规则和 IPv6。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/29932140442137",
+        "https://support.hdeone.com/hc/en-us/articles/36998056883737"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "device_fingerprinting",
+      "status": "partial",
+      "description": {
+        "en": "Device certificates and HENNGE Secure Browser limit access to approved devices; there is no fingerprint-based anomaly detection.",
+        "es": "Los certificados de dispositivo y HENNGE Secure Browser limitan el acceso a dispositivos aprobados; no hay detección de anomalías por huella.",
+        "ja": "デバイス証明書と HENNGE Secure Browser で許可端末に限定できます。フィンガープリントによる異常検知はありません。",
+        "de": "Gerätezertifikate und HENNGE Secure Browser beschränken den Zugriff auf genehmigte Geräte; keine Anomalieerkennung per Fingerprint.",
+        "pt": "Certificados de dispositivo e o HENNGE Secure Browser limitam o acesso a dispositivos aprovados; não há detecção de anomalias por fingerprint.",
+        "zh": "通过设备证书和 HENNGE Secure Browser 限制为已批准设备；没有基于设备指纹的异常检测。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/15093156429465",
+        "https://hennge.com/jp/service/one/price/"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "per_org_branding",
+      "status": "not_supported",
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/22183077413273",
+        "https://support.hdeone.com/hc/en-us/articles/22397876848153"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "per_org_mfa_policy",
+      "status": "not_supported",
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/22183077413273",
+        "https://support.hdeone.com/hc/en-us/articles/22397876848153"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "hosted_login_page",
+      "status": "supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "embedded_login",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "white_label",
+      "status": "partial",
+      "description": {
+        "en": "The sign-in page logo and browser title can be changed.",
+        "es": "Se pueden cambiar el logotipo de la página de acceso y el título del navegador.",
+        "ja": "ログイン画面のロゴとブラウザのタイトルを変更できます。",
+        "de": "Logo der Anmeldeseite und Browsertitel lassen sich ändern.",
+        "pt": "É possível alterar o logotipo da página de login e o título no navegador.",
+        "zh": "可更换登录页面的徽标和浏览器标题。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22183077413273"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "localization",
+      "status": "supported",
+      "description": {
+        "en": "Japanese, English and Traditional Chinese, chosen from the browser language.",
+        "es": "Japonés, inglés y chino tradicional, según el idioma del navegador.",
+        "ja": "日本語、英語、繁体字中国語に対応し、ブラウザの言語設定で切り替わります。",
+        "de": "Japanisch, Englisch und traditionelles Chinesisch, abhängig von der Browsersprache.",
+        "pt": "Japonês, inglês e chinês tradicional, conforme o idioma do navegador.",
+        "zh": "支持日语、英语和繁体中文，按浏览器语言显示。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/360016231334"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "prebuilt_ui_components",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/56254979532825"],
+      "plans": []
+    },
+    {
+      "identifier": "login_analytics",
+      "status": "not_supported",
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/16780013124889",
+        "https://support.hdeone.com/hc/en-us/articles/11374378879641"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "sdk_coverage",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "management_api",
+      "status": "partial",
+      "description": {
+        "en": "Access Control API for users and device certificates, with CSV download; most calls are limited to 1,000 per 10 seconds.",
+        "es": "API de Access Control para usuarios y certificados de dispositivo, con descarga CSV; la mayoría de llamadas se limitan a 1000 cada 10 segundos.",
+        "ja": "ユーザーとデバイス証明書を扱う Access Control API（CSV ダウンロード可）。多くの呼び出しは 10 秒あたり 1,000 件までです。",
+        "de": "Access-Control-API für Benutzer und Gerätezertifikate mit CSV-Download; die meisten Aufrufe sind auf 1.000 pro 10 Sekunden begrenzt.",
+        "pt": "API do Access Control para usuários e certificados de dispositivo, com download em CSV; a maioria das chamadas é limitada a 1.000 a cada 10 segundos.",
+        "zh": "Access Control API 用于管理用户和设备证书，支持下载 CSV；多数调用限制为每 10 秒 1,000 次。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/43325331847065",
+        "https://support.hdeone.com/hc/en-us/articles/60032666855193"
+      ],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "authentication_api_rate_limits",
+      "status": "unknown",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "actions_extensibility",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "typescript_in_actions",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "custom_domain",
+      "status": "not_supported",
+      "description": {
+        "en": "Launcher domains can be used in user IDs; a custom domain for the sign-in page is not documented.",
+        "es": "Los dominios de Launcher sirven para los ID de usuario; no se documenta un dominio propio para la página de acceso.",
+        "ja": "Launcher で追加するドメインはユーザー ID 用です。ログイン画面の独自ドメインは文書化されていません。",
+        "de": "Launcher-Domains dienen für Benutzer-IDs; eine eigene Domain für die Anmeldeseite ist nicht dokumentiert.",
+        "pt": "Os domínios do Launcher servem para IDs de usuário; não há domínio próprio documentado para a página de login.",
+        "zh": "Launcher 域名用于用户 ID；未见登录页面自定义域名的文档。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/54449424384025"],
+      "plans": []
+    },
+    {
+      "identifier": "deploy_cli",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "terraform_provider",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "custom_database_connections",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/24483332199449"],
+      "plans": []
+    },
+    {
+      "identifier": "native_webhooks",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/43325331847065"],
+      "plans": []
+    },
+    {
+      "identifier": "universal_login_customization",
+      "status": "partial",
+      "description": {
+        "en": "The sign-in page logo and browser title can be changed.",
+        "es": "Se pueden cambiar el logotipo de la página de acceso y el título del navegador.",
+        "ja": "ログイン画面のロゴとブラウザのタイトルを変更できます。",
+        "de": "Logo der Anmeldeseite und Browsertitel lassen sich ändern.",
+        "pt": "É possível alterar o logotipo da página de login e o título no navegador.",
+        "zh": "可更换登录页面的徽标和浏览器标题。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22183077413273"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "custom_email_provider",
+      "status": "not_supported",
+      "links": ["https://support.hdeone.com/hc/en-us/articles/22183077413273"],
+      "plans": []
+    },
+    {
+      "identifier": "email_templates",
+      "status": "partial",
+      "description": {
+        "en": "The device certificate installation email can be customized.",
+        "es": "Se puede personalizar el correo de instalación del certificado de dispositivo.",
+        "ja": "デバイス証明書のインストール案内メールをカスタマイズできます。",
+        "de": "Die E-Mail zur Installation des Gerätezertifikats ist anpassbar.",
+        "pt": "O e-mail de instalação do certificado de dispositivo pode ser personalizado.",
+        "zh": "可自定义设备证书安装通知邮件。"
+      },
+      "links": ["https://support.hdeone.com/hc/en-us/articles/32752770582937"],
+      "plans": [
+        "HENNGE One Ultra",
+        "HENNGE One Pro",
+        "HENNGE One Basic",
+        "HENNGE IdP Ultra",
+        "HENNGE IdP Pro",
+        "HENNGE IdP"
+      ]
+    },
+    {
+      "identifier": "custom_oidc_claims",
+      "status": "not_supported",
+      "description": {
+        "en": "Custom user attributes can be sent in SAML responses; no equivalent is documented for OpenID Connect.",
+        "es": "Los atributos personalizados pueden enviarse en respuestas SAML; no se documenta un equivalente para OpenID Connect.",
+        "ja": "カスタムユーザー属性は SAML レスポンスに含められます。OpenID Connect での同等機能は文書化されていません。",
+        "de": "Eigene Attribute lassen sich in SAML-Antworten senden; für OpenID Connect ist nichts Entsprechendes dokumentiert.",
+        "pt": "Atributos personalizados podem ir em respostas SAML; não há equivalente documentado para OpenID Connect.",
+        "zh": "自定义用户属性可写入 SAML 响应；未见 OpenID Connect 的对应功能。"
+      },
+      "links": [
+        "https://support.hdeone.com/hc/en-us/articles/4410123741849",
+        "https://ap.ssso.hdems.com/.well-known/openid-configuration"
+      ],
+      "plans": []
+    },
+    {
+      "identifier": "nocode_flow_builder",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "identity_proofing",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "decentralized_identity",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "billing_integration",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "agentic_identity",
+      "status": "not_supported",
+      "links": ["https://hennge.com/jp/service/one/price/"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_hybrid_key_exchange",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_signature_algorithms",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_migration_roadmap",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_token_encryption",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_mtls_certificates",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "pq_stateful_hash_signatures",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "macaroon_tokens",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "paseto_tokens",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "cwt_cose_tokens",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    },
+    {
+      "identifier": "biscuit_tokens",
+      "status": "not_supported",
+      "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+      "plans": []
+    }
+  ],
+  "oidc": {
+    "discoveryUrl": "https://ap.ssso.hdems.com/.well-known/openid-configuration",
+    "features": [
+      {
+        "identifier": "authorization_code_grant",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "refresh_token_grant",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "client_credentials_grant",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "implicit_grant",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:token-exchange",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:openid:params:grant-type:ciba",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:device_code",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "urn:ietf:params:oauth:grant-type:saml2-bearer",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "password_grant",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "rp_initiated_logout",
+        "status": "not_supported",
+        "links": [
+          "https://ap.ssso.hdems.com/.well-known/openid-configuration",
+          "https://support.hdeone.com/hc/en-us/articles/900001743443"
+        ],
+        "plans": []
+      },
+      {
+        "identifier": "pkce_extension",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "par_extension",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "rar_extension",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "jar_extension",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "authorization_endpoint",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "token_endpoint",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "userinfo_endpoint",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "token_revocation_endpoint",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "token_introspection_endpoint",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "device_authorization_endpoint",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "openid_connect_discovery_endpoint",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "oauth_authorization_server_metadata_endpoint",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "none_prompt",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "login_prompt",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "consent_prompt",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "select_account_prompt",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "create_prompt",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "none_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "client_secret_basic_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "client_secret_post_token_endpoint_auth",
+        "status": "supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": [
+          "HENNGE One Ultra",
+          "HENNGE One Pro",
+          "HENNGE One Basic",
+          "HENNGE IdP Ultra",
+          "HENNGE IdP Pro",
+          "HENNGE IdP"
+        ]
+      },
+      {
+        "identifier": "client_secret_jwt_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "private_key_jwt_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "tls_client_auth_token_endpoint_auth",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "dynamic_client_registration",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "dynamic_client_registration_management",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "refresh_token_rotation",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "refresh_token_rotation_grace_period",
+        "status": "unknown",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "dpop",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_1_0_baseline",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_1_0_advanced",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_2_0_security_profile",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "fapi_2_0_message_signing",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      },
+      {
+        "identifier": "jarm",
+        "status": "not_supported",
+        "links": ["https://ap.ssso.hdems.com/.well-known/openid-configuration"],
+        "plans": []
+      }
+    ]
+  }
+}
